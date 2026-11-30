@@ -49,6 +49,25 @@ def est_html(c, F):
     <tr class="sum"><td>Totale annuo</td><td class="n"><span class="ca">circa </span>{k(lo['tot'])} €</td><td class="n"><span class="ca">circa </span>{k(hi['tot'])} €</td></tr></table>
     <p class="how">È una stima, non un preventivo. Parte da una produzione di circa {num(round(F,1))} milioni di euro (fatturato dell'ultimo bilancio) e usa parametri medi del settore, che in call verifichiamo con i vostri numeri reali.</p></div>
   </div>'''
+SECTOR = {
+ 'edilizia': dict(
+  H1="L'AI dentro gare, commesse e cantieri di",
+  RPANEL=[("Computi dai PDF di gara","pronti in Excel, totali riconciliati"),("Margine e SAL in corso d'opera","visibili mentre il cantiere lavora"),("Mezzi, noleggi, DDT, manutenzioni","in un unico sistema"),("Sul gestionale che usate già","senza cambiarlo")],
+  CARDS=[("Gare","I computi estratti dai PDF di gara","Il computo metrico passa dal PDF a Excel in automatico, con i totali che tornano al centesimo e i prezzari che usate."),("Commesse","Margine e SAL visibili durante la commessa","Costi e avanzamento si leggono mentre il cantiere lavora, non a consuntivo."),("Cantieri","Parco mezzi, noleggi, DDT e manutenzioni","Un solo sistema per sapere dove sono i mezzi, cosa costano e quando vanno in officina.")],
+  CLAIM2="Partiamo da come lavora oggi il vostro ufficio tecnico e costruiamo lo strumento intorno a quello, senza cambiare i programmi che avete.",
+  CTA_H2="Partiamo da una vostra gara o da un vostro cantiere", CTA_Q="Le propongo una breve call in cui prendiamo una gara che state studiando o una commessa aperta e le mostro cosa cambierebbe, con i vostri documenti.", SIG="Software su misura e AI per l'edilizia · thrivecore.it"),
+ 'manifattura': dict(
+  H1="L'AI dentro commesse, magazzino e manutenzioni di",
+  RPANEL=[("Margine di commessa","visibile mentre la macchina è in produzione"),("DDT e documenti di trasporto","letti e registrati in automatico"),("Magazzino e ricambi","sempre allineati alle commesse"),("Sul gestionale che usate già","senza cambiarlo")],
+  CARDS=[("Commesse","Il margine di ogni commessa durante la produzione","Costi di materiali, ore e varianti si leggono mentre la macchina è in officina, non a consuntivo."),("DDT e magazzino","DDT e movimenti di magazzino senza ribattitura","I documenti di trasporto entrano nel gestionale in automatico e il magazzino resta allineato alle commesse."),("Manutenzioni","Interventi e ricambi delle macchine installate","Un solo sistema per sapere quali interventi sono aperti, quali ricambi servono e cosa costano.")],
+  CLAIM2="Partiamo da come lavorano oggi il vostro ufficio tecnico e il vostro magazzino e costruiamo lo strumento intorno a quello, senza cambiare i programmi che avete.",
+  CTA_H2="Partiamo da una vostra commessa", CTA_Q="Le propongo una breve call in cui prendiamo una commessa aperta e le mostro cosa cambierebbe, con i vostri documenti.", SIG="Software su misura e AI · thrivecore.it"),
+}
+def sector_vals(k):
+    x = SECTOR[k]
+    rp = '\n'.join(f'    <div><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in x['RPANEL'])
+    cards = '<div class="cols">' + ''.join(f'\n    <div class="card"><i>{E(a)}</i><b>{E(b)}</b><span>{E(c)}</span></div>' for a, b, c in x['CARDS']) + '\n  </div>'
+    return {'H1': E(x['H1']), 'RPANEL': rp, 'CARDS': cards, 'CLAIM2': E(x['CLAIM2']), 'CTA_H2': E(x['CTA_H2']), 'CTA_Q': E(x['CTA_Q']), 'SIG': E(x['SIG'])}
 def render(sp):
     c, first, slug = sp['company'].strip(), (sp.get('first') or '').strip(), sp['slug']
     fact, idea = (sp.get('fact') or '').strip(), (sp.get('idea') or '').strip()
@@ -57,10 +76,10 @@ def render(sp):
         if BAD.search(t): raise ValueError(f'{slug}: copy rule broken in {t!r}')
     prep = f'{first} di {c}' if first else c
     est = est_html(c, sp.get('revenue_m'))
-    body = re.sub(r'<[^>]+>', ' ', est)
+    body = re.sub(r'<[^>]+>', ' ', est + ' '.join(str(v) for v in sector_vals(sp.get('sector', 'edilizia')).values()))
     if BAD.search(html.unescape(body)): raise ValueError(f'{slug}: copy rule broken in estimate')
     vals = {'COMPANY': E(c), 'COMPANY_ATTR': A(c), 'PREP': E(prep), 'PREP_ATTR': A(prep), 'FACT': E(fin(fact)), 'IDEA': E(fin(idea)), 'EST': est,
-            'LEAD_CSS': 'h1{font-size:40px}' if len(c) > 30 else '', 'CLARITY_ATTR': ''}
+            'LEAD_CSS': 'h1{font-size:40px}' if len(c) > 30 else '', 'CLARITY_ATTR': '', **sector_vals(sp.get('sector', 'edilizia'))}
     return re.sub(r'\{\{(\w+)\}\}', lambda m: vals[m.group(1)], TPL)
 def main():
     args = sys.argv[1:]; i = args.index('--out'); out = os.path.abspath(os.path.expanduser(args[i + 1])); specs = args[:i] + args[i + 2:]
