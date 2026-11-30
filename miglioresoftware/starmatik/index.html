@@ -22,6 +22,9 @@ html,body{height:100%;background:#fff;color:var(--ink);font-family:Roboto,system
 .slides{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform:translate(-50%,-50%) scale(var(--k,1))}
 .slides>section{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .35s;background:#fff}
 .slides>section.on{opacity:1;pointer-events:auto}
+.slides>section{isolation:isolate}.slides>section:before{content:"";position:absolute;top:-2000px;bottom:-2000px;left:-4000px;right:-4000px;background:var(--bleed,#fff);z-index:-1;pointer-events:none}
+.slides>section.dk{--bleed:#040509;background:#040509}
+html.phone .slides>section:before{display:none}
 .s{position:absolute;inset:0;padding:50px 72px 88px;display:flex;flex-direction:column;overflow:hidden}
 .eyebrow{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--or);font-weight:700}
 h1,h2{font-family:"Roboto Slab",Georgia,serif;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
@@ -94,7 +97,8 @@ p{line-height:1.5}
 .who b{display:block;font-size:18px}.who span{font-size:14px;color:#c9d1dc}
 .btn{display:block;background:var(--or);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:999px;padding:11px 22px}
 .talk .alt{font-size:14.5px;line-height:1.4;color:#c9d1dc}
-#calf{display:block;flex:1;min-width:0;height:100%;border:0;background:#fff}
+.talk .l{background:transparent!important}
+#calf{display:block;flex:1;min-width:0;height:calc(100% - 64px);margin:32px 40px 32px 8px;border:0;border-radius:14px;background:#fff;box-shadow:0 0 0 1px rgba(255,152,0,.25),0 24px 60px rgba(0,0,0,.55)}
 /* nav */
 #nxt{position:fixed;left:50%;bottom:calc(2.2vh + 6px);transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:.5em;padding:.55em 1.1em .55em 1.25em;border-radius:999px;background:var(--or);color:#fff;text-decoration:none;font-size:15px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.28);white-space:nowrap}
 #nxt svg{width:1.05em;height:1.05em}#nxt.off{display:none}
@@ -136,7 +140,7 @@ html.phone .talk .l{flex:0 0 auto;display:grid;grid-template-columns:auto 1fr au
 html.phone .talk .l img.lo{display:none}html.phone .pi{width:54px;height:54px;border-width:2px;grid-row:1/3}
 html.phone .talk h2{grid-column:2/4;font-size:18px}html.phone .who{line-height:1.2}html.phone .who b{font-size:13.5px}html.phone .who span{display:block;font-size:11.5px}
 html.phone .btn{font-size:13px;padding:8px 13px;white-space:nowrap}html.phone .talk .alt{grid-column:1/4;font-size:12.5px;line-height:1.3}
-html.phone #calf{flex:1;min-height:0;width:100%;height:auto}
+html.phone #calf{flex:1;min-height:0;width:auto;height:auto;margin:10px 10px 8px;border-radius:10px}html.phone .talk{background:#040509}
 @media (max-height:700px){html.phone h1{font-size:24px}html.phone h2{font-size:20px}html.phone .s{padding:12px 15px 8px}html.phone .cover .fact{font-size:13.8px}html.phone .cover .idea{font-size:13px}html.phone .lead{font-size:15px}html.phone .mig .b{height:24px}html.phone .steps span,html.phone .faq span{font-size:12px;line-height:1.26}html.phone .steps>div,html.phone .faq>div{padding:6px 11px}html.phone .steps b,html.phone .faq b{font-size:14px}html.phone .band{font-size:12.5px}html.phone .case blockquote{font-size:20px}html.phone .faq>div{padding:6px 11px!important}html.phone .faq b{font-size:14px!important}html.phone .faq span{font-size:12px!important;line-height:1.26}}
 </style>
 <script src="/site.js" async></script>
@@ -144,14 +148,14 @@ html.phone #calf{flex:1;min-height:0;width:100%;height:auto}
 <body>
 <div class="stage"><div class="slides">
 
-<section data-i="1" aria-label="Preparata per Starmatik" class="on"><div class="s cover">
+<section data-i="1" aria-label="Preparata per Starmatik" class="on dk"><div class="s cover">
   <div class="ph" role="img" aria-label="Matteo Migliore"></div>
   <div class="l">
     <div class="pair"><img src="../assets/ms-logo-white.webp" alt="Migliore Software"><span class="x">×</span><span class="nm">Starmatik</span></div>
     <div class="m">
       <div class="eyebrow">Preparata per Starmatik</div>
       <h1>Il software delle macchine di <span class="o">Starmatik</span>, portato a .NET un pezzo alla volta</h1>
-      <p class="fact">Starmatik progetta e realizza celle di piegatura e di asservimento per il taglio laser, con installazioni in 40 Paesi.</p>
+      <p class="fact">Starmatik progetta e realizza celle di piegatura e di asservimento per il taglio laser.</p>
       <p class="idea">Immagino che sulle macchine già consegnate le richieste di modifica passino spesso da uno o due specialisti del software, creando attese quando sono concentrati su altro.</p>
       <div class="tags"><span>VB6 e WinForms</span><span>.NET</span><span>Senza fermare le consegne</span></div>
     </div>
@@ -214,7 +218,7 @@ html.phone #calf{flex:1;min-height:0;width:100%;height:auto}
   </div>
 </div></section>
 
-<section data-i="6" aria-label="Prenoti una call"><div class="s talk">
+<section data-i="6" aria-label="Prenoti una call" class="dk"><div class="s talk">
   <div class="l">
     <img class="lo" src="../assets/ms-logo-white.webp" alt="Migliore Software">
     <div class="pi" role="img" aria-label="Matteo Migliore"></div>
