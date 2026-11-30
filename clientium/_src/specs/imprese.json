@@ -1,0 +1,28 @@
+{
+ "slug": "imprese",
+ "company": "Gruppo Imprese",
+ "first_name": "Gian Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gruppo Imprese Artigiane affianca a Parma le imprese di alimentare, meccanica ed edilizia con servizi su personale, fisco, credito ed export. Qui trova come lavoriamo e cosa potremmo fare per Gruppo Imprese.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gruppo Imprese.",
+ "evidence": [
+  {
+   "claim": "Gruppo Imprese Artigiane affianca a Parma le imprese di alimentare, meccanica ed edilizia con servizi su personale, fisco, credito ed export.",
+   "url": "https://www.gia.pr.it/giovani/chi-siamo/",
+   "quote": "I nostri servizi Risorse umane e relazioni sindacali Fisco e Diritto d'Impresa Settori economici e normative Credito e finanza agevolata Export e Internazionalizzazione || Gruppo Imprese Artigiane Parma Strada al Ponte Caprazucca, 6/a Parma (Italy) || Settori Alimentare Meccanica Edilizia Trasporto merci e persone Moda e Cosmesi ICT Grafica e Cartotecnica"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}
