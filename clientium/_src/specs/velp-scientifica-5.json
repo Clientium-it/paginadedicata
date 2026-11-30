@@ -1,0 +1,28 @@
+{
+ "slug": "velp-scientifica-5",
+ "company": "Velp Scientifica",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Velp Scientifica produce strumenti analitici da laboratorio come analizzatori elementari, unità di distillazione, estrattori a solvente e agitatori magnetici. Qui trova come lavoriamo e cosa potremmo fare per Velp Scientifica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Velp Scientifica.",
+ "evidence": [
+  {
+   "claim": "Velp Scientifica produce strumenti analitici da laboratorio come analizzatori elementari, unità di distillazione, estrattori a solvente e agitatori magnetici.",
+   "url": "https://www.velp.com/",
+   "quote": "Velp Scientifica, Analytical Instruments, Elemental Analyzers, Digestion Units, Distillation Units, Solvent Extractors, Fiber Analyzers, Dietary Fiber Analyzers, Oxidation Stability Reactor, Consumables Laboratory Equipment, Magnetic Stirrers"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_2_pages_request)"
+}
