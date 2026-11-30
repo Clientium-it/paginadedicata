@@ -1,0 +1,28 @@
+{
+ "slug": "sar-med",
+ "company": "Sar-Med",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sarmed ha lo stabilimento di produzione e un magazzino esterno in via Centauro a Iglesias. Qui trova come lavoriamo e cosa potremmo fare per Sar-Med.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sar-Med.",
+ "evidence": [
+  {
+   "claim": "Sarmed ha lo stabilimento di produzione e un magazzino esterno in via Centauro a Iglesias.",
+   "url": "https://www.sarmed.it/",
+   "quote": "Stabilimento di produzione : - IGLESIAS 09016 (SU) - Via Centauro n. 24- Tel. 0781 260079 - Fax 0781 260080 Magazzino esterno: - IGLESIAS 09016 (SU) - Via Centauro n.6 || Stabilimento di produzione : - IGLESIAS 09016 (SU) - Via Centauro n. 24- Tel. 0781 260079 - Fax 0781 260080 Magazzino esterno: - IGLESIAS 09016 (SU) - Via Centauro n.6"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

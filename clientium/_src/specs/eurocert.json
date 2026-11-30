@@ -1,0 +1,28 @@
+{
+ "slug": "eurocert",
+ "company": "Eurocert",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurocert in più di 25 anni ha svolto oltre 1 milione di ispezioni in tutta Italia su circa 250.000 immobili. Qui trova come lavoriamo e cosa potremmo fare per Eurocert.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurocert.",
+ "evidence": [
+  {
+   "claim": "Eurocert in più di 25 anni ha svolto oltre 1 milione di ispezioni in tutta Italia su circa 250.000 immobili.",
+   "url": "https://www.eurocert.it/",
+   "quote": "EUROCERT ha superato 1 MILIONE di ispezioni svolte in tutta Italia, fornendo i servizi a circa 250.000 immobili, in più di 25 anni di attività. || Siamo presenti su tutto il territorio Nazionale, con personale diretto sia tecnico che commerciale. || EUROCERT si onora di avere fra i propri clienti: condomini, grandi industrie, aziende sanitarie, gruppi alimentari, piccole e medie imprese"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

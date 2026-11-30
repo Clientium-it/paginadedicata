@@ -1,0 +1,28 @@
+{
+ "slug": "ima-automation-2",
+ "company": "IMA AUTOMATION",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMA Automation progetta linee di assemblaggio per dispositivi medici, motori elettrici e chiusure, con 1300 dipendenti, 7 stabilimenti e oltre 600 brevetti. Qui trova come lavoriamo e cosa potremmo fare per IMA AUTOMATION.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMA AUTOMATION.",
+ "evidence": [
+  {
+   "claim": "IMA Automation progetta linee di assemblaggio per dispositivi medici, motori elettrici e chiusure, con 1300 dipendenti, 7 stabilimenti e oltre 600 brevetti.",
+   "url": "https://imautomation.com/",
+   "quote": "IMA AUTOMATION designs and manufactures advanced technology lines for handling and assembling parts across various fields, including Medical Devices, Electric Vehicles, E-Motors, Caps & Closures, Electro-mechanics, and Watchmaking. || 1300 employees 7 production facilities worldwide + 60 years of experience + 600 patents || including Medical Devices, Electric Vehicles, E-Motors, Caps & Closures, Electro-mechanics, and Watchmaking"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

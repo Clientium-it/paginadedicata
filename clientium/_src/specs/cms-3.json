@@ -1,0 +1,28 @@
+{
+ "slug": "cms-3",
+ "company": "CMS",
+ "first_name": "Cosimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CMS costruisce a Zogno macchine CNC per compositi, alluminio, plastica, vetro, pietra e metalli, usate in aerospazio, automotive e nautica. Qui trova come lavoriamo e cosa potremmo fare per CMS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CMS.",
+ "evidence": [
+  {
+   "claim": "CMS costruisce a Zogno macchine CNC per compositi, alluminio, plastica, vetro, pietra e metalli, usate in aerospazio, automotive e nautica.",
+   "url": "https://www.cms.it/en/company/company",
+   "quote": "CMS SpA manufactures cnc machines and systems for advanced materials (composite, carbon fibre, aluminium, light alloys), plastic, glass, stone and metals processing. || More than 10,000 CMS-branded machining centres have been constructed in the two production sites of Zogno, in the province of Bergamo || successfully operating in many sectors such as: aerospace automotive formula 1 marine industry eyewear wind turbines"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

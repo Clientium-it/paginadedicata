@@ -1,0 +1,28 @@
+{
+ "slug": "oli-2",
+ "company": "OLI Group",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OLI produce vibratori elettrici e pneumatici con sede a Modena, 3 stabilimenti nel mondo, 20 filiali commerciali e oltre 36 magazzini locali. Qui trova come lavoriamo e cosa potremmo fare per OLI Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OLI Group.",
+ "evidence": [
+  {
+   "claim": "OLI produce vibratori elettrici e pneumatici con sede a Modena, 3 stabilimenti nel mondo, 20 filiali commerciali e oltre 36 magazzini locali.",
+   "url": "https://www.olivibra.com/about-us/",
+   "quote": "OLI is the world’s top selling manufacturer of Electric and Pneumatic Vibrators. The high level of customer service is guaranteed by 20 OLI Trading Subsidiaries, 36+ local warehouses and 3 manufacturing plants worldwide. || Modena, in Italy, is the headquarters where we develop all core strategies and products."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}
