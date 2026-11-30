@@ -1,0 +1,28 @@
+{
+ "slug": "nidec-fir",
+ "company": "NIDEC FIR",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Nidec FIR progetta e produce motori e motopompe per food service, lavanderie industriali e applicazioni medicali. Qui trova come lavoriamo e cosa potremmo fare per NIDEC FIR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per NIDEC FIR.",
+ "evidence": [
+  {
+   "claim": "Nidec FIR progetta e produce motori e motopompe per food service, lavanderie industriali e applicazioni medicali.",
+   "url": "http://www.firgroup.com/",
+   "quote": "FIR GROUP designs and manufactures motor and pump motor solutions || food service, commercial laundry and medical applications"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

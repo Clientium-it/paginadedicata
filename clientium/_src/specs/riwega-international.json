@@ -1,0 +1,28 @@
+{
+ "slug": "riwega-international",
+ "company": "Riwega International",
+ "first_name": "Paul",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Riwega si occupa da Egna di membrane traspiranti e freni al vapore. Qui trova come lavoriamo e cosa potremmo fare per Riwega International.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Riwega International.",
+ "evidence": [
+  {
+   "claim": "Riwega si occupa da Egna di membrane traspiranti e freni al vapore.",
+   "url": "https://www.riwega.com/en/",
+   "quote": "Breathable membranes and vapour control layers || Via Isola di Sopra, 28 I-39044 Egna (BZ)"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

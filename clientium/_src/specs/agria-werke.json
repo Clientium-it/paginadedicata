@@ -1,0 +1,28 @@
+{
+ "slug": "agria-werke",
+ "company": "Agria-Werke GmbH",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Agria produce da oltre 75 anni a Möckmühl attrezzi professionali per giardinaggio e paesaggistica, enti pubblici, noleggiatori e fornitori di servizi. Qui trova come lavoriamo e cosa potremmo fare per Agria-Werke GmbH.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Agria-Werke GmbH.",
+ "evidence": [
+  {
+   "claim": "Agria produce da oltre 75 anni a Möckmühl attrezzi professionali per giardinaggio e paesaggistica, enti pubblici, noleggiatori e fornitori di servizi.",
+   "url": "https://agria.de/en/home",
+   "quote": "For over 75 years, we have been producing professional power tools in Möckmühl for the gardening and landscaping sector, the public sector, rental companies and service providers. || the gardening and landscaping sector, the public sector, rental companies and service providers"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "epsol-2",
+ "company": "EPSOL",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Epsol progetta e realizza impianti elettrici per macchine automatiche, con un secondo stabilimento vicino alla sede principale. Qui trova come lavoriamo e cosa potremmo fare per EPSOL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EPSOL.",
+ "evidence": [
+  {
+   "claim": "Epsol progetta e realizza impianti elettrici per macchine automatiche, con un secondo stabilimento vicino alla sede principale.",
+   "url": "https://www.epsolsrl.com/chi-siamo/",
+   "quote": "specializzati nella progettazione, sviluppo e realizzazione di impianti elettrici per macchine automatiche || secondo stabilimento, situato nelle immediate vicinanze della sede principale"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

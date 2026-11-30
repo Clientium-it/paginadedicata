@@ -1,0 +1,28 @@
+{
+ "slug": "ferplast-2",
+ "company": "Ferplast",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Ferplast produce 4000 articoli per il comfort di ogni tipo di animale domestico in 3 stabilimenti tra Italia, Ucraina e Slovacchia. Qui trova come lavoriamo e cosa potremmo fare per Ferplast.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ferplast.",
+ "evidence": [
+  {
+   "claim": "Ferplast produce 4000 articoli per il comfort di ogni tipo di animale domestico in 3 stabilimenti tra Italia, Ucraina e Slovacchia.",
+   "url": "https://www.ferplast.com/pages/brand",
+   "quote": "4000 Items for the comfort of all kind of pets produced in our plants || 3 Production plants in: Italy, Ukraine, Slovakia"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

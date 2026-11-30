@@ -1,0 +1,28 @@
+{
+ "slug": "fiamm-energy-technology",
+ "company": "Fiamm Energy Technology",
+ "first_name": "Michela",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Fiamm è una multinazionale che produce e distribuisce accumulatori per l'avviamento di autoveicoli e per uso industriale. Qui trova come lavoriamo e cosa potremmo fare per Fiamm Energy Technology.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fiamm Energy Technology.",
+ "evidence": [
+  {
+   "claim": "Fiamm è una multinazionale che produce e distribuisce accumulatori per l'avviamento di autoveicoli e per uso industriale.",
+   "url": "https://www.fiamm.com/it/italy/company/chi-siamo/",
+   "quote": "azienda multinazionale attiva nella produzione e distribuzione di accumulatori per l'avviamento di autoveicoli e per uso industriale"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

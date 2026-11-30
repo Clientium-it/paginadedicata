@@ -1,0 +1,28 @@
+{
+ "slug": "forneria-mazzini",
+ "company": "Forneria Mazzini",
+ "first_name": "Roberta",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Forneria Mazzini propone street food artigianale da asporto o da gustare nella saletta al piano superiore in via Mazzini a Verona. Qui trova come lavoriamo e cosa potremmo fare per Forneria Mazzini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Forneria Mazzini.",
+ "evidence": [
+  {
+   "claim": "Forneria Mazzini propone street food artigianale da asporto o da gustare nella saletta al piano superiore in via Mazzini a Verona.",
+   "url": "https://www.scaravelli.it/forneria/punti-vendita/verona",
+   "quote": "Scaravelli:Forneria offre la possibilità di assaggiare il migliore street food artigianale take away o da consumare nella comoda saletta al piano superiore || via Mazzini, 70c 37121 Verona"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

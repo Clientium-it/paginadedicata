@@ -1,0 +1,28 @@
+{
+ "slug": "for-rec-2",
+ "company": "FOR REC",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "For Rec progetta e realizza impianti industriali per il riciclaggio e lo smaltimento di ogni tipo di rifiuto solido e industriale. Qui trova come lavoriamo e cosa potremmo fare per FOR REC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FOR REC.",
+ "evidence": [
+  {
+   "claim": "For Rec progetta e realizza impianti industriali per il riciclaggio e lo smaltimento di ogni tipo di rifiuto solido e industriale.",
+   "url": "https://www.forrec.it/",
+   "quote": "FOR REC progetta e realizza impianti industriali per il riciclaggio e lo smaltimento di qualsiasi tipologia di rifiuto solido e industriale"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

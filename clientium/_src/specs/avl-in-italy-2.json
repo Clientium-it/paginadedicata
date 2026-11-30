@@ -1,0 +1,28 @@
+{
+ "slug": "avl-in-italy-2",
+ "company": "AVL in Italy",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "AVL Italia è nata nel 1980, conta oltre 350 dipendenti e porta localmente tutte le tecnologie AVL alle aziende nella transizione verso energie più pulite. Qui trova come lavoriamo e cosa potremmo fare per AVL in Italy.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AVL in Italy.",
+ "evidence": [
+  {
+   "claim": "AVL Italia è nata nel 1980, conta oltre 350 dipendenti e porta localmente tutte le tecnologie AVL alle aziende nella transizione verso energie più pulite.",
+   "url": "https://www.avl.com/en/locations/avl-italia-spa",
+   "quote": "AVL Italia, founded in 1980, provides the entire portfolio of AVL technologies locally || 350+ Employees || supporting companies and industrial partners in the transition to cleaner energy sources"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

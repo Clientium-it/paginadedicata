@@ -1,0 +1,28 @@
+{
+ "slug": "texa-2",
+ "company": "TEXA",
+ "first_name": "Elena",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "TEXA progetta, industrializza e produce strumenti di diagnosi multimarca, analizzatori dei gas di scarico e stazioni per l'aria condizionata per auto, moto, camion e barche. Qui trova come lavoriamo e cosa potremmo fare per TEXA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TEXA.",
+ "evidence": [
+  {
+   "claim": "TEXA progetta, industrializza e produce strumenti di diagnosi multimarca, analizzatori dei gas di scarico e stazioni per l'aria condizionata per auto, moto, camion e barche.",
+   "url": "https://www.texa.com/company/",
+   "quote": "A leading company in the design, industrialisation and manufacturing of multi-brand diagnostic tools, exhaust gas analysers, stations for air conditioning maintenance and devices for remote diagnosis, for passenger cars, motorcycles, trucks, agricultural and construction vehicles, boats"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

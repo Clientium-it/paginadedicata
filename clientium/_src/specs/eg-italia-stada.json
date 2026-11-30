@@ -1,0 +1,28 @@
+{
+ "slug": "eg-italia-stada",
+ "company": "EG Italia Gruppo Stada",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "EG lavora da oltre 25 anni nei medicinali equivalenti in Italia per medici, farmacisti e pazienti. Qui trova come lavoriamo e cosa potremmo fare per EG Italia Gruppo Stada.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EG Italia Gruppo Stada.",
+ "evidence": [
+  {
+   "claim": "EG lavora da oltre 25 anni nei medicinali equivalenti in Italia per medici, farmacisti e pazienti.",
+   "url": "https://egstada.it/azienda",
+   "quote": "Da oltre 25 anni nel settore dei medicinali equivalenti, in cui vantiamo una posizione di leadership in Italia || Vogliamo essere una certezza per Medici, Farmacisti, Pazienti"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

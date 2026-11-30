@@ -1,0 +1,28 @@
+{
+ "slug": "trops",
+ "company": "Trops",
+ "first_name": "Valentina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "NonSoloSport ha 60 punti vendita in 11 regioni d'Italia e oltre 400 dipendenti. Qui trova come lavoriamo e cosa potremmo fare per Trops.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trops.",
+ "evidence": [
+  {
+   "claim": "NonSoloSport ha 60 punti vendita in 11 regioni d'Italia e oltre 400 dipendenti.",
+   "url": "https://www.nonsolosport.it/pages/chi-siamo",
+   "quote": "60 punti vendita in 11 regioni d'Italia e oltre 400 dipendenti || 60 punti vendita in 11 regioni d'Italia"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "biochemie-lab",
+ "company": "BIOCHEMIE LAB",
+ "first_name": "Manuel",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Biochemie Lab affianca alle analisi di laboratorio anche un servizio di assistenza tecnica e consulenza. Qui trova come lavoriamo e cosa potremmo fare per BIOCHEMIE LAB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BIOCHEMIE LAB.",
+ "evidence": [
+  {
+   "claim": "Biochemie Lab affianca alle analisi di laboratorio anche un servizio di assistenza tecnica e consulenza.",
+   "url": "https://www.biochemielab.it/Home/Activities",
+   "quote": "Biochemie Lab non è solamente un laboratorio di analisi, è in grado di assicurare anche un efficiente servizio di assistenza tecnica e consulenza"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}
