@@ -1,0 +1,28 @@
+{
+ "slug": "rancilio-italia",
+ "company": "Rancilio Italia",
+ "first_name": "Giulia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rancilio produce macchine professionali per il caffè dal 1926 e le vende in oltre 100 paesi con 5 filiali e 2 centri di ricerca. Qui trova come lavoriamo e cosa potremmo fare per Rancilio Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rancilio Italia.",
+ "evidence": [
+  {
+   "claim": "Rancilio produce macchine professionali per il caffè dal 1926 e le vende in oltre 100 paesi con 5 filiali e 2 centri di ricerca.",
+   "url": "https://www.ranciliogroup.com/",
+   "quote": "Professional coffee machines since 1926. We manufacture and sell professional coffee machines in over 100 countries worldwide. || We operate in over 100 countries worldwide through the Italian headquarter, 5 branch offices, 2 R&D centers, an Extraction Lab and a global sales and service network."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

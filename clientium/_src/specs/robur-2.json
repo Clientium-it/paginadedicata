@@ -1,0 +1,28 @@
+{
+ "slug": "robur-2",
+ "company": "ROBUR",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Robur progetta e produce interamente in Italia dal 1956 soluzioni di riscaldamento e raffrescamento per edifici industriali, commerciali e residenziali in oltre 80 paesi. Qui trova come lavoriamo e cosa potremmo fare per ROBUR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ROBUR.",
+ "evidence": [
+  {
+   "claim": "Robur progetta e produce interamente in Italia dal 1956 soluzioni di riscaldamento e raffrescamento per edifici industriali, commerciali e residenziali in oltre 80 paesi.",
+   "url": "https://www.robur.com/company/about-us/company-values",
+   "quote": "Founded by Benito Guerra in 1956, Robur designs and manufactures heating and cooling solutions entirely in Italy. || serving industrial, commercial and residential buildings, as well as public-sector applications, in more than 80 countries. || serving industrial, commercial and residential buildings, as well as public-sector applications, in more than 80 countries."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

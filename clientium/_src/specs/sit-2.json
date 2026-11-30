@@ -1,0 +1,28 @@
+{
+ "slug": "sit-2",
+ "company": "SIT",
+ "first_name": "Camillo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIT dal 1838 produce componenti per la trasmissione di potenza, prodotti per il convogliamento e manipolatori industriali con sedi in Europa, Asia e Nord America. Qui trova come lavoriamo e cosa potremmo fare per SIT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIT.",
+ "evidence": [
+  {
+   "claim": "SIT dal 1838 produce componenti per la trasmissione di potenza, prodotti per il convogliamento e manipolatori industriali con sedi in Europa, Asia e Nord America.",
+   "url": "https://sit-elatech.com/company/",
+   "quote": "the North American headquarters of SIT S.p.A of Italy , founded in 1838 by Martino Scaglia, manufactures high quality power transmission components , conveying products and industrial manipulators. || With offices in Europe, Asia and North America, SIT is positioned to provide total support anywhere on the globe. || SIT has carved out a niche in numerous industries including packaging, material handling, wood processing, textile, pulp and paper, automotive, motion control, mining industries"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

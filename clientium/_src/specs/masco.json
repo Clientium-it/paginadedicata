@@ -1,0 +1,28 @@
+{
+ "slug": "masco",
+ "company": "Masco Group",
+ "first_name": "Angelos",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Masco produce impianti di processo in Italia, Irlanda e Stati Uniti per biotech, cosmetica, alimentare e farmaceutica. Qui trova come lavoriamo e cosa potremmo fare per Masco Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Masco Group.",
+ "evidence": [
+  {
+   "claim": "Masco produce impianti di processo in Italia, Irlanda e Stati Uniti per biotech, cosmetica, alimentare e farmaceutica.",
+   "url": "https://www.mascogroup.com/node/218",
+   "quote": "With Techniserv joining Olsa and BCD, we now manufacture process equipment in Italy, Ireland and the United States. || Masco Group is privately owned by Ardian, the Borella family, and its management, and is headquartered in Milan / Settala in Italy. || Industries We Serve Biotech Cosmetics Food & Beverage Pharmaceuticals"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

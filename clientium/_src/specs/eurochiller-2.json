@@ -1,0 +1,28 @@
+{
+ "slug": "eurochiller-2",
+ "company": "Eurochiller",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurochiller produce circa 4.000 sistemi di raffreddamento industriali e termoregolatori l'anno con più di 120 persone tra Italia e Slovacchia. Qui trova come lavoriamo e cosa potremmo fare per Eurochiller.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurochiller.",
+ "evidence": [
+  {
+   "claim": "Eurochiller produce circa 4.000 sistemi di raffreddamento industriali e termoregolatori l'anno con più di 120 persone tra Italia e Slovacchia.",
+   "url": "https://www.eurochiller.com/en/about-us",
+   "quote": "we are a company with headquarters in Italy specialized in the design, production, and service of industrial cooling systems and temperature controllers for industrial processes. || We produce approximately 4,000 units annually, with a presence in over 20 countries and more than 120 employees between Italy and Slovakia."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

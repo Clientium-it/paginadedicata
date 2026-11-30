@@ -1,0 +1,28 @@
+{
+ "slug": "daze",
+ "company": "Daze",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Daze produce stazioni di ricarica per veicoli elettrici e sistemi di efficientamento energetico e dal 2022 ha un ufficio a Madrid per il mercato spagnolo. Qui trova come lavoriamo e cosa potremmo fare per Daze.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Daze.",
+ "evidence": [
+  {
+   "claim": "Daze produce stazioni di ricarica per veicoli elettrici e sistemi di efficientamento energetico e dal 2022 ha un ufficio a Madrid per il mercato spagnolo.",
+   "url": "https://www.daze.eu/company",
+   "quote": "Siamo un'azienda italiana specializzata nella produzione di stazioni di ricarica per veicoli elettrici e sistemi di efficientamento energetico. || Nel 2022 inauguriamo il nostro ufficio a Madrid per rafforzare la presenza nel mercato spagnolo."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

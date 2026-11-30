@@ -1,0 +1,28 @@
+{
+ "slug": "sofinter-3",
+ "company": "Sofinter",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sofinter fornisce impianti e componenti per produrre vapore industriale ed energia elettrica, per il trattamento dei rifiuti e dell'acqua. Qui trova come lavoriamo e cosa potremmo fare per Sofinter.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sofinter.",
+ "evidence": [
+  {
+   "claim": "Sofinter fornisce impianti e componenti per produrre vapore industriale ed energia elettrica, per il trattamento dei rifiuti e dell'acqua.",
+   "url": "https://www.sofinter.it/il-gruppo/chi-siamo/",
+   "quote": "opera fornendo impianti e componenti per la produzione di vapore per uso industriale e per la produzione di energia elettrica, per il trattamento e l’incenerimento dei rifiuti, per il trattamento dell’acqua || caldaie a recupero per cicli cogenerativi destinate a grandi complessi industriali di raffinazione/processo gas e petrolchimici"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

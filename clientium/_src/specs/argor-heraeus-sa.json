@@ -1,0 +1,28 @@
+{
+ "slug": "argor-heraeus-sa",
+ "company": "Argor-Heraeus SA",
+ "first_name": "Anna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Argor Heraeus affina e trasforma metalli preziosi per clienti in oltre 50 paesi, con oltre 600 dipendenti tra Mendrisio, Hong Kong, Wurmberg e Cavenago di Brianza. Qui trova come lavoriamo e cosa potremmo fare per Argor-Heraeus SA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Argor-Heraeus SA.",
+ "evidence": [
+  {
+   "claim": "Argor Heraeus affina e trasforma metalli preziosi per clienti in oltre 50 paesi, con oltre 600 dipendenti tra Mendrisio, Hong Kong, Wurmberg e Cavenago di Brianza.",
+   "url": "https://www.argor-heraeus.com/en/about/argor-heraeus/",
+   "quote": "With over 600 employees in Switzerland, Italy, Germany, and Hong Kong, the company refines and transforms precious metals for customers in over 50 countries worldwide. || Our principal sites in Mendrisio and Hong Kong are supplemented by our facilities in Wurmberg, Germany and Cavenago di Brianza, Italy."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

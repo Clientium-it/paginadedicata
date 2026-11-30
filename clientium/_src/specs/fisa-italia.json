@@ -1,0 +1,28 @@
+{
+ "slug": "fisa-italia",
+ "company": "FISA ITALIA",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FISA progetta e costruisce su misura dal 1981 impianti di lavaggio a ultrasuoni per aerospazio, fonderia, orologeria, medicale e ottica. Qui trova come lavoriamo e cosa potremmo fare per FISA ITALIA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FISA ITALIA.",
+ "evidence": [
+  {
+   "claim": "FISA progetta e costruisce su misura dal 1981 impianti di lavaggio a ultrasuoni per aerospazio, fonderia, orologeria, medicale e ottica.",
+   "url": "https://www.fisa.com/",
+   "quote": "FISA Group has specialized in R&D, design, engineering, production, sales and technical support of custom-built ultrasonic cleaning and coating machines since 1981 || FISA is an international group that was founded in Europe and has now grown internationally. It is now present in North America and Asia. || AEROSPACE FOUNDRY WATCHMAKING – JEWELRY MECHANICS MEDICAL EQUIPMENT OPTICS PLASTICS & RUBBER"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

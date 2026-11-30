@@ -1,0 +1,28 @@
+{
+ "slug": "omb-saleri",
+ "company": "omb saleri",
+ "first_name": "Renato",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OMB Saleri a Brescia produce valvole per gas e componenti per lo stoccaggio a bordo veicolo e per le fuel cell, per automotive e aerospace. Qui trova come lavoriamo e cosa potremmo fare per omb saleri.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per omb saleri.",
+ "evidence": [
+  {
+   "claim": "OMB Saleri a Brescia produce valvole per gas e componenti per lo stoccaggio a bordo veicolo e per le fuel cell, per automotive e aerospace.",
+   "url": "https://www.omb-saleri.it/",
+   "quote": "We are a technologically advanced mechanical company based in Brescia which produces valves for gas used in the transport industry. || Produces valves and components for both the on-board vehicle storage system and the fuel cell system. || necessary to pass the validation requirements for international homologation and certification for the automotive and aerospace markets"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

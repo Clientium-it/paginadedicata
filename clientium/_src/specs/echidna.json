@@ -1,0 +1,28 @@
+{
+ "slug": "echidna",
+ "company": "ECHIDNA",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Chiron sviluppa, realizza e gestisce come produttore indipendente impianti di energia rinnovabile, con sedi a Milano e Ancona. Qui trova come lavoriamo e cosa potremmo fare per ECHIDNA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ECHIDNA.",
+ "evidence": [
+  {
+   "claim": "Chiron sviluppa, realizza e gestisce come produttore indipendente impianti di energia rinnovabile, con sedi a Milano e Ancona.",
+   "url": "https://chironenergy.com/about-chiron-html-3/",
+   "quote": "Il gruppo CHIRON è un produttore indipendente di energia rinnovabile che sviluppa, realizza e gestisce impianti ed infrastrutture energetiche di ultima generazione a bassissimo impatto ambientale. || Via Bigli, 2 - 20121 Milano (MI) Via Albertini, 36 - 60131 Ancona (AN)"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}
