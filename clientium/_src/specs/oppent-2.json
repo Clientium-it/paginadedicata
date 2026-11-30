@@ -1,0 +1,28 @@
+{
+ "slug": "oppent-2",
+ "company": "Oppent",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Oppent porta da Ornago l'automazione della logistica in sanità, industria e aree urbane e negli ultimi 18 mesi l'hanno scelta oltre 15 ospedali. Qui trova come lavoriamo e cosa potremmo fare per Oppent.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Oppent.",
+ "evidence": [
+  {
+   "claim": "Oppent porta da Ornago l'automazione della logistica in sanità, industria e aree urbane e negli ultimi 18 mesi l'hanno scelta oltre 15 ospedali.",
+   "url": "https://www.oppent.com/it",
+   "quote": "Infatti, solo negli ultimi 18 mesi oltre 15 ospedali hanno scelto le nostre soluzioni per l’automazione della logistica. || Headquarter Via Vimercate, 44 Ornago, Monza Brianza — 20876 Italia || Oppent offre soluzioni tecnologiche all'avanguardia in tre settori principali: Healthcare, Industry e Urban Areas."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

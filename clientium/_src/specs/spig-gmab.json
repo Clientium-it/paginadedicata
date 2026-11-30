@@ -1,0 +1,28 @@
+{
+ "slug": "spig-gmab",
+ "company": "SPIG-GMAB",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SPIG progetta sistemi di raffreddamento su misura dal 1936, opera in quasi 50 paesi e ha a Paruzzaro un centro con circa 150 persone. Qui trova come lavoriamo e cosa potremmo fare per SPIG-GMAB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SPIG-GMAB.",
+ "evidence": [
+  {
+   "claim": "SPIG progetta sistemi di raffreddamento su misura dal 1936, opera in quasi 50 paesi e ha a Paruzzaro un centro con circa 150 persone.",
+   "url": "https://www.spig-gmab.com/about-us/",
+   "quote": "SPIG is a global provider of custom-engineered cooling systems and services. Established in Italy in 1936, SPIG solutions are known throughout the world, with project-based solutions and operations in nearly 50 countries. || Our Paruzzaro cooling system center of excellence employs approximately 150 people in locations worldwide."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

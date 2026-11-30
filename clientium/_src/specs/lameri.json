@@ -1,0 +1,28 @@
+{
+ "slug": "lameri",
+ "company": "LAMERI",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lameri trasforma e commercia cereali dal 1968 con sei stabilimenti, tre per cereali da colazione e semilavorati per l'industria, e un sito a Cremona. Qui trova come lavoriamo e cosa potremmo fare per LAMERI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LAMERI.",
+ "evidence": [
+  {
+   "claim": "Lameri trasforma e commercia cereali dal 1968 con sei stabilimenti, tre per cereali da colazione e semilavorati per l'industria, e un sito a Cremona.",
+   "url": "https://lameri.it/pagina_azienda.html",
+   "quote": "LAMERI S.p.A. opera dal 1968 nella trasformazione e nel commercio dei cereali. || Attualmente il gruppo Lameri conta sei stabilimenti produttivi, di cui tre dedicati ai CEREALI della PRIMA COLAZIONE e SEMILAVORATI per L'INDUSTRIA || Il sito di Cremona gestisce prevalentemente il cereale semilavorato destinato all'industria dolciaria e della panificazione."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}

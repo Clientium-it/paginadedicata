@@ -1,0 +1,28 @@
+{
+ "slug": "speroni",
+ "company": "Speroni",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Speroni da oltre 50 anni progetta e realizza sistemi di misura e gestione degli utensili, con tutta la produzione in 20.000 metri quadri a sud di Milano. Qui trova come lavoriamo e cosa potremmo fare per Speroni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Speroni.",
+ "evidence": [
+  {
+   "claim": "Speroni da oltre 50 anni progetta e realizza sistemi di misura e gestione degli utensili, con tutta la produzione in 20.000 metri quadri a sud di Milano.",
+   "url": "https://speroni.info/azienda/",
+   "quote": "Con più di 50 anni di esperienza nel campo della misura, Speroni progetta e realizza prodotti di grande affidabilità ed elevatissimo livello qualitativo || L’intera produzione viene realizzata nella sede principale a pochi chilometri a sud di Milano, nel cuore della zona industriale produttiva italiana, in un’area di circa 20.000 metri quadri. || Speroni è la scelta di aziende leader dei principali settori manifatturieri e punto di riferimento internazionale nella misura e gestione completa degli utensili."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_1_pages_request)"
+}
