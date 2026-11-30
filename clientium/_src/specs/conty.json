@@ -1,0 +1,28 @@
+{
+ "slug": "conty",
+ "company": "Conty",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Conty da Bolzano offre servizi di contabilizzazione in tutto il Triveneto e ha digitalizzato 2.500 appartamenti con riscaldamento centralizzato. Qui trova come lavoriamo e cosa potremmo fare per Conty.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Conty.",
+ "evidence": [
+  {
+   "claim": "Conty da Bolzano offre servizi di contabilizzazione in tutto il Triveneto e ha digitalizzato 2.500 appartamenti con riscaldamento centralizzato.",
+   "url": "https://www.conty.srl/",
+   "quote": "Su circa 35.000 appartamenti con riscaldamento centralizzato, Conty ha finora digitalizzato 2.500 appartamenti e li ha adattati alle nuove direttive sull'efficienza energetica. || Con sede a Bolzano, capoluogo dell'Alto Adige, la società è attiva in qualità di fornitore di servizi di contabilizzazione in tutto il triveneto. || Disponibilità digitale di tutti i valori misurati su piattaforme intelligenti personalizzabili; per gestori, amministratori e utenti."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

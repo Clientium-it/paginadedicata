@@ -1,0 +1,28 @@
+{
+ "slug": "ecopet-bp",
+ "company": "Ecopet BP",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ecopet raccoglie, trasporta e gestisce sottoprodotti di origine animale per macelli, industrie alimentari e allevamenti secondo il Regolamento CE 1069/2009. Qui trova come lavoriamo e cosa potremmo fare per Ecopet BP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ecopet BP.",
+ "evidence": [
+  {
+   "claim": "Ecopet raccoglie, trasporta e gestisce sottoprodotti di origine animale per macelli, industrie alimentari e allevamenti secondo il Regolamento CE 1069/2009.",
+   "url": "https://www.salgaim.it/azienda",
+   "quote": "L’azienda si occupa della raccolta, trasporto e gestione di sottoprodotti di origine animale, in conformità al Regolamento (CE) 1069/2009. Specializzata nel trattamento di materiali non destinati al consumo umano || offrendo servizi rivolti a macelli, industrie alimentari, allevamenti e altri operatori del settore"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}
