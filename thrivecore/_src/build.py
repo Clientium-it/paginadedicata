@@ -25,6 +25,22 @@ def benefit(F):
     lo['tot'] = sum(lo.values()); hi['tot'] = sum(hi.values())
     assert abs(lo['tot'] - (770*G + .0039825*P + 1760*C)) < 1 and abs(hi['tot'] - (1540*G + .0119475*P + 3520*C)) < 1
     return P, G, C, lo, hi
+def est_placeholder(c, F):
+    X = lambda t: f'<mark class="phd">{t}</mark>'
+    rows = [('Gare', "ore dell'ufficio tecnico risparmiate sulle gare studiate in un anno"), ('Acquisti', 'risparmio sugli acquisti di commessa'),
+            ('Tempo', 'tempo recuperato nel ribattere e controllare i dati'), ('Capicantiere', 'tempo dei capicantiere recuperato ogni giorno')]
+    tr = ''.join(f'<tr><td><b>{a}</b><small>{E(b)}</small></td><td class="n">{X("[XX.XXX €]")}</td><td class="n">{X("[XX.XXX €]")}</td></tr>' for a, b in rows)
+    return f'''<div class="eyebrow">Il beneficio per {E(c)} <span class="tag">Stima</span></div>
+  <h2>Circa {X("[XXX.XXX €]")} l'anno nella stima prudente, circa {X("[XXX.XXX €]")} in quella attesa</h2>
+  <div class="est">
+    <div class="tot">
+      <div class="tb"><i>Stima prudente</i><b>{X("[XXX.XXX €]")}</b><span>l'anno, pari a {X("[X,X%]")} della produzione</span></div>
+      <div class="tb a"><i>Stima attesa</i><b>{X("[XXX.XXX €]")}</b><span>l'anno, pari a {X("[X,X%]")} della produzione</span></div>
+    </div>
+    <div><table class="tbl"><tr><th>Come si calcola</th><th class="n">Prudente</th><th class="n">Attesa</th></tr>{tr}
+    <tr class="sum"><td>Totale annuo</td><td class="n">{X("[XXX.XXX €]")}</td><td class="n">{X("[XXX.XXX €]")}</td></tr></table>
+    <p class="how">È una stima, non un preventivo. Parte da una produzione di circa {num(round(F,1))} milioni di euro (fatturato dell'ultimo bilancio) e usa i valori della fascia di fatturato, che in call verifichiamo con i vostri numeri reali.</p></div>
+  </div>'''
 def est_html(c, F):
     if not F:
         return f'''<div class="eyebrow">Il beneficio per {E(c)}</div>
@@ -75,7 +91,7 @@ def render(sp):
     for t in (c, first, fact, idea):
         if BAD.search(t): raise ValueError(f'{slug}: copy rule broken in {t!r}')
     prep = f'{first} di {c}' if first else c
-    est = est_html(c, sp.get('revenue_m'))
+    est = est_placeholder(c, sp.get('revenue_m')) if sp.get('placeholder') else est_html(c, sp.get('revenue_m'))
     body = re.sub(r'<[^>]+>', ' ', est + ' '.join(str(v) for v in sector_vals(sp.get('sector', 'edilizia')).values()))
     if BAD.search(html.unescape(body)): raise ValueError(f'{slug}: copy rule broken in estimate')
     vals = {'COMPANY': E(c), 'COMPANY_ATTR': A(c), 'PREP': E(prep), 'PREP_ATTR': A(prep), 'FACT': E(fin(fact)), 'IDEA': E(fin(idea)), 'EST': est,

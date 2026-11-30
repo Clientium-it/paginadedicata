@@ -63,6 +63,8 @@ p{line-height:1.5}
 .tbl td b{display:block;font-size:15.5px}.tbl td small{display:block;font-size:12.5px;color:var(--mute);line-height:1.4;margin-top:2px;max-width:470px}
 .tbl tr.sum td{font-weight:800;border-top:2px solid var(--teal)}
 .how{margin-top:12px;font-size:12.5px;color:var(--mute);line-height:1.45}
+mark.phd{background:#ffb020;color:#151515;font-weight:800;border-radius:5px;padding:0 .3em;white-space:nowrap}
+html.phone mark.phd{font-size:.72em;padding:0 .2em;border-radius:3px}html.phone .tb mark.phd{font-size:.78em}html.phone .tbl td small{max-width:150px}
 .nonum{margin-top:26px;max-width:900px}.nonum p{font-size:19px;margin-top:14px}.nonum ul{list-style:none;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 30px}
 .nonum li{font-size:16px;padding-left:20px;position:relative;line-height:1.4}.nonum li:before{content:"";position:absolute;left:0;top:.45em;width:9px;height:9px;border-radius:2px;background:var(--green)}
 /* caso */
@@ -145,15 +147,15 @@ html.phone .talk p.q{font-size:17px}html.phone .talk p.alt{font-size:14.5px}
 
 <section data-i="3" aria-label="La stima del beneficio"><div class="s">
 <div class="eyebrow">Il beneficio per De Pra <span class="tag">Stima</span></div>
-  <h2>Circa 167.000 € l'anno nella stima prudente, circa 457.000 € in quella attesa</h2>
+  <h2>Circa <mark class="phd">[XXX.XXX €]</mark> l'anno nella stima prudente, circa <mark class="phd">[XXX.XXX €]</mark> in quella attesa</h2>
   <div class="est">
     <div class="tot">
-      <div class="tb"><i>Stima prudente</i><b>circa 167.000 €</b><span>l'anno, pari allo 0,5% della produzione</span></div>
-      <div class="tb a"><i>Stima attesa</i><b>circa 457.000 €</b><span>l'anno, pari all'1,5% della produzione</span></div>
+      <div class="tb"><i>Stima prudente</i><b><mark class="phd">[XXX.XXX €]</mark></b><span>l'anno, pari a <mark class="phd">[X,X%]</mark> della produzione</span></div>
+      <div class="tb a"><i>Stima attesa</i><b><mark class="phd">[XXX.XXX €]</mark></b><span>l'anno, pari a <mark class="phd">[X,X%]</mark> della produzione</span></div>
     </div>
-    <div><table class="tbl"><tr><th>Come si calcola</th><th class="n">Prudente</th><th class="n">Attesa</th></tr><tr><td><b>Gare</b><small>37 gare studiate in un anno, 88 ore ciascuna a 35 € l'ora, con il 25% di tempo risparmiato (prudente) o il 50% (atteso)</small></td><td class="n"><span class="ca">circa </span>28.000 €</td><td class="n"><span class="ca">circa </span>57.000 €</td></tr><tr><td><b>Acquisti</b><small>il 69,9% della produzione in acquisti, con un risparmio dello 0,5% (prudente) o dell'1,5% (atteso)</small></td><td class="n"><span class="ca">circa </span>109.000 €</td><td class="n"><span class="ca">circa </span>326.000 €</td></tr><tr><td><b>Tempo</b><small>il 6,5% della produzione per il 75%, con un recupero dell'1% (prudente) o del 3% (atteso)</small></td><td class="n"><span class="ca">circa </span>15.000 €</td><td class="n"><span class="ca">circa </span>46.000 €</td></tr><tr><td><b>Capicantiere</b><small>8 capicantiere, 220 giorni l'anno, 32 minuti al giorno a 15 € (prudente) o 30 € (atteso) l'ora</small></td><td class="n"><span class="ca">circa </span>14.000 €</td><td class="n"><span class="ca">circa </span>28.000 €</td></tr>
-    <tr class="sum"><td>Totale annuo</td><td class="n"><span class="ca">circa </span>167.000 €</td><td class="n"><span class="ca">circa </span>457.000 €</td></tr></table>
-    <p class="how">È una stima, non un preventivo. Parte da una produzione di circa 31,1 milioni di euro (fatturato dell'ultimo bilancio) e usa parametri medi del settore, che in call verifichiamo con i vostri numeri reali.</p></div>
+    <div><table class="tbl"><tr><th>Come si calcola</th><th class="n">Prudente</th><th class="n">Attesa</th></tr><tr><td><b>Gare</b><small>ore dell'ufficio tecnico risparmiate sulle gare studiate in un anno</small></td><td class="n"><mark class="phd">[XX.XXX €]</mark></td><td class="n"><mark class="phd">[XX.XXX €]</mark></td></tr><tr><td><b>Acquisti</b><small>risparmio sugli acquisti di commessa</small></td><td class="n"><mark class="phd">[XX.XXX €]</mark></td><td class="n"><mark class="phd">[XX.XXX €]</mark></td></tr><tr><td><b>Tempo</b><small>tempo recuperato nel ribattere e controllare i dati</small></td><td class="n"><mark class="phd">[XX.XXX €]</mark></td><td class="n"><mark class="phd">[XX.XXX €]</mark></td></tr><tr><td><b>Capicantiere</b><small>tempo dei capicantiere recuperato ogni giorno</small></td><td class="n"><mark class="phd">[XX.XXX €]</mark></td><td class="n"><mark class="phd">[XX.XXX €]</mark></td></tr>
+    <tr class="sum"><td>Totale annuo</td><td class="n"><mark class="phd">[XXX.XXX €]</mark></td><td class="n"><mark class="phd">[XXX.XXX €]</mark></td></tr></table>
+    <p class="how">È una stima, non un preventivo. Parte da una produzione di circa 31,1 milioni di euro (fatturato dell'ultimo bilancio) e usa i valori della fascia di fatturato, che in call verifichiamo con i vostri numeri reali.</p></div>
   </div>
 </div></section>
 
