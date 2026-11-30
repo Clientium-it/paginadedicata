@@ -1,0 +1,28 @@
+{
+ "slug": "cemb-2",
+ "company": "CEMB",
+ "first_name": "Silvia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CEMB dal 1946 sviluppa macchine equilibratrici e sistemi di analisi delle vibrazioni, con tutta la produzione negli stabilimenti di Mandello del Lario. Qui trova come lavoriamo e cosa potremmo fare per CEMB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CEMB.",
+ "evidence": [
+  {
+   "claim": "CEMB dal 1946 sviluppa macchine equilibratrici e sistemi di analisi delle vibrazioni, con tutta la produzione negli stabilimenti di Mandello del Lario.",
+   "url": "https://cemb.com/cutting-edge-balancing-machines-and-vibration-analysis/",
+   "quote": "Founded in 1946 by engineer Luigi Buzzi, CEMB S.p.A. was established with the aim of developing state-of-the-art solutions in the field of balancing machines and vibration analysis. || All production is concentrated in the factories in Mandello del Lario, a distinctive feature that allows direct and constant control over every stage of the process."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c1_2_pages_request)"
+}
