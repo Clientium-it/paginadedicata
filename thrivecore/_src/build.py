@@ -7,8 +7,10 @@ No revenue_m -> the estimate slide shows no number."""
 import html, json, os, re, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ASSETS = os.path.join(HERE, '..', 'assets')
 TPL = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
+TPL2 = open(os.path.join(HERE, 'template_v2.html'), encoding='utf-8').read()
+CAL = 'https://api.leadconnectorhq.com/widget/booking/zTrHcP8y35AufO0QuBFO'
 BAD = re.compile(r'[—–:!;]| - ')
-SHARED = ('logo-thrivecore.svg', 'og.jpg')
+SHARED = ('logo-thrivecore.svg', 'og.jpg', 'gabriele-romoli.jpg', 'gabriele-romoli-circle.jpg')
 E = lambda s: html.escape(s, quote=False); A = lambda s: html.escape(s, quote=True)
 fin = lambda s: s if s.endswith(('.', '?')) else s + '.'
 eu = lambda x: f"{int(round(x)):,}".replace(',', '.')
@@ -96,7 +98,8 @@ def render(sp):
     if BAD.search(html.unescape(body)): raise ValueError(f'{slug}: copy rule broken in estimate')
     vals = {'COMPANY': E(c), 'COMPANY_ATTR': A(c), 'PREP': E(prep), 'PREP_ATTR': A(prep), 'FACT': E(fin(fact)), 'IDEA': E(fin(idea)), 'EST': est,
             'LEAD_CSS': 'h1{font-size:40px}' if len(c) > 30 else '', 'CLARITY_ATTR': '', **sector_vals(sp.get('sector', 'edilizia'))}
-    return re.sub(r'\{\{(\w+)\}\}', lambda m: vals[m.group(1)], TPL)
+    vals['CAL'] = CAL
+    return re.sub(r'\{\{(\w+)\}\}', lambda m: vals[m.group(1)], TPL2 if sp.get('layout') == 'v2' else TPL)
 def main():
     args = sys.argv[1:]; i = args.index('--out'); out = os.path.abspath(os.path.expanduser(args[i + 1])); specs = args[:i] + args[i + 2:]
     if os.path.realpath(out).startswith(os.path.realpath(os.path.expanduser('~/paginadedicata'))): sys.exit('out is inside the published repo: refused')

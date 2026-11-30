@@ -109,6 +109,25 @@ html.phone .how{font-size:11.5px}html.phone .ca{display:none}html.phone .tbl th.
 html.phone .nonum p{font-size:15.5px}html.phone .nonum ul{grid-template-columns:1fr}html.phone .nonum li{font-size:14px}
 html.phone .case{flex-direction:column;align-items:flex-start;gap:14px;margin-top:20px}html.phone .case .big{font-size:96px}html.phone .case p{font-size:18px}html.phone .case small{font-size:13.5px}
 html.phone .talk p.q{font-size:17px}html.phone .talk p.alt{font-size:14.5px}
+.cover .l{position:relative;z-index:1;flex:0 0 62%}
+.cover .ph{position:absolute;right:0;top:0;bottom:0;width:46%;background:url(../assets/gabriele-romoli.jpg) 50% 58%/auto 78% no-repeat;filter:brightness(.78) contrast(1.05);-webkit-mask-image:radial-gradient(ellipse 46% 37% at 50% 52%,#000 50%,transparent 100%);mask-image:radial-gradient(ellipse 46% 37% at 50% 52%,#000 50%,transparent 100%)}
+html.phone .cover{display:flex;flex-direction:column}html.phone .cover .l{flex:none}html.phone .cover .ph{position:relative;inset:auto;width:auto;flex:1 1 0;min-height:200px;background-position:50% 18%;-webkit-mask-image:radial-gradient(ellipse 55% 62% at 50% 45%,#000 40%,transparent 80%);mask-image:radial-gradient(ellipse 55% 62% at 50% 45%,#000 40%,transparent 80%)}
+.slides>section{isolation:isolate}.slides>section:before{content:"";position:absolute;top:-2000px;bottom:-2000px;left:-4000px;right:-4000px;background:var(--bg);z-index:-1;pointer-events:none}html.phone .slides>section:before{display:none}
+.talk2{padding:0;flex-direction:row}
+.talk2 .l{flex:0 0 330px;padding:28px 26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;text-align:center;min-width:0}
+.talk2 .l img.lo{height:24px;width:auto}
+.pi{flex:none;width:150px;height:150px;border-radius:50%;background:#333 url(../assets/gabriele-romoli-circle.jpg) 50% 30%/cover;border:4px solid var(--teal)}
+.talk2 h2{font-size:25px;line-height:1.18;margin:0}
+.who b{display:block;font-size:18px}.who span{font-size:14px;color:var(--mute)}
+.btn{display:block;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:999px;padding:11px 22px}
+.talk2 .alt{font-size:14.5px;line-height:1.4;color:var(--mute)}
+#calf{display:block;flex:1;min-width:0;height:calc(100% - 64px);margin:32px 40px 32px 8px;border:0;border-radius:14px;background:#fff;box-shadow:0 0 0 1px rgba(0,151,178,.35),0 24px 60px rgba(0,0,0,.55)}
+html.phone .talk2{flex-direction:column;padding:0}
+html.phone .talk2 .l{flex:0 0 auto;display:grid;grid-template-columns:auto 1fr auto;gap:5px 12px;align-items:center;text-align:left;padding:12px 16px;border-bottom:3px solid var(--teal)}
+html.phone .talk2 .l img.lo{display:none}html.phone .pi{width:54px;height:54px;border-width:2px;grid-row:1/3}
+html.phone .talk2 h2{grid-column:2/4;font-size:18px}html.phone .who{line-height:1.2}html.phone .who b{font-size:13.5px}html.phone .who span{display:block;font-size:11.5px}
+html.phone .btn{font-size:13px;padding:8px 13px;white-space:nowrap}html.phone .talk2 .alt{grid-column:1/4;font-size:12.5px;line-height:1.3}
+html.phone #calf{flex:1;min-height:0;width:auto;height:auto;margin:10px 10px 8px;border-radius:10px}
 </style>
 <script src="/site.js" async></script>
 </head>
@@ -125,12 +144,7 @@ html.phone .talk p.q{font-size:17px}html.phone .talk p.alt{font-size:14.5px}
       <p class="sub2">Immagino che per ogni gara RFI una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF del bando.</p>
     </div>
   </div>
-  <div class="r" aria-hidden="true">
-    <div><b>Computi dai PDF di gara</b><span>pronti in Excel, totali riconciliati</span></div>
-    <div><b>Margine e SAL in corso d'opera</b><span>visibili mentre il cantiere lavora</span></div>
-    <div><b>Mezzi, noleggi, DDT, manutenzioni</b><span>in un unico sistema</span></div>
-    <div><b>Sul gestionale che usate già</b><span>senza cambiarlo</span></div>
-  </div>
+  <div class="ph" role="img" aria-label="Gabriele Romoli"></div>
 </div></section>
 
 <section data-i="2" aria-label="Cosa facciamo"><div class="s" style="justify-content:center">
@@ -168,15 +182,16 @@ html.phone .talk p.q{font-size:17px}html.phone .talk p.alt{font-size:14.5px}
   </div>
 </div></section>
 
-<section data-i="5" aria-label="Parliamone"><div class="s talk">
-  <div class="pair"><img src="../assets/logo-thrivecore.svg" alt="Thrive Core"><span class="x">×</span><span class="nm">Nuovi Progetti</span></div>
-  <div class="box">
-    <div class="eyebrow">Il prossimo passo</div>
-    <h2>Partiamo da una vostra gara o da un vostro cantiere</h2>
-    <p class="q">Le propongo una breve call in cui prendiamo una gara che state studiando o una commessa aperta e le mostro cosa cambierebbe, con i vostri documenti.</p>
-    <p class="alt">Se le va, mi risponda direttamente al messaggio che ha ricevuto su LinkedIn e troviamo un momento.</p>
-    <div class="sig"><img src="../assets/logo-thrivecore.svg" alt="Thrive Core"><div><b>Thrive Core</b><span>Software su misura e AI per l'edilizia · thrivecore.it</span></div></div>
+<section data-i="5" aria-label="Prenoti una call"><div class="s talk2">
+  <div class="l">
+    <img class="lo" src="../assets/logo-thrivecore.svg" alt="Thrive Core">
+    <div class="pi" role="img" aria-label="Gabriele Romoli"></div>
+    <h2>Parliamo di Nuovi Progetti</h2>
+    <div class="who"><b>Gabriele Romoli</b><span>Founder e CEO, Thrive Core</span></div>
+    <a class="btn" href="https://api.leadconnectorhq.com/widget/booking/zTrHcP8y35AufO0QuBFO" target="_blank" rel="noopener">Prenoti una call</a>
+    <p class="alt">Se le è più comodo, può rispondere al messaggio che ha ricevuto su LinkedIn.</p>
   </div>
+  <iframe id="calf" title="Calendario Thrive Core"></iframe>
 </div></section>
 
 </div></div>
@@ -185,7 +200,8 @@ html.phone .talk p.q{font-size:17px}html.phone .talk p.alt{font-size:14.5px}
 <script>
 (()=>{const ph=document.documentElement.classList.contains('phone'),secs=[...document.querySelectorAll('.slides>section')],n=secs.length;
 document.querySelector('.pnt').textContent=n;const names=secs.map(s=>s.getAttribute('aria-label')),nb=document.getElementById('nxt'),nt=document.getElementById('nxtt'),box=document.querySelector('.slides');let cur=0;
-const paint=i=>{cur=i;if(i+1<n){nt.textContent=names[i+1];nb.classList.remove('off')}else nb.classList.add('off');document.querySelector('.pc b').textContent=i+1;document.querySelectorAll('.pb').forEach(b=>b.disabled=(+b.dataset.d<0&&i===0)||(+b.dataset.d>0&&i===n-1))};
+const cf=document.getElementById('calf'),CAL='https://api.leadconnectorhq.com/widget/booking/zTrHcP8y35AufO0QuBFO';
+const paint=i=>{cur=i;if(i>=n-2&&cf&&!cf.getAttribute('src'))cf.src=CAL;if(i+1<n){nt.textContent=names[i+1];nb.classList.remove('off')}else nb.classList.add('off');document.querySelector('.pc b').textContent=i+1;document.querySelectorAll('.pb').forEach(b=>b.disabled=(+b.dataset.d<0&&i===0)||(+b.dataset.d>0&&i===n-1))};
 const go=i=>{i=Math.max(0,Math.min(n-1,i));if(ph)secs[i].scrollIntoView({behavior:'smooth',block:'start'});else{secs.forEach((s,j)=>s.classList.toggle('on',j===i));paint(i)}};
 nb.addEventListener('click',e=>{e.preventDefault();go(cur+1)});document.querySelectorAll('.pb').forEach(b=>b.addEventListener('click',()=>go(cur+(+b.dataset.d))));
 if(ph){secs.forEach(s=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)paint(secs.indexOf(e.target))}),{root:box,threshold:.6}).observe(s));paint(0)}
