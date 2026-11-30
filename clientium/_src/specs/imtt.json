@@ -1,0 +1,28 @@
+{
+ "slug": "imtt",
+ "company": "IMTT",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMTT movimenta e stocca prodotti chimici, oli vegetali, carburanti rinnovabili e petroliferi e trasporta 311 milioni di barili su 60 ormeggi in 11 terminal marittimi. Qui trova come lavoriamo e cosa potremmo fare per IMTT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMTT.",
+ "evidence": [
+  {
+   "claim": "IMTT movimenta e stocca prodotti chimici, oli vegetali, carburanti rinnovabili e petroliferi e trasporta 311 milioni di barili su 60 ormeggi in 11 terminal marittimi.",
+   "url": "https://imtt.com/services/",
+   "quote": "With a total capacity of 40m barrels, IMTT handles and stores major commodities such as chemicals, vegetable and tropical oils, renewable fuels, bulk liquid products, crude and refined petroleum products. || We transport 311 million barrels of product over 60 ship and barge berths across our 11 marine terminals."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

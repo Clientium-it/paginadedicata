@@ -1,0 +1,28 @@
+{
+ "slug": "cesi",
+ "company": "CESI",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CESI offre consulenza nel settore energia su trasmissione e distribuzione, smart grid, rinnovabili e accumulo, con mercati dall'Europa al Medio Oriente e America Latina. Qui trova come lavoriamo e cosa potremmo fare per CESI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CESI.",
+ "evidence": [
+  {
+   "claim": "CESI offre consulenza nel settore energia su trasmissione e distribuzione, smart grid, rinnovabili e accumulo, con mercati dall'Europa al Medio Oriente e America Latina.",
+   "url": "https://www.cesi.it/",
+   "quote": "Our expertise in the energy industry at your disposal through ad-hoc consultancies Energy Water & Infrastructure Environment || Market Area Italy Central Europe Middle East USA Global Markets Central & South Asia Asia Pacific Africa Europe and Mediterranean Latin America || Industries & Equipment We Serve Power Transmission & Distribution Industrial Low Voltage Smart Grid & Digital Substations Automotive & Transport Renewables & Storage"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

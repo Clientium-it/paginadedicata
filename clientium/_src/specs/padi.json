@@ -1,0 +1,28 @@
+{
+ "slug": "padi",
+ "company": "PADI",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "PADI conta una rete di 6.600 centri e resort subacquei in oltre 180 paesi e in 60 anni ha certificato più di 30 milioni di subacquei. Qui trova come lavoriamo e cosa potremmo fare per PADI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per PADI.",
+ "evidence": [
+  {
+   "claim": "PADI conta una rete di 6.600 centri e resort subacquei in oltre 180 paesi e in 60 anni ha certificato più di 30 milioni di subacquei.",
+   "url": "https://www.padi.com/de/it/about",
+   "quote": "PADI vanta una rete globale di 6.600 centri e resort subacquei, 128.000 affiliati professionisti e oltre 30 milioni di subacquei certificati fino ad oggi, e da 60 anni ispira il mondo || 30M+ Subacquei certificati 6.600+ Dive Center 180+ Paesi"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

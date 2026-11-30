@@ -1,0 +1,28 @@
+{
+ "slug": "trc",
+ "company": "TRC",
+ "first_name": "Carlos",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TRC dal 1979 installa e mantiene infrastrutture di telecomunicazioni con sedi nel Nord Italia e lavora anche per Carabinieri e Vigili del Fuoco. Qui trova come lavoriamo e cosa potremmo fare per TRC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TRC.",
+ "evidence": [
+  {
+   "claim": "TRC dal 1979 installa e mantiene infrastrutture di telecomunicazioni con sedi nel Nord Italia e lavora anche per Carabinieri e Vigili del Fuoco.",
+   "url": "https://trcsrl.com/",
+   "quote": "Fondata nel 1979 e oggi parte di Calzavara Holding, TRC vanta oltre quarant'anni di esperienza nel settore della manutenzione e installazione di infrastrutture di telecomunicazioni. || Sedi operative in tutto il Nord Italia, tra cui Torino, Oglianico (TO), Genova, Cavenago di Brianza (MI), Noventa Padovana (PD) e Basiliano (UD) || Lavoriamo con... Guardia di Finanza Arma dei Carabinieri Vigili del Fuoco Corpo forestale dello Stato Polizia di Stato Polizia Penitenziaria"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

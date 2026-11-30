@@ -1,0 +1,28 @@
+{
+ "slug": "energeering",
+ "company": "Energeering",
+ "first_name": "Guglielmo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Energeering produce componenti per valvole destinati all'Oil&Gas e a molti altri settori industriali, con sede principale a Cardano al Campo. Qui trova come lavoriamo e cosa potremmo fare per Energeering.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Energeering.",
+ "evidence": [
+  {
+   "claim": "Energeering produce componenti per valvole destinati all'Oil&Gas e a molti altri settori industriali, con sede principale a Cardano al Campo.",
+   "url": "https://www.energeeringsrl.com/",
+   "quote": "Energeering is a company specialized in the production of valves components for Oil&Gas and for many other industry fields. || Head Office Via Campo dei Fiori 5/A - 21010 Cardano al Campo (VA) - Italy"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

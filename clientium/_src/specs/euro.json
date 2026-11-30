@@ -1,0 +1,28 @@
+{
+ "slug": "euro",
+ "company": "EURO",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Euro Milan Trade collega produttori e acquirenti tra Cina ed Europa, con una sede operativa a Yiwu e una filiale a Bologna. Qui trova come lavoriamo e cosa potremmo fare per EURO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EURO.",
+ "evidence": [
+  {
+   "claim": "Euro Milan Trade collega produttori e acquirenti tra Cina ed Europa, con una sede operativa a Yiwu e una filiale a Bologna.",
+   "url": "https://www.euromilantrade.com/about-us-global-trade-international-trading",
+   "quote": "With our primary operating desk strategically located in Yiwu City, Zhejiang Province, the world's capital of consumer goods, we are positioned to negotiate directly with key manufacturers, perform audits, inspect cargo, and dispatch containers to global markets. || Our international branch office located in Bologna, Italy, handles European trade compliance, buyer relationships, and Western brands sourcing || We specialize in connecting manufacturers, suppliers, distributors, and businesses across borders with reliable trade solutions, quality-driven sourcing, and end-to-end commercial support."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

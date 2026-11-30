@@ -1,0 +1,28 @@
+{
+ "slug": "tranter-2",
+ "company": "Tranter",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tranter produce scambiatori a piastre guarnizionate e saldati per HVAC e oil and gas, con sedi in USA, Brasile, Svezia, Cina, India e Corea. Qui trova come lavoriamo e cosa potremmo fare per Tranter.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tranter.",
+ "evidence": [
+  {
+   "claim": "Tranter produce scambiatori a piastre guarnizionate e saldati per HVAC e oil and gas, con sedi in USA, Brasile, Svezia, Cina, India e Corea.",
+   "url": "https://www.tranter.com/",
+   "quote": "Tranter is a global manufacturer of gasketed and welded plate heat exchangers. With manufacturing and service capabilities worldwide, we help customers optimize thermal performance across a wide range of industries. || With strategic locations across (but not limited to) the USA, Brazil, Sweden, China, India, and Korea, our extensive service network ensures prompt and effective support tailored to your local operational needs. || From HVAC systems to oil and gas processing, our extensive product range meets the most demanding industrial applications."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "atlante-3",
+ "company": "Atlante",
+ "first_name": "Gabriele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Atlante sviluppa una rete di ricarica veloce e ultraveloce alimentata al 100% da rinnovabili, con 4.825 punti tra Francia, Italia, Portogallo, Spagna e Svizzera. Qui trova come lavoriamo e cosa potremmo fare per Atlante.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Atlante.",
+ "evidence": [
+  {
+   "claim": "Atlante sviluppa una rete di ricarica veloce e ultraveloce alimentata al 100% da rinnovabili, con 4.825 punti tra Francia, Italia, Portogallo, Spagna e Svizzera.",
+   "url": "https://atlante.energy/",
+   "quote": "We are developing the largest fast and ultra-fast charging network in Southern Europe, powered by 100% renewables 4.825 charging points now online || France | Italy | Portugal | Spain | Switzerland"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}
