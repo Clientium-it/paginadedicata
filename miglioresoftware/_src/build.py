@@ -10,7 +10,7 @@ BRAND = 'Migliore Software'
 CAL = 'https://api.leadconnectorhq.com/widget/booking/qptu3dFMjAFbAdFhx98R'
 BAD = re.compile(r'[—–:!;]| - ')
 BANNED = re.compile(r'30\s*%|€|\beuro\b|prezz|costo|audit|settiman|\bgiorni\b|unique|clientium|sidac|magazzin|risorse umane|\bHR\b|su misura|gestional|garanti', re.I)
-SHARED = ('ms-logo-white.webp', 'ms-logo-dark.webp', 'ms-matteo-hero.webp', 'ms-matteo-office.webp', 'ms-favicon.png', 'og.jpg')
+SHARED = ('ms-logo-white.webp', 'ms-matteo-face.webp', 'ms-logo-dark.webp', 'ms-matteo-hero.webp', 'ms-matteo-office.webp', 'ms-favicon.png', 'og.jpg')
 E = lambda s: html.escape(s, quote=False); A = lambda s: html.escape(s, quote=True)
 fin = lambda s: s if s.endswith(('.', '?')) else s + '.'
 def visible(page):
