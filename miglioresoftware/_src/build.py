@@ -7,7 +7,7 @@ import html, json, os, re, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ASSETS = os.path.join(HERE, '..', 'assets')
 TPL = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
 BRAND = 'Migliore Software'
-CAL = 'https://api.leadconnectorhq.com/widget/booking/qptu3dFMjAFbAdFhx98R'
+CAL = 'https://api.leadconnectorhq.com/widget/booking/ZKnC1Ylcnlv6U512zMgw'
 BAD = re.compile(r'[—–:!;]| - ')
 BANNED = re.compile(r'30\s*%|€|\beuro\b|prezz|costo|audit|settiman|\bgiorni\b|unique|clientium|sidac|magazzin|risorse umane|\bHR\b|su misura|gestional|garanti', re.I)
 SHARED = ('ms-logo-white.webp', 'ms-matteo-face.webp', 'ms-logo-dark.webp', 'ms-matteo-hero.webp', 'ms-matteo-office.webp', 'ms-favicon.png', 'og.jpg')

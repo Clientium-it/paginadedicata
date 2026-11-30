@@ -224,7 +224,7 @@ html.phone #calf{flex:1;min-height:0;width:auto;height:auto;margin:10px 10px 8px
     <div class="pi" role="img" aria-label="Matteo Migliore"></div>
     <h2>Parliamo del software di Starmatik</h2>
     <div class="who"><b>Matteo Migliore</b><span>Imprenditore e architetto software, Migliore Software</span></div>
-    <a class="btn" href="https://api.leadconnectorhq.com/widget/booking/qptu3dFMjAFbAdFhx98R" target="_blank" rel="noopener">Prenoti una call</a>
+    <a class="btn" href="https://api.leadconnectorhq.com/widget/booking/ZKnC1Ylcnlv6U512zMgw" target="_blank" rel="noopener">Prenoti una call</a>
     <p class="alt">Se le è più comodo, può rispondere al messaggio che ha ricevuto su LinkedIn.</p>
   </div>
   <iframe id="calf" title="Calendario Migliore Software"></iframe>
@@ -236,7 +236,7 @@ html.phone #calf{flex:1;min-height:0;width:auto;height:auto;margin:10px 10px 8px
 <script>
 (()=>{const ph=document.documentElement.classList.contains('phone'),secs=[...document.querySelectorAll('.slides>section')],n=secs.length;
 document.querySelector('.pnt').textContent=n;const names=secs.map(s=>s.getAttribute('aria-label')),nb=document.getElementById('nxt'),nt=document.getElementById('nxtt'),box=document.querySelector('.slides');let cur=0;
-const cf=document.getElementById('calf'),CAL='https://api.leadconnectorhq.com/widget/booking/qptu3dFMjAFbAdFhx98R';
+const cf=document.getElementById('calf'),CAL='https://api.leadconnectorhq.com/widget/booking/ZKnC1Ylcnlv6U512zMgw';
 const paint=i=>{cur=i;if(i>=n-2&&!cf.getAttribute('src'))cf.src=CAL;if(i+1<n){nt.textContent=names[i+1];nb.classList.remove('off')}else nb.classList.add('off');document.querySelector('.pc b').textContent=i+1;document.querySelectorAll('.pb').forEach(b=>b.disabled=(+b.dataset.d<0&&i===0)||(+b.dataset.d>0&&i===n-1))};
 const go=i=>{i=Math.max(0,Math.min(n-1,i));if(ph)secs[i].scrollIntoView({behavior:'smooth',block:'start'});else{secs.forEach((s,j)=>s.classList.toggle('on',j===i));paint(i)}};
 nb.addEventListener('click',e=>{e.preventDefault();go(cur+1)});document.querySelectorAll('.pb').forEach(b=>b.addEventListener('click',()=>go(cur+(+b.dataset.d))));
