@@ -112,6 +112,8 @@ html.phone .talk p.q{font-size:17px}html.phone .talk p.alt{font-size:14.5px}
 .cover .l{position:relative;z-index:1;flex:0 0 62%}
 .cover .ph{position:absolute;right:0;top:0;bottom:0;width:46%;background:url(../assets/gabriele-romoli.jpg) 50% 58%/auto 78% no-repeat;filter:brightness(.78) contrast(1.05);-webkit-mask-image:radial-gradient(ellipse 46% 37% at 50% 52%,#000 50%,transparent 100%);mask-image:radial-gradient(ellipse 46% 37% at 50% 52%,#000 50%,transparent 100%)}
 html.phone .cover{display:flex;flex-direction:column}html.phone .cover .l{flex:none}html.phone .cover .ph{position:relative;inset:auto;width:auto;flex:1 1 0;min-height:200px;background-position:50% 18%;-webkit-mask-image:radial-gradient(ellipse 55% 62% at 50% 45%,#000 40%,transparent 80%);mask-image:radial-gradient(ellipse 55% 62% at 50% 45%,#000 40%,transparent 80%)}
+.cover .ph.cantiere{background:url(../assets/tc-cantiere.jpg) 62% 35%/cover no-repeat;filter:brightness(.62) saturate(.85);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 38%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-composite:intersect}
+html.phone .cover .ph.cantiere{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 85%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 85%,transparent 100%);background-position:60% 40%}
 .slides>section{isolation:isolate}.slides>section:before{content:"";position:absolute;top:-2000px;bottom:-2000px;left:-4000px;right:-4000px;background:var(--bg);z-index:-1;pointer-events:none}html.phone .slides>section:before{display:none}
 .talk2{padding:0;flex-direction:row}
 .talk2 .l{flex:0 0 330px;padding:28px 26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;text-align:center;min-width:0}
@@ -144,7 +146,7 @@ html.phone #calf{flex:1;min-height:0;width:auto;height:auto;margin:10px 10px 8px
       <p class="sub2">Immagino che per ogni gara RFI una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF del bando.</p>
     </div>
   </div>
-  <div class="ph" role="img" aria-label="Gabriele Romoli"></div>
+  <div class="ph cantiere" aria-hidden="true"></div>
 </div></section>
 
 <section data-i="2" aria-label="Cosa facciamo"><div class="s" style="justify-content:center">

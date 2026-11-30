@@ -10,7 +10,7 @@ TPL = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
 TPL2 = open(os.path.join(HERE, 'template_v2.html'), encoding='utf-8').read()
 CAL = 'https://api.leadconnectorhq.com/widget/booking/zTrHcP8y35AufO0QuBFO'
 BAD = re.compile(r'[—–:!;]| - ')
-SHARED = ('logo-thrivecore.svg', 'og.jpg', 'gabriele-romoli.jpg', 'gabriele-romoli-circle.jpg')
+SHARED = ('logo-thrivecore.svg', 'og.jpg', 'gabriele-romoli.jpg', 'gabriele-romoli-circle.jpg', 'tc-cantiere.jpg')
 E = lambda s: html.escape(s, quote=False); A = lambda s: html.escape(s, quote=True)
 fin = lambda s: s if s.endswith(('.', '?')) else s + '.'
 eu = lambda x: f"{int(round(x)):,}".replace(',', '.')
@@ -99,6 +99,7 @@ def render(sp):
     vals = {'COMPANY': E(c), 'COMPANY_ATTR': A(c), 'PREP': E(prep), 'PREP_ATTR': A(prep), 'FACT': E(fin(fact)), 'IDEA': E(fin(idea)), 'EST': est,
             'LEAD_CSS': 'h1{font-size:40px}' if len(c) > 30 else '', 'CLARITY_ATTR': '', **sector_vals(sp.get('sector', 'edilizia'))}
     vals['CAL'] = CAL
+    vals['COVER'] = sp.get('cover', 'cantiere')
     return re.sub(r'\{\{(\w+)\}\}', lambda m: vals[m.group(1)], TPL2 if sp.get('layout') == 'v2' else TPL)
 def main():
     args = sys.argv[1:]; i = args.index('--out'); out = os.path.abspath(os.path.expanduser(args[i + 1])); specs = args[:i] + args[i + 2:]
