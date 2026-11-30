@@ -1,0 +1,28 @@
+{
+ "slug": "goldoni",
+ "company": "GOLDONI",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Goldoni ha lanciato nel 1982 la serie Compact di trattori per vigneti e frutteti e dal 2021 fa parte del Gruppo Keestrack. Qui trova come lavoriamo e cosa potremmo fare per GOLDONI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GOLDONI.",
+ "evidence": [
+  {
+   "claim": "Goldoni ha lanciato nel 1982 la serie Compact di trattori per vigneti e frutteti e dal 2021 fa parte del Gruppo Keestrack.",
+   "url": "https://www.goldoni.com/company/history",
+   "quote": "In 1982 the Compact series was launched, the first non-isodiametric tractor, specifically designed to operate in vineyards and orchards. || Since 2021 Goldoni is part of the Keestrack Group."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

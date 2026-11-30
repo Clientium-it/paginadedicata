@@ -1,0 +1,28 @@
+{
+ "slug": "imal-3",
+ "company": "IMAL",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMAL PAL fornisce ingegneria, macchine per la lavorazione del legno e impianti completi per pannelli e riciclo, con sedi produttive nel Nord Italia. Qui trova come lavoriamo e cosa potremmo fare per IMAL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMAL.",
+ "evidence": [
+  {
+   "claim": "IMAL PAL fornisce ingegneria, macchine per la lavorazione del legno e impianti completi per pannelli e riciclo, con sedi produttive nel Nord Italia.",
+   "url": "https://www.imalpal.com/our-history/",
+   "quote": "IMAL specialized in dosing and blending systems. In the years to follow, after experiencing a rapid growth and thanks to a cohesive team of expert engineers, the company invested in the design and production of online quality controls || with production sites and offices throughout Northern Italy || provides engineering, customized wood processing machinery and complete plants for the wood-based panel and recycling industries"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}

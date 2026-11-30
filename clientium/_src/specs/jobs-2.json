@@ -1,0 +1,28 @@
+{
+ "slug": "jobs-2",
+ "company": "Jobs",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Jobs produce dal 1979 impianti automatizzati di fresatura a 3 e 5 assi per aerospaziale, automotive ed energia ed esporta il 70% della produzione. Qui trova come lavoriamo e cosa potremmo fare per Jobs.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Jobs.",
+ "evidence": [
+  {
+   "claim": "Jobs produce dal 1979 impianti automatizzati di fresatura a 3 e 5 assi per aerospaziale, automotive ed energia ed esporta il 70% della produzione.",
+   "url": "https://jobs.it/it/azienda",
+   "quote": "Dal 1979 Jobs produce macchine e impianti automatizzati per fresatura a 3 e 5 assi ad alta velocità e ad alta potenza || La sede Jobs impiega circa 170 persone ed il 70% della produzione viene esportato verso i paesi più industrializzati. || Jobs è riconosciuta come azienda di riferimento nella tecnologia delle lavorazioni di fresatura ad alte prestazioni per produzioni aerospaziali, automobilistiche, di meccanica generale e per l’energia."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5c234_1_pages_request)"
+}
