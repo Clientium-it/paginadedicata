@@ -1,0 +1,28 @@
+{
+ "slug": "p-cans",
+ "company": "P.Cans",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "P.Cans produce secchi in plastica ed è stata oggetto di un'acquisizione. Qui trova come lavoriamo e cosa potremmo fare per P.Cans.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per P.Cans.",
+ "evidence": [
+  {
+   "claim": "P.Cans produce secchi in plastica ed è stata oggetto di un'acquisizione.",
+   "url": "https://www.gruppofanti.com/en/history/",
+   "quote": "this year marks the acquisition of plastic pail manufacturing company \"P.cans\""
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "termal",
+ "company": "Termal Group",
+ "first_name": "Gigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Termal Group è distributore esclusivo in Italia di Mitsubishi Heavy Industries con sede a Bologna. Qui trova come lavoriamo e cosa potremmo fare per Termal Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Termal Group.",
+ "evidence": [
+  {
+   "claim": "Termal Group è distributore esclusivo in Italia di Mitsubishi Heavy Industries con sede a Bologna.",
+   "url": "https://www.mitsubishi-termal.it/en/chi-siamo/",
+   "quote": "Termal Group, exclusive distributor in Italy of Mitsubishi Heavy Industries || Via della Salute 14, 40132 Bologna"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

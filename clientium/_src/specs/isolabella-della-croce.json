@@ -1,0 +1,28 @@
+{
+ "slug": "isolabella-della-croce",
+ "company": "Isolabella della Croce",
+ "first_name": "Katherine",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Isolabella della Croce produce vini dal profilo unico partendo da un patrimonio ampelografico legato alla propria terra. Qui trova come lavoriamo e cosa potremmo fare per Isolabella della Croce.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Isolabella della Croce.",
+ "evidence": [
+  {
+   "claim": "Isolabella della Croce produce vini dal profilo unico partendo da un patrimonio ampelografico legato alla propria terra.",
+   "url": "https://www.isolabelladellacroce.com/vini",
+   "quote": "Un patrimonio ampelografico straordinario, espressione autentica della nostra terra, capace di offrire vini dal profilo unico, eleganti ed intensi"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

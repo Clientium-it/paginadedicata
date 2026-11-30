@@ -1,0 +1,28 @@
+{
+ "slug": "fts",
+ "company": "FTS",
+ "first_name": "Valeria",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "FTS è una tessitura che porta avanti l'eredità del Cotonificio Ozella fondato nel 1924 e dagli anni '60 lavora a San Maurizio Canavese. Qui trova come lavoriamo e cosa potremmo fare per FTS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FTS.",
+ "evidence": [
+  {
+   "claim": "FTS è una tessitura che porta avanti l'eredità del Cotonificio Ozella fondato nel 1924 e dagli anni '60 lavora a San Maurizio Canavese.",
+   "url": "https://www.ftsspa.com/company-2/",
+   "quote": "Da oltre 90 anni, la tessitura FTS è orientata all'innovazione tecnologica, allo sviluppo e alla crescita, conservando l'eredità del Cotonificio Ozella, fondato nel 1924 || L'azienda si trasferisce a San Maurizio Canavese negli anni '60"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

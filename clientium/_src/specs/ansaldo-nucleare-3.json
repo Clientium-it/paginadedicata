@@ -1,0 +1,28 @@
+{
+ "slug": "ansaldo-nucleare-3",
+ "company": "Ansaldo Nucleare",
+ "first_name": "Dario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Ansaldo Nucleare produce componenti critici, progetta nuovi impianti e lavora su decommissioning e rifiuti radioattivi in Italia, Regno Unito, Francia, Romania, Slovenia e Argentina. Qui trova come lavoriamo e cosa potremmo fare per Ansaldo Nucleare.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ansaldo Nucleare.",
+ "evidence": [
+  {
+   "claim": "Ansaldo Nucleare produce componenti critici, progetta nuovi impianti e lavora su decommissioning e rifiuti radioattivi in Italia, Regno Unito, Francia, Romania, Slovenia e Argentina.",
+   "url": "https://www.ansaldonucleare.com/",
+   "quote": "From the production of critical high-tech components to the design and construction of new builds, from decommissioning to advanced research on radwaste management, Fusion, Generation IV plants and Small Modular Reactors, we can do it all. || in the domestic markets (Italy, UK) and abroad (France, Romania, Slovenia, Argentina, …)."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

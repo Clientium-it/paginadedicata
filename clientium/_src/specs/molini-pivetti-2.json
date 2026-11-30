@@ -1,0 +1,28 @@
+{
+ "slug": "molini-pivetti-2",
+ "company": "Molini Pivetti",
+ "first_name": "Adamo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Molini Pivetti nasce nel 1875 quando Valente Pivetti costruisce a Renazzo un mulino a vapore per macinare grano tenero. Qui trova come lavoriamo e cosa potremmo fare per Molini Pivetti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Molini Pivetti.",
+ "evidence": [
+  {
+   "claim": "Molini Pivetti nasce nel 1875 quando Valente Pivetti costruisce a Renazzo un mulino a vapore per macinare grano tenero.",
+   "url": "https://www.molinipivetti.it/en/",
+   "quote": "Our story begins in 1875, when Valente Pivetti decided to build a steam-powered mill for the grinding of soft wheat in Renazzo"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}

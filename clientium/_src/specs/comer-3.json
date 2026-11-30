@@ -1,0 +1,28 @@
+{
+ "slug": "comer-3",
+ "company": "Comer",
+ "first_name": "Luciano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Comer progetta e produce sistemi ingegneristici e soluzioni meccatroniche per la trasmissione di potenza. Qui trova come lavoriamo e cosa potremmo fare per Comer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Comer.",
+ "evidence": [
+  {
+   "claim": "Comer progetta e produce sistemi ingegneristici e soluzioni meccatroniche per la trasmissione di potenza.",
+   "url": "https://www.comerindustries.com/it/",
+   "quote": "progettazione e produzione di sistemi ingegneristici avanzati e soluzioni meccatroniche per la trasmissione di potenza"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b4_pages_request_P1)"
+}
