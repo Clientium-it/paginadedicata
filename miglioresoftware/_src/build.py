@@ -5,7 +5,7 @@ Spec: slug, company, first (optional), fact, idea, evidence [{claim,url,quote}].
 Every page's visible text is checked: no dashes/colons/!/; and none of the banned claims."""
 import html, json, os, re, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ASSETS = os.path.join(HERE, '..', 'assets')
-TPL = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
+TPL = open(os.path.join(HERE, os.environ.get('MS_TPL','template.html')), encoding='utf-8').read()
 BRAND = 'Migliore Software'
 CAL = 'https://api.leadconnectorhq.com/widget/booking/ZKnC1Ylcnlv6U512zMgw'
 BAD = re.compile(r'[—–:!;]| - ')

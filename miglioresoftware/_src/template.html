@@ -103,6 +103,15 @@ p{line-height:1.5}
 #nxt{position:fixed;left:50%;bottom:calc(2.2vh + 6px);transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:.5em;padding:.55em 1.1em .55em 1.25em;border-radius:999px;background:var(--or);color:#fff;text-decoration:none;font-size:15px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.28);white-space:nowrap}
 #nxt svg{width:1.05em;height:1.05em}#nxt.off{display:none}
 .pnav{display:none}
+.sa{position:fixed;top:50%;transform:translateY(-50%);z-index:61;width:52px;height:52px;border-radius:50%;border:2px solid var(--or);background:rgba(255,255,255,.92);color:var(--or);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.18);transition:opacity .2s}
+.sa svg{width:24px;height:24px}.sa.l{left:18px}.sa.r{right:18px}.sa[disabled]{opacity:0;pointer-events:none}
+.sc{position:fixed;right:22px;bottom:calc(2.2vh + 10px);z-index:61;font-size:14px;font-weight:700;color:#fff;background:rgba(26,32,44,.82);border-radius:999px;padding:6px 12px}
+.dots{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(2.2vh + 52px);z-index:61;display:flex;gap:8px}
+.dots i{width:8px;height:8px;border-radius:50%;background:rgba(150,150,150,.45);cursor:pointer}.dots i.on{background:var(--or);width:22px;border-radius:5px}
+.hint{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(2.2vh + 74px);z-index:61;font-size:14px;font-weight:600;color:#fff;background:rgba(26,32,44,.85);border-radius:8px;padding:7px 14px;white-space:nowrap;animation:hb 1.6s ease-in-out infinite}
+.hint.off{display:none}@keyframes hb{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-5px)}}
+html.phone .sa,html.phone .sc,html.phone .dots{display:none}html.phone .hint{bottom:66px}
+
 /* phone */
 html.phone .stage{position:static}
 html.phone .slides{position:static;width:auto;height:calc(100dvh - 56px);transform:none;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scroll-behavior:smooth}
@@ -231,13 +240,22 @@ html.phone #calf{flex:1;min-height:0;width:auto;height:auto;margin:10px 10px 8px
 </div></section>
 
 </div></div>
+<button class="sa l" aria-label="Slide precedente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class="sa r" aria-label="Slide successiva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<div class="sc"><b class="scn">1</b> / <span class="sct"></span></div><div class="dots"></div>
+<div class="hint">Una presentazione in 6 slide, usi le frecce o la rotella per andare avanti</div>
 <nav class="pnav" aria-label="Slides"><button class="pb" data-d="-1" aria-label="Precedente">&#8249;</button><span class="pc"><b>1</b> / <span class="pnt"></span></span><button class="pb" data-d="1" aria-label="Successiva">&#8250;</button></nav>
 <a id="nxt" class="off" href="#"><span id="nxtt"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
 <script>
 (()=>{const ph=document.documentElement.classList.contains('phone'),secs=[...document.querySelectorAll('.slides>section')],n=secs.length;
 document.querySelector('.pnt').textContent=n;const names=secs.map(s=>s.getAttribute('aria-label')),nb=document.getElementById('nxt'),nt=document.getElementById('nxtt'),box=document.querySelector('.slides');let cur=0;
 const cf=document.getElementById('calf'),CAL='{{CAL}}';
-const paint=i=>{cur=i;if(i>=n-2&&!cf.getAttribute('src'))cf.src=CAL;if(i+1<n){nt.textContent=names[i+1];nb.classList.remove('off')}else nb.classList.add('off');document.querySelector('.pc b').textContent=i+1;document.querySelectorAll('.pb').forEach(b=>b.disabled=(+b.dataset.d<0&&i===0)||(+b.dataset.d>0&&i===n-1))};
+const sl=document.querySelector('.sa.l'),sr=document.querySelector('.sa.r'),dots=document.querySelector('.dots'),hint=document.querySelector('.hint');
+document.querySelector('.sct').textContent=n;if(ph)hint.textContent='Scorra verso il basso per la presentazione';
+for(let k=0;k<n;k++){const d=document.createElement('i');d.addEventListener('click',()=>go(k));dots.appendChild(d)}
+sl.addEventListener('click',()=>go(cur-1));sr.addEventListener('click',()=>go(cur+1));
+const deco=i=>{sl.disabled=i===0;sr.disabled=i===n-1;document.querySelector('.scn').textContent=i+1;[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));if(i>0)hint.classList.add('off')};
+const paint=i=>{deco(i);cur=i;if(i>=n-2&&!cf.getAttribute('src'))cf.src=CAL;if(i+1<n){nt.textContent=names[i+1];nb.classList.remove('off')}else nb.classList.add('off');document.querySelector('.pc b').textContent=i+1;document.querySelectorAll('.pb').forEach(b=>b.disabled=(+b.dataset.d<0&&i===0)||(+b.dataset.d>0&&i===n-1))};
 const go=i=>{i=Math.max(0,Math.min(n-1,i));if(ph)secs[i].scrollIntoView({behavior:'smooth',block:'start'});else{secs.forEach((s,j)=>s.classList.toggle('on',j===i));paint(i)}};
 nb.addEventListener('click',e=>{e.preventDefault();go(cur+1)});document.querySelectorAll('.pb').forEach(b=>b.addEventListener('click',()=>go(cur+(+b.dataset.d))));
 if(ph){secs.forEach(s=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)paint(secs.indexOf(e.target))}),{root:box,threshold:.6}).observe(s));paint(0)}
