@@ -1,0 +1,28 @@
+{
+ "slug": "romana-diesel",
+ "company": "ROMANA DIESEL",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Romana Diesel serve dal 1937 le imprese di autotrasporto ed edilizia con Iveco, Astra e Case dalle sedi di Roma, Frosinone e Latina. Qui trova come lavoriamo e cosa potremmo fare per ROMANA DIESEL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ROMANA DIESEL.",
+ "evidence": [
+  {
+   "claim": "Romana Diesel serve dal 1937 le imprese di autotrasporto ed edilizia con Iveco, Astra e Case dalle sedi di Roma, Frosinone e Latina.",
+   "url": "https://www.romanadiesel.com/chi-siamo/",
+   "quote": "Con i marchi Iveco, Iveco Bus, Astra, Fiat Professional, Case Construction || Con le nostre tre sedi di Roma, Frosinone, Latina || dal 1937 siamo al servizio delle imprese di autotrasporto, edilizia"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

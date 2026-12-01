@@ -1,0 +1,28 @@
+{
+ "slug": "rototec-2",
+ "company": "ROTOTEC",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Rototec progetta e realizza soluzioni per depurare le acque reflue e per recuperare e stoccare le acque piovane. Qui trova come lavoriamo e cosa potremmo fare per ROTOTEC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ROTOTEC.",
+ "evidence": [
+  {
+   "claim": "Rototec progetta e realizza soluzioni per depurare le acque reflue e per recuperare e stoccare le acque piovane.",
+   "url": "https://rototec.it/azienda/",
+   "quote": "progettiamo e realizziamo soluzioni per la depurazione delle acque reflue e per il recupero e lo stoccaggio delle acque piovane"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

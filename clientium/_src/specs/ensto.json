@@ -1,0 +1,28 @@
+{
+ "slug": "ensto",
+ "company": "Ensto",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Ensto offre accessori di linea, automazione, sottostazioni e protezioni a distributori di energia, industrie e produttori da rinnovabili, con 9 stabilimenti in 6 paesi. Qui trova come lavoriamo e cosa potremmo fare per Ensto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ensto.",
+ "evidence": [
+  {
+   "claim": "Ensto offre accessori di linea, automazione, sottostazioni e protezioni a distributori di energia, industrie e produttori da rinnovabili, con 9 stabilimenti in 6 paesi.",
+   "url": "https://www.ensto.com/company/about-us/",
+   "quote": "We offer innovative line accessories, distribution automation, substations and protection, || We have world-class manufacturing in 9 specialized factories in 6 countries. || Our customers are distribution system operators (DSOs), industrial customers and renewable energy producers engaged in electricity distribution."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}
