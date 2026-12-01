@@ -27,6 +27,19 @@ def benefit(F):
     lo['tot'] = sum(lo.values()); hi['tot'] = sum(hi.values())
     assert abs(lo['tot'] - (770*G + .0039825*P + 1760*C)) < 1 and abs(hi['tot'] - (1540*G + .0119475*P + 3520*C)) < 1
     return P, G, C, lo, hi
+BANDS = [(1, 2.5, 17000, 24000), (2.5, 5, 24000, 37000), (5, 10, 37000, 61000), (10, 20, 61000, 111000), (20, 50, 111000, 261000), (50, 100, 261000, 511000)]
+def est_band(c, F):
+    b = next(((lo, hi) for a, z, lo, hi in BANDS if F and a <= F < z), None)
+    voci = ['Ore dell\'ufficio tecnico sulle gare', 'Acquisti e subappalti', 'Tempi di cantiere', 'Ore dei capicantiere']
+    li = ''.join(f'<li>{E(v)}</li>' for v in voci)
+    if not b:
+        return f'''<div class="eyebrow">Il beneficio per {E(c)}</div>
+  <h2>Quanto potreste recuperare ogni anno</h2>
+  <div class="nonum"><p>Con i vostri numeri calcoliamo insieme quanto potreste recuperare ogni anno.</p><ul>{li}</ul></div>'''
+    return f'''<div class="eyebrow">Il beneficio per {E(c)} <span class="tag">Stima prudente</span></div>
+  <h2>Quanto potreste recuperare ogni anno</h2>
+  <div class="band2"><div class="rng"><i>Recupero annuo stimato</i><b>da {eu(b[0])} a {eu(b[1])} €</b><span>Stima prudente sull'anno, da rifare insieme con i vostri numeri.</span></div>
+  <div class="vv"><p>Dove si recupera</p><ul>{li}</ul><p class="how">La fascia dipende dal fatturato dell'ultimo bilancio. In call la ricalcoliamo con i vostri dati reali.</p></div></div>'''
 def est_placeholder(c, F):
     X = lambda t: f'<mark class="phd">{t}</mark>'
     rows = [('Gare', "ore dell'ufficio tecnico risparmiate sulle gare studiate in un anno"), ('Acquisti', 'risparmio sugli acquisti di commessa'),
@@ -93,7 +106,7 @@ def render(sp):
     for t in (c, first, fact, idea):
         if BAD.search(t): raise ValueError(f'{slug}: copy rule broken in {t!r}')
     prep = f'{first} di {c}' if first else c
-    est = est_placeholder(c, sp.get('revenue_m')) if sp.get('placeholder') else est_html(c, sp.get('revenue_m'))
+    est = est_band(c, sp.get('revenue_m')) if sp.get('layout') == 'v2' else est_placeholder(c, sp.get('revenue_m')) if sp.get('placeholder') else est_html(c, sp.get('revenue_m'))
     body = re.sub(r'<[^>]+>', ' ', est + ' '.join(str(v) for v in sector_vals(sp.get('sector', 'edilizia')).values()))
     if BAD.search(html.unescape(body)): raise ValueError(f'{slug}: copy rule broken in estimate')
     vals = {'COMPANY': E(c), 'COMPANY_ATTR': A(c), 'PREP': E(prep), 'PREP_ATTR': A(prep), 'FACT': E(fin(fact)), 'IDEA': E(fin(idea)), 'EST': est,
