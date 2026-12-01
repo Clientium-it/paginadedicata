@@ -1,0 +1,28 @@
+{
+ "slug": "soilmec-2",
+ "company": "Soilmec",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Soilmec da Cesena progetta, produce e distribuisce macchine per l'ingegneria del sottosuolo, usate nei cantieri di tutto il mondo per ponti, gallerie, ferrovie ed edifici. Qui trova come lavoriamo e cosa potremmo fare per Soilmec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Soilmec.",
+ "evidence": [
+  {
+   "claim": "Soilmec da Cesena progetta, produce e distribuisce macchine per l'ingegneria del sottosuolo, usate nei cantieri di tutto il mondo per ponti, gallerie, ferrovie ed edifici.",
+   "url": "https://www.soilmec.com/en/companyoverview/",
+   "quote": "Soilmec is an international company leader in design, manufacture, and distribution of equipment for the ground engineering industry. || 47522 Cesena (Forlì Cesena) Italy || Soilmec equipment is used everyday on jobsites all around the world for bridges, viaducts, motorways, tunnels, underground lines, railways and buildings of all types."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

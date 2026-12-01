@@ -1,0 +1,28 @@
+{
+ "slug": "romaco-3",
+ "company": "ROMACO GROUP",
+ "first_name": "Pasquale",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Romaco copre l'intera catena di processo, dalla granulazione alla compressione fino al riempimento e confezionamento, con oltre 12.000 macchine in più di 160 paesi. Qui trova come lavoriamo e cosa potremmo fare per ROMACO GROUP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ROMACO GROUP.",
+ "evidence": [
+  {
+   "claim": "Romaco copre l'intera catena di processo, dalla granulazione alla compressione fino al riempimento e confezionamento, con oltre 12.000 macchine in più di 160 paesi.",
+   "url": "https://www.romaco.com/about-us",
+   "quote": "Romaco covers the entire process chain with its technologies for granulation, tableting, coating, (liquid) filling and packaging. || 12,000+ Machines in 160+ countries all around the world"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

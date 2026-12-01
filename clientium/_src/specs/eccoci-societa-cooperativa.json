@@ -1,0 +1,28 @@
+{
+ "slug": "eccoci-societa-cooperativa",
+ "company": "Eccoci Società Cooperativa",
+ "first_name": "Alessio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eccoci è una società cooperativa che si occupa principalmente di prima accoglienza per richiedenti asilo. Qui trova come lavoriamo e cosa potremmo fare per Eccoci Società Cooperativa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eccoci Società Cooperativa.",
+ "evidence": [
+  {
+   "claim": "Eccoci è una società cooperativa che si occupa principalmente di prima accoglienza per richiedenti asilo.",
+   "url": "https://eccoci.net/",
+   "quote": "Eccoci Società Cooperativa si occupa principalmente di prima accoglienza per Richiedenti Asilo. || si occupa principalmente di prima accoglienza per Richiedenti Asilo"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}
