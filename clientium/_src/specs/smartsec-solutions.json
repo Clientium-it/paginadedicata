@@ -1,0 +1,28 @@
+{
+ "slug": "smartsec-solutions",
+ "company": "SmartSec Solutions",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SmartSec Solutions gestisce più di 120 siti nel centro di Londra e nelle contee vicine con un team di 320 addetti alla sicurezza. Qui trova come lavoriamo e cosa potremmo fare per SmartSec Solutions.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SmartSec Solutions.",
+ "evidence": [
+  {
+   "claim": "SmartSec Solutions gestisce più di 120 siti nel centro di Londra e nelle contee vicine con un team di 320 addetti alla sicurezza.",
+   "url": "https://www.smartsecsolutions.com/about-us-security-services/",
+   "quote": "We have a team of 320 security officers, as well as 40 receptionists as part of our sister company || Now, SmartSec Solutions manages more than 120 sites in central London and the surrounding counties."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

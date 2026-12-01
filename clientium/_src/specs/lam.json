@@ -1,0 +1,28 @@
+{
+ "slug": "lam",
+ "company": "LAM",
+ "first_name": "Walter",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lam Research è partner di fiducia delle principali aziende di semiconduttori al mondo. Qui trova come lavoriamo e cosa potremmo fare per LAM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LAM.",
+ "evidence": [
+  {
+   "claim": "Lam Research è partner di fiducia delle principali aziende di semiconduttori al mondo.",
+   "url": "https://www.lamresearch.com/company/company-overview/",
+   "quote": "trusted partner to the world's leading semiconductor companies || trusted partner to the world's leading semiconductor companies"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

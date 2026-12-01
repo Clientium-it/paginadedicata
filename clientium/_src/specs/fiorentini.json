@@ -1,0 +1,28 @@
+{
+ "slug": "fiorentini",
+ "company": "Fiorentini",
+ "first_name": "Ale",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fiorentini progetta, produce e assembla a Firenzuola macchine per la pulizia professionale e industriale, anche per ospedali, case di cura e cliniche. Qui trova come lavoriamo e cosa potremmo fare per Fiorentini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fiorentini.",
+ "evidence": [
+  {
+   "claim": "Fiorentini progetta, produce e assembla a Firenzuola macchine per la pulizia professionale e industriale, anche per ospedali, case di cura e cliniche.",
+   "url": "https://fiorentinispa.com/en/",
+   "quote": "Design, production, and assembly of professional and industrial cleaning machines, all Made in Italy. || Address: Via Piancaldoli 1896 - 50033 - Firenzuola (FI) || Hospitals, nursing homes, clinics"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

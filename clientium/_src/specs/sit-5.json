@@ -1,0 +1,28 @@
+{
+ "slug": "sit-5",
+ "company": "sit",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIT sviluppa, produce e distribuisce soluzioni e componenti per la trasmissione di potenza con 7 centri produttivi e 6 filiali in 3 continenti. Qui trova come lavoriamo e cosa potremmo fare per sit.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per sit.",
+ "evidence": [
+  {
+   "claim": "SIT sviluppa, produce e distribuisce soluzioni e componenti per la trasmissione di potenza con 7 centri produttivi e 6 filiali in 3 continenti.",
+   "url": "https://sitspa.com/",
+   "quote": "SIT develops, engineers, manufactures and distributes high quality solutions and components for power transmission || 7 production centres and 6 subsidiaries on 3 continents to offer products, flexibility and reliability at the global level."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

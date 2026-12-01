@@ -1,0 +1,28 @@
+{
+ "slug": "arburg-co-kg",
+ "company": "ARBURG GmbH + Co KG",
+ "first_name": "Björn",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arburg sviluppa e produce macchine, controlli e prodotti digitali solo a Lossburg in Germania, con circa 3300 dipendenti e 37 sedi nel mondo. Qui trova come lavoriamo e cosa potremmo fare per ARBURG GmbH + Co KG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ARBURG GmbH + Co KG.",
+ "evidence": [
+  {
+   "claim": "Arburg sviluppa e produce macchine, controlli e prodotti digitali solo a Lossburg in Germania, con circa 3300 dipendenti e 37 sedi nel mondo.",
+   "url": "https://www.arburg.com/en/company/",
+   "quote": "We develop and produce our machines, controllers and digital products exclusively in Lossburg, Germany || We employ around 3300 employees worldwide and have a presence at 37 ARBURG locations"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

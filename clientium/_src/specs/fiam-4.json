@@ -1,0 +1,28 @@
+{
+ "slug": "fiam-4",
+ "company": "FIAM",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FIAM progetta e produce avvitatori pneumatici ed elettrici a controllo computerizzato. Qui trova come lavoriamo e cosa potremmo fare per FIAM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FIAM.",
+ "evidence": [
+  {
+   "claim": "FIAM progetta e produce avvitatori pneumatici ed elettrici a controllo computerizzato.",
+   "url": "https://www.fiamgroup.com/it/",
+   "quote": "Progettiamo e produciamo avvitatori pneumatici ed elettrici a controllo computerizzato,"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

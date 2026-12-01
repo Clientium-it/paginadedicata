@@ -1,0 +1,28 @@
+{
+ "slug": "tecnoservice",
+ "company": "Tecnoservice",
+ "first_name": "Erik",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecnoservice ripara inverter, azionamenti e motori dell'automazione industriale per utilizzatori e costruttori di macchinari, con tecnici che hanno oltre 30 anni di esperienza. Qui trova come lavoriamo e cosa potremmo fare per Tecnoservice.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecnoservice.",
+ "evidence": [
+  {
+   "claim": "Tecnoservice ripara inverter, azionamenti e motori dell'automazione industriale per utilizzatori e costruttori di macchinari, con tecnici che hanno oltre 30 anni di esperienza.",
+   "url": "https://www.tnsservice.it/",
+   "quote": "La nostra azienda è specializzata nell’assistenza, diagnosi e riparazione di inverter, azionamenti e motori nel settore dell'automazione industriale. || mettendo a disposizione un team di tecnici con oltre 30 anni di esperienza nel settore || l'utente finale ovvero l’utilizzatore del macchinario, i produttori che hanno costruito il macchinario e i fornitori di assistenza tecnica."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

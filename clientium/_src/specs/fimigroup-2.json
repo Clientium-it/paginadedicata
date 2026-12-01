@@ -1,0 +1,28 @@
+{
+ "slug": "fimigroup-2",
+ "company": "FIMIGroup",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FIMIGroup dal 1963 a Viganò progetta, costruisce e mette in servizio impianti e macchine per lavorare coil, con 3 divisioni e altre 5 sedi. Qui trova come lavoriamo e cosa potremmo fare per FIMIGroup.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FIMIGroup.",
+ "evidence": [
+  {
+   "claim": "FIMIGroup dal 1963 a Viganò progetta, costruisce e mette in servizio impianti e macchine per lavorare coil, con 3 divisioni e altre 5 sedi.",
+   "url": "https://www.fimigroup.it/it/",
+   "quote": "Fondata nel 1963 a Viganò, nel lecchese, FIMIGroup si colloca fra le prime tre aziende al mondo grazie alla qualità e alla completezza dei suoi servizi che le permettono di eseguire in totale autonomia progettazione, costruzione e messa in servizio di impianti e macchine per la lavorazione di coil. || FIMIGroup è composta da 3 divisioni principali ubicate nel nord Italia, alle quali si aggiungono altri 5 sedi"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

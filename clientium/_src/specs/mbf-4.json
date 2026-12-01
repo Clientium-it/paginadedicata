@@ -1,0 +1,28 @@
+{
+ "slug": "mbf-4",
+ "company": "MBF",
+ "first_name": "MBF",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MBF progetta e costruisce impianti completi di imbottigliamento per bottiglie in vetro e PET, soprattutto per vino e alcolici. Qui trova come lavoriamo e cosa potremmo fare per MBF.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MBF.",
+ "evidence": [
+  {
+   "claim": "MBF progetta e costruisce impianti completi di imbottigliamento per bottiglie in vetro e PET, soprattutto per vino e alcolici.",
+   "url": "https://www.mbf.it/",
+   "quote": "MBF progetta e costruisce impianti completi di imbottigliamento, sia per bottiglie in vetro sia PET, principalmente per vino e alcolici."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

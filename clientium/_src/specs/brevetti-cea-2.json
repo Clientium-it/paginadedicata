@@ -1,0 +1,28 @@
+{
+ "slug": "brevetti-cea-2",
+ "company": "Brevetti-CEA",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Brevetti CEA offre una gamma completa di macchine di ispezione automatica per farmaci iniettabili in siringhe, fiale, flaconi, cartucce e bottiglie. Qui trova come lavoriamo e cosa potremmo fare per Brevetti-CEA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Brevetti-CEA.",
+ "evidence": [
+  {
+   "claim": "Brevetti CEA offre una gamma completa di macchine di ispezione automatica per farmaci iniettabili in siringhe, fiale, flaconi, cartucce e bottiglie.",
+   "url": "https://www.brevetti-cea.com/",
+   "quote": "Brevetti CEA offers a comprehensive range of automatic inspection machines for any type of injectable pharmaceutical products contained in syringes, ampoules, vials, cartridges and bottles."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

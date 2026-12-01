@@ -1,0 +1,28 @@
+{
+ "slug": "pavan-2",
+ "company": "Pavan Group",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pavan è entrata in GEA, che grazie a lei ha esteso la presenza nella produzione di pasta e introdotto la tecnologia del vuoto. Qui trova come lavoriamo e cosa potremmo fare per Pavan Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pavan Group.",
+ "evidence": [
+  {
+   "claim": "Pavan è entrata in GEA, che grazie a lei ha esteso la presenza nella produzione di pasta e introdotto la tecnologia del vuoto.",
+   "url": "https://www.gea.com/en/food/pasta/",
+   "quote": "Thanks to the acquisition of Pavan, GEA has extended its presence to pasta production || With the acquisition of Pavan, GEA introduced vacuum technology into its portfolio"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}

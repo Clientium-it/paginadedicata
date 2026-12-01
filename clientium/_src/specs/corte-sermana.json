@@ -1,0 +1,28 @@
+{
+ "slug": "corte-sermana",
+ "company": "Corte Sermana",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Corte Sermana è un'azienda a conduzione familiare che dal 2009 produce Lugana nella parte sud del Lago di Garda. Qui trova come lavoriamo e cosa potremmo fare per Corte Sermana.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Corte Sermana.",
+ "evidence": [
+  {
+   "claim": "Corte Sermana è un'azienda a conduzione familiare che dal 2009 produce Lugana nella parte sud del Lago di Garda.",
+   "url": "https://www.cortesermana.it/",
+   "quote": "Siamo un’azienda a conduzione familiare e dal 2009 ci dedichiamo alla produzione del Lugana || Corte Sermana si trova nella parte sud del Lago di Garda."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_sn5ws_1_pages_request)"
+}
