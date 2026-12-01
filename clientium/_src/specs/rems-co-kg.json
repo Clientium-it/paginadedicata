@@ -1,0 +1,28 @@
+{
+ "slug": "rems-co-kg",
+ "company": "REMS GmbH & Co KG",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "REMS sviluppa dal 1909 prodotti per la lavorazione dei tubi, soprattutto per gli installatori idraulici e di riscaldamento. Qui trova come lavoriamo e cosa potremmo fare per REMS GmbH & Co KG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per REMS GmbH & Co KG.",
+ "evidence": [
+  {
+   "claim": "REMS sviluppa dal 1909 prodotti per la lavorazione dei tubi, soprattutto per gli installatori idraulici e di riscaldamento.",
+   "url": "https://www.rems.de/ueberblick.aspx",
+   "quote": "Seit der Gründung im Jahre 1909 entwickelt REMS Produkte für die Rohrbearbeitung, insbesondere für den Sanitär- und Heizungsinstallateur. || REMS GmbH & Co KG, Stuttgarter Straße 83, 71332 Waiblingen, Deutschland || entwickelt REMS Produkte für die Rohrbearbeitung, insbesondere für den Sanitär- und Heizungsinstallateur."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

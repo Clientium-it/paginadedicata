@@ -1,0 +1,28 @@
+{
+ "slug": "wagner-2",
+ "company": "Wagner",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Wagner ha più di 100 dipendenti con sede a Valmadrera, nel lecchese, e una filiale di assistenza a Motta di Livenza in Veneto. Qui trova come lavoriamo e cosa potremmo fare per Wagner.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Wagner.",
+ "evidence": [
+  {
+   "claim": "Wagner ha più di 100 dipendenti con sede a Valmadrera, nel lecchese, e una filiale di assistenza a Motta di Livenza in Veneto.",
+   "url": "https://www.wagner-group.com/it/chi-siamo/wagner-italia/",
+   "quote": "Oggi, Wagner S.p.A., è un'azienda con più di 100 dipendenti con sede a Valmadrera, nel lecchese, e una filiale Service in Veneto || 2 Sedi aziendali Valmadrera & Motta di Livenza"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "eurostampa",
+ "company": "EUROSTAMPA",
+ "first_name": "Franc",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Eurostampa produce etichette ad alto valore aggiunto per distillati, vino, cioccolato, alimenti e cosmetici con 7 stabilimenti nel mondo. Qui trova come lavoriamo e cosa potremmo fare per EUROSTAMPA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EUROSTAMPA.",
+ "evidence": [
+  {
+   "claim": "Eurostampa produce etichette ad alto valore aggiunto per distillati, vino, cioccolato, alimenti e cosmetici con 7 stabilimenti nel mondo.",
+   "url": "https://www.eurostampa.com/it/",
+   "quote": "Eurostampa è il produttore leader di etichette ad alto valore aggiunto per l'industria degli spirits, del vino, del cioccolato, degli alimenti e dei cosmetici. || 7 stabilimenti a livello globale || per l'industria degli spirits, del vino, del cioccolato, degli alimenti e dei cosmetici."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "mizuno-italia",
+ "company": "Mizuno Italia",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Mizuno nasce a Osaka nel 1906 dai fratelli Rihachi e Rizo Mizuno. Qui trova come lavoriamo e cosa potremmo fare per Mizuno Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mizuno Italia.",
+ "evidence": [
+  {
+   "claim": "Mizuno nasce a Osaka nel 1906 dai fratelli Rihachi e Rizo Mizuno.",
+   "url": "https://emea.mizuno.com/eu/it-it/about-us.html",
+   "quote": "Founded in 1906, Osaka Japan. Rihachi Mizuno and his younger brother Rizo found MIZUNO Brothers Ltd. in Osaka."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

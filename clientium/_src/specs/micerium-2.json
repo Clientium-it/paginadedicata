@@ -1,0 +1,28 @@
+{
+ "slug": "micerium-2",
+ "company": "MICERIUM",
+ "first_name": "Gioachino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Micerium progetta, produce e distribuisce dispositivi medici per l'odontoiatria moderna e opera da decenni nel mercato dentale. Qui trova come lavoriamo e cosa potremmo fare per MICERIUM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MICERIUM.",
+ "evidence": [
+  {
+   "claim": "Micerium progetta, produce e distribuisce dispositivi medici per l'odontoiatria moderna e opera da decenni nel mercato dentale.",
+   "url": "https://micerium.com/",
+   "quote": "Micerium S.p.A. is a Company that is present in the dental Market for over forty years, which operates designing, manufacturing and distributing medical devices for modern dentistry. || Via Guglielmo Marconi, 83 16036 Avegno (GE) ITALIA"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

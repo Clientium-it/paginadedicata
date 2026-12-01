@@ -1,0 +1,28 @@
+{
+ "slug": "m-d-2",
+ "company": "M&D Group",
+ "first_name": "Oleg",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "M&D Group opera dal 1945 nell'automotive aftermarket con i brand Meat&Doria e Hoffer Products e oltre 40.000 referenze. Qui trova come lavoriamo e cosa potremmo fare per M&D Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per M&D Group.",
+ "evidence": [
+  {
+   "claim": "M&D Group opera dal 1945 nell'automotive aftermarket con i brand Meat&Doria e Hoffer Products e oltre 40.000 referenze.",
+   "url": "https://meat-doria.com/it/company",
+   "quote": "Fondata nel 1945, M&D Group - con i brand Meat&Doria e Hoffer Products - è oggi una realtà multinazionale indipendente e un punto di riferimento globale nell'automotive aftermarket. || Il nostro catalogo, in continua crescita, supera le 40.000 referenze e copre un ventaglio completo di soluzioni per i professionisti del settore"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

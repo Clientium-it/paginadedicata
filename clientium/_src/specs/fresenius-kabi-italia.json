@@ -1,0 +1,28 @@
+{
+ "slug": "fresenius-kabi-italia",
+ "company": "Fresenius Kabi Italia",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Fresenius Kabi produce in Italia soluzioni infusionali e antibiotici con circa 1.400 collaboratori, 5 stabilimenti e 2 centri di ricerca e sviluppo. Qui trova come lavoriamo e cosa potremmo fare per Fresenius Kabi Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fresenius Kabi Italia.",
+ "evidence": [
+  {
+   "claim": "Fresenius Kabi produce in Italia soluzioni infusionali e antibiotici con circa 1.400 collaboratori, 5 stabilimenti e 2 centri di ricerca e sviluppo.",
+   "url": "https://www.fresenius-kabi.com/it/azienda/fresenius-kabi-in-italia",
+   "quote": "si dedica alla produzione di soluzioni infusionali e antibiotici, oltre alla commercializzazione di farmaci, dispositivi medici e prodotti per nutrizione clinica. || Con circa 1.400 collaboratori, 5 stabilimenti produttivi, 2 centri di Ricerca e Sviluppo e 1 centro di distribuzione, siamo una presenza industriale consolidata in Italia."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

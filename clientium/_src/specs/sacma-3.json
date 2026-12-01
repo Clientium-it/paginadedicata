@@ -1,0 +1,28 @@
+{
+ "slug": "sacma-3",
+ "company": "SACMA GROUP",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Sacma sviluppa e costruisce stampatrici, rullatrici, macchine CNC per lavorazioni dopo lo stampaggio e per la filettatura, fino ai sistemi di carico e movimentazione. Qui trova come lavoriamo e cosa potremmo fare per SACMA GROUP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SACMA GROUP.",
+ "evidence": [
+  {
+   "claim": "Sacma sviluppa e costruisce stampatrici, rullatrici, macchine CNC per lavorazioni dopo lo stampaggio e per la filettatura, fino ai sistemi di carico e movimentazione.",
+   "url": "https://www.sacmagroup.com/",
+   "quote": "Sacma Group is the ideal technology partner for the development and manufacturing of headers, thread rollers, CNC machines for post-heading and tapping operations, right through to loading and handling systems."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

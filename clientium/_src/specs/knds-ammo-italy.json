@@ -1,0 +1,28 @@
+{
+ "slug": "knds-ammo-italy",
+ "company": "KNDS Ammo Italy",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "KNDS Ammo Italy progetta e produce i componenti di munizioni di medio e grosso calibro per forze terrestri, navali e aeree di oltre 40 paesi. Qui trova come lavoriamo e cosa potremmo fare per KNDS Ammo Italy.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per KNDS Ammo Italy.",
+ "evidence": [
+  {
+   "claim": "KNDS Ammo Italy progetta e produce i componenti di munizioni di medio e grosso calibro per forze terrestri, navali e aeree di oltre 40 paesi.",
+   "url": "https://www.knds.com/en/subsidiaries/knds-ammo-italy",
+   "quote": "KNDS Ammo Italy S.p.A supplies medium and large-caliber ammunition to more than 40 countries around the world. || the design and manufacture of all ammunition components || The company is known for the reliability of its products for land, naval, and air forces."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

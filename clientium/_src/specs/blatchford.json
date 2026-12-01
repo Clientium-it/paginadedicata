@@ -1,0 +1,28 @@
+{
+ "slug": "blatchford",
+ "company": "Blatchford",
+ "first_name": "Mattia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Blatchford produce protesi di gamba, ginocchio e caviglia e dispositivi ortesici, con sede produttiva a Basingstoke e sedi a Miamisburg e Francoforte. Qui trova come lavoriamo e cosa potremmo fare per Blatchford.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Blatchford.",
+ "evidence": [
+  {
+   "claim": "Blatchford produce protesi di gamba, ginocchio e caviglia e dispositivi ortesici, con sede produttiva a Basingstoke e sedi a Miamisburg e Francoforte.",
+   "url": "https://blatchfordmobility.com/en-gb/about-blatchford",
+   "quote": "Blatchford is an award-winning manufacturer of some of the world's most advanced prosthetic legs, knees and ankles, as well as our groundbreaking orthotic devices. || With manufacturing headquarters in Basingstoke (England), with additional capabilities in Miamisburg, Ohio (USA), and Frankfurt (Germany). || Blatchford confidently provides clinical services for prosthetics, orthotics, wheelchairs, and specialist seating to both the UK National Health Service (NHS) and private sectors."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

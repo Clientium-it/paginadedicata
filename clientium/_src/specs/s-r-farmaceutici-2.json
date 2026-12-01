@@ -1,0 +1,28 @@
+{
+ "slug": "s-r-farmaceutici-2",
+ "company": "S&R Farmaceutici",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "S&R Farmaceutici è nata nel 2015 con sede in Umbria e commercializza farmaci di proprietà e in concessione per l'area ginecologica e urologica. Qui trova come lavoriamo e cosa potremmo fare per S&R Farmaceutici.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per S&R Farmaceutici.",
+ "evidence": [
+  {
+   "claim": "S&R Farmaceutici è nata nel 2015 con sede in Umbria e commercializza farmaci di proprietà e in concessione per l'area ginecologica e urologica.",
+   "url": "https://www.srfarmaceutici.it/azienda/about-sr",
+   "quote": "S&R Farmaceutici è un’azienda Farmaceutica Italiana con sede in Umbria, nata nel 2015 con lo scopo di commercializzare Farmaci di proprietà e in concessione con focus nell’area Ginecologica e Urologica || S&R Farmaceutici S.p.A. Via dei Pioppi, 2 – 06083 Bastia Umbra (PG) || dare al medico e al paziente prodotti di elevata qualità"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

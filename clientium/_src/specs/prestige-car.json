@@ -1,0 +1,28 @@
+{
+ "slug": "prestige-car",
+ "company": "Prestige Car",
+ "first_name": "Gianpo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Prestige Car vende auto e moto a Bari di marchi come Ferrari, Maserati, Mustang e Shelby e importa e vende auto da oltre 10 anni. Qui trova come lavoriamo e cosa potremmo fare per Prestige Car.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Prestige Car.",
+ "evidence": [
+  {
+   "claim": "Prestige Car vende auto e moto a Bari di marchi come Ferrari, Maserati, Mustang e Shelby e importa e vende auto da oltre 10 anni.",
+   "url": "https://www.prestige-car.it",
+   "quote": "Prestige Car si occupa di vendita auto e moto a Bari dei migliori marchi come Ferrari, Maserati, Mustang e Shelby, || Importiamo e vendiamo auto da oltre 10 anni"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

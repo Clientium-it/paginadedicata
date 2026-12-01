@@ -1,0 +1,28 @@
+{
+ "slug": "ceramtec",
+ "company": "CeramTec",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "CeramTec ha sede a Plochingen e porta soluzioni ceramiche in medicale, automotive, elettronica e semiconduttori con siti produttivi in Europa, Americhe e Asia. Qui trova come lavoriamo e cosa potremmo fare per CeramTec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CeramTec.",
+ "evidence": [
+  {
+   "claim": "CeramTec ha sede a Plochingen e porta soluzioni ceramiche in medicale, automotive, elettronica e semiconduttori con siti produttivi in Europa, Americhe e Asia.",
+   "url": "https://www.ceramtec-group.com/en/about-us",
+   "quote": "CeramTec solutions are used in medical technology, automotive and mobility, electronics and electrical engineering, mechanical and plant engineering, the semiconductor industry, machining applications, and measurement and sensor technology. || CeramTec is headquartered in Plochingen, Germany, and has production sites, subsidiaries and representative offices across Europe, the Americas and Asia. || CeramTec solutions are used in medical technology, automotive and mobility, electronics and electrical engineering, mechanical and plant engineering, the semiconductor industry"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}

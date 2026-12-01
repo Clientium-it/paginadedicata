@@ -1,0 +1,28 @@
+{
+ "slug": "genphoenix",
+ "company": "GenPhoenix",
+ "first_name": "Sara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C20",
+ "level": 2,
+ "cover_note": "Gen Phoenix dal 2007 recupera ritagli di pelle destinati alla discarica, ha aperto un secondo stabilimento e porta i suoi prodotti a 100 compagnie aeree. Qui trova come lavoriamo e cosa potremmo fare per GenPhoenix.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GenPhoenix.",
+ "evidence": [
+  {
+   "claim": "Gen Phoenix dal 2007 recupera ritagli di pelle destinati alla discarica, ha aperto un secondo stabilimento e porta i suoi prodotti a 100 compagnie aeree.",
+   "url": "https://genphoenix.com/about",
+   "quote": "In 2007, Gen Phoenix (then ELeather) pioneered a radical new process that rescued leather offcuts destined for landfill || '20 Opened second factory. || '15 Products reach 100 airlines."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn4_b5_pages_request_P1)"
+}
