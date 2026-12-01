@@ -119,7 +119,7 @@ html.phone .slides>section{position:relative;opacity:1;pointer-events:auto;heigh
 html.phone .s{position:static;height:100%;padding:20px 18px 14px}
 html.phone #nxt{display:none}
 html.phone .pnav{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 10px env(safe-area-inset-bottom,0);background:#fff;border-top:1px solid var(--line);z-index:50}
-html.phone .pb{width:44px;height:44px;border:0;background:none;font-size:30px;color:var(--ink)}html.phone .pb:disabled{opacity:.25}
+html.phone .pb{width:44px;height:44px;border:0;background:none;font-size:24px;font-weight:700;color:var(--or)}html.phone .pb:disabled{opacity:.25}
 html.phone .pc{font-size:14px;color:var(--mute)}html.phone .pc b{color:var(--ink)}
 html.phone h1{font-size:28px}html.phone h2{font-size:23px;margin-top:4px}html.phone .eyebrow{font-size:11.5px}
 html.phone .pair{gap:10px}html.phone .pair img{height:19px}html.phone .pair .nm{font-size:15px}html.phone .pair .x{font-size:16px}
@@ -240,21 +240,18 @@ html.phone #calf{flex:1;min-height:0;width:auto;height:auto;margin:10px 10px 8px
 </div></section>
 
 </div></div>
-<button class="sa l" aria-label="Slide precedente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
-<button class="sa r" aria-label="Slide successiva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
 <div class="sc"><b class="scn">1</b> / <span class="sct"></span></div><div class="dots"></div>
-<div class="hint">Una presentazione in 6 slide, usi le frecce o la rotella per andare avanti</div>
-<nav class="pnav" aria-label="Slides"><button class="pb" data-d="-1" aria-label="Precedente">&#8249;</button><span class="pc"><b>1</b> / <span class="pnt"></span></span><button class="pb" data-d="1" aria-label="Successiva">&#8250;</button></nav>
+<div class="hint">Scorra verso il basso per la presentazione</div>
+<nav class="pnav" aria-label="Slides"><button class="pb" data-d="-1" aria-label="Precedente">&#8593;</button><span class="pc"><b>1</b> / <span class="pnt"></span></span><button class="pb" data-d="1" aria-label="Successiva">&#8595;</button></nav>
 <a id="nxt" class="off" href="#"><span id="nxtt"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
 <script>
 (()=>{const ph=document.documentElement.classList.contains('phone'),secs=[...document.querySelectorAll('.slides>section')],n=secs.length;
 document.querySelector('.pnt').textContent=n;const names=secs.map(s=>s.getAttribute('aria-label')),nb=document.getElementById('nxt'),nt=document.getElementById('nxtt'),box=document.querySelector('.slides');let cur=0;
 const cf=document.getElementById('calf'),CAL='https://api.leadconnectorhq.com/widget/booking/ZKnC1Ylcnlv6U512zMgw';
-const sl=document.querySelector('.sa.l'),sr=document.querySelector('.sa.r'),dots=document.querySelector('.dots'),hint=document.querySelector('.hint');
-document.querySelector('.sct').textContent=n;if(ph)hint.textContent='Scorra verso il basso per la presentazione';
+const dots=document.querySelector('.dots'),hint=document.querySelector('.hint');
+document.querySelector('.sct').textContent=n;
 for(let k=0;k<n;k++){const d=document.createElement('i');d.addEventListener('click',()=>go(k));dots.appendChild(d)}
-sl.addEventListener('click',()=>go(cur-1));sr.addEventListener('click',()=>go(cur+1));
-const deco=i=>{sl.disabled=i===0;sr.disabled=i===n-1;document.querySelector('.scn').textContent=i+1;[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));if(i>0)hint.classList.add('off')};
+const deco=i=>{document.querySelector('.scn').textContent=i+1;[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));if(i>0)hint.classList.add('off')};
 const paint=i=>{deco(i);cur=i;if(i>=n-2&&!cf.getAttribute('src'))cf.src=CAL;if(i+1<n){nt.textContent=names[i+1];nb.classList.remove('off')}else nb.classList.add('off');document.querySelector('.pc b').textContent=i+1;document.querySelectorAll('.pb').forEach(b=>b.disabled=(+b.dataset.d<0&&i===0)||(+b.dataset.d>0&&i===n-1))};
 const go=i=>{i=Math.max(0,Math.min(n-1,i));if(ph)secs[i].scrollIntoView({behavior:'smooth',block:'start'});else{secs.forEach((s,j)=>s.classList.toggle('on',j===i));paint(i)}};
 nb.addEventListener('click',e=>{e.preventDefault();go(cur+1)});document.querySelectorAll('.pb').forEach(b=>b.addEventListener('click',()=>go(cur+(+b.dataset.d))));
