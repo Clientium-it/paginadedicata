@@ -1,0 +1,28 @@
+{
+ "slug": "eviosys",
+ "company": "Eviosys",
+ "first_name": "Alfonso",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eviosys produce bombolette aerosol in acciaio per sgrassatori, lubrificanti e detergenti. Qui trova come lavoriamo e cosa potremmo fare per Eviosys.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eviosys.",
+ "evidence": [
+  {
+   "claim": "Eviosys produce bombolette aerosol in acciaio per sgrassatori, lubrificanti e detergenti.",
+   "url": "https://www.sonoco.com/emea/products/metal-packaging",
+   "quote": "Sonoco manufactures food cans, closures, aerosol cans and specialty tins near you || Via Nettunense, 118 // 04011 – Aprilia (Latina) || We produce three-piece steel aerosol cans for degreasers, lubricants and cleaners."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

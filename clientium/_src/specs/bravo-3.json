@@ -1,0 +1,28 @@
+{
+ "slug": "bravo-3",
+ "company": "Bravo",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bravo produce pastorizzatori e mantecatori dal 1967 e ha sedi a Parigi, Singapore, Charlotte, Monaco e Dubai. Qui trova come lavoriamo e cosa potremmo fare per Bravo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bravo.",
+ "evidence": [
+  {
+   "claim": "Bravo produce pastorizzatori e mantecatori dal 1967 e ha sedi a Parigi, Singapore, Charlotte, Monaco e Dubai.",
+   "url": "https://www.bravo.it/en/page/about-us/",
+   "quote": "And so in 1967 Bravo came about. Following the tradition of those years, the multi-machine system, Genesio begins producing pasteurizers and batch freezers. || Bravo France in Paris, Bravo Asia in Singapore, Bravo North America in Charlotte, Bravo Deutschland in Munich and Bravo Middle East in Dubai."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

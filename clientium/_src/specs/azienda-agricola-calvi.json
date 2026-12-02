@@ -1,0 +1,28 @@
+{
+ "slug": "azienda-agricola-calvi",
+ "company": "Azienda Agricola Calvi",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Calvi cura i propri vigneti dal 1893 su 35 ettari di terreni con marne calcaree e argillose. Qui trova come lavoriamo e cosa potremmo fare per Azienda Agricola Calvi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Azienda Agricola Calvi.",
+ "evidence": [
+  {
+   "claim": "Calvi cura i propri vigneti dal 1893 su 35 ettari di terreni con marne calcaree e argillose.",
+   "url": "https://www.andreacalvi.it/azienda.html",
+   "quote": "È dal 1893 che l’Azienda Agricola Calvi si prende cura dei propri vigneti || Nei 35 ettari di cui dispone l’ Azienda, i terreni sono caratterizzati da marne calcaree e argillose"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

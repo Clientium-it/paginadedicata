@@ -1,0 +1,28 @@
+{
+ "slug": "europam-2",
+ "company": "Europam",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Europam fornisce benzina, gas naturale, gasolio, oli combustibili e lubrificanti con circa 250 distributori stradali di proprietà. Qui trova come lavoriamo e cosa potremmo fare per Europam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Europam.",
+ "evidence": [
+  {
+   "claim": "Europam fornisce benzina, gas naturale, gasolio, oli combustibili e lubrificanti con circa 250 distributori stradali di proprietà.",
+   "url": "https://europam.it/",
+   "quote": "Europam è specializzata nella fornitura di benzina, gas naturale, gasolio, oli combustibili e lubrificanti || Con circa 250 distributori stradali di carburante di proprietà"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

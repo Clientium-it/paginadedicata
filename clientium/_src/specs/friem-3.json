@@ -1,0 +1,28 @@
+{
+ "slug": "friem-3",
+ "company": "Friem",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FRIEM progetta e produce convertitori di elevata potenza per l'industria elettrochimica e della raffinazione dei metalli. Qui trova come lavoriamo e cosa potremmo fare per Friem.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Friem.",
+ "evidence": [
+  {
+   "claim": "FRIEM progetta e produce convertitori di elevata potenza per l'industria elettrochimica e della raffinazione dei metalli.",
+   "url": "https://www.friem.com/it/azienda",
+   "quote": "L’azienda progetta e produce convertitori di elevata potenza per l’industria elettrochimica e della raffinazione dei metalli."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

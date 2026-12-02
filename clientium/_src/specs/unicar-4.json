@@ -1,0 +1,28 @@
+{
+ "slug": "unicar-4",
+ "company": "Unicar",
+ "first_name": "Daniele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Unicar tratta Ford, Volkswagen, Land Rover, Mazda, Piaggio e altri marchi con sedi ad Alba, Alessandria, Asti, Bra e Tortona. Qui trova come lavoriamo e cosa potremmo fare per Unicar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Unicar.",
+ "evidence": [
+  {
+   "claim": "Unicar tratta Ford, Volkswagen, Land Rover, Mazda, Piaggio e altri marchi con sedi ad Alba, Alessandria, Asti, Bra e Tortona.",
+   "url": "https://unicarspa.it",
+   "quote": "Ford, Jaguar, Land Rover, Mazda, MG, Volkswagen, Sportequipe, ICH-X, Piaggio, Vespa, Aprilia e Moto Guzzi || Alba / Alba Moto / Alessandria / Alessandria Moto / Alessandria (VW) / Asti / Asti (VW) / Bra / Tortona"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

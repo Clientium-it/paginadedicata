@@ -1,0 +1,28 @@
+{
+ "slug": "ilpea-mexico",
+ "company": "ILPEA MEXICO",
+ "first_name": "Ugo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ILPEA fornisce componenti essenziali ai principali marchi mondiali di elettrodomestici, dai frigoriferi alle lavatrici. Qui trova come lavoriamo e cosa potremmo fare per ILPEA MEXICO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ILPEA MEXICO.",
+ "evidence": [
+  {
+   "claim": "ILPEA fornisce componenti essenziali ai principali marchi mondiali di elettrodomestici, dai frigoriferi alle lavatrici.",
+   "url": "https://www.ilpea.com/",
+   "quote": "Without knowing it, you might already live with a piece of ILPEA in your home: we supply essential components for the world’s top home appliance brands, from refrigerators to washing machines. || we supply essential components for the world’s top home appliance brands, from refrigerators to washing machines."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

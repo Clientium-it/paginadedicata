@@ -1,0 +1,28 @@
+{
+ "slug": "designers-guild",
+ "company": "Designers Guild",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Designers Guild è nata a Londra nel 1970 e dal 2026 porta carte da parati, tessuti e pitture nel portafoglio di Sanderson Design Group. Qui trova come lavoriamo e cosa potremmo fare per Designers Guild.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Designers Guild.",
+ "evidence": [
+  {
+   "claim": "Designers Guild è nata a Londra nel 1970 e dal 2026 porta carte da parati, tessuti e pitture nel portafoglio di Sanderson Design Group.",
+   "url": "https://www.designersguild.com/our-story",
+   "quote": "In 2026, Designers Guild wallpaper, fabric, and paint became part of Sanderson Design Group’s portfolio of renowned interior brands, continuing its legacy of inspiring beautiful, individual homes through exceptional design. || Founded in London in 1970, Designers Guild has championed colour, pattern and creative expression for more than five decades."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

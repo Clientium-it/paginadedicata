@@ -1,0 +1,28 @@
+{
+ "slug": "unipoltech-4",
+ "company": "UnipolTech",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "UnipolTech sviluppa per il Gruppo Unipol soluzioni digitali per mobilità, casa e salute e gestisce oltre 3,7 milioni di dispositivi telematici. Qui trova come lavoriamo e cosa potremmo fare per UnipolTech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per UnipolTech.",
+ "evidence": [
+  {
+   "claim": "UnipolTech sviluppa per il Gruppo Unipol soluzioni digitali per mobilità, casa e salute e gestisce oltre 3,7 milioni di dispositivi telematici.",
+   "url": "https://www.unipoltech.com/site/chi-siamo/",
+   "quote": "UnipolTech è la società tecnologica del Gruppo Unipol, specializzata nello sviluppo di soluzioni digitali per la mobilità, la casa e la salute. || Con oltre 3,7 milioni di dispositivi telematici gestiti e milioni di dati analizzati ogni giorno || Iscrizione ufficiale all’Albo, che abilita la gestione di servizi dedicati al trasporto merci e alle flotte aziendali."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

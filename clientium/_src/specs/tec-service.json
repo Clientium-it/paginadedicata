@@ -1,0 +1,28 @@
+{
+ "slug": "tec-service",
+ "company": "Tec Service",
+ "first_name": "Tiziano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tec Service sviluppa e realizza schede elettroniche, cablaggi e assemblaggi sulle richieste dei propri clienti. Qui trova come lavoriamo e cosa potremmo fare per Tec Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tec Service.",
+ "evidence": [
+  {
+   "claim": "Tec Service sviluppa e realizza schede elettroniche, cablaggi e assemblaggi sulle richieste dei propri clienti.",
+   "url": "https://tec-service.it/azienda-assemblaggio-schede-elettroniche/",
+   "quote": "Tec Service si occupa dello sviluppo e della realizzazione di schede elettroniche, cablaggi ed assemblaggi allo scopo di soddisfare al meglio ogni richiesta dei propri clienti. || Via Picasso, 13/B – 50020 Loc. Cerbaia – San Casciano in Val di Pesa – Firenze"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

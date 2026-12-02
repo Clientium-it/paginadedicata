@@ -1,0 +1,28 @@
+{
+ "slug": "lemi",
+ "company": "LEMI Group",
+ "first_name": "Enzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LEMI produce dal 1989 lettini, poltrone e cabine multifunzione per il settore beauty e spa nei due stabilimenti di Azzanello e Casalbuttano. Qui trova come lavoriamo e cosa potremmo fare per LEMI Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LEMI Group.",
+ "evidence": [
+  {
+   "claim": "LEMI produce dal 1989 lettini, poltrone e cabine multifunzione per il settore beauty e spa nei due stabilimenti di Azzanello e Casalbuttano.",
+   "url": "https://www.lemispa.com/azienda/",
+   "quote": "Dal 1989 LEMI produce lettini, poltrone e cabine multifunzione per il settore Beauty & Spa. || due stabilimenti di produzione completamente attrezzati ad Azzanello e Casalbuttano."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

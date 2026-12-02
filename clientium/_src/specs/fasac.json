@@ -1,0 +1,28 @@
+{
+ "slug": "fasac",
+ "company": "FASAC",
+ "first_name": "Elisa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fasac crea tessuti tinti e stampati e collezioni su misura di tessuti e accessori per l'abbigliamento uomo e donna. Qui trova come lavoriamo e cosa potremmo fare per FASAC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FASAC.",
+ "evidence": [
+  {
+   "claim": "Fasac crea tessuti tinti e stampati e collezioni su misura di tessuti e accessori per l'abbigliamento uomo e donna.",
+   "url": "https://fasac.it/gruppo",
+   "quote": "Fasac è un’azienda specializzata nella creazione di tessuti tinti e stampati. || Progetti tailor-made in una costante ricerca, per creare collezioni di tessuti e accessori per il mondo dell'abbigliamento uomo e donna."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "cantine-san-marzano",
+ "company": "Cantine San Marzano",
+ "first_name": "Angelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cantine San Marzano è stata fondata da 19 vignaioli a San Marzano, nel centro della DOP Primitivo di Manduria. Qui trova come lavoriamo e cosa potremmo fare per Cantine San Marzano.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cantine San Marzano.",
+ "evidence": [
+  {
+   "claim": "Cantine San Marzano è stata fondata da 19 vignaioli a San Marzano, nel centro della DOP Primitivo di Manduria.",
+   "url": "https://sanmarzano.wine/azienda/",
+   "quote": "È qui che 19 vignaioli fondano Cantine San Marzano. || San Marzano è un piccolo paese nel centro della DOP Primitivo di Manduria"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

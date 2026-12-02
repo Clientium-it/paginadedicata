@@ -1,0 +1,28 @@
+{
+ "slug": "terumo-europe",
+ "company": "Terumo Europe",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Terumo porta soluzioni in ambito medicale con diverse aree di business e fornisce tecnologie salvavita ai team di cardiochirurgia in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Terumo Europe.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Terumo Europe.",
+ "evidence": [
+  {
+   "claim": "Terumo porta soluzioni in ambito medicale con diverse aree di business e fornisce tecnologie salvavita ai team di cardiochirurgia in tutto il mondo.",
+   "url": "https://www.terumo-europe.com/",
+   "quote": "We bring solutions of value to medical settings through five businesses. || Providing lifesaving technologies to cardiac surgery teams around the world."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

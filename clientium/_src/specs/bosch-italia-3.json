@@ -1,0 +1,28 @@
+{
+ "slug": "bosch-italia-3",
+ "company": "Bosch Italia",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bosch Italia conta 18 società di cui 3 centri di ricerca e offre soluzioni di mobilità per veicoli privati e commerciali, trasporto multimodale e infrastruttura di trasporto intelligente. Qui trova come lavoriamo e cosa potremmo fare per Bosch Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bosch Italia.",
+ "evidence": [
+  {
+   "claim": "Bosch Italia conta 18 società di cui 3 centri di ricerca e offre soluzioni di mobilità per veicoli privati e commerciali, trasporto multimodale e infrastruttura di trasporto intelligente.",
+   "url": "https://www.bosch.it/la-nostra-azienda/bosch-in-italia/",
+   "quote": "sviluppiamo e offriamo soluzioni innovative di mobilità per veicoli privati e commerciali, per il trasporto multimodale, per la gestione delle flotte e per l'infrastruttura di trasporto intelligente. || 18 società di cui 3 centri di ricerca"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}

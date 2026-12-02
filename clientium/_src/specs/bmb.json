@@ -1,0 +1,28 @@
+{
+ "slug": "bmb",
+ "company": "BMB",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BMB ha sede nella zona industriale di Brescia con tre unità produttive e quattro linee tra automobilistico, imballaggio, preforme e tappi. Qui trova come lavoriamo e cosa potremmo fare per BMB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BMB.",
+ "evidence": [
+  {
+   "claim": "BMB ha sede nella zona industriale di Brescia con tre unità produttive e quattro linee tra automobilistico, imballaggio, preforme e tappi.",
+   "url": "https://www.bmb-spa.com/it/azienda/",
+   "quote": "La produzione BMB si divide in quattro linee, ripartite su tre unità produttive. || La sede odierna si trova nella zona industriale di Brescia ed è organizzata in tre moderne unità produttive, direttamente collegate in modo funzionale ed integrato agli uffici di progettazione. || Automotive, Packaging, Preforme, Tappi"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_05)"
+}
