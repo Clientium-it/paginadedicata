@@ -1,0 +1,28 @@
+{
+ "slug": "scotta-2",
+ "company": "SCOTTA",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Scotta dal 1987 progetta, realizza e installa centrali idroelettriche dalla provincia di Cuneo, con società in Cile, Colombia, Albania e Slovenia. Qui trova come lavoriamo e cosa potremmo fare per SCOTTA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SCOTTA.",
+ "evidence": [
+  {
+   "claim": "Scotta dal 1987 progetta, realizza e installa centrali idroelettriche dalla provincia di Cuneo, con società in Cile, Colombia, Albania e Slovenia.",
+   "url": "https://scotta.it/",
+   "quote": "Fondato nel 1987 in Italia, è specializzato nella progettazione, realizzazione e installazione di centrali idroelettriche , impianti per la generazione di energia elettrica ed automazione industriale. || Oltre la sua sede ormai storica in provincia di Cuneo, il Gruppo conta altre 4 società rispettivamente in Cile, Colombia, Albania e Slovenia."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "audaces",
+ "company": "Audaces",
+ "first_name": "Dora",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Audaces sviluppa software e hardware per l'industria tessile e dell'abbigliamento e opera in oltre 100 paesi, anche per arredo, automotive e calzature. Qui trova come lavoriamo e cosa potremmo fare per Audaces.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Audaces.",
+ "evidence": [
+  {
+   "claim": "Audaces sviluppa software e hardware per l'industria tessile e dell'abbigliamento e opera in oltre 100 paesi, anche per arredo, automotive e calzature.",
+   "url": "https://audaces.com/en/about-us",
+   "quote": "We are specialists in software and hardware for the textile and apparel industry, always ready to take fashion to the next level through intelligence and innovation. || We operate in over 100 countries with international quality standards. || We also serve the furniture , automotive , nautical and aeronautical , footwear and accessories , technical textiles , and e-commerce sectors"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "agenzia-piemonte",
+ "company": "Agenzia Piemonte",
+ "first_name": "Agenzia Piemonte",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Agenzia Piemonte Lavoro coordina 31 Centri per l'impiego e 14 sedi decentrate in Piemonte per favorire l'incontro tra domanda e offerta di lavoro. Qui trova come lavoriamo e cosa potremmo fare per Agenzia Piemonte.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Agenzia Piemonte.",
+ "evidence": [
+  {
+   "claim": "Agenzia Piemonte Lavoro coordina 31 Centri per l'impiego e 14 sedi decentrate in Piemonte per favorire l'incontro tra domanda e offerta di lavoro.",
+   "url": "https://agenziapiemontelavoro.it/scheda-informativa/chi-siamo/centri-per-limpiego/",
+   "quote": "I Centri per l’impiego sono i presidi territoriali della rete dei servizi pubblici per il lavoro piemontesi. Coordinati da Agenzia Piemonte Lavoro, svolgono le funzioni esclusive assegnate dai decreti legislativi 150 e 151/2015, per favorire l’incontro tra domanda e offerta di lavoro || In Piemonte ci sono 31 Centri per l’impiego e 14 sedi decentrate || rivolti a persone, aziende e soggetti pubblici e privati che erogano servizi al lavoro"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

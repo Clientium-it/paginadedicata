@@ -1,0 +1,28 @@
+{
+ "slug": "ergotron",
+ "company": "ERGOTRON",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ergotron produce variatori elettronici di velocità dal 1975 e oggi si concentra sull'automazione dei telai tessili lavorando con i principali costruttori di telai. Qui trova come lavoriamo e cosa potremmo fare per ERGOTRON.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ERGOTRON.",
+ "evidence": [
+  {
+   "claim": "Ergotron produce variatori elettronici di velocità dal 1975 e oggi si concentra sull'automazione dei telai tessili lavorando con i principali costruttori di telai.",
+   "url": "https://ergotron.it/about-us/",
+   "quote": "La ERGOTRON produce variatori elettronici di velocità dal 1975. In una prima fase ha coperto una vasta gamma di applicazioni in svariati settori industriali, poi ha deciso di concentrare la propria attività sull’automazione dei telai tessili || Operiamo principalmente nel settore tessile, collaborando attivamente con i principali costruttori di telai e realizzando una rete commerciale estesa in tutto il mondo tessile."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

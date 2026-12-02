@@ -1,0 +1,28 @@
+{
+ "slug": "bertolotto",
+ "company": "BERTOLOTTO",
+ "first_name": "Walter",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bertolotto progetta e produce dal 1987 porte e sistemi per interni e porte blindate, con gli stabilimenti a Torre San Giorgio dal 1995. Qui trova come lavoriamo e cosa potremmo fare per BERTOLOTTO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BERTOLOTTO.",
+ "evidence": [
+  {
+   "claim": "Bertolotto progetta e produce dal 1987 porte e sistemi per interni e porte blindate, con gli stabilimenti a Torre San Giorgio dal 1995.",
+   "url": "https://www.bertolotto.com/azienda",
+   "quote": "Bertolotto Porte è un’azienda tutta italiana fondata nel 1987, oggi tra i leader mondiali nella progettazione e produzione di porte e sistemi per interni e porte blindate. || 1995 L’azienda trasferisce gli stabilimenti a Torre San Giorgio."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "silaq",
+ "company": "SILAQ",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SILAQ affianca i clienti su sicurezza sul lavoro, medicina del lavoro, formazione e progettazione antincendio, con un polo di 1800 m² alle porte di Milano. Qui trova come lavoriamo e cosa potremmo fare per SILAQ.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SILAQ.",
+ "evidence": [
+  {
+   "claim": "SILAQ affianca i clienti su sicurezza sul lavoro, medicina del lavoro, formazione e progettazione antincendio, con un polo di 1800 m² alle porte di Milano.",
+   "url": "https://www.silaq.com/",
+   "quote": "Le aree di intervento nelle quali SILAQ supporta i suoi clienti comprendono: Sicurezza sul lavoro e sul cantiere, Medicina del lavoro, Formazione in aula e a distanza, Progettazione antincendio e elettrica || SAFELAND, il nostro polo tecnologico di 1800 m² alle porte di Milano, dedicato all'addestramento pratico sulla sicurezza."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}
