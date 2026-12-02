@@ -1,0 +1,28 @@
+{
+ "slug": "alerion-clean-power-2",
+ "company": "Alerion Clean Power",
+ "first_name": "Josef",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alerion gestisce a Grottole un parco eolico da 54 MW che copre il fabbisogno di oltre 40.160 famiglie. Qui trova come lavoriamo e cosa potremmo fare per Alerion Clean Power.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alerion Clean Power.",
+ "evidence": [
+  {
+   "claim": "Alerion gestisce a Grottole un parco eolico da 54 MW che copre il fabbisogno di oltre 40.160 famiglie.",
+   "url": "https://www.alerion.it/",
+   "quote": "Il parco eolico locato a Grottole (MT) ha una potenza massima installata di 54 MW. Progettato per massimizzare l’efficienza e l’affidabilità, l’impianto produce energia pulita sufficiente a soddisfare il fabbisogno di oltre 40.160 famiglie."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

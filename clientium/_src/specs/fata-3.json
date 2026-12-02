@@ -1,0 +1,28 @@
+{
+ "slug": "fata-3",
+ "company": "FATA",
+ "first_name": "Corrado",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FATA realizza grandi progetti industriali chiavi in mano in formula EPC, dalle rinnovabili all'idrogeno verde fino agli impianti per l'alluminio e la petrolchimica. Qui trova come lavoriamo e cosa potremmo fare per FATA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FATA.",
+ "evidence": [
+  {
+   "claim": "FATA realizza grandi progetti industriali chiavi in mano in formula EPC, dalle rinnovabili all'idrogeno verde fino agli impianti per l'alluminio e la petrolchimica.",
+   "url": "https://www.fatagroup.it/about-us/",
+   "quote": "implementation of large and complex industrial projects, with customized engineering solutions on a Turnkey EPC (Engineering, Procurement and Construction) basis. || FATA operates worldwide in the following business sectors: Renewables Energy Fossil Fuel Power Energy infrastructure Power to Gas (Green H2 production) Smelters and Downstream Facilities for Aluminium Petrochemical Diversified plants || FATA operates worldwide in the following business sectors: Renewables Energy Fossil Fuel Power Energy infrastructure Power to Gas (Green H2 production) Smelters and Downstream Facilities for Aluminium"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

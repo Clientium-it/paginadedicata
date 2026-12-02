@@ -1,0 +1,28 @@
+{
+ "slug": "pittini-2",
+ "company": "Gruppo Pittini",
+ "first_name": "Leonardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pittini produce ogni anno oltre 3 milioni di tonnellate di acciaio, con stabilimenti in diversi Paesi europei e serve oltre 65 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Gruppo Pittini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gruppo Pittini.",
+ "evidence": [
+  {
+   "claim": "Pittini produce ogni anno oltre 3 milioni di tonnellate di acciaio, con stabilimenti in diversi Paesi europei e serve oltre 65 Paesi.",
+   "url": "https://www.pittini.it/il-gruppo/chi-siamo/",
+   "quote": "Il Gruppo Pittini, con una produzione annua di oltre 3 milioni di tonnellate di acciaio, è il primo produttore italiano di acciai lunghi destinati all’edilizia e all’industria meccanica. || Stabilimenti produttivi e filiali commerciali presenti in diversi Paesi europei, la capacità di servire costantemente oltre 65 Paesi ed un valore dell’esportazione pari al 70% || è il primo produttore italiano di acciai lunghi destinati all’edilizia e all’industria meccanica."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "homberger-4",
+ "company": "Homberger",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Homberger fa forniture industriali dal 1905, con robot collaborativi e sistemi di bloccaggio per settori come aeronautica, alimentare e difesa. Qui trova come lavoriamo e cosa potremmo fare per Homberger.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Homberger.",
+ "evidence": [
+  {
+   "claim": "Homberger fa forniture industriali dal 1905, con robot collaborativi e sistemi di bloccaggio per settori come aeronautica, alimentare e difesa.",
+   "url": "https://www.homberger.com/storia/",
+   "quote": "Storia: Forniture industriali dei migliori marchi dal 1905 | Homberger || Robot Collaborativi Accessori Cobot Cobot End effector OnRobot Robot di precisione Software Soluzioni chiavi in mano robot collaborativi Vedi tutti Sistemi di Bloccaggio Bloccaggi per stampi || Settori Tutti i Settori Aeronautica Automazione industriale Alimentare Chimico e Farmaceutico Deformazione metallo Difesa Terrestre Energia e Sostenibilità"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}
