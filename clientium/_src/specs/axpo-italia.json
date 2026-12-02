@@ -1,0 +1,28 @@
+{
+ "slug": "axpo-italia",
+ "company": "Axpo Italia",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Axpo gestisce dal 2015 da Genova le attività operative degli impianti di Sparanise e Rizziconi. Qui trova come lavoriamo e cosa potremmo fare per Axpo Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Axpo Italia.",
+ "evidence": [
+  {
+   "claim": "Axpo gestisce dal 2015 da Genova le attività operative degli impianti di Sparanise e Rizziconi.",
+   "url": "https://www.axpo.com/it/it/chi-siamo/business-units/ASPI.html",
+   "quote": "Axpo Servizi di Produzione Italia (ASPI) è la società operativa di Axpo, nata nel 2015 || La sede centrale di ASPI si trova a Genova, con unità operative dislocate presso gli impianti di Sparanise e Rizziconi."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

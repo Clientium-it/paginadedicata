@@ -1,0 +1,28 @@
+{
+ "slug": "calligaris-2",
+ "company": "Calligaris",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Calligaris è partita dalla sedia oltre 100 anni fa e oggi è presente con l'arredo in oltre 1.200 negozi in 90 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Calligaris.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Calligaris.",
+ "evidence": [
+  {
+   "claim": "Calligaris è partita dalla sedia oltre 100 anni fa e oggi è presente con l'arredo in oltre 1.200 negozi in 90 Paesi.",
+   "url": "https://www.calligaris.com/it-IT",
+   "quote": "Tutto inizia dalla sedia: da oltre 100 anni trasformiamo l’abitare in un’arte, unendo forma e funzione. || Oltre 1.200 negozi in 90 Paesi."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

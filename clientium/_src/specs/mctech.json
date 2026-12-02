@@ -1,0 +1,28 @@
+{
+ "slug": "mctech",
+ "company": "McTech",
+ "first_name": "Christian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "McTech a Leinì fa sistemi waterjet che tagliano qualunque materiale fino a 200 mm senza apporto termico, per edilizia, industria, gadget e insegne. Qui trova come lavoriamo e cosa potremmo fare per McTech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per McTech.",
+ "evidence": [
+  {
+   "claim": "McTech a Leinì fa sistemi waterjet che tagliano qualunque materiale fino a 200 mm senza apporto termico, per edilizia, industria, gadget e insegne.",
+   "url": "https://www.mctechitalia.it/",
+   "quote": "I nostri sistemi tagliano qualunque materiale fino a 200 mm. di spessore, senza apporto termico e con alta precisione || Strada Fornacino, 81 10040 LEINI' - TO || Il Waterjet Cutting può essere utilizzato nei più svariati settori: edile, industriale, gadget, insegne e ovunque sia necessario il taglio preciso di qualunque materiale"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

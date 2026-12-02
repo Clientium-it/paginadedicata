@@ -1,0 +1,28 @@
+{
+ "slug": "prima-power-6",
+ "company": "Prima Power",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Prima Power fornisce macchinari a clienti in tutto il mondo con oltre 15.000 impianti installati e stabilimenti in Italia, Finlandia, Stati Uniti e Cina. Qui trova come lavoriamo e cosa potremmo fare per Prima Power.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Prima Power.",
+ "evidence": [
+  {
+   "claim": "Prima Power fornisce macchinari a clienti in tutto il mondo con oltre 15.000 impianti installati e stabilimenti in Italia, Finlandia, Stati Uniti e Cina.",
+   "url": "https://www.primapower.com/it/chi-siamo/chi-siamo/chi-siamo",
+   "quote": "Con centri di ricerca e sviluppo e stabilimenti produttivi in Italia, Finlandia, Stati Uniti e Cina, sviluppiamo e forniamo macchinari e sistemi a clienti in tutto il mondo. || ~ 1.700 DIPENDENTI ~ 500 MLN € DI RICAVI 6 STABILIMENTI E CENTRI DI RICERCA E SVILUPPO > 15.000 IMPIANTI INSTALLATI"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}
