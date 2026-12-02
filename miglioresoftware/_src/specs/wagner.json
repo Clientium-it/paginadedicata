@@ -1,0 +1,18 @@
+{
+ "slug": "wagner",
+ "company": "Wagner",
+ "first": "Alessio",
+ "fact": "Wagner offre sistemi di verniciatura a liquido e a polvere e apparecchi airless per pitture e intonaci",
+ "idea": "Immagino che quando un cliente chiede di passare a una vernice nuova sul suo impianto di verniciatura, ogni parametro da aggiungere nel software passi da uno o due specialisti, e che nel frattempo la produzione rallenti.",
+ "evidence": [
+  {
+   "url": "https://www.wagner-group.com/de/",
+   "quote": "Für industrielle Anwendungen bieten wir innovative Systeme zur Nasslackbeschichtung und Pulverbeschichtung an. Handwerker setzen unsere zuverlässigen und wirtschaftlichen Geräte im Betrieb mit verschiedenen Technologien wie etwa Airless zum Auftragen von Farben und Putz ein."
+  },
+  {
+   "url": "https://www.wagner-group.com/de/industrie/service-beratung/services/remote-service/",
+   "quote": "Das WAGNER Fernwartungsmodul kann an Steuerungen mit Ethernet-Schnittstelle direkt angeschlossen werden."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (ms_pages_request_smsn_fix)"
+}
