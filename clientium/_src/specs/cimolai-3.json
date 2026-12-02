@@ -1,0 +1,28 @@
+{
+ "slug": "cimolai-3",
+ "company": "GRUPPO CIMOLAI",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cimolai progetta, fornisce e monta strutture complesse in acciaio a livello internazionale partendo da Porcia. Qui trova come lavoriamo e cosa potremmo fare per GRUPPO CIMOLAI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GRUPPO CIMOLAI.",
+ "evidence": [
+  {
+   "claim": "Cimolai progetta, fornisce e monta strutture complesse in acciaio a livello internazionale partendo da Porcia.",
+   "url": "https://www.cimolai.com/it",
+   "quote": "Cimolai opera a livello internazionale nella progettazione, fornitura e montaggio di strutture complesse in acciaio || Corso Lino Zanussi, 26 33080 Porcia (PN) Italia"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "vorwerk-italia",
+ "company": "Vorwerk Italia",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vorwerk ha chiuso il 2022 superando i 20.000 addetti, di cui 4.300 agenti Folletto. Qui trova come lavoriamo e cosa potremmo fare per Vorwerk Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vorwerk Italia.",
+ "evidence": [
+  {
+   "claim": "Vorwerk ha chiuso il 2022 superando i 20.000 addetti, di cui 4.300 agenti Folletto.",
+   "url": "https://www.vorwerk.com/it/it/c/home/lavora-con-noi/folletto/una-grande-azienda",
+   "quote": "L'Azienda ha chiuso il 2022 superando la quota record di oltre 20.000 addetti, di cui 4.300 agenti Folletto"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

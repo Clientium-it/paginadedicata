@@ -1,0 +1,28 @@
+{
+ "slug": "storti-3",
+ "company": "Storti",
+ "first_name": "Angelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Storti costruisce dal 1956 macchine per l'alimentazione animale e tecnologie di alimentazione unifeed. Qui trova come lavoriamo e cosa potremmo fare per Storti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Storti.",
+ "evidence": [
+  {
+   "claim": "Storti costruisce dal 1956 macchine per l'alimentazione animale e tecnologie di alimentazione unifeed.",
+   "url": "http://storti.com/",
+   "quote": "Since 1956, Storti has been at the forefront of the manufacture of animal feed machinery and TMR feeding technology."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

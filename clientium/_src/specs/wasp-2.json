@@ -1,0 +1,28 @@
+{
+ "slug": "wasp-2",
+ "company": "WASP",
+ "first_name": "Cristina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "WASP produce stampanti 3D made in Italy a Massa Lombarda per ceramica, medicale e formazione con WASP Hub nel mondo. Qui trova come lavoriamo e cosa potremmo fare per WASP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per WASP.",
+ "evidence": [
+  {
+   "claim": "WASP produce stampanti 3D made in Italy a Massa Lombarda per ceramica, medicale e formazione con WASP Hub nel mondo.",
+   "url": "https://www.3dwasp.com/en/",
+   "quote": "Wasp is a company leader in 3D printing, we produce and sell printers totally made in Italy || Via Castelletto 104, 48024 Massa Lombarda RA, Italy || Ceramics, the Medical Sector, Service, Education, Printer Sales and our WASP Hubs around the World"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

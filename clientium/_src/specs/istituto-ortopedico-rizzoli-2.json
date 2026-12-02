@@ -1,0 +1,28 @@
+{
+ "slug": "istituto-ortopedico-rizzoli-2",
+ "company": "Istituto Ortopedico Rizzoli",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rizzoli a Bologna è nono al mondo tra gli ospedali ortopedici, terzo in Europa e primo in Italia. Qui trova come lavoriamo e cosa potremmo fare per Istituto Ortopedico Rizzoli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Istituto Ortopedico Rizzoli.",
+ "evidence": [
+  {
+   "claim": "Rizzoli a Bologna è nono al mondo tra gli ospedali ortopedici, terzo in Europa e primo in Italia.",
+   "url": "https://www.ior.it/",
+   "quote": "L'Istituto Ortopedico Rizzoli di Bologna sale al nono posto a livello mondiale tra gli ospedali ortopedici e al terzo posto in Europa, confermandosi al primo posto in Italia"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

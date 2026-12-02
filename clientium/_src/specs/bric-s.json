@@ -1,0 +1,28 @@
+{
+ "slug": "bric-s",
+ "company": "Bric's",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bric's crea lusso italiano da oltre settant'anni. Qui trova come lavoriamo e cosa potremmo fare per Bric's.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bric's.",
+ "evidence": [
+  {
+   "claim": "Bric's crea lusso italiano da oltre settant'anni.",
+   "url": "https://www.bricsmilano.com/en-gb/pages/our-story",
+   "quote": "We have been forging pure Italian luxury for over seventy years"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

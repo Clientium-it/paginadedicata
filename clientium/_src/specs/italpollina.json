@@ -1,0 +1,28 @@
+{
+ "slug": "italpollina",
+ "company": "Italpollina",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Italpollina è un'azienda di famiglia nel veronese da oltre 50 anni e produce fertilizzanti per agricoltori con un impianto di essiccazione progettato internamente. Qui trova come lavoriamo e cosa potremmo fare per Italpollina.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Italpollina.",
+ "evidence": [
+  {
+   "claim": "Italpollina è un'azienda di famiglia nel veronese da oltre 50 anni e produce fertilizzanti per agricoltori con un impianto di essiccazione progettato internamente.",
+   "url": "https://www.italpollina.com",
+   "quote": "Italpollina is a family business present in the Verona area for over 50 years || To dry manure, Italpollina has designed and built an exclusive production plant, unique in the world. || ITALPOLLINA's mission has always been to provide farmers with fertilizers able to best meet all the nutritional needs of plants"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

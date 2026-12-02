@@ -1,0 +1,28 @@
+{
+ "slug": "lavanderia-blutec",
+ "company": "Lavanderia Blutec",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Blutec da molti anni noleggia biancheria e asciugamani agli hotel e tovagliato ai ristoranti di Venezia e delle sue isole. Qui trova come lavoriamo e cosa potremmo fare per Lavanderia Blutec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lavanderia Blutec.",
+ "evidence": [
+  {
+   "claim": "Blutec da molti anni noleggia biancheria e asciugamani agli hotel e tovagliato ai ristoranti di Venezia e delle sue isole.",
+   "url": "https://www.lavanderiablutec.it/noleggio-biancheria/",
+   "quote": "offrendo il noleggio di biancheria e asciugamani per hotel e il noleggio di tovagliato per ristoranti || Da molti anni lavoriamo sul territorio di Venezia e delle sue isole"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

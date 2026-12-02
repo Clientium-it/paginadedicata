@@ -1,0 +1,28 @@
+{
+ "slug": "evolution-travel",
+ "company": "Evolution Travel",
+ "first_name": "Alice",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Evolution Travel conta oltre 800 consulenti, di cui circa 100 specializzati su prodotti specifici. Qui trova come lavoriamo e cosa potremmo fare per Evolution Travel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Evolution Travel.",
+ "evidence": [
+  {
+   "claim": "Evolution Travel conta oltre 800 consulenti, di cui circa 100 specializzati su prodotti specifici.",
+   "url": "https://www.evolutiontravel.eu/",
+   "quote": "Sono oltre 800 i consulenti complessivi e circa 100 quelli iper specializzati su prodotti specifici"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

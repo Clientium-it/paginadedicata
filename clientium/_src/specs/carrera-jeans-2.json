@@ -1,0 +1,28 @@
+{
+ "slug": "carrera-jeans-2",
+ "company": "Carrera Jeans",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Carrera Jeans è stata fondata nel 1965 a Verona dai 3 fratelli Tacchella, che hanno dedicato la vita alla produzione del denim. Qui trova come lavoriamo e cosa potremmo fare per Carrera Jeans.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Carrera Jeans.",
+ "evidence": [
+  {
+   "claim": "Carrera Jeans è stata fondata nel 1965 a Verona dai 3 fratelli Tacchella, che hanno dedicato la vita alla produzione del denim.",
+   "url": "https://blockchain.carrerajeans.com/allegoria/azienda.html",
+   "quote": "Fondata nel 1965 a Verona da 3 fratelli Tacchella che hanno dedicato la propria vita alla produzione del denim"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

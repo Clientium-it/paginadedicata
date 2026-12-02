@@ -1,0 +1,28 @@
+{
+ "slug": "ellepi",
+ "company": "Ellepi",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ellepi dal 1966 è specializzata nell'intimo per neonati e bambini e serve centinaia di clienti tra negozi specializzati, grossisti e grandi catene. Qui trova come lavoriamo e cosa potremmo fare per Ellepi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ellepi.",
+ "evidence": [
+  {
+   "claim": "Ellepi dal 1966 è specializzata nell'intimo per neonati e bambini e serve centinaia di clienti tra negozi specializzati, grossisti e grandi catene.",
+   "url": "https://shop.ellepionline.it/pages/chi-siamo",
+   "quote": "Nel 1966 fonda Ellepi, specializzata nell'intimo neonato e bambino, conquistando da subito la leadership nel mercato all'ingrosso italiano. || Centinaia di clienti tra negozi specializzati, grossisti e grandi catene"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

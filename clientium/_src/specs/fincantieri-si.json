@@ -1,0 +1,28 @@
+{
+ "slug": "fincantieri-si",
+ "company": "FINCANTIERI SI",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fincantieri SI progetta e fornisce sistemi elettrici, elettronici ed elettromeccanici integrati, offrendo agli armatori dalla propulsione agli ausiliari elettrici di bordo. Qui trova come lavoriamo e cosa potremmo fare per FINCANTIERI SI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FINCANTIERI SI.",
+ "evidence": [
+  {
+   "claim": "Fincantieri SI progetta e fornisce sistemi elettrici, elettronici ed elettromeccanici integrati, offrendo agli armatori dalla propulsione agli ausiliari elettrici di bordo.",
+   "url": "https://www.fincantieri.com/en/group/subsidiaries-and-associates/fincantieri-si/",
+   "quote": "the design, production and supply of innovative integrated systems in the field of industrial electrical, electronic and electromechanical plant engineering and components || offering shipowners a turnkey product ranging from the most sophisticated propulsion systems to on-board electrical auxiliaries"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

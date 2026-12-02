@@ -1,0 +1,28 @@
+{
+ "slug": "fami-2",
+ "company": "FAMI",
+ "first_name": "Francesca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fami crea soluzioni di arredamento industriale da oltre 90 anni con filiali in Austria, Svizzera, Germania e Polonia e una rete di distributori. Qui trova come lavoriamo e cosa potremmo fare per FAMI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FAMI.",
+ "evidence": [
+  {
+   "claim": "Fami crea soluzioni di arredamento industriale da oltre 90 anni con filiali in Austria, Svizzera, Germania e Polonia e una rete di distributori.",
+   "url": "https://www.famispa.com/azienda",
+   "quote": "Da più di 90 anni creiamo soluzioni di arredamento industriale || Fami ha creato negli anni filiali in Austria, Svizzera, Germania, Polonia, oltre ad una fitta rete di distributori e rivenditori sempre connessi e pronti ad aiutare il cliente nell'acquisto o nella risoluzione di un problema."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

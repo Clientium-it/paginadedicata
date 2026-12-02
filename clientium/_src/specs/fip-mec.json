@@ -1,0 +1,28 @@
+{
+ "slug": "fip-mec",
+ "company": "FIP MEC",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FIP MEC produce appoggi strutturali, giunti di dilatazione e dispositivi antisismici per le infrastrutture ed è presente in oltre 40 paesi. Qui trova come lavoriamo e cosa potremmo fare per FIP MEC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FIP MEC.",
+ "evidence": [
+  {
+   "claim": "FIP MEC produce appoggi strutturali, giunti di dilatazione e dispositivi antisismici per le infrastrutture ed è presente in oltre 40 paesi.",
+   "url": "https://www.fipmec.it/it/chi-siamo/",
+   "quote": "nella produzione di appoggi strutturali, giunti di dilatazione, dispositivi antisismici, prodotti per le gallerie e accessori per l'ingegneria civile e delle infrastrutture || Presente in Italia e in oltre 40 Paesi nel mondo con filiali operative e rappresentanze locali."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

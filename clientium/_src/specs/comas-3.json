@@ -1,0 +1,28 @@
+{
+ "slug": "comas-3",
+ "company": "COMAS",
+ "first_name": "Odino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "COMAS da oltre 50 anni progetta e costruisce impianti di lavorazione primaria e soluzioni integrate per il tabacco tradizionale e i prodotti di nuova generazione. Qui trova come lavoriamo e cosa potremmo fare per COMAS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per COMAS.",
+ "evidence": [
+  {
+   "claim": "COMAS da oltre 50 anni progetta e costruisce impianti di lavorazione primaria e soluzioni integrate per il tabacco tradizionale e i prodotti di nuova generazione.",
+   "url": "https://www.comasitaly.com/en/company/about-us/comas-tobacco-machinery",
+   "quote": "With over 50 years of experience, COMAS is a global leader in the design and manufacture of primary processing equipment and integrated solutions for Conventional Tobacco and Next Generation Products."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "morato-2",
+ "company": "Morato Group",
+ "first_name": "Eleonora",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Morato tiene viva ogni giorno dal 1970 una storia partita dalla prima bottega aperta nel centro di Vicenza. Qui trova come lavoriamo e cosa potremmo fare per Morato Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Morato Group.",
+ "evidence": [
+  {
+   "claim": "Morato tiene viva ogni giorno dal 1970 una storia partita dalla prima bottega aperta nel centro di Vicenza.",
+   "url": "https://www.moratopane.com/it/mondo-morato",
+   "quote": "La teniamo viva ogni giorno, dal 1970, quando è stata aperta la prima bottega nel centro di Vicenza, fino ad oggi"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}

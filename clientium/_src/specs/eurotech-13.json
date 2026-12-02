@@ -1,0 +1,28 @@
+{
+ "slug": "eurotech-13",
+ "company": "Eurotech",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurotech progetta e fornisce sistemi di edge computing sicuri e completi per settori mission critical, con sede ad Amaro. Qui trova come lavoriamo e cosa potremmo fare per Eurotech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurotech.",
+ "evidence": [
+  {
+   "claim": "Eurotech progetta e fornisce sistemi di edge computing sicuri e completi per settori mission critical, con sede ad Amaro.",
+   "url": "https://www.eurotech.com",
+   "quote": "designs and delivers secure, end-to-end edge computing systems for mission-critical industries || Via Fratelli Solari 3/a, 33020 Amaro (UD) – ITALY"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_03)"
+}
