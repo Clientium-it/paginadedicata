@@ -1,0 +1,28 @@
+{
+ "slug": "nordauto",
+ "company": "Nordauto",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nordauto offre noleggio auto a breve e medio termine e noleggio a lungo termine Toyota e Lexus. Qui trova come lavoriamo e cosa potremmo fare per Nordauto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nordauto.",
+ "evidence": [
+  {
+   "claim": "Nordauto offre noleggio auto a breve e medio termine e noleggio a lungo termine Toyota e Lexus.",
+   "url": "https://www.nordautogroup.it/",
+   "quote": "Servizio di noleggio auto a breve e medio termine pensato per privati, aziende e partite Iva. Veicoli sicuri e recenti, massima flessibilità e tariffe agevolate. || La nuova formula di noleggio a lungo termine ufficiale Toyota e Lexus pensata per soddisfare le tue esigenze. Anticipo zero, canone fisso e tanti servizi inclusi."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_c)"
+}
