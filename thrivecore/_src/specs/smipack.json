@@ -2,21 +2,23 @@
  "slug": "smipack",
  "company": "Smipack",
  "first": "Giuseppe",
- "fact": "Smipack costruisce macchine per l'imballaggio dal 1997, con 94.115 macchine consegnate, 3.600 nel 2025 e clienti in 130 paesi",
- "idea": "Immagino che sulle macchine personalizzate l'ufficio tecnico scopra il margine reale di commessa solo a consuntivo",
+ "fact": "Smipack costruisce e commercializza macchine per l'imballaggio, con soluzioni su misura per ogni prodotto da confezionare",
+ "idea": "Immagino che con una soluzione su misura per ogni prodotto il margine di ogni macchina si veda davvero solo a consuntivo",
  "evidence": [
   {
-   "claim": "Smipack costruisce macchine per l'imballaggio dal 1997, con 94.115 macchine consegnate, 3.600 nel 2025 e clienti in 130 paesi",
-   "url": "https://www.smipack.it/",
+   "claim": "Smipack costruisce e commercializza macchine per l'imballaggio, con soluzioni su misura per ogni prodotto da confezionare",
+   "url": "https://www.smipack.it/en/company",
    "quote": "SMIPACK is the company of the SMI Group specialized in the manufacturing and marketing of packaging machines since 1997"
   },
   {
-   "claim": "Smipack costruisce macchine per l'imballaggio dal 1997, con 94.115 macchine consegnate, 3.600 nel 2025 e clienti in 130 paesi",
-   "url": "https://www.smipack.it/",
-   "quote": "SMIPACK packaging machines delivered: 94115 SMIPACK packaging machines delivered in 2025: 3600 Client countries: 130"
+   "claim": "Smipack costruisce e commercializza macchine per l'imballaggio, con soluzioni su misura per ogni prodotto da confezionare",
+   "url": "https://www.smipack.it/en/company",
+   "quote": "Design of custom packaging solutions depending on the product to be packaged and to customer needs"
   }
  ],
  "revenue_m": 41.1,
+ "layout": "v2",
  "sector": "manifattura",
- "checked": "2026-11-30 VPS verbatim check of the page text"
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS verbatim check (tc_requote_b1_0212)"
 }
