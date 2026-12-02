@@ -1,0 +1,28 @@
+{
+ "slug": "pizza",
+ "company": "Pizza Group",
+ "first_name": "Giancarlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pizza Group progetta e produce forni e attrezzature professionali per pizzerie dal 1974, realizzati in Italia e distribuiti in oltre 70 paesi. Qui trova come lavoriamo e cosa potremmo fare per Pizza Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pizza Group.",
+ "evidence": [
+  {
+   "claim": "Pizza Group progetta e produce forni e attrezzature professionali per pizzerie dal 1974, realizzati in Italia e distribuiti in oltre 70 paesi.",
+   "url": "https://www.pizzagroup.com/",
+   "quote": "Pizzagroup progetta e produce forni professionali da oltre 50 anni || Tutti i prodotti sono realizzati in Italia e distribuiti in oltre 70 paesi || Forni e attrezzature professionali per pizzerie dal 1974"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_a)"
+}
