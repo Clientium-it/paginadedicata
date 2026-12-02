@@ -1,0 +1,28 @@
+{
+ "slug": "orange1-2",
+ "company": "ORANGE1 HOLDING",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Orange1 produce ogni anno oltre un milione di motori elettrici asincroni monofase e trifase ed è presente in oltre 70 paesi. Qui trova come lavoriamo e cosa potremmo fare per ORANGE1 HOLDING.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ORANGE1 HOLDING.",
+ "evidence": [
+  {
+   "claim": "Orange1 produce ogni anno oltre un milione di motori elettrici asincroni monofase e trifase ed è presente in oltre 70 paesi.",
+   "url": "https://orange1pldcommutators.eu/chi-siamo/",
+   "quote": "Presente in oltre 70 paesi nel mondo || con fatturato di oltre 200 milioni di € || produce annualmente oltre 1 milione di motori elettrici asincroni monofase e trifase"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_a)"
+}

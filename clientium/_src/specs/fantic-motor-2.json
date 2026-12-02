@@ -1,0 +1,28 @@
+{
+ "slug": "fantic-motor-2",
+ "company": "Fantic Motor",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fantic costruisce moto ed ebike made in Italy dal 1968. Qui trova come lavoriamo e cosa potremmo fare per Fantic Motor.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fantic Motor.",
+ "evidence": [
+  {
+   "claim": "Fantic costruisce moto ed ebike made in Italy dal 1968.",
+   "url": "https://fantic.com/",
+   "quote": "Welcome to Fantic Motor: Moto and Ebike Made in Italy since 1968 || Fantic Motor: Motorcycles and Ebikes Made in Italy since 1968"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_a)"
+}

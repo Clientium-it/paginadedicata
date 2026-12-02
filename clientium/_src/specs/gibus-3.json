@@ -1,0 +1,28 @@
+{
+ "slug": "gibus-3",
+ "company": "Gibus",
+ "first_name": "Gianmarco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gibus progetta e realizza pergole bioclimatiche e tende da sole, con centinaia di Gibus Atelier in Italia e nei principali Paesi europei. Qui trova come lavoriamo e cosa potremmo fare per Gibus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gibus.",
+ "evidence": [
+  {
+   "claim": "Gibus progetta e realizza pergole bioclimatiche e tende da sole, con centinaia di Gibus Atelier in Italia e nei principali Paesi europei.",
+   "url": "https://www.gibus.com/it/chi-siamo/",
+   "quote": "Con tutta la nostra energia progettiamo e realizziamo pergole bioclimatiche || pergole a impacchettamento e tende da sole oltre a una serie di complementi come vetrate || il network è presente in Italia e nei principali Paesi europei con centinaia di Gibus Atelier"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_a)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "mollo-noleggio",
+ "company": "Mollo Noleggio",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mollo Noleggio ha aperto un nuovo centro noleggio a Roma. Qui trova come lavoriamo e cosa potremmo fare per Mollo Noleggio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mollo Noleggio.",
+ "evidence": [
+  {
+   "claim": "Mollo Noleggio ha aperto un nuovo centro noleggio a Roma.",
+   "url": "https://www.mollofratelli.com/",
+   "quote": "Mollo Noleggio apre a ROMA! Scopri il nostro nuovo centro noleggio || Noleggio e agricoltura: a EIMA 2026 il Gruppo Mollo presenta la linea Blue Farm"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_a)"
+}
