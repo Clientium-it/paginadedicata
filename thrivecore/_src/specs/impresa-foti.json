@@ -1,0 +1,19 @@
+{
+ "slug": "impresa-foti",
+ "company": "Impresa Foti",
+ "first": "Giovanni",
+ "fact": "Impresa Foti esegue lavori stradali ed edilizia a Como",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni sui cantieri stradali richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "esegue lavori stradali ed edilizia a Como",
+   "url": "https://www.impresafoti.it/",
+   "quote": "Lavori stradali ed edilizia | Impresa Foti a Como"
+  }
+ ],
+ "revenue_m": null,
+ "archetipo": "gc_mezzi",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+}

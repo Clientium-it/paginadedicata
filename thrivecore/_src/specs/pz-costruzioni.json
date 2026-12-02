@@ -1,0 +1,24 @@
+{
+ "slug": "pz-costruzioni",
+ "company": "PZ Costruzioni",
+ "first": "Samuele",
+ "fact": "PZ Costruzioni opera come impresa edile e idraulica a Padova, seguendo anche la pianificazione dei lavori prima del cantiere",
+ "idea": "Immagino che il margine di ogni commessa edile e idraulica si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera come impresa edile e idraulica a Padova, seguendo anche la pianificazione dei lavori prima del cantiere",
+   "url": "https://www.pzcostruzioni.com/",
+   "quote": "Impresa Edile/idraulica SERVIZI Preconstruction Planning"
+  },
+  {
+   "claim": "opera come impresa edile e idraulica a Padova, seguendo anche la pianificazione dei lavori prima del cantiere",
+   "url": "https://www.pzcostruzioni.com/",
+   "quote": "Sede P. Z. COSTRUZIONI SRL ​ Via MILAZZO 22 35139 PADOVA (PD)"
+  }
+ ],
+ "revenue_m": null,
+ "archetipo": "edile_impianti_margine",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "milano-serravalle-engineering",
+ "company": "Milano Serravalle Engineering",
+ "first": "Debora ",
+ "fact": "Milano Serravalle Engineering progetta, ispeziona e mantiene ponti e opere d'arte sulla A7 e sulle tangenziali di Milano e Pavia",
+ "idea": "Immagino che i rapportini delle ispezioni su ponti e opere d'arte vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, ispeziona e mantiene ponti e opere d'arte sulla A7 e sulle tangenziali di Milano e Pavia",
+   "url": "https://www.msengineering.it/chi-siamo.html",
+   "quote": "Ci occupiamo di Progettazione (stradale e strutturale), Ispezioni e Manutenzione di ponti e opere d'arte, Direzione Lavori, Coordinamento della Sicurezza in fase di progettazione ed esecuzione lavori."
+  },
+  {
+   "claim": "progetta, ispeziona e mantiene ponti e opere d'arte sulla A7 e sulle tangenziali di Milano e Pavia",
+   "url": "https://www.msengineering.it/chi-siamo.html",
+   "quote": "L’azienda opera principalmente sulle tratte stradali di competenza della Concessionaria: A7 (Milano - Serravalle), A50, A51, A52 (tangenziali di Milano) e A53-A54 (tangenziali di Pavia)."
+  }
+ ],
+ "revenue_m": null,
+ "archetipo": "rapportini",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+}

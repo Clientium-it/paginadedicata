@@ -1,0 +1,24 @@
+{
+ "slug": "colombo-severo-palladi",
+ "company": "Colombo Severo",
+ "first": "Diego",
+ "fact": "Colombo Severo gestisce impianti di recupero nel Lodigiano e nel Pavese ed esegue appalti soprattutto a Milano e hinterland",
+ "idea": "Immagino che tenere sotto controllo mezzi, impianti di recupero e manutenzioni su cantieri sparsi fra Milano e Piacenza richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "gestisce impianti di recupero nel Lodigiano e nel Pavese ed esegue appalti soprattutto a Milano e hinterland",
+   "url": "https://colombosevero.it/chi-siamo/",
+   "quote": "La Proprietà della Colombo Severo gestisce direttamente nr. 5 impianti di recupero dislocati sul territorio lodigiano e pavese, per una capacità di ritiro superiore ad 1.000.000 ton/anno"
+  },
+  {
+   "claim": "gestisce impianti di recupero nel Lodigiano e nel Pavese ed esegue appalti soprattutto a Milano e hinterland",
+   "url": "https://colombosevero.it/chi-siamo/",
+   "quote": "l’Impresa ha consolidato l’esecuzione e la gestione di appalti soprattutto nella città di Milano e relativo hinterland oltre che nella provincia di Piacenza"
+  }
+ ],
+ "revenue_m": null,
+ "archetipo": "gc_mezzi",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "kone",
+ "company": "KONE",
+ "first": "Gilberto",
+ "fact": "KONE progetta, produce e cura la manutenzione di ascensori, scale e tappeti mobili e porte automatiche per edifici",
+ "idea": "Immagino che i rapportini dei tecnici che seguono la manutenzione degli ascensori vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, produce e cura la manutenzione di ascensori, scale e tappeti mobili e porte automatiche per edifici",
+   "url": "https://www.kone.it/chi-siamo/",
+   "quote": "Società di progettazione, produzione e manutenzione di Ascensori, Scale e Tappeti Mobili e Porte Automatiche per edifici"
+  }
+ ],
+ "revenue_m": null,
+ "archetipo": "rapportini",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+}
