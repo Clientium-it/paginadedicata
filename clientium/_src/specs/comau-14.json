@@ -1,0 +1,28 @@
+{
+ "slug": "comau-14",
+ "company": "Comau",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Comau sviluppa sistemi di robotica, visione e intelligenza artificiale per automotive, batterie, idrogeno e aerospazio con 15 stabilimenti in 12 paesi. Qui trova come lavoriamo e cosa potremmo fare per Comau.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Comau.",
+ "evidence": [
+  {
+   "claim": "Comau sviluppa sistemi di robotica, visione e intelligenza artificiale per automotive, batterie, idrogeno e aerospazio con 15 stabilimenti in 12 paesi.",
+   "url": "https://www.comau.com/en/about-us/",
+   "quote": "Comau develops systems, products and services that combine advanced robotics, vision technologies, artificial intelligence, and digital platforms. || 15 manufacturing plants that span 12 countries || In addition to automotive and e-Mobility, we support manufacturers in renewable energy, battery storage, hydrogen technologies, logistics, aerospace, pharmaceuticals and other industries"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

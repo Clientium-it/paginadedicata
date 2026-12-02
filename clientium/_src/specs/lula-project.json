@@ -1,0 +1,28 @@
+{
+ "slug": "lula-project",
+ "company": "LULA Project",
+ "first_name": "Rupert",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LULA Project serve da Bolzano oltre 50 aziende di smaltimento e trasporto rifiuti in 10 paesi europei e gestisce impianti fotovoltaici. Qui trova come lavoriamo e cosa potremmo fare per LULA Project.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LULA Project.",
+ "evidence": [
+  {
+   "claim": "LULA Project serve da Bolzano oltre 50 aziende di smaltimento e trasporto rifiuti in 10 paesi europei e gestisce impianti fotovoltaici.",
+   "url": "https://www.lula-project.it/it/",
+   "quote": "1.500+ MWh di energia pulita generati ogni anno per 400 famiglie dai nostri impianti fotovoltaici 50+ Clienti attivi del settore dello smaltimento e del trasporto dei rifiuti in 10 Paesi europei || Sede operativa: NOI TECHPARK – D3 Via Gianni Brida 4 39100 Bolzano (BZ) || 50+ Clienti attivi del settore dello smaltimento e del trasporto dei rifiuti in 10 Paesi europei"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

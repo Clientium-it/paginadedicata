@@ -1,0 +1,28 @@
+{
+ "slug": "pharosfolio",
+ "company": "PharosFolio®",
+ "first_name": "Pierpaolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "PharosFolio aiuta investitori europei evoluti a costruire e gestire in autonomia portafogli di ETF ed ETC con un modello di rischio proprietario. Qui trova come lavoriamo e cosa potremmo fare per PharosFolio®.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per PharosFolio®.",
+ "evidence": [
+  {
+   "claim": "PharosFolio aiuta investitori europei evoluti a costruire e gestire in autonomia portafogli di ETF ed ETC con un modello di rischio proprietario.",
+   "url": "https://pharosfolio.com/",
+   "quote": "PharosFolio® is designed to support advanced European investors in building, analyzing and managing diversified ETF/ETC portfolios autonomously, through a proprietary risk model and systematic rebalancing with adaptive allocation"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

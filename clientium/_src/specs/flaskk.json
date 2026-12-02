@@ -1,0 +1,28 @@
+{
+ "slug": "flaskk",
+ "company": "Flaskk",
+ "first_name": "Filiberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Flaskk porta negli uffici un sistema smart con acqua microfiltrata naturale o frizzante e 9 bevande funzionali per energia, focus e relax. Qui trova come lavoriamo e cosa potremmo fare per Flaskk.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Flaskk.",
+ "evidence": [
+  {
+   "claim": "Flaskk porta negli uffici un sistema smart con acqua microfiltrata naturale o frizzante e 9 bevande funzionali per energia, focus e relax.",
+   "url": "https://flaskk.it/",
+   "quote": "Flaskk è il sistema smart che unisce acqua microfiltrata, bevande funzionali ed esperienza connessa per migliorare il benessere quotidiano in ufficio. || Acqua microfiltrata naturale o frizzante e 9 bevande funzionali studiate per supportare energia, focus, relax, equilibrio e benessere quotidiano."
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

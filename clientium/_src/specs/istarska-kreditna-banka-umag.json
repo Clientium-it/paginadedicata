@@ -1,0 +1,28 @@
+{
+ "slug": "istarska-kreditna-banka-umag",
+ "company": "Istarska kreditna banka Umag",
+ "first_name": "Gabriele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IKB offre conti, carte, depositi, crediti e banca digitale a privati e aziende dalla sede di Umag. Qui trova come lavoriamo e cosa potremmo fare per Istarska kreditna banka Umag.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Istarska kreditna banka Umag.",
+ "evidence": [
+  {
+   "claim": "IKB offre conti, carte, depositi, crediti e banca digitale a privati e aziende dalla sede di Umag.",
+   "url": "https://ikb.hr/",
+   "quote": "Građani Poslovni subjekti Računi i kartice Depoziti i ulaganja Krediti Junior start Digitalno bankarstvo Korisne informacije Nekretnine || ©2026 Istarska kreditna banka Umag d.d., Ernesta Miloša 1, 52470 Umag || IKBnet prijava IKBnet Za građane Za pravne osobe Građani Pravne osobe"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}

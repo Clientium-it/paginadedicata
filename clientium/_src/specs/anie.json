@@ -1,0 +1,28 @@
+{
+ "slug": "anie",
+ "company": "ANIE",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ANIE rappresenta in Confindustria oltre 1.100 imprese dell'elettrotecnica e dell'elettronica, in un settore che occupa 490.000 addetti. Qui trova come lavoriamo e cosa potremmo fare per ANIE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ANIE.",
+ "evidence": [
+  {
+   "claim": "ANIE rappresenta in Confindustria oltre 1.100 imprese dell'elettrotecnica e dell'elettronica, in un settore che occupa 490.000 addetti.",
+   "url": "https://anie.it/federazione/chi-siamo/",
+   "quote": "Federazione ANIE rappresenta, nel Sistema Confindustria , oltre 1.100 imprese ad alta e medio-alta tecnologia attive nelle filiere dell’elettrotecnica e dell’elettronica e i General Contractor industriali. Il settore occupa 490.000 addetti || Sede: Viale Lancetti 43, 20158 Milano"
+  }
+ ],
+ "checked": "2026-11-30 VPS playwright verbatim check (c20sn_c5b1_pages_request)"
+}
