@@ -1,0 +1,28 @@
+{
+ "slug": "oway-2",
+ "company": "Oway",
+ "first_name": "Silvio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Oway dal 2013 punta su vetro e alluminio, materiali naturali e riciclabili all'infinito, con sede a Bologna. Qui trova come lavoriamo e cosa potremmo fare per Oway.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Oway.",
+ "evidence": [
+  {
+   "claim": "Oway dal 2013 punta su vetro e alluminio, materiali naturali e riciclabili all'infinito, con sede a Bologna.",
+   "url": "https://oway.com/de-de/pages/oway-stores",
+   "quote": "Seit 2013 setzen wir auf Glas und Aluminium – natürliche Materialien, die unendlich recycelbar sind – als Botschafter unserer Vision. || Via Ugo Bassi 4/E 40121 Bologna, Italy"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_02)"
+}

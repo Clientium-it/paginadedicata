@@ -1,0 +1,28 @@
+{
+ "slug": "l-oreal-2",
+ "company": "L'Oréal",
+ "first_name": "Ivan",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "L'Oréal è attiva in Italia dal 1908 con un centro produttivo a Settimo Torinese e arriva dai saloni di parrucchieri alle farmacie e alla grande distribuzione. Qui trova come lavoriamo e cosa potremmo fare per L'Oréal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per L'Oréal.",
+ "evidence": [
+  {
+   "claim": "L'Oréal è attiva in Italia dal 1908 con un centro produttivo a Settimo Torinese e arriva dai saloni di parrucchieri alle farmacie e alla grande distribuzione.",
+   "url": "https://www.loreal.com/it-it/italy/",
+   "quote": "il nostro paese, dove il Gruppo è attivo dal 1908 || uno dei principali centri produttivi del Gruppo a Settimo Torinese || dai saloni di parrucchieri alle profumerie, dalle farmacie alla grande distribuzione"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_02)"
+}

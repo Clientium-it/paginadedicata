@@ -1,0 +1,28 @@
+{
+ "slug": "brevetti-cea-4",
+ "company": "Brevetti-CEA",
+ "first_name": "Adriano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Brevetti CEA costruisce a Sovizzo sistemi di ispezione per l'industria farmaceutica. Qui trova come lavoriamo e cosa potremmo fare per Brevetti-CEA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Brevetti-CEA.",
+ "evidence": [
+  {
+   "claim": "Brevetti CEA costruisce a Sovizzo sistemi di ispezione per l'industria farmaceutica.",
+   "url": "https://www.brevetti-cea.com",
+   "quote": "Since the 1950's Brevetti Cea has been manufacturing inspection systems for the pharmaceutical industry || Via del Commercio, 28 - 36049 Sovizzo (VI) Italy"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_02)"
+}

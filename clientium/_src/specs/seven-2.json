@@ -1,0 +1,28 @@
+{
+ "slug": "seven-2",
+ "company": "Seven",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Seven produce zaini per la scuola, trolley e borse dalla sua sede di Leini, in provincia di Torino. Qui trova come lavoriamo e cosa potremmo fare per Seven.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Seven.",
+ "evidence": [
+  {
+   "claim": "Seven produce zaini per la scuola, trolley e borse dalla sua sede di Leini, in provincia di Torino.",
+   "url": "https://www.seven.eu/",
+   "quote": "Seven: zaini per la scuola, trolley e borse | Shop ufficiale online || Seven Spa via Fornacino, 96 10040 Leini (TO) - Italy"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_02)"
+}

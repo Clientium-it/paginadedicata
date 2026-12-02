@@ -1,0 +1,28 @@
+{
+ "slug": "diadora-2",
+ "company": "Diadora",
+ "first_name": "Walter",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Diadora nasce nel 1948 a Caerano di San Marco, area che oggi è un riferimento mondiale per la produzione di calzature sportive. Qui trova come lavoriamo e cosa potremmo fare per Diadora.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Diadora.",
+ "evidence": [
+  {
+   "claim": "Diadora nasce nel 1948 a Caerano di San Marco, area che oggi è un riferimento mondiale per la produzione di calzature sportive.",
+   "url": "https://www.diadora.com/history/",
+   "quote": "Diadora was founded in 1948 in Caerano di San Marco, which today is a leading area globally for sports footwear manufacturing."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_02)"
+}
