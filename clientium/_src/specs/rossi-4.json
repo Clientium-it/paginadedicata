@@ -1,0 +1,28 @@
+{
+ "slug": "rossi-4",
+ "company": "Rossi",
+ "first_name": "Pier",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rossi offre riduttori e motoriduttori per la trasmissione di potenza industriale. Qui trova come lavoriamo e cosa potremmo fare per Rossi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rossi.",
+ "evidence": [
+  {
+   "claim": "Rossi offre riduttori e motoriduttori per la trasmissione di potenza industriale.",
+   "url": "https://www.rossi.com/",
+   "quote": "If compared to those on the market today, Rossi boosts one of the broadest ranges of gear reducers and gearmotors... || Gearboxes: top-quality solutions for industrial power transmission"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

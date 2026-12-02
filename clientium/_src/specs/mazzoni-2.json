@@ -1,0 +1,28 @@
+{
+ "slug": "mazzoni-2",
+ "company": "Mazzoni",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mazzoni coltiva frutta, verdura e cereali e offre frutta e verdura fresca, surgelata e biologica. Qui trova come lavoriamo e cosa potremmo fare per Mazzoni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mazzoni.",
+ "evidence": [
+  {
+   "claim": "Mazzoni coltiva frutta, verdura e cereali e offre frutta e verdura fresca, surgelata e biologica.",
+   "url": "https://www.mazzonigroup.com/",
+   "quote": "Le aziende agricole Mazzoni coltivano qualità su una superficie di circa 2000 ettari. Frutta, verdura e cereali crescono solo nelle zone più vocate. || Frutta e verdura fresca, surgelata e biologica - Mazzoni Group, Ferrara"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

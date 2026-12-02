@@ -1,0 +1,28 @@
+{
+ "slug": "varisco-2",
+ "company": "Varisco",
+ "first_name": "Maurizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Varisco progetta e produce pompe centrifughe autoadescanti e pompe volumetriche per fluidi industriali sporchi o viscosi. Qui trova come lavoriamo e cosa potremmo fare per Varisco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Varisco.",
+ "evidence": [
+  {
+   "claim": "Varisco progetta e produce pompe centrifughe autoadescanti e pompe volumetriche per fluidi industriali sporchi o viscosi.",
+   "url": "https://www.variscopumps.com/en-int/about-us",
+   "quote": "Varisco Pumps specialises in the construction of self-priming centrifugal pumps with semi-open impellers and volumetric pumps – especially with internal gears – for high viscosity fluids. The offer is completed with fire prevention units in accordance with EN 12845 in various set-ups. || Founded in 1932, Varisco S.r.l. establishes an international reputation for the design and production of highly reliable pumps for the treatment of fluids in the industrial, purification and management sector for abrasive fluids and those with suspended solids."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

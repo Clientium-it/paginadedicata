@@ -1,0 +1,28 @@
+{
+ "slug": "salvadori",
+ "company": "Salvadori",
+ "first_name": "Elisa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Salvadori progetta e produce soluzioni che riciclano pneumatici a fine vita e altri materiali trasformandoli in prodotti sostenibili. Qui trova come lavoriamo e cosa potremmo fare per Salvadori.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Salvadori.",
+ "evidence": [
+  {
+   "claim": "Salvadori progetta e produce soluzioni che riciclano pneumatici a fine vita e altri materiali trasformandoli in prodotti sostenibili.",
+   "url": "https://www.salvadori.com/",
+   "quote": "Driving the circular economy by transforming waste into value. We design and manufacture innovative solutions that recycle and repurpose end-of-life tires and other materials, turning them into sustainable, high-performance products."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

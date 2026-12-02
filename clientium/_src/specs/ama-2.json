@@ -1,0 +1,28 @@
+{
+ "slug": "ama-2",
+ "company": "AMA",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AMA progetta, produce e integra componenti e sistemi per macchine agricole e industriali. Qui trova come lavoriamo e cosa potremmo fare per AMA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AMA.",
+ "evidence": [
+  {
+   "claim": "AMA progetta, produce e integra componenti e sistemi per macchine agricole e industriali.",
+   "url": "https://www.ama.it/chi-siamo/",
+   "quote": "Progettiamo, produciamo e integriamo componenti e sistemi per contribuire all’evoluzione delle macchine agricole e off-highway. || Gruppo industriale internazionale focalizzato nella progettazione e produzione di componenti e sistemi per macchine agricole e industriali off-highway, con competenze integrate nell’interno cabina, nella meccanica e nella meccatronica."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

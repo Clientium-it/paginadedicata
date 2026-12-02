@@ -1,0 +1,28 @@
+{
+ "slug": "kavo",
+ "company": "KaVo",
+ "first_name": "Savio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "KaVo produce riuniti odontoiatrici, strumenti, sistemi di imaging e prodotti didattici per studi odontoiatrici e laboratori odontotecnici. Qui trova come lavoriamo e cosa potremmo fare per KaVo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per KaVo.",
+ "evidence": [
+  {
+   "claim": "KaVo produce riuniti odontoiatrici, strumenti, sistemi di imaging e prodotti didattici per studi odontoiatrici e laboratori odontotecnici.",
+   "url": "https://www.kavo.com/it-it/lazienda",
+   "quote": "Per una maggiore comodità, facilità ed efficienza di utilizzo nel lavoro quotidiano di studi odontoiatrici o laboratori odontotecnici: i prodotti KaVo ti entusiasmeranno ogni giorno. || La nostra vasta esperienza derivata da oltre 100 anni di innovazione negli strumenti e nei riuniti odontoiatrici e gli oltre 35 anni di presenza nel settore dei sistemi di imaging sono alla base di prodotti didattici di massima qualità."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

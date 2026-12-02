@@ -1,0 +1,28 @@
+{
+ "slug": "fritec",
+ "company": "Fritec",
+ "first_name": "Moreno",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fritec fornisce argani e sistemi di trasmissione come accoppiatori, prese di forza e riduttori. Qui trova come lavoriamo e cosa potremmo fare per Fritec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fritec.",
+ "evidence": [
+  {
+   "claim": "Fritec fornisce argani e sistemi di trasmissione come accoppiatori, prese di forza e riduttori.",
+   "url": "https://fritec.it/it/azienda-componenti-meccanici-imola-bologna.html",
+   "quote": "Argani e sistemi di trasmissione specifici per ogni esigenza. || Accoppiatori, prese di forza, riduttori con cambio, riduttori con cambioi, riduttori per ruote, riduttori rotary, centraline idrauliche."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

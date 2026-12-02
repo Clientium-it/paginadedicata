@@ -1,0 +1,28 @@
+{
+ "slug": "sirman-2",
+ "company": "Sirman",
+ "first_name": "Cristian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sirman produce attrezzature professionali per la ristorazione e macchine per lavorare, cuocere, confezionare e conservare gli alimenti. Qui trova come lavoriamo e cosa potremmo fare per Sirman.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sirman.",
+ "evidence": [
+  {
+   "claim": "Sirman produce attrezzature professionali per la ristorazione e macchine per lavorare, cuocere, confezionare e conservare gli alimenti.",
+   "url": "https://www.sirman.com/it-IT",
+   "quote": "Produttore italiano di attrezzature professionali per la ristorazione, presente in 130 Paesi || : progettazione, sviluppo, fabbricazione, commercializzazione e supporto post-vendita di macchine per la lavorazione, la cottura, il confezionamento e la conservazione degli alimenti."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

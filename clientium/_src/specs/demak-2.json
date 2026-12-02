@@ -1,0 +1,28 @@
+{
+ "slug": "demak-2",
+ "company": "Demak",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Demak produce macchine dosatrici e resine per incapsulare, sigillare e incollare componenti industriali. Qui trova come lavoriamo e cosa potremmo fare per Demak.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Demak.",
+ "evidence": [
+  {
+   "claim": "Demak produce macchine dosatrici e resine per incapsulare, sigillare e incollare componenti industriali.",
+   "url": "https://www.demakgroup.com/",
+   "quote": "The Demak Group is an Italian manufacturer of resin dispensing equipment and potting resin systems, combining mechanical and chemical expertise under one roof to deliver fully integrated solutions for potting, encapsulation, vacuum casting, gasketing, and bonding of industrial components. || Your 360° partner for resin dispensing equipment and potting resin systems"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

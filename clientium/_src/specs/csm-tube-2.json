@@ -1,0 +1,28 @@
+{
+ "slug": "csm-tube-2",
+ "company": "CSM Tube",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CSM Tube produce tubi in acciaio inossidabile di piccolo diametro e spessore, anche personalizzati per ogni applicazione. Qui trova come lavoriamo e cosa potremmo fare per CSM Tube.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CSM Tube.",
+ "evidence": [
+  {
+   "claim": "CSM Tube produce tubi in acciaio inossidabile di piccolo diametro e spessore, anche personalizzati per ogni applicazione.",
+   "url": "https://www.csmtube.com/",
+   "quote": "Produciamo tubi in acciaio inossidabile di piccolo diametro e spessore. || Produciamo tubi in acciaio personalizzati, per ogni applicazione"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}

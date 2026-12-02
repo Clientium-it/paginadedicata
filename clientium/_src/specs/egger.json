@@ -1,0 +1,28 @@
+{
+ "slug": "egger",
+ "company": "EGGER",
+ "first_name": "Martino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "EGGER fornisce materiali a base di legno per mobili, interni, costruzioni in legno e pavimenti. Qui trova come lavoriamo e cosa potremmo fare per EGGER.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EGGER.",
+ "evidence": [
+  {
+   "claim": "EGGER fornisce materiali a base di legno per mobili, interni, costruzioni in legno e pavimenti.",
+   "url": "https://www.egger.com/de/?country=DE",
+   "quote": "Als Komplettanbieter für den Möbel- und Innenausbau, für den konstruktiven Holzbau sowie für holzwerkstoffbasierende Fußböden sind wir ein verlässlicher Partner der Möbelindustrie, des Holz- und Bodenbelagshandels sowie der Baumärkte. || EGGER: Ihr Komplettanbieter für den Möbel- und Innenausbau, den konstruktiven Holzbau sowie für holzwerkstoffbasierende Fußböden"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c21_nf_requote_0212_b)"
+}
