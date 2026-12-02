@@ -1,0 +1,28 @@
+{
+ "slug": "elesa",
+ "company": "Elesa",
+ "first_name": "Pietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elesa produce componenti per l'industria meccanica. Qui trova come lavoriamo e cosa potremmo fare per Elesa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elesa.",
+ "evidence": [
+  {
+   "claim": "Elesa produce componenti per l'industria meccanica.",
+   "url": "https://www.elesa.com/en/elesab2bstoreoc",
+   "quote": "Since 1941, ELESA has combined technology, design and ergonomics to create distinctive components recognised worldwide. Its diverse product range continuously evolves in line with market needs, driven by manufacturing excellence and a strong culture of quality and service. || World leader in the design, manufacture and distribution of standard components in plastic and metal for the mechanical industry."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

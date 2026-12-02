@@ -1,0 +1,28 @@
+{
+ "slug": "simec-2",
+ "company": "Simec",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Simec progetta a Schio segatrici a disco per barre e tubi e macchine laser fibra per tubi e profili speciali. Qui trova come lavoriamo e cosa potremmo fare per Simec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Simec.",
+ "evidence": [
+  {
+   "claim": "Simec progetta a Schio segatrici a disco per barre e tubi e macchine laser fibra per tubi e profili speciali.",
+   "url": "https://www.simecsrl.it/",
+   "quote": "Simec Srl progetta e costruisce segatrici industriali a disco per il taglio di barre e tubi || e sviluppa macchine taglio laser fibra dedicate al taglio laser di tubi e profili speciali || Via lago di Misurina, 70 36015, Schio (VI) - Italy"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}
