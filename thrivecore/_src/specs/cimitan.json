@@ -1,0 +1,24 @@
+{
+ "slug": "cimitan",
+ "company": "Cimitan",
+ "first": "Lorenzo",
+ "fact": "Cimitan offre servizi di scavo e movimentazione terra per progetti residenziali e industriali",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni sui cantieri di scavo richieda un lavoro enorme fra fogli e telefonate",
+ "evidence": [
+  {
+   "claim": "offre servizi di scavo e movimentazione terra per progetti residenziali e industriali",
+   "url": "https://cimitancostruzioni.com/services/",
+   "quote": "Offriamo servizi di scavo e movimentazione terra adatti a qualsiasi tipo di progetto, sia esso residenziale o industriale."
+  },
+  {
+   "claim": "offre servizi di scavo e movimentazione terra per progetti residenziali e industriali",
+   "url": "https://cimitancostruzioni.com/services/",
+   "quote": "Via Vizze, 37/A 31040 Mansuè (TV)"
+  }
+ ],
+ "revenue_m": 8.25,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "gc_mezzi",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

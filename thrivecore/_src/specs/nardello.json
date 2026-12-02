@@ -1,0 +1,24 @@
+{
+ "slug": "nardello",
+ "company": "Nardello",
+ "first": "Edward",
+ "fact": "Nardello opera nei settori edili stradale, industriale, residenziale e immobiliare",
+ "idea": "Immagino che tenere sotto controllo mezzi e manutenzioni fra cantieri stradali e residenziali richieda un lavoro enorme fra fogli e telefonate",
+ "evidence": [
+  {
+   "claim": "opera nei settori edili stradale, industriale, residenziale e immobiliare",
+   "url": "https://www.grupponardello.it/",
+   "quote": "Dal 1995 operiamo nei settori edili stradale, industriale, residenziale ed immobiliare facendo del capitale umano, strumentale, di competenze e professionalità un mezzo per perseguire l’eccellenza."
+  },
+  {
+   "claim": "opera nei settori edili stradale, industriale, residenziale e immobiliare",
+   "url": "https://www.grupponardello.it/",
+   "quote": "Sede legale Via Borgo Padova, 152 35013 Cittadella (PD) Sede amministrativa/operativa Via Dante, 170B 35010 Santa Giustina in Colle (PD)"
+  }
+ ],
+ "revenue_m": 8.8,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "gc_mezzi",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2redo)"
+}

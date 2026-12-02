@@ -1,0 +1,24 @@
+{
+ "slug": "gruppo-censeo",
+ "company": "Gruppo Censeo",
+ "first": "Davide",
+ "fact": "Gruppo Censeo realizza ristrutturazioni di pregio a Milano, sui laghi di Garda e Como, in Riviera Ligure, Versilia e Costa Azzurra",
+ "idea": "Immagino che con cantieri di pregio sparsi fra Milano, i laghi e la costa il margine di ogni ristrutturazione si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "realizza ristrutturazioni di pregio a Milano, sui laghi di Garda e Como, in Riviera Ligure, Versilia e Costa Azzurra",
+   "url": "https://gruppocenseo.com/",
+   "quote": "Gruppo Censeo è l'impresa edile leader nelle ristrutturazioni di pregio a Milano e nelle esclusive zone del Lago di Garda, Lago di Como, Riviera Ligure, Versilia e Costa Azzurra."
+  },
+  {
+   "claim": "realizza ristrutturazioni di pregio a Milano, sui laghi di Garda e Como, in Riviera Ligure, Versilia e Costa Azzurra",
+   "url": "https://gruppocenseo.com/",
+   "quote": "nasce nel 2011 in provincia di Brescia, a Orzinuovi (ma ha sede a Milano)."
+  }
+ ],
+ "revenue_m": 15.71,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

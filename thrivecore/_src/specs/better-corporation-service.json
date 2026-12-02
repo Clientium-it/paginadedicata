@@ -1,0 +1,24 @@
+{
+ "slug": "better-corporation-service",
+ "company": "Better Corporation Service",
+ "first": "",
+ "fact": "Better Corporation Service gestisce come contraente unico edilizia, impianti elettrici e idraulici, progettazione e coordinamento con personale e strutture proprie",
+ "idea": "Immagino che, gestendo edilizia e impianti internamente, il margine di ogni commessa si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "gestisce come contraente unico edilizia, impianti elettrici e idraulici, progettazione e coordinamento con personale e strutture proprie",
+   "url": "https://bettercorporationservice.it/chi-siamo/",
+   "quote": "Better Corporation Service si propone come contraente unico, gestendo internamente ogni fase del processo – edilizia, impiantistica elettrica e idraulica, progettazione tecnica e coordinamento operativo – attraverso personale assunto e strutture proprie."
+  },
+  {
+   "claim": "gestisce come contraente unico edilizia, impianti elettrici e idraulici, progettazione e coordinamento con personale e strutture proprie",
+   "url": "https://bettercorporationservice.it/chi-siamo/",
+   "quote": "Parma (pz. Lunardi) Parma (Via Nuvolari) Milano Massa"
+  }
+ ],
+ "revenue_m": 4.62,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

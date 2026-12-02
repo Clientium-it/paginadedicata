@@ -1,0 +1,29 @@
+{
+ "slug": "gruppo-castiglioni",
+ "company": "Gruppo Castiglioni",
+ "first": "Matteo",
+ "fact": "Gruppo Castiglioni opera nell'edilizia, dall'energia alle infrastrutture fino ai prefabbricati, per imprese di opere pubbliche e private",
+ "idea": "Immagino che il margine di ogni commessa fra prefabbricati e infrastrutture si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "opera nell'edilizia, dall'energia alle infrastrutture fino ai prefabbricati, per imprese di opere pubbliche e private",
+   "url": "https://gruppocastiglioni.it/chi-siamo/",
+   "quote": "Negli anni il Gruppo Castiglioni ha operato nei vari settori dell’edilizia, dall’energia alle infrastrutture, dai prefabbricati all’ingegneria ambientale; mantiene costante l’impegno a innovare e si propone come valido punto di riferimento per le imprese che realizzano opere pubbliche e private."
+  },
+  {
+   "claim": "opera nell'edilizia, dall'energia alle infrastrutture fino ai prefabbricati, per imprese di opere pubbliche e private",
+   "url": "https://gruppocastiglioni.it/chi-siamo/",
+   "quote": "Nuovo stabilimento produttivo di 20.000 mq a Busto Arsizio."
+  },
+  {
+   "claim": "opera nell'edilizia, dall'energia alle infrastrutture fino ai prefabbricati, per imprese di opere pubbliche e private",
+   "url": "https://gruppocastiglioni.it/chi-siamo/",
+   "quote": "si propone come valido punto di riferimento per le imprese che realizzano opere pubbliche e private"
+  }
+ ],
+ "revenue_m": 1.23,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

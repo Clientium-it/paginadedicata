@@ -1,0 +1,24 @@
+{
+ "slug": "impresa-zani",
+ "company": "Impresa Zani",
+ "first": "Ardi",
+ "fact": "Impresa Zani opera nelle ristrutturazioni e nelle nuove costruzioni nelle province di Como, Milano e Varese",
+ "idea": "Immagino che il margine di ogni ristrutturazione e nuova costruzione si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "opera nelle ristrutturazioni e nelle nuove costruzioni nelle province di Como, Milano e Varese",
+   "url": "http://impresazani.it/",
+   "quote": "opera nel settore delle ristrutturazioni e delle nuove costruzioni, fornendo i propri servizi sul territorio della provincia di Como, Milano e Varese."
+  },
+  {
+   "claim": "opera nelle ristrutturazioni e nelle nuove costruzioni nelle province di Como, Milano e Varese",
+   "url": "http://impresazani.it/",
+   "quote": "Indirizzo: Via G.Gorio, 2 - Como (Co) Magazzino: Via Carso, 10 - Como (Co)"
+  }
+ ],
+ "revenue_m": 3.94,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

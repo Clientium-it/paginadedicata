@@ -1,0 +1,29 @@
+{
+ "slug": "icov",
+ "company": "ICOV",
+ "first": "Davide",
+ "fact": "ICOV costruisce impianti di distribuzione carburanti su rete ordinaria e autostradale, oltre a strade, reti interrate ed edifici industriali",
+ "idea": "Immagino che il margine di ogni impianto carburanti si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "costruisce impianti di distribuzione carburanti su rete ordinaria e autostradale, oltre a strade, reti interrate ed edifici industriali",
+   "url": "https://www.icov.it/",
+   "quote": "ICOV COSTRUZIONI S.R.L. costruisce impianti di distribuzione carburanti liquidi e gassosi per autotrazione su rete ordinaria ed autostradale, strade, facility, underground piping, edifici ed impianti industriali."
+  },
+  {
+   "claim": "costruisce impianti di distribuzione carburanti su rete ordinaria e autostradale, oltre a strade, reti interrate ed edifici industriali",
+   "url": "https://www.icov.it/",
+   "quote": "SEDE LEGALE ED OPERATIVA Via Del Carroccio, 173 Stezzano (BG) UNITÀ LOCALE MILANO SUD Via G. Marconi, 23 Castiraga Vidardo (LO) UNITÀ LOCALE MILANO NORD Via Dalmazia, 14 Nova Milanese (MB)"
+  },
+  {
+   "claim": "costruisce impianti di distribuzione carburanti su rete ordinaria e autostradale, oltre a strade, reti interrate ed edifici industriali",
+   "url": "https://www.icov.it/",
+   "quote": "I nostri Clienti sono Società petrolifere multinazionali, Stazioni Appaltanti pubbliche e Committenti privati."
+  }
+ ],
+ "revenue_m": 8.95,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

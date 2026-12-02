@@ -1,0 +1,29 @@
+{
+ "slug": "plan",
+ "company": "Plan",
+ "first": "Thorsten",
+ "fact": "Plan è una società di architettura e ingegneria che realizza progetti in Italia e all'estero per ministeri, gruppi industriali e privati",
+ "idea": "Immagino che il margine di ogni progetto si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "è una società di architettura e ingegneria che realizza progetti in Italia e all'estero per ministeri, gruppi industriali e privati",
+   "url": "https://planstudio.com/",
+   "quote": "Plan è una società di architettura e ingegneria nata dall’unione di figure professionali di diversa nazionalità ed esperienza che collaborano dal 1994."
+  },
+  {
+   "claim": "è una società di architettura e ingegneria che realizza progetti in Italia e all'estero per ministeri, gruppi industriali e privati",
+   "url": "https://planstudio.com/",
+   "quote": "Nel corso di 20 anni di attività, abbiamo promosso e realizzato progetti sul territorio italiano ma anche in Germania, Svizzera, e di recente in Arabia Saudita e Kazakistan"
+  },
+  {
+   "claim": "è una società di architettura e ingegneria che realizza progetti in Italia e all'estero per ministeri, gruppi industriali e privati",
+   "url": "https://planstudio.com/",
+   "quote": "comprende Ministeri, Istituzioni, Gruppi Industriali, Medie Imprese, Banche, Fondi Immobiliari, Appaltatori Generali, Architetti e Privati"
+  }
+ ],
+ "revenue_m": 0.85,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

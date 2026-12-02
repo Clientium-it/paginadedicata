@@ -1,0 +1,24 @@
+{
+ "slug": "sitalfa",
+ "company": "Sitalfa",
+ "first": "Michele",
+ "fact": "Sitalfa si occupa della manutenzione ordinaria e straordinaria dell'autostrada A32 e del Tunnel del Frejus, producendo anche calcestruzzo e bitumati",
+ "idea": "Immagino che i rapportini delle squadre di manutenzione sulla A32 e nel Frejus vengano ancora ricopiati a mano in ufficio",
+ "evidence": [
+  {
+   "claim": "si occupa della manutenzione ordinaria e straordinaria dell'autostrada A32 e del Tunnel del Frejus, producendo anche calcestruzzo e bitumati",
+   "url": "https://www.sitalfa.it/profilo/",
+   "quote": "Sitalfa si occupa dal 2000, anno della sua costituzione, della manutenzione ordinaria e straordinaria dell’ autostrada A32 Torino-Bardonecchia e del Tunnel del Frejus T4 , di cui Sitaf è concessionaria."
+  },
+  {
+   "claim": "si occupa della manutenzione ordinaria e straordinaria dell'autostrada A32 e del Tunnel del Frejus, producendo anche calcestruzzo e bitumati",
+   "url": "https://www.sitalfa.it/profilo/",
+   "quote": "Unità Locale – Produzione conglomerato bituminoso e calcestruzzo: Regione Rio Secco, 1 10050 Salbertrand (TO) – Italy"
+  }
+ ],
+ "revenue_m": 40.09,
+ "layout": "v2",
+ "sector": "manifattura",
+ "archetipo": "rapportini",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "sinedil",
+ "company": "Sinedil",
+ "first": "Luca",
+ "fact": "Sinedil esegue lavorazioni edili specialistiche come carpenterie, murature, coperture e faccia vista in ambito residenziale, commerciale e industriale",
+ "idea": "Immagino che su carpenterie e murature il margine di ogni commessa si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "esegue lavorazioni edili specialistiche come carpenterie, murature, coperture e faccia vista in ambito residenziale, commerciale e industriale",
+   "url": "https://www.sinedil.it/",
+   "quote": "Specializzato nell’esecuzione di lavorazioni specialistiche: carpenterie edili, murature, coperture e faccia vista."
+  },
+  {
+   "claim": "esegue lavorazioni edili specialistiche come carpenterie, murature, coperture e faccia vista in ambito residenziale, commerciale e industriale",
+   "url": "https://www.sinedil.it/",
+   "quote": "SINEDIL S.R.L. Via Revine, 36 30027 San Donà di Piave VENEZIA"
+  },
+  {
+   "claim": "esegue lavorazioni edili specialistiche come carpenterie, murature, coperture e faccia vista in ambito residenziale, commerciale e industriale",
+   "url": "https://www.sinedil.it/",
+   "quote": "si estende a molteplici e diversificati settori dell’edilizia: RESIDENZIALE – COMMERCIALE – INDUSTRIALE – SPORTIVA – ISTITUZIONALE"
+  }
+ ],
+ "revenue_m": 8.75,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

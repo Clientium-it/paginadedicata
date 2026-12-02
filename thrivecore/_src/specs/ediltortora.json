@@ -1,0 +1,24 @@
+{
+ "slug": "ediltortora",
+ "company": "EdilTortora",
+ "first": "Francesco",
+ "fact": "EdilTortora realizza lavori di edilizia generale a Torino",
+ "idea": "Immagino che il margine di ogni cantiere di edilizia generale si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "realizza lavori di edilizia generale a Torino",
+   "url": "https://www.ediltortora.it/",
+   "quote": "L’impresa EdilTortora viene fondata a Torino nel 1972. L’impresa edile è specializzata in lavori di edilizia generale"
+  },
+  {
+   "claim": "realizza lavori di edilizia generale a Torino",
+   "url": "https://www.ediltortora.it/",
+   "quote": "EDILTORTORA SRL | Via Claudio Luigi Berthollet 38, 10125 Torino"
+  }
+ ],
+ "revenue_m": 10.2,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2redo)"
+}

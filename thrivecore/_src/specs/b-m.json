@@ -1,0 +1,24 @@
+{
+ "slug": "b-m",
+ "company": "B.M",
+ "first": "Franco",
+ "fact": "B.M è un'impresa edile bolognese attiva nelle costruzioni residenziali, industriali e commerciali, con uffici tecnici e magazzino propri",
+ "idea": "Immagino che il margine di ogni cantiere residenziale o industriale si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "è un'impresa edile bolognese attiva nelle costruzioni residenziali, industriali e commerciali, con uffici tecnici e magazzino propri",
+   "url": "https://bmedile.com/chi-siamo/",
+   "quote": "Siamo un’impresa edile a Bologna e Provincia con oltre 60 anni di esperienza nelle costruzioni residenziali, industriali e commerciali"
+  },
+  {
+   "claim": "è un'impresa edile bolognese attiva nelle costruzioni residenziali, industriali e commerciali, con uffici tecnici e magazzino propri",
+   "url": "https://bmedile.com/chi-siamo/",
+   "quote": "Da ottobre 2020 ci siamo trasferiti nella nuova sede in via Europa, 3 a Sala Bolognese . Qui disponiamo di moderni e funzionali uffici tecnici , commerciali ed amministrativi oltre ad un magazzino a servizio dell’attività."
+  }
+ ],
+ "revenue_m": 10.87,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}

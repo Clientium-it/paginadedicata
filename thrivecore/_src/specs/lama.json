@@ -1,0 +1,29 @@
+{
+ "slug": "lama",
+ "company": "Lama",
+ "first": "Luca",
+ "fact": "Lama fornisce soluzioni sostenibili di costruzione e installa impianti fotovoltaici di ogni dimensione per clienti privati e pubblici",
+ "idea": "Immagino che fra cantieri edili e impianti fotovoltaici il margine di ogni commessa si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "fornisce soluzioni sostenibili di costruzione e installa impianti fotovoltaici di ogni dimensione per clienti privati e pubblici",
+   "url": "https://lama.srl/",
+   "quote": "Forniamo soluzioni sostenibili di costruzione ed installiamo impianti fotovoltaici di ogni genere e dimensione."
+  },
+  {
+   "claim": "fornisce soluzioni sostenibili di costruzione e installa impianti fotovoltaici di ogni dimensione per clienti privati e pubblici",
+   "url": "https://lama.srl/",
+   "quote": "Via Ciro Ferrari 15B, 37066 Caselle di Sommacampagna (VR)"
+  },
+  {
+   "claim": "fornisce soluzioni sostenibili di costruzione e installa impianti fotovoltaici di ogni dimensione per clienti privati e pubblici",
+   "url": "https://lama.srl/",
+   "quote": "Soddisfiamo le esigenze del nostro cliente, privato e pubblico, attraverso le nostre opere."
+  }
+ ],
+ "revenue_m": 2.8,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_b2)"
+}
