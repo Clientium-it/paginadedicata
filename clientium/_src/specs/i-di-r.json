@@ -1,0 +1,28 @@
+{
+ "slug": "i-di-r",
+ "company": "I.DI.R",
+ "first_name": "Emanuele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IDIR distribuisce ricambi nella filiera automotive da oltre settant'anni, con più di 200.000 referenze di prodotto a magazzino. Qui trova come lavoriamo e cosa potremmo fare per I.DI.R.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per I.DI.R.",
+ "evidence": [
+  {
+   "claim": "IDIR distribuisce ricambi nella filiera automotive da oltre settant'anni, con più di 200.000 referenze di prodotto a magazzino.",
+   "url": "https://www.idir.it/chi-siamo",
+   "quote": "Operiamo nella filiera automotive da oltre settant’anni occupandoci della distribuzione di ricambi || Nel nostro magazzino sono presenti più di 200.000 referenze di prodotto"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_06)"
+}

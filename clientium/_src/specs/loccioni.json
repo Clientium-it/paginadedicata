@@ -1,0 +1,28 @@
+{
+ "slug": "loccioni",
+ "company": "Loccioni Group",
+ "first_name": "François",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Loccioni progetta e costruisce sistemi di misura e controllo su misura per prodotti come auto, elettrodomestici, farmaci, aerei e treni. Qui trova come lavoriamo e cosa potremmo fare per Loccioni Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Loccioni Group.",
+ "evidence": [
+  {
+   "claim": "Loccioni progetta e costruisce sistemi di misura e controllo su misura per prodotti come auto, elettrodomestici, farmaci, aerei e treni.",
+   "url": "https://www.loccioni.com/en/measure/index.html",
+   "quote": "We design and build customized measurement and control systems || in the products we all use — cars, appliances, energy, pharmaceuticals, aircraft, trains, and more."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_06)"
+}

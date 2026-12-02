@@ -1,0 +1,28 @@
+{
+ "slug": "centrale-del-latte-di-roma",
+ "company": "Centrale del Latte di Roma",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Centrale del Latte opera nel Lazio consegnando ogni giorno latte fresco da allevamenti di tutta la regione, con sede operativa in Via Fondi di Monastero. Qui trova come lavoriamo e cosa potremmo fare per Centrale del Latte di Roma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Centrale del Latte di Roma.",
+ "evidence": [
+  {
+   "claim": "Centrale del Latte opera nel Lazio consegnando ogni giorno latte fresco da allevamenti di tutta la regione, con sede operativa in Via Fondi di Monastero.",
+   "url": "http://centralelattediroma.it/storia",
+   "quote": "Oggi l'azienda opera nel Lazio, garantendo ogni giorno la consegna di latte fresco proveniente da allevamenti distribuiti in tutta la regione. || La Centrale del Latte si trasferisce nella nuova area di produzione, in Via Fondi di Monastero, attuale sede operativa dell'azienda."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_06)"
+}

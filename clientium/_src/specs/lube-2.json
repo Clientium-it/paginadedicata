@@ -1,0 +1,28 @@
+{
+ "slug": "lube-2",
+ "company": "Gruppo LUBE",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lube produce cucine ed è presente in Italia con più di 1600 punti vendita, in espansione anche sul mercato internazionale. Qui trova come lavoriamo e cosa potremmo fare per Gruppo LUBE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gruppo LUBE.",
+ "evidence": [
+  {
+   "claim": "Lube produce cucine ed è presente in Italia con più di 1600 punti vendita, in espansione anche sul mercato internazionale.",
+   "url": "https://www.gruppolube.it/",
+   "quote": "tra le prime tre aziende italiane produttrici di cucine, prima come numero di cucine prodotte ogni anno. || Presente nel territorio italiano con più di 1600 punti vendita e in continua espansione nel mercato internazionale"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_06)"
+}

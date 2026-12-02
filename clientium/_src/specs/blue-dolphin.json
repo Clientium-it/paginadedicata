@@ -1,0 +1,28 @@
+{
+ "slug": "blue-dolphin",
+ "company": "Blue Dolphin",
+ "first_name": "Domenico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Blue Dolphin è una marina privata a Fiumicino con 100 posti barca per unità fino a 25 metri fuori tutto. Qui trova come lavoriamo e cosa potremmo fare per Blue Dolphin.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Blue Dolphin.",
+ "evidence": [
+  {
+   "claim": "Blue Dolphin è una marina privata a Fiumicino con 100 posti barca per unità fino a 25 metri fuori tutto.",
+   "url": "https://bluedolphinroma.it/",
+   "quote": "Il Blue Dolphin è una marina privata situata a Fiumicino || 100 posti barca con capacità di ospitare unità sino a 25 metri fuoritutto"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_06)"
+}

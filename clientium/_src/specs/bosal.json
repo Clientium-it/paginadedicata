@@ -1,0 +1,28 @@
+{
+ "slug": "bosal",
+ "company": "Bosal",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bosal sviluppa e produce soluzioni per mobilità ed energia con 17 siti industriali, 12 centri distributivi e 7 centri di ricerca. Qui trova come lavoriamo e cosa potremmo fare per Bosal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bosal.",
+ "evidence": [
+  {
+   "claim": "Bosal sviluppa e produce soluzioni per mobilità ed energia con 17 siti industriali, 12 centri distributivi e 7 centri di ricerca.",
+   "url": "https://www.bosal.com/en/about-bosal",
+   "quote": "BOSAL is committed to driving innovation in global mobility and energy by developing and manufacturing technological solutions with agility || Bosal has a global footprint with 17 industrial sites, 12 distribution centres, 7 R&D centers to service customers worldwide. || the footprint of BOSAL's global Original Equipment Manufacturer (OEM), aftermarket, and energy customers"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_06)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "duravant",
+ "company": "Duravant",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Duravant ha 54 sedi produttive e commerciali nel mondo e serve una clientela diversificata in oltre 190 paesi. Qui trova come lavoriamo e cosa potremmo fare per Duravant.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Duravant.",
+ "evidence": [
+  {
+   "claim": "Duravant ha 54 sedi produttive e commerciali nel mondo e serve una clientela diversificata in oltre 190 paesi.",
+   "url": "https://www.duravant.com/about/",
+   "quote": "With 54 manufacturing and sales facilities across the world supporting a diverse customer base in over 190 countries,"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_06)"
+}

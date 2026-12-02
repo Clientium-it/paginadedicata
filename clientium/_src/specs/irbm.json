@@ -1,0 +1,28 @@
+{
+ "slug": "irbm",
+ "company": "IRBM",
+ "first_name": "Laura",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IRBM porta programmi su small molecule, peptidi e anticorpi dalla validazione del target al candidato preclinico in un unico centro di ricerca a Roma. Qui trova come lavoriamo e cosa potremmo fare per IRBM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IRBM.",
+ "evidence": [
+  {
+   "claim": "IRBM porta programmi su small molecule, peptidi e anticorpi dalla validazione del target al candidato preclinico in un unico centro di ricerca a Roma.",
+   "url": "https://www.irbm.com/",
+   "quote": "We conduct small molecule, peptide and antibody programs from target validation through to a preclinical candidate || All work is conducted at a single research site in Rome, Italy"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_06)"
+}

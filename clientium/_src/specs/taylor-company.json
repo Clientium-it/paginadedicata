@@ -1,0 +1,28 @@
+{
+ "slug": "taylor-company",
+ "company": "Taylor Company",
+ "first_name": "Valeria",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Taylor produce attrezzature per gelato, piastre professionali e bevande ghiacciate, con sede a Rockton in Illinois e oltre 160 distributori in 125 paesi. Qui trova come lavoriamo e cosa potremmo fare per Taylor Company.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Taylor Company.",
+ "evidence": [
+  {
+   "claim": "Taylor produce attrezzature per gelato, piastre professionali e bevande ghiacciate, con sede a Rockton in Illinois e oltre 160 distributori in 125 paesi.",
+   "url": "https://www.taylor-company.com/about/taylor-company/",
+   "quote": "Over the years, one line of batch freezers became a full range of the best ice cream, commercial grill and frozen beverage equipment around || With headquarters located in small-town Rockton, Illinois, our global reach includes over 160 distributors in 125 countries."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_06)"
+}
