@@ -16,9 +16,10 @@
    "quote": "Nello stesso anno, Tekn&co apre una filiale nella Marche, a Corridonia (MC), per supportare le ricostruzioni post-sisma. 2023 Tekn&co apre una filiale d’appoggio anche nella città di Bergamo."
   }
  ],
- "revenue_m": null,
+ "revenue_m": 2.0,
  "archetipo": "edile_impianti_margine",
  "layout": "v2",
  "sector": "edilizia",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 2000000-5000000 (tekneco.eu), limite basso della fascia"
 }

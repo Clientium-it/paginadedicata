@@ -11,9 +11,10 @@
    "quote": "Lavori stradali ed edilizia | Impresa Foti a Como"
   }
  ],
- "revenue_m": null,
+ "revenue_m": 10.0,
  "archetipo": "gc_mezzi",
  "layout": "v2",
  "sector": "edilizia",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 10000000-25000000 (impresafoti.it), limite basso della fascia"
 }

@@ -21,9 +21,10 @@
    "quote": "Ci occupiamo di interventi e di installazioni per residenze, scuole, strutture sanitarie, realtà industriali, alberghi e impianti di illuminazione esterna"
   }
  ],
- "revenue_m": null,
+ "revenue_m": 1.0,
  "archetipo": "rapportini",
  "layout": "v2",
  "sector": "manifattura",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 1000000-2000000 (srimpianti.it), limite basso della fascia"
 }

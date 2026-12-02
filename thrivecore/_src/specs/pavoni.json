@@ -16,9 +16,10 @@
    "quote": "Siamo presenti con la sede legale e operativa a Vobarno, la sede di rappresentanza a Roma e lo stabilimento, deposito e cava a Gavardo."
   }
  ],
- "revenue_m": null,
+ "revenue_m": 50.0,
  "archetipo": "gare",
  "layout": "v2",
  "sector": "edilizia",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 50000000-100000000 (pavonispa.com), limite basso della fascia"
 }

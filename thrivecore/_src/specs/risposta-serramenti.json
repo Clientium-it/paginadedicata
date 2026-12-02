@@ -21,9 +21,10 @@
    "quote": "destinati sia al mercato residenziale che a quello industriale e commerciale"
   }
  ],
- "revenue_m": null,
+ "revenue_m": 10.0,
  "archetipo": "rapportini",
  "layout": "v2",
  "sector": "manifattura",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 10000000-25000000 (rispostaserramenti.com), limite basso della fascia"
 }

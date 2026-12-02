@@ -21,9 +21,10 @@
    "quote": "Ci rivolgiamo a clienti retail, residenziali, della GDO e della logistica industriale."
   }
  ],
- "revenue_m": null,
+ "revenue_m": 2.0,
  "archetipo": "edile_impianti_margine",
  "layout": "v2",
  "sector": "edilizia",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 2000000-5000000 (glcimpianti.it), limite basso della fascia"
 }

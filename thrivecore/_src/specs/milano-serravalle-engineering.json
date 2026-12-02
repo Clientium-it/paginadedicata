@@ -16,9 +16,10 @@
    "quote": "L’azienda opera principalmente sulle tratte stradali di competenza della Concessionaria: A7 (Milano - Serravalle), A50, A51, A52 (tangenziali di Milano) e A53-A54 (tangenziali di Pavia)."
   }
  ],
- "revenue_m": null,
+ "revenue_m": 5.0,
  "archetipo": "rapportini",
  "layout": "v2",
  "sector": "manifattura",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 5000000-10000000 (msengineering.it), limite basso della fascia"
 }

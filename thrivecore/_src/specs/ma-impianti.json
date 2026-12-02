@@ -21,9 +21,10 @@
    "quote": "Specialisti in barriere antiterrorismo e cancelli industriali in ambito militare, complessi logistici e di vigilanza, siti industriali, centrali di produzione energetica, ambasciate, stadi e porti."
   }
  ],
- "revenue_m": null,
+ "revenue_m": 10.0,
  "archetipo": "edile_impianti_margine",
  "layout": "v2",
  "sector": "edilizia",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 10000000-25000000 (maimpianti.com), limite basso della fascia"
 }

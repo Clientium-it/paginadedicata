@@ -16,9 +16,10 @@
    "quote": "Via A. Toscanini, 3 24060 BAGNATICA (BG) - P.IVA / C.F. 04315710162"
   }
  ],
- "revenue_m": null,
+ "revenue_m": 1.0,
  "archetipo": "edile_impianti_margine",
  "layout": "v2",
  "sector": "edilizia",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 1000000-2000000 (lattoneriazambelli.it), limite basso della fascia"
 }

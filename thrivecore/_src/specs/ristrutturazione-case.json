@@ -16,9 +16,10 @@
    "quote": "Ristrutturiamo case e appartamenti a Milano e nei comuni limitrofi, chiavi in mano e con un unico referente."
   }
  ],
- "revenue_m": null,
+ "revenue_m": 1.0,
  "archetipo": "edile_impianti_margine",
  "layout": "v2",
  "sector": "edilizia",
- "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)"
+ "checked": "2026-12-02 VPS playwright verbatim check (tc_pages_request_lorenzo_L1)",
+ "revenue_src": "Datium fascia 1000000-2000000 (ristrutturazionecase.com), limite basso della fascia"
 }
