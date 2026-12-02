@@ -1,0 +1,28 @@
+{
+ "slug": "rise-2",
+ "company": "RiSE",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RiSE si occupa ad Alba di riqualificazione energetica di immobili con gli incentivi vigenti e di progettazione, installazione e gestione di servizi energetici. Qui trova come lavoriamo e cosa potremmo fare per RiSE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RiSE.",
+ "evidence": [
+  {
+   "claim": "RiSE si occupa ad Alba di riqualificazione energetica di immobili con gli incentivi vigenti e di progettazione, installazione e gestione di servizi energetici.",
+   "url": "https://www.rise-alba.it/",
+   "quote": "la riqualificazione energetica di immobili in conformità con gli incentivi vigenti e la progettazione, installazione e gestione di servizi energetici. || Sede Legale Corso Barolo 47 12051 - Alba (CN) info@rise-alba.it Sede amministrativa Viale Cherasca 41 12051 - Alba (CN)"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}

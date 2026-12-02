@@ -1,0 +1,28 @@
+{
+ "slug": "pagiteck",
+ "company": "Pagiteck",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pagiteck dal 2019 offre consulenza sui nuclei magnetici ad acciaierie, centri servizio e costruttori di trasformatori in Europa, Sudamerica, Asia e Medio Oriente. Qui trova come lavoriamo e cosa potremmo fare per Pagiteck.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pagiteck.",
+ "evidence": [
+  {
+   "claim": "Pagiteck dal 2019 offre consulenza sui nuclei magnetici ad acciaierie, centri servizio e costruttori di trasformatori in Europa, Sudamerica, Asia e Medio Oriente.",
+   "url": "https://www.pagiteck.com/about-us/",
+   "quote": "We are an independent consultancy company in the business of the magnetic cores production || Since 2019 we have been serving customers in Europe, South America, Asia and the Middle East . || Pagiteck provides solutions for: STEEL MILLS SERVICE CENTERS MANUFACTURERS OF TRANSFORMERS"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "bf",
+ "company": "BF",
+ "first_name": "Dodo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BF produce sementi, coltiva e trasforma prodotti agricoli e alimentari, alleva bovini e serve 7.500 ettari nelle province di Ferrara, Arezzo, Oristano, Bologna e Grosseto. Qui trova come lavoriamo e cosa potremmo fare per BF.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BF.",
+ "evidence": [
+  {
+   "claim": "BF produce sementi, coltiva e trasforma prodotti agricoli e alimentari, alleva bovini e serve 7.500 ettari nelle province di Ferrara, Arezzo, Oristano, Bologna e Grosseto.",
+   "url": "https://www.bfspa.it/",
+   "quote": "riguardano la produzione, selezione e commercializzazione di sementi, la coltivazione, lavorazione, trasformazione e vendita di prodotti agricoli e di prodotti alimentari, l’allevamento e vendita di bovini || 7.500ha SAU serviti nelle province di Ferrara, Arezzo, Oristano, Bologna e Grosseto"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}

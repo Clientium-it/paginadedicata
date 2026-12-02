@@ -1,0 +1,28 @@
+{
+ "slug": "faultbuster",
+ "company": "FaultBuster",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FaultBuster gestisce da Trento i guasti a macchinari, prodotti o software classificando sintomi, cause e soluzioni. Qui trova come lavoriamo e cosa potremmo fare per FaultBuster.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FaultBuster.",
+ "evidence": [
+  {
+   "claim": "FaultBuster gestisce da Trento i guasti a macchinari, prodotti o software classificando sintomi, cause e soluzioni.",
+   "url": "https://faultbuster.it/",
+   "quote": "IL CORE DI FAULTBUSTER è la GESTIONE DI GUASTI a macchinari, prodotti o software attraverso la caratterizzazione e la classificazione di Sintomi, Cause e Soluzioni. || Strada delle Novaline 11 38123 Trento Italia"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}

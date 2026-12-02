@@ -1,0 +1,28 @@
+{
+ "slug": "capello",
+ "company": "Capello",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Capello dal 1965 progetta e produce testate per la raccolta dei cereali ed è presente in 125 Paesi con una rete di distribuzione. Qui trova come lavoriamo e cosa potremmo fare per Capello.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Capello.",
+ "evidence": [
+  {
+   "claim": "Capello dal 1965 progetta e produce testate per la raccolta dei cereali ed è presente in 125 Paesi con una rete di distribuzione.",
+   "url": "https://www.capelloworld.com/it/",
+   "quote": "Dal 1965, anno della sua fondazione, Capello progetta e produce attrezzature per la raccolta dei cereali che vengono scelte e utilizzate dai migliori professionisti nei campi di tutto il mondo. || Siamo presenti in 125 Paesi Ovunque voi siate, noi ci siamo. Siamo presenti worldwide con le nostre testate da raccolta con una rete capillare di distribuzione."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}

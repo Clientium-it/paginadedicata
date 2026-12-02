@@ -1,0 +1,28 @@
+{
+ "slug": "grob-italy",
+ "company": "GROB Italy",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GROB Italy ha aperto a Pianezza nel 2017, conta 170 dipendenti su 4.800 m² e lavora per case automobilistiche internazionali e i loro subfornitori. Qui trova come lavoriamo e cosa potremmo fare per GROB Italy.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GROB Italy.",
+ "evidence": [
+  {
+   "claim": "GROB Italy ha aperto a Pianezza nel 2017, conta 170 dipendenti su 4.800 m² e lavora per case automobilistiche internazionali e i loro subfornitori.",
+   "url": "https://www.grobgroup.com/it/",
+   "quote": "GROB Italy sviluppa una nuova stazione automatica di bilanciatura per i rotori dei motori elettrici dei droni || Pianezza, Italia 2017, anno di apertura 4.800 m² di superficie produttiva 170 dipendenti || La nostra clientela include alcune tra le più importanti case automobilistiche internazionali, i loro subfornitori"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}

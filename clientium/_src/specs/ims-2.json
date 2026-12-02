@@ -1,0 +1,28 @@
+{
+ "slug": "ims-2",
+ "company": "IMS",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMS da oltre 50 anni affianca le industrie di tutto il mondo con portautensili ad alte prestazioni per lavorare metalli, legno, marmo, vetro e plastica. Qui trova come lavoriamo e cosa potremmo fare per IMS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMS.",
+ "evidence": [
+  {
+   "claim": "IMS da oltre 50 anni affianca le industrie di tutto il mondo con portautensili ad alte prestazioni per lavorare metalli, legno, marmo, vetro e plastica.",
+   "url": "https://ims.eu/",
+   "quote": "Da oltre 50 anni I.M.S. è al fianco delle industrie di tutto il mondo con portautensili ad alte prestazioni. || I nostri rivenditori IMS USA LLC Scopri di più IMS Tecnica Industrial S.L. Scopri di più Ims Swiss Distribution SAGL Scopri di più Machtechsolution s.r.o || Specialisti nella lavorazione di metalli , legno , marmo, vetro e materiali plastici , offriamo soluzioni su misura per ogni settore industriale."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}

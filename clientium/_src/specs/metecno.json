@@ -1,0 +1,28 @@
+{
+ "slug": "metecno",
+ "company": "Metecno",
+ "first_name": "Maurizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Metecno produce dal 1961 pannelli isolanti, pannelli per portoni sezionali e lamiere grecate negli stabilimenti di Travesio e Carpaneto Piacentino. Qui trova come lavoriamo e cosa potremmo fare per Metecno.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Metecno.",
+ "evidence": [
+  {
+   "claim": "Metecno produce dal 1961 pannelli isolanti, pannelli per portoni sezionali e lamiere grecate negli stabilimenti di Travesio e Carpaneto Piacentino.",
+   "url": "https://metecnoitalia.it/en/chi-siamo/",
+   "quote": "Since 1961, we have been manufacturing insulated panels, sectional door panels, and corrugated sheets according to the highest industry standards. || Head office and plant Via Nazario Sauro 80, 33090 Travesio (PN) Phone: +39.0427.591311 Plant in Carpaneto: Via Natta 1, 29013 Carpaneto Piacentino (PC)"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}

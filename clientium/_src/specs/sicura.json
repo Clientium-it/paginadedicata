@@ -1,0 +1,28 @@
+{
+ "slug": "sicura",
+ "company": "Sicura",
+ "first_name": "Angelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sicura da oltre 20 anni fornisce servizi, prodotti e sistemi per la sicurezza sul lavoro con 5 sedi operative, 2 depositi e 270 dipendenti. Qui trova come lavoriamo e cosa potremmo fare per Sicura.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sicura.",
+ "evidence": [
+  {
+   "claim": "Sicura da oltre 20 anni fornisce servizi, prodotti e sistemi per la sicurezza sul lavoro con 5 sedi operative, 2 depositi e 270 dipendenti.",
+   "url": "https://sicura.com/",
+   "quote": "Da oltre 20 anni, Sicura fornisce servizi, prodotti e sistemi per la gestione della sicurezza sul lavoro con competenza, flessibilità e integrazione. || Con 5 sedi operative e 2 depositi ed un organico totale di 270 dipendenti, Sicura è un’azienda leader nella fornitura servizi, prodotti e sistemi"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}

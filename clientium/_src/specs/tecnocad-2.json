@@ -1,0 +1,28 @@
+{
+ "slug": "tecnocad-2",
+ "company": "Tecnocad",
+ "first_name": "Adriano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecnocad progetta veicoli dal 1986 e oggi tra Torino e Modena sviluppa robotaxi, logistica last mile e flotte urbane a guida autonoma. Qui trova come lavoriamo e cosa potremmo fare per Tecnocad.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecnocad.",
+ "evidence": [
+  {
+   "claim": "Tecnocad progetta veicoli dal 1986 e oggi tra Torino e Modena sviluppa robotaxi, logistica last mile e flotte urbane a guida autonoma.",
+   "url": "https://tecnocadgroup.com/it/",
+   "quote": "Dal 1986 progettiamo veicoli. Oggi li rendiamo autonomi. Tecnocad AV sviluppa robotaxi, sistemi di logistica last-mile e flotte urbane a guida autonoma || Torino Headquarters Strada della Manta, 22 10137 Turin, Italy Tel. +39 0112303811 torino@tecnocadgroup.com Modena Via Emilia Est, 1401/1 41122 Modena, Italy"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c5b2_pages_request)"
+}
