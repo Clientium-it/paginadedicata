@@ -1,0 +1,29 @@
+{
+ "slug": "zato",
+ "company": "Zato",
+ "first": "Sandro",
+ "fact": "Zato Progetta, assembla e collauda a Brescia impianti e macchine per acciaierie, fonderie e rottamai, con un ufficio negli Stati Uniti",
+ "idea": "Immagino che il margine di ogni impianto per acciaierie e fonderie si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "Progetta, assembla e collauda a Brescia impianti e macchine per acciaierie, fonderie e rottamai, con un ufficio negli Stati Uniti",
+   "url": "https://www.zatoshredder.com/company/",
+   "quote": "The entire production process of Zato plants, including mechanical and electrical design, choice of raw materials, assembly and testing, takes place at the Brescia headquarters."
+  },
+  {
+   "claim": "Progetta, assembla e collauda a Brescia impianti e macchine per acciaierie, fonderie e rottamai, con un ufficio negli Stati Uniti",
+   "url": "https://www.zatoshredder.com/company/",
+   "quote": "the company is now present on international markets and continues to grow steadily, as evidenced by the opening of an office in the United States in 2022"
+  },
+  {
+   "claim": "Progetta, assembla e collauda a Brescia impianti e macchine per acciaierie, fonderie e rottamai, con un ufficio negli Stati Uniti",
+   "url": "https://www.zatoshredder.com/company/",
+   "quote": "His aim was to create a company capable of supplying – to steel mills, foundries and scrap yards – equipment, machines and systems"
+  }
+ ],
+ "revenue_m": 44.32,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

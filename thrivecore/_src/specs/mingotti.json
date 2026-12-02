@@ -1,0 +1,24 @@
+{
+ "slug": "mingotti",
+ "company": "Mingotti",
+ "first": "Francesco",
+ "fact": "Mingotti realizza opere in cemento armato, difesa idraulica, demolizioni, movimenti terra, opere marittime e stradali",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni fra demolizioni, movimenti terra e cantieri stradali richieda un lavoro enorme fra fogli e telefonate",
+ "evidence": [
+  {
+   "claim": "realizza opere in cemento armato, difesa idraulica, demolizioni, movimenti terra, opere marittime e stradali",
+   "url": "https://www.mingotti.it/",
+   "quote": "opere in cemento armato, interventi di difesa idraulica, demolizioni e movimenti terra, opere per il trasporto fluidi, opere marittime, fondazioni speciali, opere stradali"
+  },
+  {
+   "claim": "realizza opere in cemento armato, difesa idraulica, demolizioni, movimenti terra, opere marittime e stradali",
+   "url": "https://www.mingotti.it/",
+   "quote": "MINGOTTI T. Srl a socio unico Via Palladio n.31 33010 Tavagnacco (UD)"
+  }
+ ],
+ "revenue_m": 6.73,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "gc_mezzi",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

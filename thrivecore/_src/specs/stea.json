@@ -1,0 +1,29 @@
+{
+ "slug": "stea",
+ "company": "STEA",
+ "first": "Marco",
+ "fact": "STEA progetta, costruisce e installa sottostazioni per teleriscaldamento e gestisce il servizio energia per edifici pubblici e privati",
+ "idea": "Immagino che il margine di ogni sottostazione per teleriscaldamento si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "progetta, costruisce e installa sottostazioni per teleriscaldamento e gestisce il servizio energia per edifici pubblici e privati",
+   "url": "https://steaenergia.it/azienda/",
+   "quote": "STEA S.r.l. nasce nel 2001 ed opera nel settore dei servizi tecnologici integrati volti al R isparmio Energetico ed in particolare nello sviluppo di: Progettazione, costruzione ed installazione di sottostazioni per teleriscaldamento e teleraffrescamento"
+  },
+  {
+   "claim": "progetta, costruisce e installa sottostazioni per teleriscaldamento e gestisce il servizio energia per edifici pubblici e privati",
+   "url": "https://steaenergia.it/azienda/",
+   "quote": "STEA S.r.l. è operativamente strutturata in due sedi distinte: a Brescia sono gestite le attività amministrative, commerciali, tecniche e assistenza post vendita; mentre ad Esine (Bs) vengono sviluppate le attività di produzione, collaudo e logistica."
+  },
+  {
+   "claim": "progetta, costruisce e installa sottostazioni per teleriscaldamento e gestisce il servizio energia per edifici pubblici e privati",
+   "url": "https://steaenergia.it/azienda/",
+   "quote": "Servizio Energia, inteso come erogazione dei servizi integrati necessari a mantenere le condizioni di confort negli edifici sia pubblici che privati attraverso l’ uso razionale dell’energia"
+  }
+ ],
+ "revenue_m": 23.82,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

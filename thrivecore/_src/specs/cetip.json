@@ -1,0 +1,24 @@
+{
+ "slug": "cetip",
+ "company": "CETIP",
+ "first": "Fabio",
+ "fact": "CETIP realizza impianti di illuminazione, segnalamento e trazione elettrica ferroviaria, oltre a impianti filoviari e di trasmissione dati",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF delle gare ferroviarie",
+ "evidence": [
+  {
+   "claim": "realizza impianti di illuminazione, segnalamento e trazione elettrica ferroviaria, oltre a impianti filoviari e di trasmissione dati",
+   "url": "https://www.cetip.it/",
+   "quote": "In seguito l’azienda si specializza nella realizzazione di impianti di illuminazione e distribuzione energia elettrica, impianti di segnalamento, sicurezza e trazione elettrica in ambito ferroviario, impianti filoviari, impianti di radio propagazione GSM-R e di impianti per trasmissione dati"
+  },
+  {
+   "claim": "realizza impianti di illuminazione, segnalamento e trazione elettrica ferroviaria, oltre a impianti filoviari e di trasmissione dati",
+   "url": "https://www.cetip.it/",
+   "quote": "La sede principale è ubicata ad Acqui Terme in provincia di Alessandria, all’interno di una unità produttiva costituita da circa 1500 mq. di superficie coperta"
+  }
+ ],
+ "revenue_m": 21.43,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "gare",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "infra-to",
+ "company": "Infra.To",
+ "first": "Cristhian",
+ "fact": "Infra.To è concessionaria della metropolitana 1 di Torino e segue direzione lavori e collaudi sulle ferrovie Torino Ceres e Canavesana",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF dei progetti ferroviari",
+ "evidence": [
+  {
+   "claim": "È concessionaria della metropolitana 1 di Torino e segue direzione lavori e collaudi sulle ferrovie Torino Ceres e Canavesana",
+   "url": "https://infrato.it/servizi/",
+   "quote": "Infra.To è concessionaria della linea 1 della Metropolitana di Torino che vanta il primato di essere la prima metropolitana a guida automatica a essere messa in esercizio in Italia."
+  },
+  {
+   "claim": "È concessionaria della metropolitana 1 di Torino e segue direzione lavori e collaudi sulle ferrovie Torino Ceres e Canavesana",
+   "url": "https://infrato.it/servizi/",
+   "quote": "Infra.To svolge incarichi di progettazione direzione lavori, coordinamento della sicurezza e collaudi per l’ammodernamento ed il potenziamento delle linee ferroviarie Torino-Ceres e Canavesana con 80 km di linee, 34 stazioni, 150 ponti e opere d’arte"
+  }
+ ],
+ "revenue_m": 24.48,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "gare",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "cau-aedilis",
+ "company": "Cau Aedilis",
+ "first": "Paolo",
+ "fact": "Cau Aedilis costruisce e vende direttamente strutture residenziali e turistiche, con interventi di pregio sul mare in località costiere della Sardegna",
+ "idea": "Immagino che il margine di ogni intervento sul mare, fra costruzione e vendita diretta, si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "costruisce e vende direttamente strutture residenziali e turistiche, con interventi di pregio sul mare in località costiere della Sardegna",
+   "url": "http://www.cauaedilis.com/sito/azienda/",
+   "quote": "specializzata nella costruzione e vendita diretta di strutture sia residenziali che turistiche e in ristrutturazioni di alto pregio. Costruisce appartamenti, uffici, locali commerciali."
+  },
+  {
+   "claim": "costruisce e vende direttamente strutture residenziali e turistiche, con interventi di pregio sul mare in località costiere della Sardegna",
+   "url": "http://www.cauaedilis.com/sito/azienda/",
+   "quote": "ha effettuato e sta progettando interventi di pregio sul mare e villaggi turistici in località costiere della Sardegna di particolare fascino"
+  }
+ ],
+ "revenue_m": 5.12,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "crim",
+ "company": "Crim",
+ "first": "Domenico",
+ "fact": "Crim conduce e manutiene impianti di riscaldamento e climatizzazione nel settore industriale e pubblico",
+ "idea": "Immagino che i rapportini delle manutenzioni su riscaldamento e climatizzazione vengano ancora ricopiati a mano in ufficio",
+ "evidence": [
+  {
+   "claim": "conduce e manutiene impianti di riscaldamento e climatizzazione nel settore industriale e pubblico",
+   "url": "https://www.crim.it/chi-siamo/",
+   "quote": "azienda specializzata nella conduzione e nella manutenzione degli impianti di riscaldamento e climatizzazione, fondata nel 1999 dall’imprenditore Domenico Pisacano"
+  },
+  {
+   "claim": "conduce e manutiene impianti di riscaldamento e climatizzazione nel settore industriale e pubblico",
+   "url": "https://www.crim.it/chi-siamo/",
+   "quote": "Crim Srl opera da 25 anni nel settore industriale e pubblico"
+  }
+ ],
+ "revenue_m": 9.28,
+ "layout": "v2",
+ "sector": "manifattura",
+ "archetipo": "rapportini",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

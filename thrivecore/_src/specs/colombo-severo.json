@@ -2,21 +2,23 @@
  "slug": "colombo-severo",
  "company": "Colombo Severo",
  "first": "Nicola",
- "fact": "Colombo Severo produce conglomerato bituminoso nei propri impianti e gestisce impianti di recupero tra lodigiano e pavese",
- "idea": "Immagino che su ogni gara di asfaltatura l'ufficio gare passi ore a ricopiare le voci del computo dal PDF del bando",
+ "fact": "Colombo Severo produce conglomerato bituminoso certificato negli impianti di proprietà e gestisce cinque impianti di recupero tra lodigiano e pavese",
+ "idea": "Immagino che tenere sotto controllo mezzi, trasporti e manutenzioni fra impianti di produzione e di recupero richieda un lavoro enorme fra fogli e telefonate",
  "evidence": [
   {
-   "claim": "produce conglomerato bituminoso nei propri impianti e gestisce impianti di recupero tra lodigiano e pavese",
+   "claim": "produce conglomerato bituminoso certificato negli impianti di proprietà e gestisce cinque impianti di recupero tra lodigiano e pavese",
    "url": "https://colombosevero.it/servizi/",
    "quote": "Core business della nostra Impresa: Produzione di conglomerato bituminoso Certificato negli impianti di proprietà, con la possibilità di fornire tutte le tipologie principali di materiale, dal conglomerato drenante ad alte prestazioni per autostrade e tratti stradali ad elevata percorrenza"
   },
   {
-   "claim": "produce conglomerato bituminoso nei propri impianti e gestisce impianti di recupero tra lodigiano e pavese",
-   "url": "https://colombosevero.it/chi-siamo/",
+   "claim": "produce conglomerato bituminoso certificato negli impianti di proprietà e gestisce cinque impianti di recupero tra lodigiano e pavese",
+   "url": "https://colombosevero.it/servizi/",
    "quote": "gestisce direttamente nr. 5 impianti di recupero dislocati sul territorio lodigiano e pavese, per una capacità di ritiro superiore ad 1.000.000 ton/anno"
   }
  ],
  "revenue_m": 46.97,
+ "layout": "v2",
  "sector": "edilizia",
- "checked": "2026-11-30 VPS verbatim check of the page text"
+ "archetipo": "gc_mezzi",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
 }

@@ -1,0 +1,24 @@
+{
+ "slug": "laserline",
+ "company": "Laserline",
+ "first": "Donald",
+ "fact": "Laserline lavora ogni mese oltre 200 tonnellate di lamiera a Montecchio Emilia",
+ "idea": "Immagino che il margine di ogni commessa di lamiera si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "lavora ogni mese oltre 200 tonnellate di lamiera a Montecchio Emilia",
+   "url": "https://laserlinegroup.it/storia/",
+   "quote": "vantiamo oggi 7000mq di superficie coperta dove 50 persone ogni giorno fanno del loro meglio per cercare di soddisfare le esigenze dei nostri clienti. Qui lavoriamo ogni mese oltre 200 tonnellate di lamiera"
+  },
+  {
+   "claim": "lavora ogni mese oltre 200 tonnellate di lamiera a Montecchio Emilia",
+   "url": "https://laserlinegroup.it/storia/",
+   "quote": "LASERLINE Srl Via G.Galilei 16, 42027 - Montecchio Emilia (Reggio Emilia)"
+  }
+ ],
+ "revenue_m": 8.79,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

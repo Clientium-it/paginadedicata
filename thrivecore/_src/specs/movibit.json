@@ -1,0 +1,24 @@
+{
+ "slug": "movibit",
+ "company": "Movibit",
+ "first": "Alessandro",
+ "fact": "Movibit realizza lavori edili e stradali per enti pubblici e privati, rifà reti idriche, produce conglomerati e gestisce cave di estrazione",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni fra cave e cantieri stradali richieda un lavoro enorme fra fogli e telefonate",
+ "evidence": [
+  {
+   "claim": "realizza lavori edili e stradali per enti pubblici e privati, rifà reti idriche, produce conglomerati e gestisce cave di estrazione",
+   "url": "https://www.gruppoquarello.it/",
+   "quote": "Lavori edili e stradali infrastrutturali per enti pubblici e privati Rifacimento reti idriche Opere di ingegneria civile ed infrastrutturale Produzione di conglomerati bituminosi, inerti e conglomerati cementizi Cave di estrazione Infrastrutture sostenibili certificate 80 Dipendenti Totali"
+  },
+  {
+   "claim": "realizza lavori edili e stradali per enti pubblici e privati, rifà reti idriche, produce conglomerati e gestisce cave di estrazione",
+   "url": "https://www.gruppoquarello.it/",
+   "quote": "Lavori edili e stradali infrastrutturali per enti pubblici e privati"
+  }
+ ],
+ "revenue_m": 5.08,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "gc_mezzi",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

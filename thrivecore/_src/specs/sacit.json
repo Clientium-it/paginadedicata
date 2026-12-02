@@ -1,0 +1,24 @@
+{
+ "slug": "sacit",
+ "company": "Sacit",
+ "first": "Massimo",
+ "fact": "Sacit lavora in impiantistica termica, elettrica e idraulica, costruzioni e riqualificazione edilizia per clienti pubblici e privati",
+ "idea": "Immagino che il margine di ogni riqualificazione edilizia si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "lavora in impiantistica termica, elettrica e idraulica, costruzioni e riqualificazione edilizia per clienti pubblici e privati",
+   "url": "https://sacit.it/chi-siamo/",
+   "quote": "Sacit S.p.A. opera da oltre quarant’anni nei settori dell’impiantistica termica, elettrica e idraulica, delle costruzioni e della riqualificazione edilizia, offrendo soluzioni integrate a clienti pubblici e privati."
+  },
+  {
+   "claim": "lavora in impiantistica termica, elettrica e idraulica, costruzioni e riqualificazione edilizia per clienti pubblici e privati",
+   "url": "https://sacit.it/chi-siamo/",
+   "quote": "La nostra sede Via di Boccea 678 00166- Roma"
+  }
+ ],
+ "revenue_m": 8.0,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

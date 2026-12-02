@@ -1,0 +1,29 @@
+{
+ "slug": "gi-fe-costruzioni",
+ "company": "GI.FE. Costruzioni",
+ "first": "Angelo",
+ "fact": "GI.FE. Costruzioni costruisce, ristruttura e mantiene edifici commerciali, industriali e terziari su commesse pubbliche e private",
+ "idea": "Immagino che il margine di ogni commessa, fra nuove costruzioni e manutenzioni, si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "costruisce, ristruttura e mantiene edifici commerciali, industriali e terziari su commesse pubbliche e private",
+   "url": "https://www.gifecostruzioni.it/azienda/",
+   "quote": "GI.FE. Costruzioni S.r.l., impresa edile ed impiantistica fondata nel 1987, può vantare una lunga esperienza nel campo delle costruzioni e della manutenzione."
+  },
+  {
+   "claim": "costruisce, ristruttura e mantiene edifici commerciali, industriali e terziari su commesse pubbliche e private",
+   "url": "https://www.gifecostruzioni.it/azienda/",
+   "quote": "I principali mercati di riferimento sono quelli delle nuovi costruzioni o ristrutturazioni di fabbricati a destinazione d’uso commerciale, industriale e terziario."
+  },
+  {
+   "claim": "costruisce, ristruttura e mantiene edifici commerciali, industriali e terziari su commesse pubbliche e private",
+   "url": "https://www.gifecostruzioni.it/azienda/",
+   "quote": "Esercita su vasta scala territoriale, operando su commesse private e pubbliche per conto terzi."
+  }
+ ],
+ "revenue_m": 7.25,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

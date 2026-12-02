@@ -1,0 +1,19 @@
+{
+ "slug": "fmb",
+ "company": "FMB",
+ "first": "Massimo",
+ "fact": "FMB costruisce segatrici a nastro per metallo manuali, semiautomatiche e automatiche",
+ "idea": "Immagino che il margine di ogni ordine di segatrici si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "costruisce segatrici a nastro per metallo manuali, semiautomatiche e automatiche",
+   "url": "https://www.fmb.it/",
+   "quote": "F.M.B. s.r.l. - Segatrici a nastro per metallo (manuali, semiautomatiche e automatiche)"
+  }
+ ],
+ "revenue_m": 8.3,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

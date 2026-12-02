@@ -1,0 +1,29 @@
+{
+ "slug": "stl",
+ "company": "STL",
+ "first": "Elide",
+ "fact": "STL lavora lamiere, tondi e tubi e produce componenti in acciaio assemblati e verniciati, soprattutto per macchine agricole",
+ "idea": "Immagino che il margine di ogni commessa di componenti per macchine agricole si veda davvero solo a consuntivo",
+ "evidence": [
+  {
+   "claim": "Lavora lamiere, tondi e tubi e produce componenti in acciaio assemblati e verniciati, soprattutto per macchine agricole",
+   "url": "http://www.stlonline.it/azienda-2/",
+   "quote": "Specializzata nella lavorazione delle lamiere, di tondi e tubi produce soprattutto componenti in acciaio lavorati meccanicamente, assemblati e verniciati con le tecnologie più all’avanguardia, fornendo un servizio completo e di alta qualità. Settore: macchine agricole e movimento terra"
+  },
+  {
+   "claim": "Lavora lamiere, tondi e tubi e produce componenti in acciaio assemblati e verniciati, soprattutto per macchine agricole",
+   "url": "http://www.stlonline.it/azienda-2/",
+   "quote": "40% RESTO DELL’EUROPA 30% ITALIA 20% GERMANIA 5% SUD AMERICA 5% RESTO DEL MODO"
+  },
+  {
+   "claim": "Lavora lamiere, tondi e tubi e produce componenti in acciaio assemblati e verniciati, soprattutto per macchine agricole",
+   "url": "http://www.stlonline.it/azienda-2/",
+   "quote": "Settori di produzione 55% AGRICOLO 15% MOVIMENTO ARIA 15% RISCALDAMENTO/CONDIZIONAMENTO 5% MOVIMENTO TERRA"
+  }
+ ],
+ "revenue_m": 14.74,
+ "layout": "v2",
+ "sector": "edilizia",
+ "archetipo": "edile_impianti_margine",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}

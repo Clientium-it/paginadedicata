@@ -1,0 +1,29 @@
+{
+ "slug": "acel",
+ "company": "ACEL",
+ "first": "Marco",
+ "fact": "ACEL offre impianti e servizi di trattamento acque per industrie, ospedali e aziende municipalizzate",
+ "idea": "Immagino che i rapportini dei tecnici sugli impianti di trattamento acque vengano ancora ricopiati a mano in ufficio",
+ "evidence": [
+  {
+   "claim": "offre impianti e servizi di trattamento acque per industrie, ospedali e aziende municipalizzate",
+   "url": "https://www.acel.biz/azienda/",
+   "quote": "ACEL ha così sviluppato dal 1983 un ventaglio di Impianti e Servizi all’interno delle sezioni Water Treatment Service, Water treatment Plant ed Evapco Service Center"
+  },
+  {
+   "claim": "offre impianti e servizi di trattamento acque per industrie, ospedali e aziende municipalizzate",
+   "url": "https://www.acel.biz/azienda/",
+   "quote": "Sede di Parma Via G.Righi 11/13, 43122 Parma Sede di Trento Via Kufstein 1, 38121 Trento"
+  },
+  {
+   "claim": "offre impianti e servizi di trattamento acque per industrie, ospedali e aziende municipalizzate",
+   "url": "https://www.acel.biz/azienda/",
+   "quote": "Il nostro mercato comprende Industrie Ospedali e strutture sanitarie Aziende municipalizzate Strutture comunitarie Centro di logistica"
+  }
+ ],
+ "revenue_m": 6.78,
+ "layout": "v2",
+ "sector": "manifattura",
+ "archetipo": "rapportini",
+ "checked": "2026-12-01 VPS playwright verbatim check (tc_pages_request_b1)"
+}
