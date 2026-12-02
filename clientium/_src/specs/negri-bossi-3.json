@@ -1,0 +1,28 @@
+{
+ "slug": "negri-bossi-3",
+ "company": "Negri Bossi",
+ "first_name": "Tiziano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Negri Bossi, fondata nel 1947, ha sede a Milano con filiali e agenti nel mondo e lavora con marchi high tech e del lusso. Qui trova come lavoriamo e cosa potremmo fare per Negri Bossi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Negri Bossi.",
+ "evidence": [
+  {
+   "claim": "Negri Bossi, fondata nel 1947, ha sede a Milano con filiali e agenti nel mondo e lavora con marchi high tech e del lusso.",
+   "url": "https://www.negribossi.com/about-negri-bossi/",
+   "quote": "Negri Bossi was founded in 1947 by Messrs. Negri and Bossi || headquartered in Milan, Italy, with wholly-owned subsidiaries, service and sales agents around the globe || work with some of the most recognisable, high tech and luxury brands in the world"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

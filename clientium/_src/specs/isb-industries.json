@@ -1,0 +1,28 @@
+{
+ "slug": "isb-industries",
+ "company": "ISB Industries",
+ "first_name": "Antonietta",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ISB è nata in Italia nel 1981, lavora nei componenti industriali ed è presente in oltre 90 paesi. Qui trova come lavoriamo e cosa potremmo fare per ISB Industries.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ISB Industries.",
+ "evidence": [
+  {
+   "claim": "ISB è nata in Italia nel 1981, lavora nei componenti industriali ed è presente in oltre 90 paesi.",
+   "url": "https://www.isb-industries.com/en/isb-world/",
+   "quote": "Founded in 1981 in Italy, ISB Industries has become one of the major international players in the field of industrial components. || The internationally consolidated reputation and presence in over 90 countries in the world are born here"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

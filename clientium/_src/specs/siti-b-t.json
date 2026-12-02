@@ -1,0 +1,28 @@
+{
+ "slug": "siti-b-t",
+ "company": "SITI -B&T",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SITI B&T dal 1941 progetta e produce tecnologie di pressatura, essiccazione, cottura e scelta, oltre a preparazione impasti, macinazione e movimentazione. Qui trova come lavoriamo e cosa potremmo fare per SITI -B&T.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SITI -B&T.",
+ "evidence": [
+  {
+   "claim": "SITI B&T dal 1941 progetta e produce tecnologie di pressatura, essiccazione, cottura e scelta, oltre a preparazione impasti, macinazione e movimentazione.",
+   "url": "https://siti-bt.com/en/company/",
+   "quote": "From the design and production of pressing, drying, firing, and sorting technologies, to solutions for body preparation, grinding, storage, and handling || Founded in 1941 in the province of Novara, it has always been synonymous with machine quality and reliability"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "raspini",
+ "company": "Raspini",
+ "first_name": "Daniela",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Raspini è tra i primi dieci salumifici italiani. Qui trova come lavoriamo e cosa potremmo fare per Raspini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Raspini.",
+ "evidence": [
+  {
+   "claim": "Raspini è tra i primi dieci salumifici italiani.",
+   "url": "https://raspinisalumi.it/lazienda/dal-1946/",
+   "quote": "uno dei primi dieci salumifici italiani"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

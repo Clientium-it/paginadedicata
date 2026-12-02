@@ -1,0 +1,28 @@
+{
+ "slug": "vehicle-service-2",
+ "company": "Vehicle Service Group",
+ "first_name": "Giada",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vehicle Service Group offre ponti sollevatori, sistemi per ruote, attrezzature diagnostiche e di carrozzeria per concessionarie, officine e centri di riparazione, con sede italiana a Ostellato. Qui trova come lavoriamo e cosa potremmo fare per Vehicle Service Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vehicle Service Group.",
+ "evidence": [
+  {
+   "claim": "Vehicle Service Group offre ponti sollevatori, sistemi per ruote, attrezzature diagnostiche e di carrozzeria per concessionarie, officine e centri di riparazione, con sede italiana a Ostellato.",
+   "url": "https://vsgdover.com/emea/en/",
+   "quote": "Our industry-leading brands offer vehicle lifts, wheel service systems, diagnostic and collision repair equipment and OEM 4WD/AWD systems from our global operations || Vehicle Service Group Italy S.r.I. Via Filippo Brunelleschi 9 44020 Ostellato (FE) || Servicing vehicles in auto dealerships, independent specialty service garages, or state-of-the-art collision repair centers, VSG brands are central to shop operations"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

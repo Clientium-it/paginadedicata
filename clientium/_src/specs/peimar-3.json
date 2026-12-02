@@ -1,0 +1,28 @@
+{
+ "slug": "peimar-3",
+ "company": "Peimar",
+ "first_name": "Moris",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Peimar è nata da un'idea imprenditoriale di Marco Casale nel fotovoltaico, raggiunge una capacità produttiva di 500 MW e ha 8 filiali nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Peimar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Peimar.",
+ "evidence": [
+  {
+   "claim": "Peimar è nata da un'idea imprenditoriale di Marco Casale nel fotovoltaico, raggiunge una capacità produttiva di 500 MW e ha 8 filiali nel mondo.",
+   "url": "https://peimar.com/en/company/",
+   "quote": "Peimar was founded from an entrepreneurial idea by Marco Casale in the photovoltaic sector. || Peimar reaches a production capacity of 500 MW and operates 8 subsidiaries worldwide."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

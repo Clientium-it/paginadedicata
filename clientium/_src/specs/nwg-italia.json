@@ -1,0 +1,28 @@
+{
+ "slug": "nwg-italia",
+ "company": "NWG Italia",
+ "first_name": "Leonardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "NWG Italia, con sede a Prato, festeggia 20 anni di attività e 30.000 impianti installati. Qui trova come lavoriamo e cosa potremmo fare per NWG Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per NWG Italia.",
+ "evidence": [
+  {
+   "claim": "NWG Italia, con sede a Prato, festeggia 20 anni di attività e 30.000 impianti installati.",
+   "url": "https://www.nwgitalia.it/storia/",
+   "quote": "NWG Italia festeggia 20 anni e 30.000 impianti installati || Via Sornianese, 95 - 59100 Prato"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

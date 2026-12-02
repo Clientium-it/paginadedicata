@@ -1,0 +1,28 @@
+{
+ "slug": "basor-electric",
+ "company": "Basor Electric",
+ "first_name": "Mattia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Basor Electric ha filiali in Ungheria, Portogallo, Italia, Francia e ora nel Regno Unito, con una presenza in 4 dei 5 continenti. Qui trova come lavoriamo e cosa potremmo fare per Basor Electric.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Basor Electric.",
+ "evidence": [
+  {
+   "claim": "Basor Electric ha filiali in Ungheria, Portogallo, Italia, Francia e ora nel Regno Unito, con una presenza in 4 dei 5 continenti.",
+   "url": "https://www.basor.com/it/storia/",
+   "quote": "Con questa nuova filiale nel Regno Unito, la società ha filiali in Ungheria, Portogallo, Italia e Francia || consolidando la presenza dell'azienda in 4 dei 5 continenti"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

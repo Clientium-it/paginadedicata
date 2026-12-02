@@ -1,0 +1,28 @@
+{
+ "slug": "dieci-official-2",
+ "company": "Dieci Official",
+ "first_name": "Giancosimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dieci produce dal 1964 sollevatori telescopici, autobetoniere e dumper in 4 stabilimenti per agricoltura, edilizia, miniere ed emergenza. Qui trova come lavoriamo e cosa potremmo fare per Dieci Official.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dieci Official.",
+ "evidence": [
+  {
+   "claim": "Dieci produce dal 1964 sollevatori telescopici, autobetoniere e dumper in 4 stabilimenti per agricoltura, edilizia, miniere ed emergenza.",
+   "url": "https://www.dieci.com/en/company/",
+   "quote": "Since 1964, Dieci has been Italy's leading producer of telehandlers, concrete truck mixers and dumpers || 4 plants || agriculture, construction, mining and emergency sectors"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

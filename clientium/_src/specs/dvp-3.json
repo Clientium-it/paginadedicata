@@ -1,0 +1,28 @@
+{
+ "slug": "dvp-3",
+ "company": "DVP",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DVP produce pompe per vuoto e compressori per molti settori industriali, dall'Italia con filiali negli Stati Uniti e in Brasile. Qui trova come lavoriamo e cosa potremmo fare per DVP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DVP.",
+ "evidence": [
+  {
+   "claim": "DVP produce pompe per vuoto e compressori per molti settori industriali, dall'Italia con filiali negli Stati Uniti e in Brasile.",
+   "url": "https://www.dvppumps.com/en/",
+   "quote": "DVP Vacuum Technology produces vacuum pumps and compressors that can be used in a wide variety of industrial sectors || DVP is based in Italy but has a global reach thanks to its branches in the United States of America and in Brazil"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

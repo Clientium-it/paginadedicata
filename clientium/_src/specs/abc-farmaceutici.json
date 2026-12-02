@@ -1,0 +1,28 @@
+{
+ "slug": "abc-farmaceutici",
+ "company": "ABC Farmaceutici",
+ "first_name": "Paola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ABC Farmaceutici lavora come CDMO per molte multinazionali farmaceutiche dallo stabilimento di Ivrea, con capacità per oltre 40 milioni di confezioni l'anno. Qui trova come lavoriamo e cosa potremmo fare per ABC Farmaceutici.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ABC Farmaceutici.",
+ "evidence": [
+  {
+   "claim": "ABC Farmaceutici lavora come CDMO per molte multinazionali farmaceutiche dallo stabilimento di Ivrea, con capacità per oltre 40 milioni di confezioni l'anno.",
+   "url": "https://www.icepharma.com/abc/",
+   "quote": "capable to produce more than 40 Million boxes of pharma dosages per year || The manufacturing plant is situated in the northwest of Italy (Ivrea near Turin) || CDMO partner of choice for many multinational pharmaceutical companies"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}

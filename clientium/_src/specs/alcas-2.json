@@ -1,0 +1,28 @@
+{
+ "slug": "alcas-2",
+ "company": "Alcas",
+ "first_name": "Vittoria",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alcas, fondata da Aldemaro Casebasse nei primi anni '60, produce articoli in plastica per pasticceria e gelateria con oltre 50 distributori nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Alcas.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alcas.",
+ "evidence": [
+  {
+   "claim": "Alcas, fondata da Aldemaro Casebasse nei primi anni '60, produce articoli in plastica per pasticceria e gelateria con oltre 50 distributori nel mondo.",
+   "url": "https://shop.alcas.it/pages/azienda",
+   "quote": "Fondata da Aldemaro Casebasse nei primi anni '60, l'azienda si è sviluppata ben presto nel settore della pasticceria e gelateria proponendo prodotti innovativi realizzati in plastica. || La costante evoluzione nella tecnica di produzione, la scelta di qualità dei materiali e la ricerca nel design ha permesso ad Alcas di diffondersi in Europa e nel mondo contando attualmente su oltre 50 distributori."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_nf_pages_request_04)"
+}
