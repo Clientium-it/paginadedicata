@@ -1,0 +1,28 @@
+{
+ "slug": "ifm-4",
+ "company": "IFM",
+ "first_name": "Livia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IFM gestisce oltre 1.000 edifici pubblici da Roma, opera come ESCo e sviluppa infrastrutture smart city in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per IFM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IFM.",
+ "evidence": [
+  {
+   "claim": "IFM gestisce oltre 1.000 edifici pubblici da Roma, opera come ESCo e sviluppa infrastrutture smart city in tutta Italia.",
+   "url": "https://www.ifmspa.eu/",
+   "quote": "è un’ azienda di facility, energy e smart city management, con sede a Roma e presenza in tutta Italia. Gestisce oltre 1.000 edifici pubblici, opera come ESCo e sviluppa infrastrutture smart city. || Presenza territoriale Lombardia Veneto Emilia-Romagna Toscana Marche Lazio Abruzzo Puglia Basilicata Calabria Sicilia Sardegna || Sanità 3 case study Pubblica Amministrazione 3 case study Difesa 3 case study Università 3 case study"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

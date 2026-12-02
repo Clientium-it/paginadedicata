@@ -1,0 +1,28 @@
+{
+ "slug": "climate-standard",
+ "company": "Climate Standard",
+ "first_name": "Pietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Climate Standard scrive le regole per misurare i crediti di carbonio di campi e boschi e tiene il registro pubblico da Viareggio. Qui trova come lavoriamo e cosa potremmo fare per Climate Standard.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Climate Standard.",
+ "evidence": [
+  {
+   "claim": "Climate Standard scrive le regole per misurare i crediti di carbonio di campi e boschi e tiene il registro pubblico da Viareggio.",
+   "url": "https://www.climatestandard.net/it/about",
+   "quote": "Scriviamo le regole con cui si misurano i crediti di carbonio di campi e boschi, scegliamo chi controlla i progetti e teniamo il registro pubblico, dove ogni credito ha il suo codice. || Sede legale : Via Ottorino Ciabattini 7, 55049 Viareggio (LU) || Vogliamo che chi coltiva un campo o gestisce un bosco in Italia possa vendere i suoi crediti in tutta Europa, con regole pubbliche e controlli indipendenti."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

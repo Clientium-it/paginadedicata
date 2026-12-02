@@ -1,0 +1,28 @@
+{
+ "slug": "plc-4",
+ "company": "PLC",
+ "first_name": "Raffaele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "PLC realizza infrastrutture elettriche e centrali di produzione da energie rinnovabili, con sedi operative ad Acerra. Qui trova come lavoriamo e cosa potremmo fare per PLC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per PLC.",
+ "evidence": [
+  {
+   "claim": "PLC realizza infrastrutture elettriche e centrali di produzione da energie rinnovabili, con sedi operative ad Acerra.",
+   "url": "https://www.plc-spa.it/",
+   "quote": "Il gruppo PLC realizza infrastrutture elettriche e centrali di produzione da energie rinnovabili. || Sedi operative: Via delle Industrie, 100 – Località Pantano Zona ASI Via delle Industrie, 272/274 – Località Pantano Zona ASI 80011 – Acerra (NA)"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

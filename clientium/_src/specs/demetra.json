@@ -1,0 +1,28 @@
+{
+ "slug": "demetra",
+ "company": "Demetra",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Demetra da oltre 35 anni seleziona, trasforma e vende specialità alimentari per la ristorazione professionale, presente in oltre 30 nazioni con distributori specializzati. Qui trova come lavoriamo e cosa potremmo fare per Demetra.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Demetra.",
+ "evidence": [
+  {
+   "claim": "Demetra da oltre 35 anni seleziona, trasforma e vende specialità alimentari per la ristorazione professionale, presente in oltre 30 nazioni con distributori specializzati.",
+   "url": "https://www.demetrafood.it/chi-siamo",
+   "quote": "Da oltre 35 anni selezioniamo, trasformiamo e commercializziamo una gamma di specialità alimentari destinate ai professionisti della ristorazione, in Italia e nel mondo. || presenti in oltre 30 nazioni attraverso una rete vendita di distributori specializzati seguiti da un team commerciale e tecnico di oltre 100 addetti || Siamo infatti sulle tavole dei migliori ristoranti in tutti i continenti"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ipas-3",
+ "company": "IPAS",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IPAS, nata nel 1979 a Carnate, produce preparati alimentari a base lattiero casearia e vegetale per l'industria alimentare e il Food Service. Qui trova come lavoriamo e cosa potremmo fare per IPAS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IPAS.",
+ "evidence": [
+  {
+   "claim": "IPAS, nata nel 1979 a Carnate, produce preparati alimentari a base lattiero casearia e vegetale per l'industria alimentare e il Food Service.",
+   "url": "https://ipas-srl.com/chi-siamo/",
+   "quote": "è specializzata da oltre 40 anni nella produzione di preparati alimentari a base lattiero-casearia e vegetale per l’industria alimentare e il Food Service. || IPAS nasce nel 1979 a Carnate (Monza e Brianza, Italia), per iniziativa di Tullio Bodini || Formaggi italiani, anche DOP, trasformati in creme e salse ready to use per bar, ristoranti, pizzerie e catering."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

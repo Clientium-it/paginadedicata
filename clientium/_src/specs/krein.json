@@ -1,0 +1,28 @@
+{
+ "slug": "krein",
+ "company": "Krein",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Krein lavora con oltre 30 specialisti tra Milano, Firenze e Mantova per aziende B2B molto tecniche in più di 14 settori. Qui trova come lavoriamo e cosa potremmo fare per Krein.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Krein.",
+ "evidence": [
+  {
+   "claim": "Krein lavora con oltre 30 specialisti tra Milano, Firenze e Mantova per aziende B2B molto tecniche in più di 14 settori.",
+   "url": "https://www.krein.it/",
+   "quote": "Its team of more than 30 specialists across design, marketing, and digital technology builds strategies for complex buying processes, with a 90% client retention rate. || Krein is headquartered in Milan, at Piazza Gae Aulenti 1 – Torre B. It also has offices in Florence, at Via Pisana 579/B, and in Mantua, at Via della Conciliazione 15, and works with B2B companies in Italy and internationally. || Krein works with highly technical B2B companies and covers more than 14 highly engineered sectors, including manufacturing, electronics, energy, aerospace, and finance."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

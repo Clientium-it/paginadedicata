@@ -1,0 +1,28 @@
+{
+ "slug": "db-impianti",
+ "company": "DB Impianti",
+ "first_name": "Gerardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DB Impianti realizza impianti di trattamento acqua dal 1992. Qui trova come lavoriamo e cosa potremmo fare per DB Impianti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DB Impianti.",
+ "evidence": [
+  {
+   "claim": "DB Impianti realizza impianti di trattamento acqua dal 1992.",
+   "url": "https://www.dbimpianti.it/",
+   "quote": "Impianti di trattamento acqua dal 1992 | DB Impianti"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

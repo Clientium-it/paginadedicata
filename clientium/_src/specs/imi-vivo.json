@@ -1,0 +1,28 @@
+{
+ "slug": "imi-vivo",
+ "company": "IMI Vivo",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMI Process Automation riunisce 15 marchi di prodotto dedicati al controllo dei fluidi e alle soluzioni per la transizione energetica. Qui trova come lavoriamo e cosa potremmo fare per IMI Vivo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMI Vivo.",
+ "evidence": [
+  {
+   "claim": "IMI Process Automation riunisce 15 marchi di prodotto dedicati al controllo dei fluidi e alle soluzioni per la transizione energetica.",
+   "url": "https://processautomation.imiplc.com",
+   "quote": "Our Brands 15 market leading product brands IMI Process Automation’s product brands reflect a commitment to specialised flow control and energy transition solutions"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

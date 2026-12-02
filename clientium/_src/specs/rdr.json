@@ -1,0 +1,28 @@
+{
+ "slug": "rdr",
+ "company": "RDR",
+ "first_name": "Lino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RDR progetta, costruisce e gestisce opere acquedottistiche e impianti di trattamento acque, con sede su oltre 40.000 mq a Torre del Greco. Qui trova come lavoriamo e cosa potremmo fare per RDR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RDR.",
+ "evidence": [
+  {
+   "claim": "RDR progetta, costruisce e gestisce opere acquedottistiche e impianti di trattamento acque, con sede su oltre 40.000 mq a Torre del Greco.",
+   "url": "https://www.rdr.it/",
+   "quote": "specializzata nella progettazione, costruzione, gestione, manutenzione e messa in servizio di opere acquedottistiche e impianti di trattamento acque. || Ad oggi, l’Headquarter di Torre del Greco si sviluppa su un’area di oltre 40.000 mq di cui 10.000 coperti tra Operations e uffici. Inoltre, vi sono anche le sedi operative di Guidonia, Calenzano, Elmas, Concorezzo, Noci, Limena"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

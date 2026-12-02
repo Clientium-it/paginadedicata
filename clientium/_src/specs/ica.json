@@ -1,0 +1,28 @@
+{
+ "slug": "ica",
+ "company": "ICA",
+ "first_name": "Sandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ICA, fondata a Bologna, progetta e realizza macchine automatiche per il confezionamento di prodotti alimentari, chimici, tè e caffè. Qui trova come lavoriamo e cosa potremmo fare per ICA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ICA.",
+ "evidence": [
+  {
+   "claim": "ICA, fondata a Bologna, progetta e realizza macchine automatiche per il confezionamento di prodotti alimentari, chimici, tè e caffè.",
+   "url": "https://icaspa.it/servizi/azienda/",
+   "quote": "Progettiamo e realizziamo macchine automatiche per il confezionamento di prodotti alimentari, chimici, the e caffè. || Viene fondata a Bologna ICA, Industria Costruzioni Automatiche da Gino Rapparini con l’idea di costruire macchine automatiche per l’imballaggio in materiale flessibile. || macchine automatiche per il confezionamento di prodotti alimentari, chimici, the e caffè"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

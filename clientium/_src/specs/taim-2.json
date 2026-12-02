@@ -1,0 +1,28 @@
+{
+ "slug": "taim-2",
+ "company": "TAIM",
+ "first_name": "Melchiorre",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TAIM, fondata nel 1987 con sede ad Atessa, riunisce attività nei settori farmaceutico, cosmetico e alimentare con macchine in funzione in Africa, America, Asia ed Europa. Qui trova come lavoriamo e cosa potremmo fare per TAIM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TAIM.",
+ "evidence": [
+  {
+   "claim": "TAIM, fondata nel 1987 con sede ad Atessa, riunisce attività nei settori farmaceutico, cosmetico e alimentare con macchine in funzione in Africa, America, Asia ed Europa.",
+   "url": "https://www.taim.it/company/",
+   "quote": "TAIM is headquartered in Atessa, Italy. Founded in 1987, it is a family-owned portfolio company which today combines businesses in the pharmaceutical, cosmetical and food industry sectors. || Our Machines are operating in Africa, America, Asia and in Europe || combines businesses in the pharmaceutical, cosmetical and food industry sectors"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "san-giorgio-del-porto",
+ "company": "San Giorgio del Porto",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "San Giorgio del Porto conta circa 160 persone e assiste navi da crociera, offshore, LNG e cargo in ogni parte del mondo. Qui trova come lavoriamo e cosa potremmo fare per San Giorgio del Porto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per San Giorgio del Porto.",
+ "evidence": [
+  {
+   "claim": "San Giorgio del Porto conta circa 160 persone e assiste navi da crociera, offshore, LNG e cargo in ogni parte del mondo.",
+   "url": "https://www.sgdp.it/company",
+   "quote": "SGdP employs around 160 people and with its staff of naval architects, mechanical engineers, skilled workers and emergency response teams made up of specialised technicians, it is able to offer assistance to any vessel anywhere in the world. || SGdP, alongside its French sister company, Chantier Naval de Marseille (CNdM), operates a total of eight dry docks and over 2 km of equipped repair quays. || perfectly positioned to support all the needs of the maritime sector, from cruise and offshore to LNG and cargo, providing specialised services and assistance 24/7/365"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

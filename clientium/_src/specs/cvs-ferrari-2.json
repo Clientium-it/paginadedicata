@@ -1,0 +1,28 @@
+{
+ "slug": "cvs-ferrari-2",
+ "company": "CVS Ferrari",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CVS Ferrari dal 1974 offre carrelli elevatori di grande portata e reach stacker per la movimentazione container e l'industria, costruiti al 100% in Italia. Qui trova come lavoriamo e cosa potremmo fare per CVS Ferrari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CVS Ferrari.",
+ "evidence": [
+  {
+   "claim": "CVS Ferrari dal 1974 offre carrelli elevatori di grande portata e reach stacker per la movimentazione container e l'industria, costruiti al 100% in Italia.",
+   "url": "https://www.cvsferrari.it/company/",
+   "quote": "CVS FERRARI was founded in 1974 and since over 40 years offers a wide range of high quality and innovative heavy capacity liftrucks and reach stackers for container handling and industrial applications. || CVS FERRARI builds 100% of its products in two modern factories located in Italy"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

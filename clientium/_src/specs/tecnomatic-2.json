@@ -1,0 +1,28 @@
+{
+ "slug": "tecnomatic-2",
+ "company": "Tecnomatic",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecnomatic realizza linee di assemblaggio modulari anche con tecnologia hairpin e postazioni di lavoro su misura, con sede operativa a Corropoli. Qui trova come lavoriamo e cosa potremmo fare per Tecnomatic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecnomatic.",
+ "evidence": [
+  {
+   "claim": "Tecnomatic realizza linee di assemblaggio modulari anche con tecnologia hairpin e postazioni di lavoro su misura, con sede operativa a Corropoli.",
+   "url": "https://www.tecnomatic.it/",
+   "quote": "Assembly Lines | Modular, flexible and fully integrable systems engineered for high-performance industrialization, including hairpin technology . Work Cells & Benches | Tailored workstations engineered for precision and versatility across multiple sectors. || Sede operativa: Via Copernico, 2 - Z.I. Santa Scolastica 64013 Corropoli (TE), Italy"
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

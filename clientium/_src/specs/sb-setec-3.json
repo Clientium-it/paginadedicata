@@ -1,0 +1,28 @@
+{
+ "slug": "sb-setec-3",
+ "company": "SB SETEC",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SB SETEC offre ingegneria, studi di fattibilità e servizi EPC soprattutto per raffinazione e petrolchimica, con 300.000 ore di ingegneria interne all'anno. Qui trova come lavoriamo e cosa potremmo fare per SB SETEC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SB SETEC.",
+ "evidence": [
+  {
+   "claim": "SB SETEC offre ingegneria, studi di fattibilità e servizi EPC soprattutto per raffinazione e petrolchimica, con 300.000 ore di ingegneria interne all'anno.",
+   "url": "https://www.sbsetec.it/",
+   "quote": "Our organization performs market analysis, basic and detailed engineering services, feasibility studies, cost estimates, plant performance optimization studies, supervision and EPC (Engineering - Procurement - Construction) services || SB SETEC’s in-house work force provides 300,000 engineering man-hours per year, which can be increased to 400.000 by mobilizing sub-contractors || Our main Clients are in the downstream sector (refining and petrochemical) but we also work in partnership for some upstream projects."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}

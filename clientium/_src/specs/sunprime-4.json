@@ -1,0 +1,28 @@
+{
+ "slug": "sunprime-4",
+ "company": "Sunprime",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sunprime sviluppa e gestisce impianti fotovoltaici utility scale e sistemi BESS tra la sede di Milano, Calvatone e quattro hub sul territorio. Qui trova come lavoriamo e cosa potremmo fare per Sunprime.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sunprime.",
+ "evidence": [
+  {
+   "claim": "Sunprime sviluppa e gestisce impianti fotovoltaici utility scale e sistemi BESS tra la sede di Milano, Calvatone e quattro hub sul territorio.",
+   "url": "https://sunprime.it/chi-siamo/",
+   "quote": "Sunprime sviluppa, realizza e gestisce impianti fotovoltaici utility-scale e sistemi di accumulo BESS, controllando direttamente ogni fase della catena del valore. || Sunprime sviluppa, realizza e gestisce ogni progetto con una sola squadra integrata, distribuita tra la sede di Milano, la sede operativa di Calvatone e quattro hub sul territorio. || Ogni progetto crea benefici concreti per imprese, comunità e territori, attraverso la produzione di energia rinnovabile."
+  }
+ ],
+ "checked": "2026-12-02 VPS playwright verbatim check (c20sn_c6b1_pages_request)"
+}
