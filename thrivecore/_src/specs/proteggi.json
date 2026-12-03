@@ -1,0 +1,25 @@
+{
+ "slug": "proteggi",
+ "company": "Proteggi",
+ "first": "Antonio",
+ "fact": "Proteggi segue con squadre proprie la manutenzione e l'assistenza antincendio in tutta Italia e organizza corsi di formazione",
+ "idea": "Immagino che i rapportini delle squadre di manutenzione antincendio sparse in tutta Italia vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "segue con squadre proprie la manutenzione e l'assistenza antincendio in tutta Italia e organizza corsi di formazione",
+   "url": "https://www.proteggi.it/it/La-nostra-storia.html",
+   "quote": "Puoi affidarti a noi, alla nostra esperienza, così come hanno fatto più di 40.000 clienti fino ad oggi."
+  },
+  {
+   "claim": "segue con squadre proprie la manutenzione e l'assistenza antincendio in tutta Italia e organizza corsi di formazione",
+   "url": "https://www.proteggi.it/it/La-nostra-storia.html",
+   "quote": "Operiamo su tutto il territorio nazionale con le nostre squadre di manutenzione e assistenza antincendio, spediamo i prodotti per la sicurezza sul lavoro del nostro e-shop in tutta Italia e organizziamo corsi di formazione nelle nostre 4 filiali sul territorio (Buccinasco MI, Carpi MO, Cascina PI e Voghera PV)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 5.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

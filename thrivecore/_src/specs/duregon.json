@@ -1,0 +1,30 @@
+{
+ "slug": "duregon",
+ "company": "Duregon",
+ "first": "Arianna",
+ "fact": "Duregon progetta, installa e mantiene impianti elettrici e fotovoltaici per abitazioni, aziende ed enti pubblici",
+ "idea": "Immagino che il margine di ogni impianto elettrico e fotovoltaico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e mantiene impianti elettrici e fotovoltaici per abitazioni, aziende ed enti pubblici",
+   "url": "https://duregonsrl.com/",
+   "quote": "nell’ambito della progettazione, installazione e manutenzione di impianti elettrici e fotovoltaici."
+  },
+  {
+   "claim": "progetta, installa e mantiene impianti elettrici e fotovoltaici per abitazioni, aziende ed enti pubblici",
+   "url": "https://duregonsrl.com/",
+   "quote": "La storia di Duregon comincia nel 2003 nel padovano grazie alla voglia di mettersi in gioco di Davide Duregon"
+  },
+  {
+   "claim": "progetta, installa e mantiene impianti elettrici e fotovoltaici per abitazioni, aziende ed enti pubblici",
+   "url": "https://duregonsrl.com/",
+   "quote": "per abitazioni, condomini e piccole attività commerciali. Industriale Impianti elettrici robusti e ad alte prestazioni per aziende e stabilimenti industriali. Pubblico Servizi elettrici progettati per enti pubblici"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

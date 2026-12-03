@@ -1,0 +1,25 @@
+{
+ "slug": "simet",
+ "company": "Simet",
+ "first": "Stefano",
+ "fact": "Simet progetta, realizza e mantiene impianti elettrici civili e industriali in bassa e media tensione",
+ "idea": "Immagino che il margine di ogni impianto in media tensione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e mantiene impianti elettrici civili e industriali in bassa e media tensione",
+   "url": "https://www.simetimpianti.com/",
+   "quote": "La Simet s.r.l., fondata nel 2003 dal titolare Stefano Rossi grazie alla sua esperienza ultradecennale nel settore impiantistico, si occupa di progettazione, realizzazione e manutenzione di impianti elettrici civili e industriali sia in bassa che in media tensione"
+  },
+  {
+   "claim": "progetta, realizza e mantiene impianti elettrici civili e industriali in bassa e media tensione",
+   "url": "https://www.simetimpianti.com/",
+   "quote": "L’azienda ha sede a Forlì del Sannio in provincia di Isernia ed opera ormai da oltre dieci anni sia in ambito regionale che extraregionale"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "salto-costruzioni",
+ "company": "Salto Costruzioni",
+ "first": "Simone",
+ "fact": "Salto Costruzioni costruisce e manutiene edifici civili e industriali, restaura beni tutelati ed è specializzata nell'edilizia industriale farmaceutica",
+ "idea": "Immagino che il margine di ogni commessa negli stabilimenti farmaceutici si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "costruisce e manutiene edifici civili e industriali, restaura beni tutelati ed è specializzata nell'edilizia industriale farmaceutica",
+   "url": "https://www.saltocostruzioni.com/azienda/",
+   "quote": "Il campo di azione spazia dalla costruzione e manutenzione di edifici civili ed industriali con interventi di adeguamento e consolidamento sismico, al restauro conservativo di beni sottoposti a tutela storica"
+  },
+  {
+   "claim": "costruisce e manutiene edifici civili e industriali, restaura beni tutelati ed è specializzata nell'edilizia industriale farmaceutica",
+   "url": "https://www.saltocostruzioni.com/azienda/",
+   "quote": "L’impresa, inoltre, ha raggiunto un’elevata specializzazione nel campo dell’edilizia industriale settore farmaceutico collaborando in maniera continuativa con stabilimenti produttivi siti nel centro Italia."
+  },
+  {
+   "claim": "costruisce e manutiene edifici civili e industriali, restaura beni tutelati ed è specializzata nell'edilizia industriale farmaceutica",
+   "url": "https://www.saltocostruzioni.com/azienda/",
+   "quote": "specializzazione nel campo dell’edilizia industriale settore farmaceutico collaborando in maniera continuativa con stabilimenti produttivi siti nel centro Italia"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 10.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

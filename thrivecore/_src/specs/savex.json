@@ -1,0 +1,30 @@
+{
+ "slug": "savex",
+ "company": "Savex",
+ "first": "Christian",
+ "fact": "Savex progetta e costruisce impianti fotovoltaici per aziende e privati",
+ "idea": "Immagino che il margine di ogni impianto fotovoltaico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e costruisce impianti fotovoltaici per aziende e privati",
+   "url": "https://www.grupposavex.it/",
+   "quote": "Affidati a chi ha già progettato e costruito oltre 40 MW di impianti. Scegli Gruppo Savex."
+  },
+  {
+   "claim": "progetta e costruisce impianti fotovoltaici per aziende e privati",
+   "url": "https://www.grupposavex.it/",
+   "quote": "Sede Via Galileo Galilei 48, Campagnola Cremasca CR"
+  },
+  {
+   "claim": "progetta e costruisce impianti fotovoltaici per aziende e privati",
+   "url": "https://www.grupposavex.it/",
+   "quote": "Savex Fotovoltaico 01 Per le aziende La tua produzione avrà un ingrediente in più, il sole. È etico e conveniente Scopri di più Savex Fotovoltaico 02 Per i privati"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 8.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

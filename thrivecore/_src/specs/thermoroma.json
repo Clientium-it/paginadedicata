@@ -1,0 +1,25 @@
+{
+ "slug": "thermoroma",
+ "company": "Thermoroma",
+ "first": "Andrea",
+ "fact": "Thermoroma vende, installa e fa manutenzione di climatizzatori e caldaie a Roma e in tutto il Lazio",
+ "idea": "Immagino che i rapportini degli interventi su climatizzatori e caldaie vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "vende, installa e fa manutenzione di climatizzatori e caldaie a Roma e in tutto il Lazio",
+   "url": "https://www.thermoroma.it/chi-siamo/",
+   "quote": "Climatizzazione ambienti è la cosa di cui ci occupiamo dal 1990-Siamo tecnici qualificati con oltre 30 anni di esperienza, specializzati nella vendita, installazione e manutenzione di climatizzatori e caldaie."
+  },
+  {
+   "claim": "vende, installa e fa manutenzione di climatizzatori e caldaie a Roma e in tutto il Lazio",
+   "url": "https://www.thermoroma.it/chi-siamo/",
+   "quote": "Lavoriamo principalmente a Roma e seguiamo clienti in tutto il Lazio"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

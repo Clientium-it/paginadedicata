@@ -1,0 +1,30 @@
+{
+ "slug": "sr-termotecnica",
+ "company": "SR Termotecnica",
+ "first": "Michele",
+ "fact": "SR Termotecnica offre consulenza, installazione e assistenza su impianti di riscaldamento, condizionamento e trattamento delle acque per privati e aziende",
+ "idea": "Immagino che i rapportini dei tecnici che installano e assistono caldaie e climatizzatori vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "offre consulenza, installazione e assistenza su impianti di riscaldamento, condizionamento e trattamento delle acque per privati e aziende",
+   "url": "https://www.srtermotecnica.it/",
+   "quote": "Costituita nel 1992 su iniziativa dei titolari che già da anni operavano nel settore, la SR Termotecnica Group offre consulenza, installazione e assistenza su impianti residenziali e commerciali per riscaldamento, condizionamento e trattamento delle acque"
+  },
+  {
+   "claim": "offre consulenza, installazione e assistenza su impianti di riscaldamento, condizionamento e trattamento delle acque per privati e aziende",
+   "url": "https://www.srtermotecnica.it/",
+   "quote": "Via Friuli 3, 56021 Cascina (PI)"
+  },
+  {
+   "claim": "offre consulenza, installazione e assistenza su impianti di riscaldamento, condizionamento e trattamento delle acque per privati e aziende",
+   "url": "https://www.srtermotecnica.it/",
+   "quote": "Caldaie e impianti di climatizzazione per clienti privati, aziende e attività commerciali."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

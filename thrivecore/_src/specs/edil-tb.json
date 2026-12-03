@@ -1,0 +1,30 @@
+{
+ "slug": "edil-tb",
+ "company": "Edil TB",
+ "first": "Tiberius",
+ "fact": "Edil TB realizza ristrutturazioni di abitazioni, uffici, capannoni industriali e locali commerciali in tutta la Toscana",
+ "idea": "Immagino che il margine di ogni ristrutturazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza ristrutturazioni di abitazioni, uffici, capannoni industriali e locali commerciali in tutta la Toscana",
+   "url": "https://www.ediltb.it/",
+   "quote": "EDIL TB è un’impresa edile di Firenze con esperienza pluridecennale nel settore, operante in tutta la regione Toscana ed oltre."
+  },
+  {
+   "claim": "realizza ristrutturazioni di abitazioni, uffici, capannoni industriali e locali commerciali in tutta la Toscana",
+   "url": "https://www.ediltb.it/",
+   "quote": "Realizziamo progetti di ristrutturazione di civili abitazioni, uffici, capannoni industriali e locali commerciali"
+  },
+  {
+   "claim": "realizza ristrutturazioni di abitazioni, uffici, capannoni industriali e locali commerciali in tutta la Toscana",
+   "url": "https://www.ediltb.it/",
+   "quote": "Realizziamo progetti di ristrutturazione di civili abitazioni, uffici, capannoni industriali e locali commerciali"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

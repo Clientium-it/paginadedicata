@@ -1,0 +1,30 @@
+{
+ "slug": "kome",
+ "company": "Komè",
+ "first": "Giuseppe",
+ "fact": "Komè installa, mantiene e progetta impianti elevatori, con sedi operative anche a Genova, Roma e Milano",
+ "idea": "Immagino che i rapportini dei manutentori di impianti elevatori fra Campania, Lazio, Liguria e Lombardia vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa, mantiene e progetta impianti elevatori, con sedi operative anche a Genova, Roma e Milano",
+   "url": "https://www.komeascensori.it/azienda.html",
+   "quote": "KOME’ S.r.l. è una società nata mettendo insieme l’esperienza operativa di tre aziende artigiane - ben radicate sul territorio campano ed operanti da oltre 30 anni nel settore dell’installazione, manutenzione e progettazione di impianti elevatori"
+  },
+  {
+   "claim": "installa, mantiene e progetta impianti elevatori, con sedi operative anche a Genova, Roma e Milano",
+   "url": "https://www.komeascensori.it/azienda.html",
+   "quote": "La presenza anche in altre regioni d'Italia quali Lazio, Liguria e Lombardia con l'apertura della sedi operative di Genova, Roma e Milano"
+  },
+  {
+   "claim": "installa, mantiene e progetta impianti elevatori, con sedi operative anche a Genova, Roma e Milano",
+   "url": "https://www.komeascensori.it/azienda.html",
+   "quote": "KOMÈ si rivolge a clienti privati, ad enti pubblici, ad imprese del settore dell’edilizia e dell'impiantistica, a studi di architettura e di ingegneria"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 4.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

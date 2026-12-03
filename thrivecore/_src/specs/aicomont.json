@@ -1,0 +1,25 @@
+{
+ "slug": "aicomont",
+ "company": "Aicomont",
+ "first": "Salvatore",
+ "fact": "Aicomont progetta, costruisce e mantiene edifici civili e industriali con una propria organizzazione interna",
+ "idea": "Immagino che il margine di ogni commessa civile e industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, costruisce e mantiene edifici civili e industriali con una propria organizzazione interna",
+   "url": "https://aicomont.com/azienda/",
+   "quote": "Aicomont è una società attiva nella progettazione, costruzione e manutenzione di edifici civili e industriali con una propria organizzazione interna e gestione di progetti su larga scala"
+  },
+  {
+   "claim": "progetta, costruisce e mantiene edifici civili e industriali con una propria organizzazione interna",
+   "url": "https://aicomont.com/azienda/",
+   "quote": "AICOMONT S.r.l. via Mozzana 10 - Arosio (CO) - 22060 Italy"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

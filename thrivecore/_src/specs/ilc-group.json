@@ -1,0 +1,30 @@
+{
+ "slug": "ilc-group",
+ "company": "ILC Group",
+ "first": "Adolfo",
+ "fact": "ILC Group progetta e realizza laboratori chiavi in mano per ospedali, università, industria farmaceutica e alimentare",
+ "idea": "Immagino che il margine di ogni laboratorio chiavi in mano si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza laboratori chiavi in mano per ospedali, università, industria farmaceutica e alimentare",
+   "url": "https://www.ilcgroup.it/",
+   "quote": "Progettazione e realizzazione di laboratori chiavi in mano Forniture tecnologiche e servizi su misura per ospedali, università, industria farmaceutica e alimentare"
+  },
+  {
+   "claim": "progetta e realizza laboratori chiavi in mano per ospedali, università, industria farmaceutica e alimentare",
+   "url": "https://www.ilcgroup.it/",
+   "quote": "Sede operativa Strada Vicinale Rondinella 2, 80147 Napoli (NA) Sede legale Via Carlo di Tocco 46, 80142 Napoli (NA)"
+  },
+  {
+   "claim": "progetta e realizza laboratori chiavi in mano per ospedali, università, industria farmaceutica e alimentare",
+   "url": "https://www.ilcgroup.it/",
+   "quote": "Forniture tecnologiche e servizi su misura per ospedali, università, industria farmaceutica e alimentare"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "sts",
+ "company": "STS",
+ "first": "Salvatore",
+ "fact": "STS progetta, installa e assiste sistemi di allarme, videosorveglianza, controllo accessi, domotica, fotovoltaico e impianti termoidraulici",
+ "idea": "Immagino che i rapportini dei tecnici su installazioni e assistenza degli impianti di sicurezza vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e assiste sistemi di allarme, videosorveglianza, controllo accessi, domotica, fotovoltaico e impianti termoidraulici",
+   "url": "https://www.stsgroupsrl.com",
+   "quote": "SISTEMI E SOLUZIONI Sistema di Allarme Impianti Tvcc Controllo Accessi Sistema Nebbiogeno Soluzione Domotica Fotovoltaico Rilevazione Incendio Videocomunicazione Impianti termoidraulici SERVIZI OFFERTI Progettazione Installazione Assistenza"
+  },
+  {
+   "claim": "progetta, installa e assiste sistemi di allarme, videosorveglianza, controllo accessi, domotica, fotovoltaico e impianti termoidraulici",
+   "url": "https://www.stsgroupsrl.com",
+   "quote": "Sede di Legnano (MI) Via Arezzo ,20 – 20025 Legnano Sede di Caltagirone (CT) Via Al Idrisi 71- 95041 Caltagirone"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

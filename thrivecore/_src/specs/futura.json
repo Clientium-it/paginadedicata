@@ -1,0 +1,30 @@
+{
+ "slug": "futura",
+ "company": "Futura",
+ "first": "Fiorenzo",
+ "fact": "Futura progetta, realizza e mantiene l'intero impianto tecnologico delle aziende, con un unico referente e assistenza estesa fuori orario",
+ "idea": "Immagino che i rapportini dei tecnici sui tanti impianti in manutenzione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e mantiene l'intero impianto tecnologico delle aziende, con un unico referente e assistenza estesa fuori orario",
+   "url": "https://futuraonline.it/i-nostri-servizi/",
+   "quote": "Futura lavora come system integrator dal 1985: progettiamo, realizziamo e manteniamo l'intero impianto tecnologico di un'azienda, con un unico referente per tutte le parti."
+  },
+  {
+   "claim": "progetta, realizza e mantiene l'intero impianto tecnologico delle aziende, con un unico referente e assistenza estesa fuori orario",
+   "url": "https://futuraonline.it/i-nostri-servizi/",
+   "quote": "Oggi seguiamo circa 500 clienti attivi in manutenzione e oltre 2.000 impianti tra Varese, Milano e Monza."
+  },
+  {
+   "claim": "progetta, realizza e mantiene l'intero impianto tecnologico delle aziende, con un unico referente e assistenza estesa fuori orario",
+   "url": "https://futuraonline.it/i-nostri-servizi/",
+   "quote": "per le strutture che non possono permettersi un fermo — parcheggi, alberghi, aziende su più turni — prevediamo l'assistenza estesa fuori orario e nei giorni festivi"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

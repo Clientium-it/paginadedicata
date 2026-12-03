@@ -1,0 +1,25 @@
+{
+ "slug": "termoidraulica-brotto",
+ "company": "Termoidraulica Brotto",
+ "first": "Costantino",
+ "fact": "Termoidraulica Brotto installa, mantiene e ripara sistemi termoidraulici",
+ "idea": "Immagino che i rapportini degli interventi termoidraulici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa, mantiene e ripara sistemi termoidraulici",
+   "url": "https://termoidraulicabrotto.it/",
+   "quote": "forniamo i migliori servizi di installazione, manutenzione e riparazione di sistemi termoidraulici"
+  },
+  {
+   "claim": "installa, mantiene e ripara sistemi termoidraulici",
+   "url": "https://termoidraulicabrotto.it/",
+   "quote": "Via R.Serato, 166/2 - San Martino di Lupari (PD)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

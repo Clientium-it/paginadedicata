@@ -1,0 +1,30 @@
+{
+ "slug": "global-fire-security",
+ "company": "Global Fire Security",
+ "first": "Giovanni",
+ "fact": "Global Fire Security progetta, realizza e manutiene impianti antincendio semplici e complessi, anche per archivi storici, biblioteche e centri di raccolta rifiuti",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni antincendio vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e manutiene impianti antincendio semplici e complessi, anche per archivi storici, biblioteche e centri di raccolta rifiuti",
+   "url": "https://www.gfsantincendio.it/",
+   "quote": "Global Fire Security (GFS) vanta un’esperienza di oltre 12 anni nella progettazione, realizzazione, adeguamento normativo e manutenzione di impianti antincendio semplici e complessi"
+  },
+  {
+   "claim": "progetta, realizza e manutiene impianti antincendio semplici e complessi, anche per archivi storici, biblioteche e centri di raccolta rifiuti",
+   "url": "https://www.gfsantincendio.it/",
+   "quote": "Sede Legale e Operativa: Cis di Nola Isola 4 421 Via Boscofangone, 80035 Nola (NA)"
+  },
+  {
+   "claim": "progetta, realizza e manutiene impianti antincendio semplici e complessi, anche per archivi storici, biblioteche e centri di raccolta rifiuti",
+   "url": "https://www.gfsantincendio.it/",
+   "quote": "Archivi storici, biblioteche e strutture similari, che richiedono sistemi di spegnimento non invasivi e tecnologie di rivelazione avanzata. Siti particolarmente complessi, quali S.T.I.R., centri di raccolta rifiuti e strutture assimilabili"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "systems-systems",
+ "company": "Systems & Systems",
+ "first": "Marco",
+ "fact": "Systems & Systems esegue messa in marcia di impianti, installazione di quadri elettrostrumentali e calibrazioni strumentali",
+ "idea": "Immagino che i rapportini dei tecnici su messe in marcia e calibrazioni vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "esegue messa in marcia di impianti, installazione di quadri elettrostrumentali e calibrazioni strumentali",
+   "url": "https://www.systemsesystems.it/Servizi.html",
+   "quote": "Messa in marcia impianti - Installazione dei quadri elettrostrumentali - Calibrazioni strumentali"
+  },
+  {
+   "claim": "esegue messa in marcia di impianti, installazione di quadri elettrostrumentali e calibrazioni strumentali",
+   "url": "https://www.systemsesystems.it/Servizi.html",
+   "quote": "di qualifica degli impianti e degli ambienti a contaminazione controllata UNI ISO 14644"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

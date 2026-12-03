@@ -1,0 +1,25 @@
+{
+ "slug": "italtermica",
+ "company": "Italtermica",
+ "first": "Giancarlo",
+ "fact": "Italtermica progetta, realizza e mantiene impianti civili e industriali per riscaldamento, climatizzazione, antincendio, gas e trattamento acque",
+ "idea": "Immagino che il margine di ogni impianto, dal riscaldamento all'antincendio, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e mantiene impianti civili e industriali per riscaldamento, climatizzazione, antincendio, gas e trattamento acque",
+   "url": "https://www.italtermica.it/chi-siamo/",
+   "quote": "Specializzati nella progettazione, realizzazione e manutenzione di impianti civili ed industriali, ci distinguono la versatilità e l'eccellenza nelle soluzioni per il riscaldamento, la climatizzazione, gli impianti antincendio e di irrigazione, nonché i sistemi per il gas, il trattamento delle acque"
+  },
+  {
+   "claim": "progetta, realizza e mantiene impianti civili e industriali per riscaldamento, climatizzazione, antincendio, gas e trattamento acque",
+   "url": "https://www.italtermica.it/chi-siamo/",
+   "quote": "Indirizzo: Via di Sotto, 151 65125 Pescara PE"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

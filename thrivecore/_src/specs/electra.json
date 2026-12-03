@@ -1,0 +1,30 @@
+{
+ "slug": "electra",
+ "company": "Electra",
+ "first": "Salvatore",
+ "fact": "Electra realizza impianti elettrici di ogni tipologia per capannoni, industrie, negozi e grande distribuzione",
+ "idea": "Immagino che il margine di ogni impianto per capannoni e grande distribuzione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici di ogni tipologia per capannoni, industrie, negozi e grande distribuzione",
+   "url": "https://www.electracom.it/",
+   "quote": "L’azienda si occupa di impianti elettrici di ogni tipologia, sia per il settore industriale che commerciale (capannoni, industrie, negozi, grande distribuzione)."
+  },
+  {
+   "claim": "realizza impianti elettrici di ogni tipologia per capannoni, industrie, negozi e grande distribuzione",
+   "url": "https://www.electracom.it/",
+   "quote": "grazie a 50 anni d'esperienza maturata nel settore impiantistico"
+  },
+  {
+   "claim": "realizza impianti elettrici di ogni tipologia per capannoni, industrie, negozi e grande distribuzione",
+   "url": "https://www.electracom.it/",
+   "quote": "sia per il settore industriale che commerciale (capannoni, industrie, negozi, grande distribuzione)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

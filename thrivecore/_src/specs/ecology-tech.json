@@ -1,0 +1,25 @@
+{
+ "slug": "ecology-tech",
+ "company": "Ecology Tech",
+ "first": "Simone",
+ "fact": "Ecology Tech realizza impianti e quadri elettrici di processo e cura installazione e manutenzione degli impianti di trattamento delle acque reflue",
+ "idea": "Immagino che il margine di ogni impianto e quadro di processo si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti e quadri elettrici di processo e cura installazione e manutenzione degli impianti di trattamento delle acque reflue",
+   "url": "https://www.ecologytech.it/",
+   "quote": "Siamo specialisti nella realizzazione di impianti e quadri elettrici di processo. Offriamo anche servizi di installazione e manutenzione per gli impianti di trattamento delle acque reflue."
+  },
+  {
+   "claim": "realizza impianti e quadri elettrici di processo e cura installazione e manutenzione degli impianti di trattamento delle acque reflue",
+   "url": "https://www.ecologytech.it/",
+   "quote": "Via Industria 15 46047 Porto Mantovano (MN)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

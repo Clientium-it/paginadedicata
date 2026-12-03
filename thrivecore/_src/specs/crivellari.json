@@ -1,0 +1,25 @@
+{
+ "slug": "crivellari",
+ "company": "Crivellari",
+ "first": "Andrea",
+ "fact": "Crivellari installa, conduce, manutiene e ripara impianti termici e di condizionamento ed è centro di assistenza autorizzato Riello per Padova",
+ "idea": "Immagino che i rapportini dei tecnici sugli interventi di assistenza Riello vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa, conduce, manutiene e ripara impianti termici e di condizionamento ed è centro di assistenza autorizzato Riello per Padova",
+   "url": "https://www.crivellari-riello-padova.it/",
+   "quote": "La nostra azienda è specializzata nell' installazione , conduzione (anche con delega di terzo responsabile), manutenzione e riparazione di impianti termici e di condizionamento. Siamo centro di assistenza autorizzato RIELLO per PADOVA e provincia."
+  },
+  {
+   "claim": "installa, conduce, manutiene e ripara impianti termici e di condizionamento ed è centro di assistenza autorizzato Riello per Padova",
+   "url": "https://www.crivellari-riello-padova.it/",
+   "quote": "Crivellari S.r.l. di Crivellari Mario & C. - Via C. Callegari, 42 Padova"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

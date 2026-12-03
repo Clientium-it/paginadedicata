@@ -1,0 +1,30 @@
+{
+ "slug": "vmc-italia",
+ "company": "VMC Italia",
+ "first": "Stefano",
+ "fact": "VMC Italia realizza impianti di ventilazione meccanica controllata, deumidificazione e climatizzazione ad aria con installazioni in tutta Italia",
+ "idea": "Immagino che il margine di ogni impianto di ventilazione meccanica si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti di ventilazione meccanica controllata, deumidificazione e climatizzazione ad aria con installazioni in tutta Italia",
+   "url": "https://www.vmcitalia.it/",
+   "quote": "VMC ITALIA, fondata nel 2002 a Zingonia di Verdellino (BG) da specialisti del settore, realizza impianti di ventilazione meccanica controllata"
+  },
+  {
+   "claim": "realizza impianti di ventilazione meccanica controllata, deumidificazione e climatizzazione ad aria con installazioni in tutta Italia",
+   "url": "https://www.vmcitalia.it/",
+   "quote": "crescendo da un raggio locale a installazioni in tutta la Penisola. Dal 2008 realizza direttamente i propri impianti, collaborando comunque con progettisti e installatori, e dal 2012 ha ampliato l’offerta includendo deumidificazione e climatizzazione ad aria."
+  },
+  {
+   "claim": "realizza impianti di ventilazione meccanica controllata, deumidificazione e climatizzazione ad aria con installazioni in tutta Italia",
+   "url": "https://www.vmcitalia.it/",
+   "quote": "Per imprese o immobiliari Soluzioni VMC facili da installare. Affidabilità e supporto, sempre. > Per installatori Tecnologia e innovazione per dare valore ai tuoi progetti. > Per progettisti"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

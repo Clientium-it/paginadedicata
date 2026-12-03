@@ -1,0 +1,25 @@
+{
+ "slug": "termoclima",
+ "company": "Termoclima",
+ "first": "Fabio",
+ "fact": "Termoclima realizza impianti di riscaldamento e climatizzazione, ristruttura bagni chiavi in mano e sostituisce vasche con box doccia",
+ "idea": "Immagino che il margine di ogni ristrutturazione bagno chiavi in mano si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti di riscaldamento e climatizzazione, ristruttura bagni chiavi in mano e sostituisce vasche con box doccia",
+   "url": "https://www.termoclimaimpianti.com/",
+   "quote": "Termoclima impianti srl dal 2001 è la boutique della termoidraulica che opera su Valenza e in provincia di Alessandria. Riscaldamento, climatizzazione, ristrutturazione bagni chiavi in mano, sostituzione vasca con box doccia"
+  },
+  {
+   "claim": "realizza impianti di riscaldamento e climatizzazione, ristruttura bagni chiavi in mano e sostituisce vasche con box doccia",
+   "url": "https://www.termoclimaimpianti.com/",
+   "quote": "Via dell'Artigianato, 15040 Pecetto di Valenza"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

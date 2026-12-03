@@ -1,0 +1,25 @@
+{
+ "slug": "santini-novelio-piu",
+ "company": "Santini Novelio Più",
+ "first": "Enrico",
+ "fact": "Santini Novelio Più realizza cantieri di termoidraulica e riqualificazione e progetta e gestisce centrali termiche assistite",
+ "idea": "Immagino che il margine di ogni cantiere di termoidraulica e riqualificazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza cantieri di termoidraulica e riqualificazione e progetta e gestisce centrali termiche assistite",
+   "url": "https://www.santininovelio.it/chi-siamo/",
+   "quote": "L’azienda Santini Novelio Più srl è la naturale evoluzione di un progetto ambizioso iniziato nel 1977 , quando Novelio Santini, classe 1945"
+  },
+  {
+   "claim": "realizza cantieri di termoidraulica e riqualificazione e progetta e gestisce centrali termiche assistite",
+   "url": "https://www.santininovelio.it/chi-siamo/",
+   "quote": "Da allora i cantieri di termoidraulica e riqualificazione portati a termine sono stati innumerevoli e l’azienda ha festeggiato lo scorso anno il milione di mc di gas fatti risparmiare alla clientela con la progettazione e la gestione attenta e qualificata delle centrali termiche assistite."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

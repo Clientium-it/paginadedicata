@@ -1,0 +1,25 @@
+{
+ "slug": "l-elettra",
+ "company": "L'Elettra",
+ "first": "Stefano",
+ "fact": "L'Elettra realizza e mantiene impianti tecnologici in ambito ospedaliero, civile e industriale, anche per istituti penitenziari e strutture militari",
+ "idea": "Immagino che i rapportini delle squadre fra cliniche e istituti penitenziari vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza e mantiene impianti tecnologici in ambito ospedaliero, civile e industriale, anche per istituti penitenziari e strutture militari",
+   "url": "http://www.lelettra.it/",
+   "quote": "Fondata da Luigi Trivisano nel 1994, l'Elettra Impiantistica snc e' una delle aziende di riferimento della provincia di Taranto, operante nella realizzazione e nella manutenzione di impianti tecnologici nell'ambito ospedaliero, civile ed industriale."
+  },
+  {
+   "claim": "realizza e mantiene impianti tecnologici in ambito ospedaliero, civile e industriale, anche per istituti penitenziari e strutture militari",
+   "url": "http://www.lelettra.it/",
+   "quote": "ISTITUTI PENITENZIARI Casa Circondariale Taranto, UEPE, Carcere Minorile Bari, Casa Circondariale Lecce STRUTTURE OSPEDALIERE Clinica Bernardini, Casa di cura Villa verde, Clinica Medical Laser, Clinica Ricre STRUTTURE MILITARI"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

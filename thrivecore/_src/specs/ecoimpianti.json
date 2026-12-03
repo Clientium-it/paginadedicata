@@ -1,0 +1,30 @@
+{
+ "slug": "ecoimpianti",
+ "company": "Ecoimpianti",
+ "first": "Giorgio",
+ "fact": "Ecoimpianti installa e mantiene impianti termoidraulici, a gas, elettrici e antincendio e realizza opere edili per clienti pubblici e privati",
+ "idea": "Immagino che i rapportini delle squadre di manutenzione impianti vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa e mantiene impianti termoidraulici, a gas, elettrici e antincendio e realizza opere edili per clienti pubblici e privati",
+   "url": "https://www.ecoimpiantisrl.info/",
+   "quote": "impianti termo-idraulici, impianti a gas, impianti elettrici e radiotelevisivi, impianti di sollevamento, impianti di protezione antincendio – con relativa loro manutenzione – nonché l’attività di realizzazione di opere edili, presso clientela pubblica e privata, operando finora su territorio interprovinciale della Puglia meridionale"
+  },
+  {
+   "claim": "installa e mantiene impianti termoidraulici, a gas, elettrici e antincendio e realizza opere edili per clienti pubblici e privati",
+   "url": "https://www.ecoimpiantisrl.info/",
+   "quote": "è stata costituita a Trepuzzi (LE) il 20.05.2003 dai fondatori Sigg. Bellinfante e Nuzzaci."
+  },
+  {
+   "claim": "installa e mantiene impianti termoidraulici, a gas, elettrici e antincendio e realizza opere edili per clienti pubblici e privati",
+   "url": "https://www.ecoimpiantisrl.info/",
+   "quote": "presso clientela pubblica e privata, operando finora su territorio interprovinciale della Puglia meridionale"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

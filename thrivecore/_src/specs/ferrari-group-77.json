@@ -1,0 +1,30 @@
+{
+ "slug": "ferrari-group-77",
+ "company": "Ferrari Group 77",
+ "first": "Ivano",
+ "fact": "Ferrari Group 77 progetta e realizza impianti elettrici e termoidraulici, rinnovabili, domotica e sicurezza chiavi in mano per abitazioni e aziende",
+ "idea": "Immagino che il margine di ogni progetto chiavi in mano si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza impianti elettrici e termoidraulici, rinnovabili, domotica e sicurezza chiavi in mano per abitazioni e aziende",
+   "url": "https://www.fg77.it/",
+   "quote": "Dal 1977 Ferrari Group 77 progetta e realizza impianti a Varese, Como e in Lombardia: impianti elettrici e termoidraulici, energie rinnovabili, domotica, sistemi di sicurezza"
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici e termoidraulici, rinnovabili, domotica e sicurezza chiavi in mano per abitazioni e aziende",
+   "url": "https://www.fg77.it/",
+   "quote": "Radici nel territorio Tradate, Varese e tutta la Lombardia."
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici e termoidraulici, rinnovabili, domotica e sicurezza chiavi in mano per abitazioni e aziende",
+   "url": "https://www.fg77.it/",
+   "quote": "sistemi di sicurezza e progetti chiavi in mano per abitazioni e aziende."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

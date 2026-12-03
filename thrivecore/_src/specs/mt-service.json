@@ -1,0 +1,25 @@
+{
+ "slug": "mt-service",
+ "company": "MT Service",
+ "first": "Matteo",
+ "fact": "MT Service offre assistenza tecnica autorizzata, manutenzione e riparazione di elettrodomestici, caldaie e climatizzatori a Catania e provincia",
+ "idea": "Immagino che i rapportini dei tecnici sugli interventi di assistenza vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "offre assistenza tecnica autorizzata, manutenzione e riparazione di elettrodomestici, caldaie e climatizzatori a Catania e provincia",
+   "url": "https://www.mtservicesrl.it/pagine/7-chi-siamo",
+   "quote": "MT Service Srl è il tuo centro di riferimento a Catania e provincia per l'assistenza tecnica autorizzata, la manutenzione e la riparazione di elettrodomestici, caldaie e sistemi di climatizzazione. Da oltre 50 anni operiamo nella nostra sede storica"
+  },
+  {
+   "claim": "offre assistenza tecnica autorizzata, manutenzione e riparazione di elettrodomestici, caldaie e climatizzatori a Catania e provincia",
+   "url": "https://www.mtservicesrl.it/pagine/7-chi-siamo",
+   "quote": "Via Novara 45/47 a Catania , unendo l'esperienza artigianale alle più moderne tecnologie di diagnosi. Il nostro staff, di oltre 20 addetti specializzati"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

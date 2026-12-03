@@ -1,0 +1,25 @@
+{
+ "slug": "padana-ascensori",
+ "company": "Padana Ascensori",
+ "first": "Francesco",
+ "fact": "Padana Ascensori fornisce ascensori chiavi in mano, dai permessi alle opere strutturali, con assistenza e manutenzione reperibile 24 ore su 24",
+ "idea": "Immagino che i rapportini dei manutentori di ascensori, fra interventi e reperibilità, vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "fornisce ascensori chiavi in mano, dai permessi alle opere strutturali, con assistenza e manutenzione reperibile 24 ore su 24",
+   "url": "https://padanaascensori.it/servizi.php",
+   "quote": "la fornitura di elevatori è \"chiavi in mano\", ovvero comprensiva di ogni dettaglio relativo all'installazione, che va dai permessi, alle opere strutturali, alla verniciatura. Anche dopo l'installazione, Padana Ascensori garantisce al cliente assistenza tecnica e manutenzione con reperibilità 24/24 ore."
+  },
+  {
+   "claim": "fornisce ascensori chiavi in mano, dai permessi alle opere strutturali, con assistenza e manutenzione reperibile 24 ore su 24",
+   "url": "https://padanaascensori.it/servizi.php",
+   "quote": "Padana Ascensori S.r.l. | Via Ernesto Rizzi 15/E, 20077 Melegnano (MI)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 4.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "urbani-impianti",
+ "company": "Urbani Impianti",
+ "first": "Mirko",
+ "fact": "Urbani Impianti progetta, installa e mantiene impianti idraulici ed elettrici civili e industriali",
+ "idea": "Immagino che il margine di ogni commessa di impianti idraulici ed elettrici si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e mantiene impianti idraulici ed elettrici civili e industriali",
+   "url": "http://urbaniimpianti.it/",
+   "quote": "di progettazione - installazione e manuntenzione di impianti civili e industriali idraulici - installazione e manuntenzione di impianti civili e industriali eletttrici"
+  },
+  {
+   "claim": "progetta, installa e mantiene impianti idraulici ed elettrici civili e industriali",
+   "url": "http://urbaniimpianti.it/",
+   "quote": "La Urbani Impianti S.r.l. nasce dalla storica ditta Urbani Antonio & C. Snc. fondata nel 1982"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

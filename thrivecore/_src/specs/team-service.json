@@ -1,0 +1,30 @@
+{
+ "slug": "team-service",
+ "company": "Team Service",
+ "first": "Gabriele",
+ "fact": "Team Service segue assistenza tecnica e manutenzione di impianti di riscaldamento e condizionamento come Servizio Tecnico Autorizzato Riello",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di riscaldamento e condizionamento vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "segue assistenza tecnica e manutenzione di impianti di riscaldamento e condizionamento come Servizio Tecnico Autorizzato Riello",
+   "url": "https://tsassistenza.it/chi-siamo/",
+   "quote": "Team Service nasce nel 1997 come Servizio Tecnico Autorizzato Riello, per l'assistenza tecnica e la manutenzione degli impianti di riscaldamento e condizionamento."
+  },
+  {
+   "claim": "segue assistenza tecnica e manutenzione di impianti di riscaldamento e condizionamento come Servizio Tecnico Autorizzato Riello",
+   "url": "https://tsassistenza.it/chi-siamo/",
+   "quote": "Oggi seguiamo famiglie e aziende di Vicenza, Padova e provincia dalle nostre due sedi: Montegalda e Abano Terme."
+  },
+  {
+   "claim": "segue assistenza tecnica e manutenzione di impianti di riscaldamento e condizionamento come Servizio Tecnico Autorizzato Riello",
+   "url": "https://tsassistenza.it/chi-siamo/",
+   "quote": "Oggi seguiamo famiglie e aziende di Vicenza, Padova e provincia"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

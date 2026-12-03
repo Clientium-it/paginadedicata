@@ -1,0 +1,20 @@
+{
+ "slug": "energy-project",
+ "company": "Energy Project",
+ "first": "Raja",
+ "fact": "Energy Project unisce carpenteria metallica, montaggi e coibentazioni civili e industriali di tubazioni e canali di ventilazione",
+ "idea": "Immagino che il margine di ogni commessa fra carpenteria e coibentazioni si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "unisce carpenteria metallica, montaggi e coibentazioni civili e industriali di tubazioni e canali di ventilazione",
+   "url": "https://www.energyproject-tv.it/about/",
+   "quote": "2008 dalla fusione di due società una operante nell’ambito delle costruzioni in carpenteria metallica e montaggi e l’altra già presente da anni nel panorama del Risparmio Energetico per le coibentazioni civili e Industriali di tubazioni e canali di ventilazione"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

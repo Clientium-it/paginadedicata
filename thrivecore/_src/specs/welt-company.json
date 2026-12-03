@@ -1,0 +1,30 @@
+{
+ "slug": "welt-company",
+ "company": "Welt Company",
+ "first": "Michele",
+ "fact": "Welt Company realizza impiantistica ed edilizia per il risparmio energetico, dal progetto al collaudo, per privati, aziende ed enti pubblici",
+ "idea": "Immagino che il margine di ogni intervento per il risparmio energetico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impiantistica ed edilizia per il risparmio energetico, dal progetto al collaudo, per privati, aziende ed enti pubblici",
+   "url": "https://www.weltcompany.com/",
+   "quote": "Dal 2009 realizziamo impiantistica ed edilizia per il risparmio energetico, dal progetto al collaudo."
+  },
+  {
+   "claim": "realizza impiantistica ed edilizia per il risparmio energetico, dal progetto al collaudo, per privati, aziende ed enti pubblici",
+   "url": "https://www.weltcompany.com/",
+   "quote": "Via per Agnona 5, Borgosesia (VC) 13011"
+  },
+  {
+   "claim": "realizza impiantistica ed edilizia per il risparmio energetico, dal progetto al collaudo, per privati, aziende ed enti pubblici",
+   "url": "https://www.weltcompany.com/",
+   "quote": "Offriamo soluzioni per privati, aziende ed enti pubblici"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 5.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

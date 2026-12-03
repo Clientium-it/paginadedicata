@@ -1,0 +1,30 @@
+{
+ "slug": "seab",
+ "company": "SEAB",
+ "first": "Nicholas",
+ "fact": "SEAB installa impianti elettrici industriali e civili, cabine di trasformazione e quadri per la distribuzione e l'automazione",
+ "idea": "Immagino che il margine di ogni impianto industriale o cabina di trasformazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "installa impianti elettrici industriali e civili, cabine di trasformazione e quadri per la distribuzione e l'automazione",
+   "url": "https://www.seabsrl.com/it/",
+   "quote": "La SEAB s.r.l. è un'azienda presente dal 1981 sul mercato dell'installazione di impianti elettrici industriali e civili, di cabine di trasformazione MT-BT, quadri per la distribuzione e per l'automazione."
+  },
+  {
+   "claim": "installa impianti elettrici industriali e civili, cabine di trasformazione e quadri per la distribuzione e l'automazione",
+   "url": "https://www.seabsrl.com/it/",
+   "quote": "così viene costruita l’attuale sede a Terruggia Monferrato. Durante questa crescita l’Azienda raggiunge innumerevoli successi nel campo dell’automazione industriale e civile, acquisendo clienti di caratura internazionale in diversi settori, ma con particolare specializzazione in quello della stampa di imballaggio flessibile."
+  },
+  {
+   "claim": "installa impianti elettrici industriali e civili, cabine di trasformazione e quadri per la distribuzione e l'automazione",
+   "url": "https://www.seabsrl.com/it/",
+   "quote": "Così SEAB ha cominciato ad essere il miglior PARTNER per le aziende più ambiziose nel settore della stampa di imballaggi flessibile e di riviste e nel settore cementizio."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

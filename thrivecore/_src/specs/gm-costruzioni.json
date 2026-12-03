@@ -1,0 +1,25 @@
+{
+ "slug": "gm-costruzioni",
+ "company": "GM Costruzioni",
+ "first": "Rosa",
+ "fact": "GM Costruzioni costruisce e ristruttura case, capannoni e strutture agricole in provincia di Brescia",
+ "idea": "Immagino che il margine di ogni casa o capannone si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "costruisce e ristruttura case, capannoni e strutture agricole in provincia di Brescia",
+   "url": "https://www.gmcostruzionisrl.it/",
+   "quote": "famiglia Gatti, in provincia di Brescia. Costruiamo e ristrutturiamo case, capannoni e strutture agricole"
+  },
+  {
+   "claim": "costruisce e ristruttura case, capannoni e strutture agricole in provincia di Brescia",
+   "url": "https://www.gmcostruzionisrl.it/",
+   "quote": "Impresa di famiglia dal 1958 G.M. Costruzioni s.r.l. dal 1997"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

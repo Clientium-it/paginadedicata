@@ -1,0 +1,30 @@
+{
+ "slug": "am-costruzioni",
+ "company": "AM Costruzioni",
+ "first": "Roberto",
+ "fact": "AM Costruzioni si occupa di ristrutturazioni e manutenzione di siti industriali per aziende e clienti privati",
+ "idea": "Immagino che i rapportini delle squadre sulle manutenzioni dei siti industriali vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "si occupa di ristrutturazioni e manutenzione di siti industriali per aziende e clienti privati",
+   "url": "https://www.amcostruzioni.biz/",
+   "quote": "un'impresa edile specializzata in ristrutturazioni e manutenzione di siti industriali. Siamo qui per offrire soluzioni di alta qualità e collaborazioni su misura per le vostre esigenze."
+  },
+  {
+   "claim": "si occupa di ristrutturazioni e manutenzione di siti industriali per aziende e clienti privati",
+   "url": "https://www.amcostruzioni.biz/",
+   "quote": "Dovei siamo: Piazza G. Matteotti, 32 15121 - Alessandria (AL)"
+  },
+  {
+   "claim": "si occupa di ristrutturazioni e manutenzione di siti industriali per aziende e clienti privati",
+   "url": "https://www.amcostruzioni.biz/",
+   "quote": "Desideriamo creare partnership solide con aziende e clienti privati in tutta Italia"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

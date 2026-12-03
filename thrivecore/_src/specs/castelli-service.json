@@ -1,0 +1,25 @@
+{
+ "slug": "castelli-service",
+ "company": "Castelli Service",
+ "first": "Enrico",
+ "fact": "Castelli Service progetta, installa e mantiene impianti tecnologici su misura per edifici pubblici e privati",
+ "idea": "Immagino che il margine di ogni impianto su misura si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e mantiene impianti tecnologici su misura per edifici pubblici e privati",
+   "url": "https://www.castelliservice.it/",
+   "quote": "Castelli Service Srl, opera da oltre 20 anni nel settore degli impianti civili e industriali , offrendo soluzioni su misura per edifici pubblici e privati. L’azienda è specializzata nella progettazione , installazione e manutenzione di impianti tecnologici"
+  },
+  {
+   "claim": "progetta, installa e mantiene impianti tecnologici su misura per edifici pubblici e privati",
+   "url": "https://www.castelliservice.it/",
+   "quote": "Siamo a Montecchio Maggiore e prestiamo servizio nelle province di Vicenza, Verona e Padova."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

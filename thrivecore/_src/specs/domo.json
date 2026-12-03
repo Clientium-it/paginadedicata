@@ -1,0 +1,25 @@
+{
+ "slug": "domo",
+ "company": "Domo",
+ "first": "Nicola",
+ "fact": "Domo lavora come impresa edile e impiantistica fra Cagliari e Milano",
+ "idea": "Immagino che il margine di ogni cantiere edile e impiantistico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "lavora come impresa edile e impiantistica fra Cagliari e Milano",
+   "url": "https://www.impresadomo.it/chi-siamo/",
+   "quote": "È un viaggio iniziato nel 2003 da due compagni di vita, Nicola e Barbara , fatto di tenacia, passione e perseveranza."
+  },
+  {
+   "claim": "lavora come impresa edile e impiantistica fra Cagliari e Milano",
+   "url": "https://www.impresadomo.it/chi-siamo/",
+   "quote": "Impresa edile e impiantistica Cagliari Via Paoli 10 - 09128 Milano Via Piave 26 - 20099 Sesto San Giovanni"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "accadueo",
+ "company": "Accadueo",
+ "first": "Stefano",
+ "fact": "Accadueo realizza impianti industriali come centrali termiche, centrali a vapore e camere bianche, oltre a idraulica civile per condomini",
+ "idea": "Immagino che il margine di ogni centrale termica o impianto industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti industriali come centrali termiche, centrali a vapore e camere bianche, oltre a idraulica civile per condomini",
+   "url": "https://www.accadueo-impianti.it/chi-siamo/",
+   "quote": "ci occupiamo di realizzazione e fornitura materiale per impianti industriali come centrali a vapore, centrali termiche, centrali ad acqua calda, camere bianche ed inoltre abbiamo un reparto che si occupa di idraulica civile per condomini e case private."
+  },
+  {
+   "claim": "realizza impianti industriali come centrali termiche, centrali a vapore e camere bianche, oltre a idraulica civile per condomini",
+   "url": "https://www.accadueo-impianti.it/chi-siamo/",
+   "quote": "Sede legale ed amministrativa Via Cascina Portico Seminario, S/N 24050 Calcinate (BG) Tel: 0354499708 Sede operativa: Via Prefabbricati, S/N 24057 Martinengo (BG)"
+  },
+  {
+   "claim": "realizza impianti industriali come centrali termiche, centrali a vapore e camere bianche, oltre a idraulica civile per condomini",
+   "url": "https://www.accadueo-impianti.it/chi-siamo/",
+   "quote": "Se quindi siete una ditta di progettazione di impianti industriali o civili, se siete una farmaceutica, una azienda chimica o comunque una azienda che necessita un impianto di idraulica industriale o civile"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

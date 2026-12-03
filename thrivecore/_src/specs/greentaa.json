@@ -1,0 +1,25 @@
+{
+ "slug": "greentaa",
+ "company": "Greentaa",
+ "first": "Matteo",
+ "fact": "Greentaa progetta, realizza e gestisce solo impianti fotovoltaici in tutta Italia, con un focus sulle Marche",
+ "idea": "Immagino che il margine di ogni impianto fotovoltaico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e gestisce solo impianti fotovoltaici in tutta Italia, con un focus sulle Marche",
+   "url": "https://www.greentaa.it/chi-siamo/",
+   "quote": "Il nostro know-how deriva da 10 anni di esperienza, continui aggiornamenti e un team di 20 persone che progettano, realizzano e gestiscono solo impianti fotovoltaici."
+  },
+  {
+   "claim": "progetta, realizza e gestisce solo impianti fotovoltaici in tutta Italia, con un focus sulle Marche",
+   "url": "https://www.greentaa.it/chi-siamo/",
+   "quote": "Operiamo su tutto il territorio nazionale con un focus privilegiato nella Regione Marche"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

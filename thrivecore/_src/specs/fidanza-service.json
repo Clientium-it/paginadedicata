@@ -1,0 +1,25 @@
+{
+ "slug": "fidanza-service",
+ "company": "Fidanza Service",
+ "first": "Davide",
+ "fact": "Fidanza Service si occupa della manutenzione di condizionatori e impianti termici ed è centro assistenza autorizzato Immergas e Westen",
+ "idea": "Immagino che i rapportini degli interventi di assistenza su caldaie e condizionatori vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "si occupa della manutenzione di condizionatori e impianti termici ed è centro assistenza autorizzato Immergas e Westen",
+   "url": "https://www.fidanzaservice.com/l-azienda",
+   "quote": "Dal 1982 Fidanza Service opera a Montesilvano e in tutta la provincia di Pescara nel campo della manutenzione di condizionatori e impianti termici di vario tipo."
+  },
+  {
+   "claim": "si occupa della manutenzione di condizionatori e impianti termici ed è centro assistenza autorizzato Immergas e Westen",
+   "url": "https://www.fidanzaservice.com/l-azienda",
+   "quote": "Attualmente la ditta di Montesilvano collabora con i marchi Immergas e Westen del gruppo Baxi per servizi di assistenza certificata e autorizzata dalle case madri."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "sacen",
+ "company": "SACEN",
+ "first": "Umberto",
+ "fact": "SACEN esegue restauro conservativo, consolidamento e rinforzo di strutture esistenti",
+ "idea": "Immagino che il margine di ogni intervento di consolidamento si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "esegue restauro conservativo, consolidamento e rinforzo di strutture esistenti",
+   "url": "https://www.sacen.it/restauri-risanamenti-strutturali/it/",
+   "quote": "RESTAURI E RISANAMENTI STRUTTURALI Restauro conservativo, consolidamento e rinforzo delle strutture esistenti. Dal 1977. Chi siamo I nostri brevetti Lavori eseguiti Contattaci SACEN IN NUMERI 49+ 49+ ANNI DI ATTIVITÀ 200+ 200+ INTERVENTI ESEGUITI"
+  },
+  {
+   "claim": "esegue restauro conservativo, consolidamento e rinforzo di strutture esistenti",
+   "url": "https://www.sacen.it/restauri-risanamenti-strutturali/it/",
+   "quote": "SEDE AMMINISTRATIVA NAPOLI (NA) Viale Colli Aminei, 279 80131 Napoli (NA) © OpenStreetMap contributors INDICAZIONI STRADALI SEDE OPERATIVA MINTURNO (LT) Via Marco Biagi, 6 Zona Industriale di Penitro 04026 Minturno (LT)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

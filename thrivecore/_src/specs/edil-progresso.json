@@ -1,0 +1,30 @@
+{
+ "slug": "edil-progresso",
+ "company": "Edil Progresso",
+ "first": "Giuseppe",
+ "fact": "Edil Progresso progetta e installa impianti elettrici civili e industriali e parchi fotovoltaici su terreni, serre ed edifici",
+ "idea": "Immagino che il margine di ogni parco fotovoltaico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e installa impianti elettrici civili e industriali e parchi fotovoltaici su terreni, serre ed edifici",
+   "url": "https://www.edilprogresso-oem.it/",
+   "quote": "Azienda specializzata nella progettazione e installazione di impianti elettrici civili e industriali nonche’ impianti di produzione di energia elettrica da fonti rinnovabili tra cui parchi fotovoltaici su terreni, serre ed edifici."
+  },
+  {
+   "claim": "progetta e installa impianti elettrici civili e industriali e parchi fotovoltaici su terreni, serre ed edifici",
+   "url": "https://www.edilprogresso-oem.it/",
+   "quote": "Edil Progresso O&M S.r.l. Via delle Begonie 2 92019 Sciacca (Ag)"
+  },
+  {
+   "claim": "progetta e installa impianti elettrici civili e industriali e parchi fotovoltaici su terreni, serre ed edifici",
+   "url": "https://www.edilprogresso-oem.it/",
+   "quote": "rappresenta un punto di riferimento per aziende e clienti privati"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

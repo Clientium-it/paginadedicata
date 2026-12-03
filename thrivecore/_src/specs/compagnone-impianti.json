@@ -1,0 +1,30 @@
+{
+ "slug": "compagnone-impianti",
+ "company": "Compagnone Impianti",
+ "first": "Mauro",
+ "fact": "Compagnone Impianti progetta, realizza e gestisce impianti termoidraulici, condizionatori e pannelli solari per hotel, ospedali, banche e industria",
+ "idea": "Immagino che il margine di ogni impianto termoidraulico, fra hotel, ospedali e industria, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e gestisce impianti termoidraulici, condizionatori e pannelli solari per hotel, ospedali, banche e industria",
+   "url": "https://www.compagnoneimpianti.com/",
+   "quote": "In particolare l’azienda progetta, realizza e gestisce impianti idraulici, termoidraulici, condizionatori, caldaie a condensazione, pannelli solari, fotovoltaici e speciali nei settori: residenziale, alberghiero, ospedaliero, bancario, commerciale, per comunità, industriale"
+  },
+  {
+   "claim": "progetta, realizza e gestisce impianti termoidraulici, condizionatori e pannelli solari per hotel, ospedali, banche e industria",
+   "url": "https://www.compagnoneimpianti.com/",
+   "quote": "SEDE Via Castagnevizza 45/B 00054 Fiumicino (RM)"
+  },
+  {
+   "claim": "progetta, realizza e gestisce impianti termoidraulici, condizionatori e pannelli solari per hotel, ospedali, banche e industria",
+   "url": "https://www.compagnoneimpianti.com/",
+   "quote": "nei settori: residenziale, alberghiero, ospedaliero, bancario, commerciale, per comunità, industriale e per applicazioni speciali."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

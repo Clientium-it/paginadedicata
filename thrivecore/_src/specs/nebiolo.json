@@ -1,0 +1,25 @@
+{
+ "slug": "nebiolo",
+ "company": "Nebiolo",
+ "first": "Fabrizio",
+ "fact": "Nebiolo realizza costruzioni civili, industriali e stradali per un numero crescente di clienti pubblici e privati",
+ "idea": "Immagino che il margine di ogni cantiere civile o stradale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza costruzioni civili, industriali e stradali per un numero crescente di clienti pubblici e privati",
+   "url": "https://www.nebiologiovannisrl.it/azienda-e-certificazioni.php",
+   "quote": "Dal 1930 siamo specializzati in costruzioni civili, industriali e stradali."
+  },
+  {
+   "claim": "realizza costruzioni civili, industriali e stradali per un numero crescente di clienti pubblici e privati",
+   "url": "https://www.nebiologiovannisrl.it/azienda-e-certificazioni.php",
+   "quote": "ci ha permesso di crescere e soddisfare un sempre maggior numero di clienti pubblici e privati."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

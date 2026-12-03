@@ -1,0 +1,30 @@
+{
+ "slug": "ascoop",
+ "company": "Ascoop",
+ "first": "Alessandro",
+ "fact": "Ascoop vende e installa ascensori ed elevatori, ne cura la manutenzione e ha più squadre sul territorio friulano",
+ "idea": "Immagino che i rapportini delle squadre di manutenzione ascensori vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "vende e installa ascensori ed elevatori, ne cura la manutenzione e ha più squadre sul territorio friulano",
+   "url": "https://ascoop.it/azienda/",
+   "quote": "La nostra azienda è specializzata in vendita e installazione di ascensori ed elevatori di qualità, nonché in interventi di manutenzione e assistenza. Progettiamo soluzioni su misura per qualsiasi esigenza: realizziamo nuovi impianti per edifici storici e per costruzioni avveniristiche"
+  },
+  {
+   "claim": "vende e installa ascensori ed elevatori, ne cura la manutenzione e ha più squadre sul territorio friulano",
+   "url": "https://ascoop.it/azienda/",
+   "quote": "La nostra struttura aziendale garantisce la presenza costante di più squadre Ascoop sul territorio delle province di Trieste, Gorizia, Udine e Pordenone."
+  },
+  {
+   "claim": "vende e installa ascensori ed elevatori, ne cura la manutenzione e ha più squadre sul territorio friulano",
+   "url": "https://ascoop.it/azienda/",
+   "quote": "La nostra Clientela, estesa su tutto il territorio del Friuli Venezia Giulia, annovera: Condomini Alberghi Strutture Sanitarie"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

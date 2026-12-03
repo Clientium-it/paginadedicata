@@ -1,0 +1,30 @@
+{
+ "slug": "geotecnica",
+ "company": "Geotecnica",
+ "first": "Annagrazia",
+ "fact": "Geotecnica progetta e realizza impianti per l'edilizia residenziale e industriale",
+ "idea": "Immagino che il margine di ogni impianto residenziale o industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza impianti per l'edilizia residenziale e industriale",
+   "url": "https://geotecnicasrl.it/chi-siamo/",
+   "quote": "I nostri impianti sono adatti sia all’edilizia residenziale che industriale, li progettiamo e realizziamo con l’obiettivo di soddisfare al meglio le esigenze dei nostri clienti"
+  },
+  {
+   "claim": "progetta e realizza impianti per l'edilizia residenziale e industriale",
+   "url": "https://geotecnicasrl.it/chi-siamo/",
+   "quote": "via Carolina Romani 32 20091 Bresso"
+  },
+  {
+   "claim": "progetta e realizza impianti per l'edilizia residenziale e industriale",
+   "url": "https://geotecnicasrl.it/chi-siamo/",
+   "quote": "Un supporto continuativo e affidabile per ogni tipo di realtà pubblica e privata"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

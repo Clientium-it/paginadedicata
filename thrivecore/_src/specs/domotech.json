@@ -1,0 +1,25 @@
+{
+ "slug": "domotech",
+ "company": "Domotech",
+ "first": "Alessandro",
+ "fact": "Domotech progetta, installa e mantiene impianti elettrici civili e industriali, fotovoltaici e antincendio, e realizza quadri di automazione",
+ "idea": "Immagino che il margine di ogni commessa, fra impianti elettrici e quadri di automazione, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e mantiene impianti elettrici civili e industriali, fotovoltaici e antincendio, e realizza quadri di automazione",
+   "url": "https://www.domotechimpianti.eu/",
+   "quote": "Dal 2007 progettiamo, installiamo ed eseguiamo manutenzioni su impianti elettrici civili ed industriali, impianti fotovoltaici, antincendio, antifurto e trasmissione dati. Presso la nostra sede realizziamo quadri di automazione"
+  },
+  {
+   "claim": "progetta, installa e mantiene impianti elettrici civili e industriali, fotovoltaici e antincendio, e realizza quadri di automazione",
+   "url": "https://www.domotechimpianti.eu/",
+   "quote": "Domotech srl, Loc. Zinepri, 33A -55027- Gallicano (LU)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

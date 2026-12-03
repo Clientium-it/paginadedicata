@@ -1,0 +1,30 @@
+{
+ "slug": "ma-ri-pa",
+ "company": "MA.RI.PA",
+ "first": "Marco",
+ "fact": "MA.RI.PA fornisce impianti ascensoristici a privati, aziende, attività commerciali, ospedali e strutture ricettive",
+ "idea": "Immagino che i rapportini dei tecnici sugli impianti ascensoristici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "fornisce impianti ascensoristici a privati, aziende, attività commerciali, ospedali e strutture ricettive",
+   "url": "https://www.maripa.eu/",
+   "quote": "Da 50 anni l’azienda MA.RI.PA. opera nel settore ascensoristico fornendo impianti per privati, aziende, attività commerciali, ospedali, strutture ricettive"
+  },
+  {
+   "claim": "fornisce impianti ascensoristici a privati, aziende, attività commerciali, ospedali e strutture ricettive",
+   "url": "https://www.maripa.eu/",
+   "quote": "Sede Legale e Sede Operativa Via De Gasperi n. 28 27020 - Fraz. Rotta Travacò Siccomario (PV)"
+  },
+  {
+   "claim": "fornisce impianti ascensoristici a privati, aziende, attività commerciali, ospedali e strutture ricettive",
+   "url": "https://www.maripa.eu/",
+   "quote": "A chi ci rivolgiamo Amministratori di condominio Privati Progettisti Imprese Edili Ospedali e case di riposo"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

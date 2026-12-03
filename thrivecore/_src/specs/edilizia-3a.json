@@ -1,0 +1,25 @@
+{
+ "slug": "edilizia-3a",
+ "company": "Edilizia 3A",
+ "first": "Salvatore",
+ "fact": "Edilizia 3A offre servizi che vanno dal restauro conservativo di edifici storici alla costruzione di infrastrutture pubbliche e private",
+ "idea": "Immagino che il margine di ogni ristrutturazione, per grandi aziende o privati, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "offre servizi che vanno dal restauro conservativo di edifici storici alla costruzione di infrastrutture pubbliche e private",
+   "url": "https://www.edilizia3a.it/chi-siamo/",
+   "quote": "Edilizia 3A offre una gamma completa di servizi che spaziano dal restauro conservativo di edifici storici e artistici"
+  },
+  {
+   "claim": "offre servizi che vanno dal restauro conservativo di edifici storici alla costruzione di infrastrutture pubbliche e private",
+   "url": "https://www.edilizia3a.it/chi-siamo/",
+   "quote": "alla costruzione di infrastrutture pubbliche e private"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 9.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3r.json)"
+}

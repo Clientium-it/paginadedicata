@@ -1,0 +1,30 @@
+{
+ "slug": "sangregorio",
+ "company": "Sangregorio",
+ "first": "Piero",
+ "fact": "Sangregorio gestisce lavori elettrici e termotecnici chiavi in mano, dalla progettazione all'esecuzione, anche con opere edili",
+ "idea": "Immagino che il margine di ogni commessa chiavi in mano si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "gestisce lavori elettrici e termotecnici chiavi in mano, dalla progettazione all'esecuzione, anche con opere edili",
+   "url": "https://sangregorioimpianti.it/",
+   "quote": "nasce nel 1980 a Lodi come azienda operante nel settore elettrico. Negli anni la società ha ampliato il proprio pacchetto offerte arrivando a gestire integralmente lavori elettrici e termotecnici chiavi in mano, dalla progettazione all’esecuzione"
+  },
+  {
+   "claim": "gestisce lavori elettrici e termotecnici chiavi in mano, dalla progettazione all'esecuzione, anche con opere edili",
+   "url": "https://sangregorioimpianti.it/",
+   "quote": "dalla progettazione all’esecuzione e completi di opere edili"
+  },
+  {
+   "claim": "gestisce lavori elettrici e termotecnici chiavi in mano, dalla progettazione all'esecuzione, anche con opere edili",
+   "url": "https://sangregorioimpianti.it/",
+   "quote": "servizi di progettazione impiantisca nel settore civile ed industriale, studi di fattibilità, consulenze nel campo energetico"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

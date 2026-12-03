@@ -1,0 +1,30 @@
+{
+ "slug": "t-green",
+ "company": "T-Green",
+ "first": "Cristian",
+ "fact": "T-Green installa impianti fotovoltaici per case e aziende in tutto il nord Italia",
+ "idea": "Immagino che i rapportini delle squadre che installano in tutto il nord Italia vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa impianti fotovoltaici per case e aziende in tutto il nord Italia",
+   "url": "https://www.tgreen.it/",
+   "quote": "T-Green installa impianti fotovoltaici in tutto il nord Italia 3195 impianti fotovoltaici in 13 anni"
+  },
+  {
+   "claim": "installa impianti fotovoltaici per case e aziende in tutto il nord Italia",
+   "url": "https://www.tgreen.it/",
+   "quote": "T-Green installa impianti fotovoltaici in tutto il nord Italia"
+  },
+  {
+   "claim": "installa impianti fotovoltaici per case e aziende in tutto il nord Italia",
+   "url": "https://www.tgreen.it/",
+   "quote": "Regala alla tua casa la capacità di utilizzare l’energia solare per il fabbisogno energetico della tua famiglia. Studieremo insieme a te la soluzione più adatta. Scopri le nostre soluzioni Grandi impianti fotovoltaici per l’azienda?"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 7.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

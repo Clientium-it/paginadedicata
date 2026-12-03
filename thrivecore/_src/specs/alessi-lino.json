@@ -1,0 +1,25 @@
+{
+ "slug": "alessi-lino",
+ "company": "Alessi Lino",
+ "first": "Alessi",
+ "fact": "Alessi Lino realizza, progetta e mantiene impianti elettrici, idraulici e di condizionamento civili e industriali a Milano",
+ "idea": "Immagino che i rapportini delle manutenzioni elettriche e idrauliche vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza, progetta e mantiene impianti elettrici, idraulici e di condizionamento civili e industriali a Milano",
+   "url": "https://www.alessilino.it/chi-siamo/",
+   "quote": "La nostra Azienda opera nel settore degli Impianti Elettrici, Idraulici e di Condizionamento, ha sede in Via Baldinucci 3/C in Milano e svolge attività di manutenzione, realizzazione e progettazione di impianti civili, industriali,"
+  },
+  {
+   "claim": "realizza, progetta e mantiene impianti elettrici, idraulici e di condizionamento civili e industriali a Milano",
+   "url": "https://www.alessilino.it/chi-siamo/",
+   "quote": "Oggi la Alessi Lino S.r.l. si presenta sul mercato con un gruppo composto da 10 addetti ed un parco macchine composto da 6 automezzi."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

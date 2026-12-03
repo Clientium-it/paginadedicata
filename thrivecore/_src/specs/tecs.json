@@ -1,0 +1,30 @@
+{
+ "slug": "tecs",
+ "company": "TECS",
+ "first": "Antonio",
+ "fact": "TECS installa e ripara caldaie e condizionatori e gestisce centrali termiche per edifici pubblici, condomini e aziende",
+ "idea": "Immagino che i rapportini dei tecnici su caldaie e centrali termiche vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa e ripara caldaie e condizionatori e gestisce centrali termiche per edifici pubblici, condomini e aziende",
+   "url": "https://www.tecsweb.it/",
+   "quote": "Riparazione, manutenzione, controllo fumi, vendita e installazione di caldaie e condizionatori, fotovoltaico, in tutta la provincia."
+  },
+  {
+   "claim": "installa e ripara caldaie e condizionatori e gestisce centrali termiche per edifici pubblici, condomini e aziende",
+   "url": "https://www.tecsweb.it/",
+   "quote": "Oltre 15.000 clienti serviti, una sede in Via Brancati e una a San Nullo."
+  },
+  {
+   "claim": "installa e ripara caldaie e condizionatori e gestisce centrali termiche per edifici pubblici, condomini e aziende",
+   "url": "https://www.tecsweb.it/",
+   "quote": "Facciamo e gestiamo centrali termiche di ogni potenza, anche con caldaie a vapore, impianti di climatizzazione industriale e fotovoltaico per edifici pubblici, condomini e aziende."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

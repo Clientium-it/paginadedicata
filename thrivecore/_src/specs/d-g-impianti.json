@@ -1,0 +1,25 @@
+{
+ "slug": "d-g-impianti",
+ "company": "D&G Impianti",
+ "first": "Luca",
+ "fact": "D&G Impianti lavora nell'automazione e nell'impiantistica con un centro operativo a Lumezzane fatto di magazzino e uffici",
+ "idea": "Immagino che il margine di ogni commessa di impiantistica e automazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "lavora nell'automazione e nell'impiantistica con un centro operativo a Lumezzane fatto di magazzino e uffici",
+   "url": "https://www.degimpiantielettrici.it/chi-siamo/",
+   "quote": "Attualmente, vanta un team di 25 dipendenti altamente specializzati nelle aree di automazione e impiantistica."
+  },
+  {
+   "claim": "lavora nell'automazione e nell'impiantistica con un centro operativo a Lumezzane fatto di magazzino e uffici",
+   "url": "https://www.degimpiantielettrici.it/chi-siamo/",
+   "quote": "L’azienda ha investito nella costruzione di un moderno centro operativo a Lumezzane, comprendente 1500 metri quadrati di magazzino e 500 metri quadrati di uffici."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 4.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

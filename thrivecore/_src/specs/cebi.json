@@ -1,0 +1,30 @@
+{
+ "slug": "cebi",
+ "company": "Cebi",
+ "first": "Mario",
+ "fact": "Cebi progetta, realizza e assiste sistemi di automazione ingressi, controllo accessi e videosorveglianza",
+ "idea": "Immagino che i rapportini degli interventi di assistenza su automazioni e videosorveglianza vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e assiste sistemi di automazione ingressi, controllo accessi e videosorveglianza",
+   "url": "https://www.cebi.it/azienda/",
+   "quote": "Dalla sua costituzione l’azienda ha avuto un rapido e costante sviluppo nella realizzazione di impianti tecnologici e, in particolare, nell’attività di progettazione, realizzazione e assistenza tecnica di sistemi di automazione ingressi, controllo accessi e videosorveglianza."
+  },
+  {
+   "claim": "progetta, realizza e assiste sistemi di automazione ingressi, controllo accessi e videosorveglianza",
+   "url": "https://www.cebi.it/azienda/",
+   "quote": "Sede Cebi Srl – Via Casilina 1609 Roma – Faac Partner"
+  },
+  {
+   "claim": "progetta, realizza e assiste sistemi di automazione ingressi, controllo accessi e videosorveglianza",
+   "url": "https://www.cebi.it/azienda/",
+   "quote": "passiva ( grate, porte corazzate, blindature, panic room ) di abitazioni, condomini, aziende, industrie, scuole, alberghi;"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

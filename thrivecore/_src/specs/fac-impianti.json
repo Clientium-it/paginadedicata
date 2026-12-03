@@ -1,0 +1,25 @@
+{
+ "slug": "fac-impianti",
+ "company": "FAC Impianti",
+ "first": "Rino",
+ "fact": "FAC Impianti realizza impianti civili e industriali di condizionamento, riscaldamento, refrigerazione, antincendio e aria compressa",
+ "idea": "Immagino che il margine di ogni impianto industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti civili e industriali di condizionamento, riscaldamento, refrigerazione, antincendio e aria compressa",
+   "url": "https://facimpianti.it/servizi.html",
+   "quote": "L'azienda si è specializzata nella realizzazione di impianti civili ed industriali: condizionamento, riscaldamento e refrigerazione; centrali termiche e frigorifere; idrico - sanitario; antincendio; aria compressa;"
+  },
+  {
+   "claim": "realizza impianti civili e industriali di condizionamento, riscaldamento, refrigerazione, antincendio e aria compressa",
+   "url": "https://facimpianti.it/servizi.html",
+   "quote": "Sede Legale: Via per Fara Olivana, 26 - 24050 COVO (BG) (+39) 0363.93464 info@facimpianti.it Magazzino centrale: Via SS Filippo e Giacomo - 24050 COVO (BG) Magazzino operativo: Via Senatore Simonetta, 26/B - 20867 CAPONAGO (MB)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 4.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

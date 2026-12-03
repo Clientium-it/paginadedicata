@@ -1,0 +1,25 @@
+{
+ "slug": "zanocco",
+ "company": "Zanocco",
+ "first": "Pietro",
+ "fact": "Zanocco realizza impianti elettrici civili e industriali, con clienti e impianti installati in Europa, Cina, India e America",
+ "idea": "Immagino che il margine di ogni commessa, soprattutto all'estero, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici civili e industriali, con clienti e impianti installati in Europa, Cina, India e America",
+   "url": "https://zanocco.net/",
+   "quote": "Nel 1990 nasce, nell’autorimessa sotto casa, la ZANOCCO, ditta individuale, a Verzuolo (CN), per la realizzazione di impianti elettrici civili e industriali."
+  },
+  {
+   "claim": "realizza impianti elettrici civili e industriali, con clienti e impianti installati in Europa, Cina, India e America",
+   "url": "https://zanocco.net/",
+   "quote": "Zanocco SMI in qualità di realtà internazionale, con clienti e impianti installati in tutta Europa, Cina, India e America"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

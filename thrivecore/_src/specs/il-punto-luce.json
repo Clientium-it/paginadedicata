@@ -1,0 +1,25 @@
+{
+ "slug": "il-punto-luce",
+ "company": "Il Punto Luce",
+ "first": "Marco",
+ "fact": "Il Punto Luce si occupa di impianti elettrici civili, industriali, speciali e di condizionamento su tutto il territorio nazionale",
+ "idea": "Immagino che il margine di ogni commessa seguita in giro per l'Italia si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "si occupa di impianti elettrici civili, industriali, speciali e di condizionamento su tutto il territorio nazionale",
+   "url": "https://www.ilpuntoluce.com/chi-siamo/",
+   "quote": "Il PUNTO LUCE srl si occupa di impianti elettrici civili, industriali, speciali, e condizionamento operando su tutto il territorio nazionale."
+  },
+  {
+   "claim": "si occupa di impianti elettrici civili, industriali, speciali e di condizionamento su tutto il territorio nazionale",
+   "url": "https://www.ilpuntoluce.com/chi-siamo/",
+   "quote": "IL PUNTO LUCE S.r.l. Via Sergio Bresciani, 5, 25124 BRESCIA (BS)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 4.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "cositt",
+ "company": "COSITT",
+ "first": "Gianni",
+ "fact": "COSITT realizza impianti elettrici civili e industriali e sistemi di sicurezza per abitazioni, aziende e banche",
+ "idea": "Immagino che il margine di ogni impianto elettrico e di sicurezza si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici civili e industriali e sistemi di sicurezza per abitazioni, aziende e banche",
+   "url": "https://www.cosittimpianti.com/",
+   "quote": "COSITT Impianti è un punto di riferimento nella realizzazione di impianti elettrici civili e industriali , sistemi tecnologici avanzati e soluzioni integrate per abitazioni, aziende e attività commerciali. Da oltre vent’anni"
+  },
+  {
+   "claim": "realizza impianti elettrici civili e industriali e sistemi di sicurezza per abitazioni, aziende e banche",
+   "url": "https://www.cosittimpianti.com/",
+   "quote": "Via Po 16 int.8 - Loc. Pian dei Mori 53018 Sovicille (SI)"
+  },
+  {
+   "claim": "realizza impianti elettrici civili e industriali e sistemi di sicurezza per abitazioni, aziende e banche",
+   "url": "https://www.cosittimpianti.com/",
+   "quote": "I nostri servizi per privati Mettiamo al centro la sicurezza della tua casa e dei tuoi cari Button per aziende Più tranquillità in uffici e negozi grazie ai nostri sistemi di sicurezza Button per banche"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

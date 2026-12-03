@@ -1,0 +1,30 @@
+{
+ "slug": "sarf",
+ "company": "SARF",
+ "first": "Adriano",
+ "fact": "SARF progetta, realizza e installa impianti antincendio per depositi logistici, magazzini intensivi, centri commerciali e ospedali",
+ "idea": "Immagino che il margine di ogni impianto antincendio, dal magazzino all'ospedale, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e installa impianti antincendio per depositi logistici, magazzini intensivi, centri commerciali e ospedali",
+   "url": "https://sarfantincendio.it/azienda.php",
+   "quote": "dal 1988, si trova nel comune di Presezzo (Bg) nel proprio stabilimento dove attrezzature all'avanguardia permettono di realizzare impianti di qualità in maniera veloce e professionale. Progetta, realizza ed installa impianti antincendio"
+  },
+  {
+   "claim": "progetta, realizza e installa impianti antincendio per depositi logistici, magazzini intensivi, centri commerciali e ospedali",
+   "url": "https://sarfantincendio.it/azienda.php",
+   "quote": "SARF è un'azienda che opera nel territorio nazionale dal 1988, si trova nel comune di Presezzo (Bg) nel proprio stabilimento"
+  },
+  {
+   "claim": "progetta, realizza e installa impianti antincendio per depositi logistici, magazzini intensivi, centri commerciali e ospedali",
+   "url": "https://sarfantincendio.it/azienda.php",
+   "quote": "Impianti antincendio a protezione di: • Depositi Logistica • Magazzini Intensivi • Parcheggi interrati • Centri Commerciali • Banche • Istituti Scolastici • Musei • Ospedali"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 13.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

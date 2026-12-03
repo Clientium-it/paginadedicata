@@ -1,0 +1,30 @@
+{
+ "slug": "icea",
+ "company": "Icea",
+ "first": "Corrado",
+ "fact": "Icea realizza impianti elettrici, di sicurezza e di illuminazione pubblica, oltre a opere edili, a Cagliari e provincia",
+ "idea": "Immagino che il margine di ogni commessa, fra impianti e opere edili per enti pubblici e privati, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici, di sicurezza e di illuminazione pubblica, oltre a opere edili, a Cagliari e provincia",
+   "url": "https://iceaimpianti.com/azienda-edile-e-impiantistica-cagliari/",
+   "quote": "Icea è il vostro partner a 360° per tutte le attività di edilizia e impiantistica a Cagliari e provincia. Impianti elettrici, sistemi di sicurezza, impianti speciali, impianti di supervisione, impianti di illuminazione pubblica"
+  },
+  {
+   "claim": "realizza impianti elettrici, di sicurezza e di illuminazione pubblica, oltre a opere edili, a Cagliari e provincia",
+   "url": "https://iceaimpianti.com/azienda-edile-e-impiantistica-cagliari/",
+   "quote": "Nata alla fine del 1995, Icea Impianti ha sempre avuto come mission quella di affermarsi in un mercato ad alto valore aggiunto"
+  },
+  {
+   "claim": "realizza impianti elettrici, di sicurezza e di illuminazione pubblica, oltre a opere edili, a Cagliari e provincia",
+   "url": "https://iceaimpianti.com/azienda-edile-e-impiantistica-cagliari/",
+   "quote": "intervenendo e collaborando con enti pubblici e privati, azienda del terziario avanzato ed aziende industriali e commerciali a capitale privato, pubblico e misto"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

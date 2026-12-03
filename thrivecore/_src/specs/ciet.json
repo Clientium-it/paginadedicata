@@ -1,0 +1,30 @@
+{
+ "slug": "ciet",
+ "company": "CIET",
+ "first": "Massimiliano",
+ "fact": "CIET progetta, realizza e mantiene impianti industriali, domotici e fotovoltaici per aziende, enti pubblici e privati con cantieri in tutta Italia",
+ "idea": "Immagino che il margine di ogni cantiere sparso per l'Italia si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e mantiene impianti industriali, domotici e fotovoltaici per aziende, enti pubblici e privati con cantieri in tutta Italia",
+   "url": "https://www.cietimpiantistica.it/",
+   "quote": "Da oltre cinquant'anni progettiamo, realizziamo e manteniamo impianti industriali, domotici e fotovoltaici."
+  },
+  {
+   "claim": "progetta, realizza e mantiene impianti industriali, domotici e fotovoltaici per aziende, enti pubblici e privati con cantieri in tutta Italia",
+   "url": "https://www.cietimpiantistica.it/",
+   "quote": "Afragola (Napoli), cantieri in tutta Italia"
+  },
+  {
+   "claim": "progetta, realizza e mantiene impianti industriali, domotici e fotovoltaici per aziende, enti pubblici e privati con cantieri in tutta Italia",
+   "url": "https://www.cietimpiantistica.it/",
+   "quote": "Impianti elettrici e speciali per aziende, enti pubblici e privati"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

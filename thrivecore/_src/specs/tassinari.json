@@ -1,0 +1,25 @@
+{
+ "slug": "tassinari",
+ "company": "Tassinari",
+ "first": "Riccardo",
+ "fact": "Tassinari si occupa di ascensori, montacarichi e montavivande, con trasformazioni, riparazioni e manutenzioni",
+ "idea": "Immagino che i rapportini dei tecnici su riparazioni e manutenzioni degli ascensori vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "si occupa di ascensori, montacarichi e montavivande, con trasformazioni, riparazioni e manutenzioni",
+   "url": "http://tassinari.it/",
+   "quote": "ASCENSORI - IMPIANTI OLEODINAMICI MONTACARICHI MONTAVIVANDE - MONTAPACCHI TRASFORMAZIONI - RIPARAZIONI - MANUTENZIONI"
+  },
+  {
+   "claim": "si occupa di ascensori, montacarichi e montavivande, con trasformazioni, riparazioni e manutenzioni",
+   "url": "http://tassinari.it/",
+   "quote": "20129 Milano - Via P. Calvi, n°15"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "gs-termica",
+ "company": "GS Termica",
+ "first": "Giacomo",
+ "fact": "GS Termica realizza impianti di condizionamento, riscaldamento, idrosanitari e antincendio",
+ "idea": "Immagino che il margine di ogni impianto di condizionamento e antincendio si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti di condizionamento, riscaldamento, idrosanitari e antincendio",
+   "url": "https://gstermica.com/",
+   "quote": "Dal 1995, GS Termica è sinonimo di serietà e professionalità nella realizzazione di impianti di condizionamento, riscaldamento, idrosanitari e antincendio."
+  },
+  {
+   "claim": "realizza impianti di condizionamento, riscaldamento, idrosanitari e antincendio",
+   "url": "https://gstermica.com/",
+   "quote": "GS TERMICA S.r.l. Via Caduti del lavoro 28 60131 Ancona - (AN)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

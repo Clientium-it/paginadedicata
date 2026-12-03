@@ -1,0 +1,25 @@
+{
+ "slug": "vactis",
+ "company": "Vactis",
+ "first": "Vittorio",
+ "fact": "Vactis raffredda sale TLC e data center con sistemi di free cooling intelligenti",
+ "idea": "Immagino che il margine di ogni impianto di free cooling per data center si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "raffredda sale TLC e data center con sistemi di free cooling intelligenti",
+   "url": "https://www.vactis.it/la-nostra-storia/",
+   "quote": "Vactis nasce nel 2016 con la realizzazione del RotoKalt, il primo prototipo di sistema free cooling intelligente e di facile utilizzo."
+  },
+  {
+   "claim": "raffredda sale TLC e data center con sistemi di free cooling intelligenti",
+   "url": "https://www.vactis.it/la-nostra-storia/",
+   "quote": "Siamo specializzati nel raffreddare sale TLC e data center con l’uso della tecnologia Free Cooling"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

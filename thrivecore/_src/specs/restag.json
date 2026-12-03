@@ -1,0 +1,30 @@
+{
+ "slug": "restag",
+ "company": "Restag",
+ "first": "Celestino",
+ "fact": "Restag realizza impianti fotovoltaici, a biogas, microeolici e geotermici nel settore delle energie rinnovabili",
+ "idea": "Immagino che il margine di ogni impianto a biogas o fotovoltaico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti fotovoltaici, a biogas, microeolici e geotermici nel settore delle energie rinnovabili",
+   "url": "https://www.restag.com/",
+   "quote": "La Restag è attiva dal 2010 nel settore delle energie rinnovabili, ed ha realizzato in questo campo"
+  },
+  {
+   "claim": "realizza impianti fotovoltaici, a biogas, microeolici e geotermici nel settore delle energie rinnovabili",
+   "url": "https://www.restag.com/",
+   "quote": "specializzata in impianti Fotovoltaici, a Biogas, Solare termici, Microeolici, Microidroelettrici, di Cogenerazione e di Riscaldamento/raffrescamento a bassa entalpia accoppiato alla Geotermia."
+  },
+  {
+   "claim": "realizza impianti fotovoltaici, a biogas, microeolici e geotermici nel settore delle energie rinnovabili",
+   "url": "https://www.restag.com/",
+   "quote": "Operiamo come GPO (Group Purchasing Organization) nelle industrie per l’ energia, oil& gas, chimica e petrolchimica"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 7.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

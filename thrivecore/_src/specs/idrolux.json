@@ -1,0 +1,25 @@
+{
+ "slug": "idrolux",
+ "company": "Idrolux",
+ "first": "Ivan",
+ "fact": "Idrolux realizza impianti elettrici, idraulici e termosanitari sia in campo civile che industriale",
+ "idea": "Immagino che il margine di ogni impianto termosanitario si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici, idraulici e termosanitari sia in campo civile che industriale",
+   "url": "https://idroluximpianti.it/chi-siamo",
+   "quote": "L’Azienda, nata nel 1994, ha visto nel corso degli anni un incremento costante di attività e fatturato (sia nel campo civile che in quello industriale) degli impianti elettrici, idraulici e termosanitari."
+  },
+  {
+   "claim": "realizza impianti elettrici, idraulici e termosanitari sia in campo civile che industriale",
+   "url": "https://idroluximpianti.it/chi-siamo",
+   "quote": "Idrolux Impianti srl, via della Tecnica 9/b, 41051 Castelnuovo Rangone (MO)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 4.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

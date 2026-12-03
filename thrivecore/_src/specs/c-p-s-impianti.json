@@ -1,0 +1,25 @@
+{
+ "slug": "c-p-s-impianti",
+ "company": "C.P.S. Impianti",
+ "first": "Piero",
+ "fact": "C.P.S. Impianti progetta e installa impianti elettrici industriali e civili in tutta l'area piemontese con squadre automunite",
+ "idea": "Immagino che i rapportini delle squadre sui cantieri piemontesi vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta e installa impianti elettrici industriali e civili in tutta l'area piemontese con squadre automunite",
+   "url": "https://www.cpsimpianti.it/chi-siamo/",
+   "quote": "La C.P.S. Impianti S.r.l. progetta e installa impianti elettrici dal 1995 ."
+  },
+  {
+   "claim": "progetta e installa impianti elettrici industriali e civili in tutta l'area piemontese con squadre automunite",
+   "url": "https://www.cpsimpianti.it/chi-siamo/",
+   "quote": "Il personale operativo è composto da n. 8 squadre automunite in grado di operare agevolmente in tutta l’area piemontese nell’impiantistica industriale e civile."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

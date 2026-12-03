@@ -1,0 +1,30 @@
+{
+ "slug": "didatto",
+ "company": "Didatto",
+ "first": "Lucio",
+ "fact": "Didatto vende e installa stufe, caldaie, camini e climatizzatori e cura l'assistenza sugli impianti termici",
+ "idea": "Immagino che i rapportini dei tecnici su assistenza e manutenzione degli impianti termici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "vende e installa stufe, caldaie, camini e climatizzatori e cura l'assistenza sugli impianti termici",
+   "url": "https://www.didatto.it/",
+   "quote": "Offriamo: Vendita e installazione di stufe, termostufe, caldaie, camini, climatizzatori e sistemi energetici efficienti; Assistenza e manutenzione su impianti termici (gas, legna, pellet)"
+  },
+  {
+   "claim": "vende e installa stufe, caldaie, camini e climatizzatori e cura l'assistenza sugli impianti termici",
+   "url": "https://www.didatto.it/",
+   "quote": "A Fino Mornasco (CO) , Didatto SRL ti accoglie in uno spazio espositivo di 300 metri quadrati"
+  },
+  {
+   "claim": "vende e installa stufe, caldaie, camini e climatizzatori e cura l'assistenza sugli impianti termici",
+   "url": "https://www.didatto.it/",
+   "quote": "Servizio dedicato a privati e industrie del polo brianzolo."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

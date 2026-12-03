@@ -1,0 +1,30 @@
+{
+ "slug": "project-impianti",
+ "company": "Project Impianti",
+ "first": "Osvaldo",
+ "fact": "Project Impianti realizza impianti elettrici speciali e di sicurezza per aziende e privati, gestendo commesse sia locali che nazionali",
+ "idea": "Immagino che il margine di ogni commessa di impianti elettrici, locale o nazionale, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici speciali e di sicurezza per aziende e privati, gestendo commesse sia locali che nazionali",
+   "url": "https://www.projectimpianti.it/",
+   "quote": "Project Impianti , fondata nel 1983 dall’imprenditore Osvaldo Caslini, è un punto di riferimento per le aziende e i privati che cercano soluzioni efficienti, smart e sostenibili nell’ambito degli impianti elettrici speciali e di sicurezza ."
+  },
+  {
+   "claim": "realizza impianti elettrici speciali e di sicurezza per aziende e privati, gestendo commesse sia locali che nazionali",
+   "url": "https://www.projectimpianti.it/",
+   "quote": "Dalla sede di Brusaporto vengono gestite commesse sia a livello locale che nazionale."
+  },
+  {
+   "claim": "realizza impianti elettrici speciali e di sicurezza per aziende e privati, gestendo commesse sia locali che nazionali",
+   "url": "https://www.projectimpianti.it/",
+   "quote": "è un punto di riferimento per le aziende e i privati che cercano soluzioni efficienti, smart e sostenibili"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "ballatori-costruzioni",
+ "company": "Ballatori Costruzioni",
+ "first": "Mattia",
+ "fact": "Ballatori Costruzioni costruisce e ristruttura abitazioni in tutto il Centro Italia",
+ "idea": "Immagino che il margine di ogni cantiere residenziale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "costruisce e ristruttura abitazioni in tutto il Centro Italia",
+   "url": "https://ballatoricostruzioni.it/",
+   "quote": "Da oltre 50 anni, Ballatori Costruzioni opera in tutto il Centro Italia , specializzandosi nella costruzione e ristrutturazione di abitazioni."
+  },
+  {
+   "claim": "costruisce e ristruttura abitazioni in tutto il Centro Italia",
+   "url": "https://ballatoricostruzioni.it/",
+   "quote": "Dove siamo Via Salaria 81, Spinetoli (AP) – 63078"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

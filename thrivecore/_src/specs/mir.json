@@ -1,0 +1,25 @@
+{
+ "slug": "mir",
+ "company": "MIR",
+ "first": "Umberto",
+ "fact": "MIR gestisce impianti di riscaldamento, acqua calda sanitaria e trattamento acqua, con conduzione e manutenzione di centrali termiche",
+ "idea": "Immagino che i rapportini delle manutenzioni sulle centrali termiche vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "gestisce impianti di riscaldamento, acqua calda sanitaria e trattamento acqua, con conduzione e manutenzione di centrali termiche",
+   "url": "https://www.mirtecnologie.com/it/chi-siamo",
+   "quote": "La M.I.R. s.r.l. si occupa della gestione di impianti di riscaldamento, di produzione di acqua calda sanitaria e sistemi di trattamento acqua, con particolare riferimento ai servizi di conduzione e manutenzione di centrali termiche con potenza termica non inferiore ai 35 KW."
+  },
+  {
+   "claim": "gestisce impianti di riscaldamento, acqua calda sanitaria e trattamento acqua, con conduzione e manutenzione di centrali termiche",
+   "url": "https://www.mirtecnologie.com/it/chi-siamo",
+   "quote": "Via Primo Maggio, 15 - 06054, Zona P.i.p Via Tuderte PG"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

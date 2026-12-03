@@ -1,0 +1,30 @@
+{
+ "slug": "itaa",
+ "company": "ITAA",
+ "first": "Guglielmo",
+ "fact": "ITAA progetta, realizza, mantiene e gestisce impianti tecnologici per strutture civili, industriali, alberghiere, farmaceutiche e ospedaliere",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti in ospedali e alberghi vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza, mantiene e gestisce impianti tecnologici per strutture civili, industriali, alberghiere, farmaceutiche e ospedaliere",
+   "url": "https://www.itaasrl.com/chi-siamo/",
+   "quote": "la società si occupa di progettazione, realizzazione, manutenzione e gestione di “impianti tecnologici” a servizio delle strutture in ambito civile, industriale, terziario, alberghiero, commerciale, alimentare, chimico, farmaceutico ed ospedaliero, fornisce inoltre “servizi ambientali” legati alla qualità dell’aria e dell’acqua"
+  },
+  {
+   "claim": "progetta, realizza, mantiene e gestisce impianti tecnologici per strutture civili, industriali, alberghiere, farmaceutiche e ospedaliere",
+   "url": "https://www.itaasrl.com/chi-siamo/",
+   "quote": "Sede Legale Via Uberto Visconti di Modrone, 18 | 20122 Milano tel. 02/780808 | Mail itaa@legalmail.it Punto Operativo – Luogo di Spedizione merce Viale Marconi 112/114 | 20015 Parabiago (MI)"
+  },
+  {
+   "claim": "progetta, realizza, mantiene e gestisce impianti tecnologici per strutture civili, industriali, alberghiere, farmaceutiche e ospedaliere",
+   "url": "https://www.itaasrl.com/chi-siamo/",
+   "quote": "a servizio delle strutture in ambito civile, industriale, terziario, alberghiero, commerciale, alimentare, chimico, farmaceutico ed ospedaliero"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

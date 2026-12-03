@@ -1,0 +1,25 @@
+{
+ "slug": "cima-ascensori",
+ "company": "Cima Ascensori",
+ "first": "Teresa",
+ "fact": "Cima Ascensori progetta, costruisce e installa ascensori, montacarichi e impianti per disabili",
+ "idea": "Immagino che il margine di ogni ascensore installato si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, costruisce e installa ascensori, montacarichi e impianti per disabili",
+   "url": "https://www.cimascensori.it/chi-siamo-2/",
+   "quote": "progettazione, costruzione ed installazione di ascensori, montacarichi e impianti per disabili"
+  },
+  {
+   "claim": "progetta, costruisce e installa ascensori, montacarichi e impianti per disabili",
+   "url": "https://www.cimascensori.it/chi-siamo-2/",
+   "quote": "creazione di filiali a Treviso, Rovigo, Pordenone e Udine. La Cima cresce rapidamente è riesce a produrre ed installare in poco tempo oltre 3000 impianti."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "termobiesse",
+ "company": "Termobiesse",
+ "first": "Emiliano",
+ "fact": "Termobiesse offre consulenza, vendita, gestione e assistenza di sistemi di climatizzazione per abitazioni, negozi e realtà professionali",
+ "idea": "Immagino che i rapportini dei tecnici sugli interventi di assistenza clima vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "offre consulenza, vendita, gestione e assistenza di sistemi di climatizzazione per abitazioni, negozi e realtà professionali",
+   "url": "https://www.termobiesse.it/",
+   "quote": "Termobiesse Srl è specializzata nella consulenza, vendita, gestione e assistenza di sistemi di climatizzazione per abitazioni , negozi e realtà professionali ."
+  },
+  {
+   "claim": "offre consulenza, vendita, gestione e assistenza di sistemi di climatizzazione per abitazioni, negozi e realtà professionali",
+   "url": "https://www.termobiesse.it/",
+   "quote": "Sedi operative Via dei Ponticelli, 117 - Castenedolo, BS Via della Ferrovia, 60 - Gavardo, BS"
+  },
+  {
+   "claim": "offre consulenza, vendita, gestione e assistenza di sistemi di climatizzazione per abitazioni, negozi e realtà professionali",
+   "url": "https://www.termobiesse.it/",
+   "quote": "Studi termotecnici Installatori idraulici Installatori elettrici, fotovoltaico e PDC Gestori calore Magazzini idraulici Industria Costruttori di impianti speciali General contractor"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

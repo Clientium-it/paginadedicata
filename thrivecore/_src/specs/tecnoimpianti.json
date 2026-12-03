@@ -1,0 +1,30 @@
+{
+ "slug": "tecnoimpianti",
+ "company": "Tecnoimpianti",
+ "first": "Claudio",
+ "fact": "Tecnoimpianti costruisce, gestisce e manutiene impianti tecnologici civili e industriali, dalla climatizzazione all'antincendio",
+ "idea": "Immagino che i rapportini delle manutenzioni sugli impianti vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "costruisce, gestisce e manutiene impianti tecnologici civili e industriali, dalla climatizzazione all'antincendio",
+   "url": "http://www.tecnoimpiantifabriano.it/azienda.php",
+   "quote": "Tecnoimpianti srl avvia la propria attività nel 1957 e nel tempo è divenuta un punto di riferimento sul territorio, specializzandosi nella costruzione, nella gestione e nella manutenzione di impianti tecnologici civili ed industriali: climatizzazione, idrotermosanitari, antincendio, rinnovabili, aria compressa."
+  },
+  {
+   "claim": "costruisce, gestisce e manutiene impianti tecnologici civili e industriali, dalla climatizzazione all'antincendio",
+   "url": "http://www.tecnoimpiantifabriano.it/azienda.php",
+   "quote": "Tecnoimpianti srl Frazione Marischio n.151 - 151/A"
+  },
+  {
+   "claim": "costruisce, gestisce e manutiene impianti tecnologici civili e industriali, dalla climatizzazione all'antincendio",
+   "url": "http://www.tecnoimpiantifabriano.it/azienda.php",
+   "quote": "siamo in grado di rispondere rapidamente alle esigenze della piccola/media impresa e dell’utenza privata. Tuttavia l’elevato know how di cui disponiamo, le competenze innovative e l'esperienza acquisita in oltre 50 anni di storia ci pone come il giusto partner per la grande industria"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

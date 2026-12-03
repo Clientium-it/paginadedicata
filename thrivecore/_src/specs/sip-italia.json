@@ -1,0 +1,30 @@
+{
+ "slug": "sip-italia",
+ "company": "SIP Italia",
+ "first": "Carmen",
+ "fact": "SIP Italia installa impianti fotovoltaici e termici e ristruttura abitazioni, condomini e attività commerciali per privati, aziende ed enti pubblici",
+ "idea": "Immagino che il margine di ogni ristrutturazione e di ogni impianto si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "installa impianti fotovoltaici e termici e ristruttura abitazioni, condomini e attività commerciali per privati, aziende ed enti pubblici",
+   "url": "https://sipitalia.it/",
+   "quote": "Installiamo qualsiasi tipo di impianto, dal fotovoltaico al termico proponendo soluzioni per privati, aziende e per enti pubblici. Siamo inoltre specializzati nella ristrutturazione di abitazioni private, mini condomini, condomini e attività commerciali."
+  },
+  {
+   "claim": "installa impianti fotovoltaici e termici e ristruttura abitazioni, condomini e attività commerciali per privati, aziende ed enti pubblici",
+   "url": "https://sipitalia.it/",
+   "quote": "Sede Operativa : Via Alessandro Volta n.4 35036 Montegrotto Terme (PD) Sede Legale : Via Cesare Battisti n.2 35031 Abano Terme (PD)"
+  },
+  {
+   "claim": "installa impianti fotovoltaici e termici e ristruttura abitazioni, condomini e attività commerciali per privati, aziende ed enti pubblici",
+   "url": "https://sipitalia.it/",
+   "quote": "I nostri servizi sono dedicati ad aziende, privati ed enti pubblici."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 8.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}
