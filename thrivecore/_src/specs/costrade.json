@@ -1,0 +1,30 @@
+{
+ "slug": "costrade",
+ "company": "Costrade",
+ "first": "Elena",
+ "fact": "Costrade realizza opere stradali, scavi e movimenti terra, acquedotti e fognature ed estrae materiale dalla Cava Cagnola",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni fra cantieri di scavo e cava richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "realizza opere stradali, scavi e movimenti terra, acquedotti e fognature ed estrae materiale dalla Cava Cagnola",
+   "url": "http://www.costrade.net/",
+   "quote": "Dal 1979, Costrade è specializzata nella realizzazione di lavori ed opere stradali speciali , scavi e movimenti terra, acquedotti e fognature, lavori di difese e sistemazioni idrauliche, ma anche in opere di urbanizzazione"
+  },
+  {
+   "claim": "realizza opere stradali, scavi e movimenti terra, acquedotti e fognature ed estrae materiale dalla Cava Cagnola",
+   "url": "http://www.costrade.net/",
+   "quote": "attualmente l'azienda estrae il materiale presso la Cava Cagnola sita in Saluzzo, in Regione Paschere in prossimità della sede aziendale"
+  },
+  {
+   "claim": "realizza opere stradali, scavi e movimenti terra, acquedotti e fognature ed estrae materiale dalla Cava Cagnola",
+   "url": "http://www.costrade.net/",
+   "quote": "grazie alla realizzazione di importanti appalti pubblici e commesse per cantieri di clienti privati"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 10.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

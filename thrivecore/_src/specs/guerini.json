@@ -1,0 +1,25 @@
+{
+ "slug": "guerini",
+ "company": "Guerini",
+ "first": "Omar",
+ "fact": "Guerini realizza costruzioni stradali e produce conglomerati bituminosi nel bacino lombardo, con opere anche nell'edilizia civile e industriale",
+ "idea": "Immagino che tenere sotto controllo mezzi, impianti di conglomerato e manutenzioni sui cantieri stradali richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "realizza costruzioni stradali e produce conglomerati bituminosi nel bacino lombardo, con opere anche nell'edilizia civile e industriale",
+   "url": "https://guerinisrl.it/",
+   "quote": "società di costruzioni specializzata nel settore stradale e nella produzione di conglomerati bituminosi che opera sin dal 1918 nel bacino Lombardo con particolare riferimento alle Province di Varese, Milano e Como."
+  },
+  {
+   "claim": "realizza costruzioni stradali e produce conglomerati bituminosi nel bacino lombardo, con opere anche nell'edilizia civile e industriale",
+   "url": "https://guerinisrl.it/",
+   "quote": "presente anche nel settore delle costruzioni di edifici civili ed industriali, con prestigiose ed apprezzate realizzazioni e nuovi ambiziosi progetti in corso."
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 5.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

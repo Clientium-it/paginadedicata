@@ -1,0 +1,30 @@
+{
+ "slug": "gecoma",
+ "company": "Gecoma",
+ "first": "Sergio",
+ "fact": "Gecoma costruisce strade, acquedotti, fognature e opere di difesa idraulica e ristruttura edifici civili e industriali",
+ "idea": "Immagino che il margine di ogni commessa, fra opere idrauliche e ristrutturazioni, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "costruisce strade, acquedotti, fognature e opere di difesa idraulica e ristruttura edifici civili e industriali",
+   "url": "https://www.gecoma.it/azienda_5.html",
+   "quote": "Attualmente Gecoma opera con continuità nella costruzione di strade, di acquedotti e fognature, di opere di difesa e di sistemazione idraulica; nella costruzione, manutenzione e ristrutturazione di edifici civili ed industriali"
+  },
+  {
+   "claim": "costruisce strade, acquedotti, fognature e opere di difesa idraulica e ristruttura edifici civili e industriali",
+   "url": "https://www.gecoma.it/azienda_5.html",
+   "quote": "gecoma Srl - via G. Verdi 21, 31010 - Farra di Soligo (TV)"
+  },
+  {
+   "claim": "costruisce strade, acquedotti, fognature e opere di difesa idraulica e ristruttura edifici civili e industriali",
+   "url": "https://www.gecoma.it/azienda_5.html",
+   "quote": "le numerose referenze della stessa sia nel settore pubblico che privato"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

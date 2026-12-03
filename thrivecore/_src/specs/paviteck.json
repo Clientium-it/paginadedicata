@@ -1,0 +1,30 @@
+{
+ "slug": "paviteck",
+ "company": "Paviteck",
+ "first": "Sara",
+ "fact": "Paviteck progetta e realizza strade, piazze, ponti, rotatorie e svincoli, dallo scavo e le fondazioni fino all'asfaltatura e alla segnaletica",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni fra scavi e asfaltature su cantieri sparsi richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza strade, piazze, ponti, rotatorie e svincoli, dallo scavo e le fondazioni fino all'asfaltatura e alla segnaletica",
+   "url": "https://www.paviteck.it/settori/opere-stradali",
+   "quote": "Paviteck si occupa della progettazione e realizzazione di strade urbane, piazze, autostrade, ponti, gallerie, viadotti, rotatorie e svincoli . Dallo scavo alla posa delle fondazioni, dall' asfaltatura all' installazione di segnaletica"
+  },
+  {
+   "claim": "progetta e realizza strade, piazze, ponti, rotatorie e svincoli, dallo scavo e le fondazioni fino all'asfaltatura e alla segnaletica",
+   "url": "https://www.paviteck.it/settori/opere-stradali",
+   "quote": "Sede legale: Via Colombina, 12 46010 Buscoldo di Curtatone (MN) Sede operativa: Strada Santa, 18A 46010 Buscoldo di Curtatone (MN)"
+  },
+  {
+   "claim": "progetta e realizza strade, piazze, ponti, rotatorie e svincoli, dallo scavo e le fondazioni fino all'asfaltatura e alla segnaletica",
+   "url": "https://www.paviteck.it/settori/opere-stradali",
+   "quote": "Costruzioni e grandi infrastrutture, pensate per un uso artigianale, commerciale o industriale sia per il settore pubblico che privato."
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 4.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "plenzich",
+ "company": "Plenzich",
+ "first": "Alessandro",
+ "fact": "Plenzich realizza e mantiene gasdotti, acquedotti, oleodotti, reti idriche e fognarie e impianti di teleriscaldamento",
+ "idea": "Immagino che i rapportini delle squadre sulle reti gas e idriche vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza e mantiene gasdotti, acquedotti, oleodotti, reti idriche e fognarie e impianti di teleriscaldamento",
+   "url": "https://www.plenzich.it/chi-siamo/",
+   "quote": "L’azienda esegue principalmente, sin dalla sua costituzione, lavori di realizzazione, costruzione e manutenzione gasdotti, metanodotti, acquedotti, oleodotti, reti idriche e fognarie, teleriscaldamento"
+  },
+  {
+   "claim": "realizza e mantiene gasdotti, acquedotti, oleodotti, reti idriche e fognarie e impianti di teleriscaldamento",
+   "url": "https://www.plenzich.it/chi-siamo/",
+   "quote": "Dove siamo Via Enzo Ferrari 8/10/12 Guidonia Montecelio (RM)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 19.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

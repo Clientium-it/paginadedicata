@@ -1,0 +1,25 @@
+{
+ "slug": "energy-link",
+ "company": "Energy Link",
+ "first": "Olimpio",
+ "fact": "Energy Link progetta, costruisce e mantiene linee elettriche ad alta e altissima tensione per il trasporto e la distribuzione di energia",
+ "idea": "Immagino che il margine di ogni commessa sulle linee ad alta tensione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, costruisce e mantiene linee elettriche ad alta e altissima tensione per il trasporto e la distribuzione di energia",
+   "url": "https://energy-link.it/chi-siamo/",
+   "quote": "Siamo un azienda leader nella progettazione, costruzione e manutenzione di linee elettriche per il trasporto e la distribuzione di energia ad alta e altissima tensione."
+  },
+  {
+   "claim": "progetta, costruisce e mantiene linee elettriche ad alta e altissima tensione per il trasporto e la distribuzione di energia",
+   "url": "https://energy-link.it/chi-siamo/",
+   "quote": "l’azienda ha il proprio headquarter a Battipaglia, in Italia, e filiali in diverse regioni strategiche, rafforzando la sua presenza in Europa, Nord Africa e Medio Oriente."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 20.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

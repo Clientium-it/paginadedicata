@@ -1,0 +1,25 @@
+{
+ "slug": "cosmo-scavi",
+ "company": "Cosmo Scavi",
+ "first": "Giuseppe",
+ "fact": "Cosmo Scavi realizza costruzioni stradali, aeroportuali e ferroviarie, demolizioni industriali, bonifiche ambientali e pulizia arenili",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni fra demolizioni, bonifiche e cantieri stradali richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "realizza costruzioni stradali, aeroportuali e ferroviarie, demolizioni industriali, bonifiche ambientali e pulizia arenili",
+   "url": "https://www.cosmogruppo.it/case-history/",
+   "quote": "Costruzioni Stradali . Costruzioni Aero-portuali e ferroviarie . Demolizioni industriali . Bonifiche ambientali e pulizia arenili ."
+  },
+  {
+   "claim": "realizza costruzioni stradali, aeroportuali e ferroviarie, demolizioni industriali, bonifiche ambientali e pulizia arenili",
+   "url": "https://www.cosmogruppo.it/case-history/",
+   "quote": "Sede operativa: Via Mestrina 46/X 30033 Noale (VE)"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 15.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

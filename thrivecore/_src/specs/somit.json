@@ -1,0 +1,25 @@
+{
+ "slug": "somit",
+ "company": "Somit",
+ "first": "Carlo",
+ "fact": "Somit esegue dragaggi, opere marittime e idrauliche in tutta Italia e all'estero",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni su cantieri di dragaggio sparsi richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "esegue dragaggi, opere marittime e idrauliche in tutta Italia e all'estero",
+   "url": "https://www.somit.it/",
+   "quote": "Con più di 70 anni di esperienza nel settore, SOMIT è un partner affidabile, puntuale e professionale per risolvere qualsiasi problema nel settore dei dragaggi, delle opere marittime e idrauliche."
+  },
+  {
+   "claim": "esegue dragaggi, opere marittime e idrauliche in tutta Italia e all'estero",
+   "url": "https://www.somit.it/",
+   "quote": "SOMIT ha la sua sede a Chioggia (Venezia), ma opera in tutta Italia e all’estero in particolare ha lavorato in Slovenia, Croazia, Spagna e Marocco."
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 4.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

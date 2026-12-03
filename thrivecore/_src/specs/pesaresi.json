@@ -1,0 +1,25 @@
+{
+ "slug": "pesaresi",
+ "company": "Pesaresi",
+ "first": "Sebastian",
+ "fact": "Pesaresi realizza impianti stradali e progetta grandi infrastrutture, sperimentando e testando ogni materiale che usa",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni sui cantieri stradali richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "realizza impianti stradali e progetta grandi infrastrutture, sperimentando e testando ogni materiale che usa",
+   "url": "https://www.pesaresi.com/it/",
+   "quote": "una delle aziende più affermate del settore di realizzazione di impianti stradali e progettazione di grandi infrastrutture."
+  },
+  {
+   "claim": "realizza impianti stradali e progetta grandi infrastrutture, sperimentando e testando ogni materiale che usa",
+   "url": "https://www.pesaresi.com/it/",
+   "quote": "Oltre 50 anni di esperienza, 1 squadra certificata Sperimentiamo e testiamo ogni nostro materiale al fine di garantire funzionalità, resistenza nel tempo e sicurezza"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 42.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

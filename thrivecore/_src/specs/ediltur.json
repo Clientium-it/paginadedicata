@@ -1,0 +1,30 @@
+{
+ "slug": "ediltur",
+ "company": "Ediltur",
+ "first": "Michelantonio",
+ "fact": "Ediltur realizza in tutta Italia opere infrastrutturali, parchi eolici, stazioni elettriche Terna ed edifici civili e industriali",
+ "idea": "Immagino che il margine di ogni parco eolico o stazione Terna si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza in tutta Italia opere infrastrutturali, parchi eolici, stazioni elettriche Terna ed edifici civili e industriali",
+   "url": "https://www.ediltursrl.it/",
+   "quote": "Ediltur Srl, con sede a Foggia, è un’impresa edile che opera su tutto il territorio nazionale, specializzata nella realizzazione di opere infrastrutturali, parchi eolici, stazioni elettriche Terna ed edifici civili e industriali."
+  },
+  {
+   "claim": "realizza in tutta Italia opere infrastrutturali, parchi eolici, stazioni elettriche Terna ed edifici civili e industriali",
+   "url": "https://www.ediltursrl.it/",
+   "quote": "Ediltur Srl, con sede a Foggia, è un’impresa edile che opera su tutto il territorio nazionale"
+  },
+  {
+   "claim": "realizza in tutta Italia opere infrastrutturali, parchi eolici, stazioni elettriche Terna ed edifici civili e industriali",
+   "url": "https://www.ediltursrl.it/",
+   "quote": "specializzata in costruzioni e ristrutturazioni per privati, aziende e enti pubblici."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 17.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "slimar",
+ "company": "Slimar",
+ "first": "Carlo",
+ "fact": "Slimar esegue lavori e opere marittime, posa massi e realizza dighe e scogliere, partecipando alle opere del sistema Mose",
+ "idea": "Immagino che tenere sotto controllo mezzi e manutenzioni su cantieri marittimi come quelli del Mose richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "esegue lavori e opere marittime, posa massi e realizza dighe e scogliere, partecipando alle opere del sistema Mose",
+   "url": "https://www.slimar.it/",
+   "quote": "Dal 2003 ad oggi SLIMAR è impegnata nelle opere di realizzazione del sistema Mose (opere alle bocche del porto di Venezia per la regolamentazione delle maree)"
+  },
+  {
+   "claim": "esegue lavori e opere marittime, posa massi e realizza dighe e scogliere, partecipando alle opere del sistema Mose",
+   "url": "https://www.slimar.it/",
+   "quote": "Lavori e opere marittime Leggi il resto » Marine works Leggi il resto » Posa massi, realizzazione dighe, scogliere e vivai"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 11.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

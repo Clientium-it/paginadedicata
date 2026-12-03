@@ -1,0 +1,30 @@
+{
+ "slug": "nuova-seir",
+ "company": "Nuova SEIR",
+ "first": "Simone",
+ "fact": "Nuova SEIR progetta, realizza, gestisce e mantiene impianti di trattamento e potabilizzazione delle acque e impianti industriali",
+ "idea": "Immagino che i rapportini delle squadre sugli impianti di trattamento acque vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza, gestisce e mantiene impianti di trattamento e potabilizzazione delle acque e impianti industriali",
+   "url": "https://www.nuovaseir.it/",
+   "quote": "Ci occupiamo di progettazione, realizzazione, gestione e manutenzione impianti di trattamento acque, di opere di distribuzione delle acque reflue e potabili, di impianti di potabilizzazione , di impianti industriali."
+  },
+  {
+   "claim": "progetta, realizza, gestisce e mantiene impianti di trattamento e potabilizzazione delle acque e impianti industriali",
+   "url": "https://www.nuovaseir.it/",
+   "quote": "La sede operativa è da sempre a Santa Croce sull’Arno (PI), nel cuore di uno dei più grandi comparti di produzione del cuoio italiani."
+  },
+  {
+   "claim": "progetta, realizza, gestisce e mantiene impianti di trattamento e potabilizzazione delle acque e impianti industriali",
+   "url": "https://www.nuovaseir.it/",
+   "quote": "Garantiamo ai nostri clienti pubblici e privati un servizio 24 ore su 24 sia in ambito operativo che tecnico progettuale"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 9.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

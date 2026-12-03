@@ -1,0 +1,30 @@
+{
+ "slug": "idrogas",
+ "company": "Idrogas",
+ "first": "Emanuele",
+ "fact": "Idrogas realizza impianti chiavi in mano dalle condotte principali all'utente finale, con manutenzione e pronto intervento 24 ore su 24",
+ "idea": "Immagino che i rapportini delle squadre di manutenzione e pronto intervento vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza impianti chiavi in mano dalle condotte principali all'utente finale, con manutenzione e pronto intervento 24 ore su 24",
+   "url": "https://www.idrogastiranti.it/chi-siamo",
+   "quote": "specializzandosi nella realizzazione di impianti anche chiavi in mano che vanno dalle condotte principali all’utilizzo dell’utente finale compresa la gestione, la manutenzione, la reperibilità ed il pronto intervento 24 ore su 24"
+  },
+  {
+   "claim": "realizza impianti chiavi in mano dalle condotte principali all'utente finale, con manutenzione e pronto intervento 24 ore su 24",
+   "url": "https://www.idrogastiranti.it/chi-siamo",
+   "quote": "sede unica IDROGAS srl via Valdicerro di Sotto 2 60025 Loreto (AN)"
+  },
+  {
+   "claim": "realizza impianti chiavi in mano dalle condotte principali all'utente finale, con manutenzione e pronto intervento 24 ore su 24",
+   "url": "https://www.idrogastiranti.it/chi-siamo",
+   "quote": "dalla fiducia di importanti istituti pubblici e privati a livello locale e nazionale che continuano ad avvalersi della nostra collaborazione"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

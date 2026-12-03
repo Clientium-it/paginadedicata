@@ -1,0 +1,30 @@
+{
+ "slug": "movibit-tc",
+ "company": "Movibit",
+ "first": "Giovanni",
+ "fact": "Movibit esegue lavori edili e stradali per enti pubblici e privati e produce conglomerati bituminosi, inerti e cementizi",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF delle gare stradali e delle reti idriche.",
+ "evidence": [
+  {
+   "claim": "esegue lavori edili e stradali per enti pubblici e privati e produce conglomerati bituminosi, inerti e cementizi",
+   "url": "https://www.gruppoquarello.it/",
+   "quote": "Lavori edili e stradali infrastrutturali per enti pubblici e privati Rifacimento reti idriche Opere di ingegneria civile ed infrastrutturale Produzione di conglomerati bituminosi, inerti e conglomerati cementizi"
+  },
+  {
+   "claim": "esegue lavori edili e stradali per enti pubblici e privati e produce conglomerati bituminosi, inerti e cementizi",
+   "url": "https://www.gruppoquarello.it/",
+   "quote": "l’ampliamento del gruppo oggi è visibile negli stabilimenti produttivi di Asti, di Casal Cermelli, in provincia di Alessandria e dal 2018 di Santhià, in provincia di Vercelli."
+  },
+  {
+   "claim": "esegue lavori edili e stradali per enti pubblici e privati e produce conglomerati bituminosi, inerti e cementizi",
+   "url": "https://www.gruppoquarello.it/",
+   "quote": "nell’ambito di lavori edili e stradali a valore aggiunto per enti pubblici e clienti privati"
+  }
+ ],
+ "archetipo": "gare",
+ "revenue_m": 5.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

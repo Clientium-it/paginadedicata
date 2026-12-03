@@ -1,0 +1,30 @@
+{
+ "slug": "costruire",
+ "company": "Costruire",
+ "first": "Simone",
+ "fact": "Costruire realizza costruzioni civili e industriali, restauri, lavori stradali, fognature e acquedotti per privati ed enti pubblici",
+ "idea": "Immagino che il margine di ogni commessa, dal restauro ai lavori stradali, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza costruzioni civili e industriali, restauri, lavori stradali, fognature e acquedotti per privati ed enti pubblici",
+   "url": "https://impresacostruire.it/it/azienda.html",
+   "quote": "I settori di intervento sono quelli dell’impresa di costruzioni generali, come lavori di nuova costruzione civile ed industriale, restauro, lavori stradali, fognature ed acquedotti, lavori di difesa e sistemazione idraulica"
+  },
+  {
+   "claim": "realizza costruzioni civili e industriali, restauri, lavori stradali, fognature e acquedotti per privati ed enti pubblici",
+   "url": "https://impresacostruire.it/it/azienda.html",
+   "quote": "La società ha sede a Piove di Sacco (PD) e a Gorizia (GO), ed opera prevalentemente mediante l’acquisizione di contratti di costruzione di opere sia da Privati che da Enti Pubblici"
+  },
+  {
+   "claim": "realizza costruzioni civili e industriali, restauri, lavori stradali, fognature e acquedotti per privati ed enti pubblici",
+   "url": "https://impresacostruire.it/it/azienda.html",
+   "quote": "contratti di costruzione di opere sia da Privati che da Enti Pubblici"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 8.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

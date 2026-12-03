@@ -1,0 +1,25 @@
+{
+ "slug": "ferretti-tc",
+ "company": "Ferretti",
+ "first": "Raffaele",
+ "fact": "Ferretti costruisce infrastrutture ferroviarie usando attrezzature e macchinari di proprietà",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF delle gare ferroviarie.",
+ "evidence": [
+  {
+   "claim": "costruisce infrastrutture ferroviarie usando attrezzature e macchinari di proprietà",
+   "url": "https://www.ferretti-srl.it/chi-siamo/",
+   "quote": "La Ferretti è un’impresa di costruzioni con sede a Genova (Italia), che vanta oltre quarant’anni di esperienza nel settore ferroviario e infrastrutturale."
+  },
+  {
+   "claim": "costruisce infrastrutture ferroviarie usando attrezzature e macchinari di proprietà",
+   "url": "https://www.ferretti-srl.it/chi-siamo/",
+   "quote": "all’ utilizzo specializzato di attrezzature e macchinari di proprietà , siamo sempre riusciti a ottenere non solo diverse qualifiche"
+  }
+ ],
+ "archetipo": "gare",
+ "revenue_m": 18.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "ve-cos",
+ "company": "Ve.Cos",
+ "first": "Luca",
+ "fact": "Ve.Cos costruisce strade, asfalta, cura manutenzione stradale e sottoservizi, realizza ponti e viadotti e fa sgombero neve",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni fra asfaltature e sgombero neve richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "costruisce strade, asfalta, cura manutenzione stradale e sottoservizi, realizza ponti e viadotti e fa sgombero neve",
+   "url": "https://www.gruppodallamora.it/",
+   "quote": "In ambito stradale siamo in grado di gestire opere di: Costruzioni di strade Asfaltatura Manutenzione stradale Sottoservizi Ponti viadotti Sgombero neve Urbanizzazioni"
+  },
+  {
+   "claim": "costruisce strade, asfalta, cura manutenzione stradale e sottoservizi, realizza ponti e viadotti e fa sgombero neve",
+   "url": "https://www.gruppodallamora.it/",
+   "quote": "Gruppo DALLA MORA 37050 Isola Rizza - Vr - Italia"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

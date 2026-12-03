@@ -1,0 +1,30 @@
+{
+ "slug": "alpi-carlo",
+ "company": "Alpi Carlo",
+ "first": "Carlo",
+ "fact": "Alpi Carlo fornisce e posa asfalti in tutta la Romagna, occupandosi anche di lavori edili e pulizie industriali",
+ "idea": "Immagino che tenere sotto controllo mezzi e manutenzioni sui cantieri di asfaltatura sparsi in Romagna richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "fornisce e posa asfalti in tutta la Romagna, occupandosi anche di lavori edili e pulizie industriali",
+   "url": "https://alpicarloasfalti.it/",
+   "quote": "Alpi Carlo è un’impresa multiservizi, specializzata in lavorazioni asfalti . Si occupa della fornitura e posa in opera di asfalto, di lavori edili e di pulizie industriali."
+  },
+  {
+   "claim": "fornisce e posa asfalti in tutta la Romagna, occupandosi anche di lavori edili e pulizie industriali",
+   "url": "https://alpicarloasfalti.it/",
+   "quote": "Opera su tutto il territorio della Romagna, principalmente nelle zone di Faenza, Imola, Forlì e relativi comprensori e in provincia di Ravenna."
+  },
+  {
+   "claim": "fornisce e posa asfalti in tutta la Romagna, occupandosi anche di lavori edili e pulizie industriali",
+   "url": "https://alpicarloasfalti.it/",
+   "quote": "offre servizi e consulenza tecnica, rivolgendosi a realtà industriali e commerciali, a privati , oltre che al settore pubblico"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

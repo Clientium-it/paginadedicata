@@ -1,0 +1,25 @@
+{
+ "slug": "italimpresa",
+ "company": "Italimpresa",
+ "first": "Vincenzo",
+ "fact": "Italimpresa costruisce nuovi acquedotti, gasdotti e fognature e si occupa della manutenzione e messa in sicurezza di quelli esistenti",
+ "idea": "Immagino che i rapportini delle squadre sulle manutenzioni di acquedotti e gasdotti vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "costruisce nuovi acquedotti, gasdotti e fognature e si occupa della manutenzione e messa in sicurezza di quelli esistenti",
+   "url": "https://italimpresa.it/chi-siamo",
+   "quote": "A l cliente offriamo un servizio completo, dalla costruzione di nuovi acquedotti, gasdotti e fognature, alla manutenzione e messa in sicurezza di quelli esistenti."
+  },
+  {
+   "claim": "costruisce nuovi acquedotti, gasdotti e fognature e si occupa della manutenzione e messa in sicurezza di quelli esistenti",
+   "url": "https://italimpresa.it/chi-siamo",
+   "quote": "Contatti Edolo: (+39) 0342-745612 Botticino: (+39) 030-2305008"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 16.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "sclea-vda",
+ "company": "SCLEA VDA",
+ "first": "Marco",
+ "fact": "SCLEA VDA costruisce e mantiene cabine secondarie MT e linee aeree e interrate MT/BT",
+ "idea": "Immagino che i rapportini delle squadre su cabine e linee MT/BT vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "costruisce e mantiene cabine secondarie MT e linee aeree e interrate MT/BT",
+   "url": "https://scleavda.it/",
+   "quote": "La SCLEA VDA, qualificata per la costruzione e manutenzione di cabine secondarie MT , per la realizzazione e manutenzione di linee aeree ed interrate MT/BT , può contare su un’esperienza tecnica ed organizzativa che da oltre trent’anni opera in questo settore."
+  },
+  {
+   "claim": "costruisce e mantiene cabine secondarie MT e linee aeree e interrate MT/BT",
+   "url": "https://scleavda.it/",
+   "quote": "Loc. Les Iles 9/E 11020 – Pollein (AO)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

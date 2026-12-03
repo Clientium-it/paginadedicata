@@ -1,0 +1,25 @@
+{
+ "slug": "azeta",
+ "company": "Azeta",
+ "first": "Chiara",
+ "fact": "Azeta progetta, costruisce e mantiene linee elettriche di media e bassa tensione e impianti di pubblica illuminazione",
+ "idea": "Immagino che i rapportini delle squadre sparse su oltre 300 comuni vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, costruisce e mantiene linee elettriche di media e bassa tensione e impianti di pubblica illuminazione",
+   "url": "https://www.azeta.srl/azienda/",
+   "quote": "Con una chiara focalizzazione sulla progettazione, costruzione e manutenzione di linee elettriche a media e bassa tensione (MT/BT), nonché sugli impianti di pubblica illuminazione"
+  },
+  {
+   "claim": "progetta, costruisce e mantiene linee elettriche di media e bassa tensione e impianti di pubblica illuminazione",
+   "url": "https://www.azeta.srl/azienda/",
+   "quote": "abbiamo ampliato la nostra presenza operativa su oltre 300 comuni nel nord Italia, con una forte concentrazione nelle province di Lodi, Milano, Pavia, Piacenza e Brescia"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 27.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

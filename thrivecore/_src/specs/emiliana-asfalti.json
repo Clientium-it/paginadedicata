@@ -1,0 +1,25 @@
+{
+ "slug": "emiliana-asfalti",
+ "company": "Emiliana Asfalti",
+ "first": "Lorena",
+ "fact": "Emiliana Asfalti esegue lavorazioni stradali per enti pubblici e privati, con mezzi propri e un impianto di produzione di conglomerati bituminosi",
+ "idea": "Immagino che tenere sotto controllo mezzi, attrezzature e manutenzioni fra cantieri stradali e impianto di conglomerati richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "esegue lavorazioni stradali per enti pubblici e privati, con mezzi propri e un impianto di produzione di conglomerati bituminosi",
+   "url": "https://emilianaasfalti.com/azienda/",
+   "quote": "L'azienda dispone di mezzi e attrezzature per le lavorazioni stradali e di un impianto per la produzione di conglomerati bituminosi."
+  },
+  {
+   "claim": "esegue lavorazioni stradali per enti pubblici e privati, con mezzi propri e un impianto di produzione di conglomerati bituminosi",
+   "url": "https://emilianaasfalti.com/azienda/",
+   "quote": "sviluppando nel tempo competenze tecniche e organizzative che le consentono di operare per enti pubblici e committenti privati."
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 9.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

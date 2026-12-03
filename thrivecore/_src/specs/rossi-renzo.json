@@ -1,0 +1,25 @@
+{
+ "slug": "rossi-renzo",
+ "company": "Rossi Renzo",
+ "first": "Fabio",
+ "fact": "Rossi Renzo realizza lavori marittimi e lagunari, fondazioni speciali e interventi nel centro storico di Venezia e nelle isole",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni sui cantieri lagunari richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "realizza lavori marittimi e lagunari, fondazioni speciali e interventi nel centro storico di Venezia e nelle isole",
+   "url": "https://rossirenzocostruzioni.it/rossi-renzo-costruzioni.php",
+   "quote": "dei lavori marittimi e lagunari, delle fondazioni speciali oltre ai lavori specifici di Venezia Centro Storico e Isole."
+  },
+  {
+   "claim": "realizza lavori marittimi e lagunari, fondazioni speciali e interventi nel centro storico di Venezia e nelle isole",
+   "url": "https://rossirenzocostruzioni.it/rossi-renzo-costruzioni.php",
+   "quote": "Sede Amministrativa Via Torino 105 - 30172 Venezia (VE) Tel. +39 041 595 2393 Google Maps Sede Logistica Via Moranzani 82 - 30176 Malcontenta (VE)"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 25.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

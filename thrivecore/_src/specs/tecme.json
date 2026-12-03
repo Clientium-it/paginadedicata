@@ -1,0 +1,25 @@
+{
+ "slug": "tecme",
+ "company": "Tecme",
+ "first": "Nicola",
+ "fact": "Tecme esegue opere in sottosuolo, perforazioni in roccia e consolidamenti in tutta Italia e in Svizzera",
+ "idea": "Immagino che tenere sotto controllo mezzi di perforazione, noleggi e manutenzioni su cantieri sparsi fra Italia e Svizzera richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "esegue opere in sottosuolo, perforazioni in roccia e consolidamenti in tutta Italia e in Svizzera",
+   "url": "https://tecmeitalia.com/",
+   "quote": "tre generazioni di know-how in opere in sottosuolo, perforazioni in roccia e consolidamenti sia in sottosuolo che in superficie."
+  },
+  {
+   "claim": "esegue opere in sottosuolo, perforazioni in roccia e consolidamenti in tutta Italia e in Svizzera",
+   "url": "https://tecmeitalia.com/",
+   "quote": "Azienda originaria dell'alta Val Seriana (BG) operante su tutto il territorio nazionale e in svizzera"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 4.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "ecovie",
+ "company": "Ecovie",
+ "first": "Giorgio",
+ "fact": "Ecovie costruisce e mantiene infrastrutture stradali e sviluppa tecnologie per il riciclaggio a freddo delle pavimentazioni",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni sui cantieri stradali sparsi richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "costruisce e mantiene infrastrutture stradali e sviluppa tecnologie per il riciclaggio a freddo delle pavimentazioni",
+   "url": "https://ecovie.it/",
+   "quote": "Ecovie è un’azienda italiana di Padova che opera nel settore della costruzione e manutenzione di infrastrutture stradali"
+  },
+  {
+   "claim": "costruisce e mantiene infrastrutture stradali e sviluppa tecnologie per il riciclaggio a freddo delle pavimentazioni",
+   "url": "https://ecovie.it/",
+   "quote": "Sviluppiamo nuove tecnologie per lavori ad alta specializzazione quali il riciclaggio a freddo delle pavimentazioni , le pavimentazioni stradali ad elevate prestazioni , la stabilizzazione, il consolidamento di terreni"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 47.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

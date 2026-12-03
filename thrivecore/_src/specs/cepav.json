@@ -1,0 +1,25 @@
+{
+ "slug": "cepav",
+ "company": "Cepav",
+ "first": "Antonio",
+ "fact": "Cepav realizza come General Contractor la linea ferroviaria ad Alta Velocità da Milano a Verona",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF delle lavorazioni sulla tratta Alta Velocità.",
+ "evidence": [
+  {
+   "claim": "realizza come General Contractor la linea ferroviaria ad Alta Velocità da Milano a Verona",
+   "url": "https://www.cepavdue.it/",
+   "quote": "Cepav due, nella qualità di General Contractor, si occupa della realizzazione della linea ferroviaria ad Alta Velocità/Alta Capacità Milano-Verona."
+  },
+  {
+   "claim": "realizza come General Contractor la linea ferroviaria ad Alta Velocità da Milano a Verona",
+   "url": "https://www.cepavdue.it/",
+   "quote": "La nuova linea ferroviaria AV/AC Brescia Est – Verona si sviluppa per circa 48 km, iniziando il percorso nel comune di Mazzano, in provincia di Brescia"
+  }
+ ],
+ "archetipo": "gare",
+ "revenue_m": 575.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

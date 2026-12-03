@@ -1,0 +1,30 @@
+{
+ "slug": "b-a-t-e-a",
+ "company": "B.A.T.E.A",
+ "first": "Andrea",
+ "fact": "B.A.T.E.A realizza opere di urbanizzazione, strade e fognature, partendo da movimento terra e arginature fluviali",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni fra cantieri di urbanizzazione sparsi richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "realizza opere di urbanizzazione, strade e fognature, partendo da movimento terra e arginature fluviali",
+   "url": "https://www.batea.it/azienda/",
+   "quote": "ha iniziato la propria attività nel 1949 operando dapprima nel settore del movimento terra, delle difese, protezione, rialzi e ringrossi arginali fluviali e delle bonifiche ambientali"
+  },
+  {
+   "claim": "realizza opere di urbanizzazione, strade e fognature, partendo da movimento terra e arginature fluviali",
+   "url": "https://www.batea.it/azienda/",
+   "quote": "Agli inizi degli anni novanta la Cooperativa ha allargato la propria attività anche nel settore delle urbanizzazioni primarie, secondarie, delle infrastrutture in genere, in particolare correlate alle attività di costruzione di strade, fognature"
+  },
+  {
+   "claim": "realizza opere di urbanizzazione, strade e fognature, partendo da movimento terra e arginature fluviali",
+   "url": "https://www.batea.it/azienda/",
+   "quote": "Nel settore privato B.A.T.E.A. svolge attività prevalente nelle opere di urbanizzazione primaria e secondaria in particolare con le Cooperative di abitazione popolare, Abitcoop, Unioncasa, Coop Case Popolari Bologna e costruttori immobiliari in genere."
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 8.199999,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

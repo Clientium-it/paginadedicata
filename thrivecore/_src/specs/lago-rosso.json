@@ -1,0 +1,30 @@
+{
+ "slug": "lago-rosso",
+ "company": "Lago Rosso",
+ "first": "Fabiano",
+ "fact": "Lago Rosso realizza opere stradali, scavi e movimenti terra, sistemazione di versanti franosi e discariche in tutta Italia",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni sui cantieri di movimento terra sparsi in Italia richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "realizza opere stradali, scavi e movimenti terra, sistemazione di versanti franosi e discariche in tutta Italia",
+   "url": "https://www.lagorosso.it/",
+   "quote": "Accanto alle attività di edilizia stradale, scavi e movimenti terra, opere igienico sanitarie, lavori di bonifica e miglioramento fondiario, è specializzata nella sistemazione di versanti e fenomeni franosi, costruzione discariche"
+  },
+  {
+   "claim": "realizza opere stradali, scavi e movimenti terra, sistemazione di versanti franosi e discariche in tutta Italia",
+   "url": "https://www.lagorosso.it/",
+   "quote": "La Lago Rosso Soc. Coop. opera sull’intero territorio nazionale"
+  },
+  {
+   "claim": "realizza opere stradali, scavi e movimenti terra, sistemazione di versanti franosi e discariche in tutta Italia",
+   "url": "https://www.lagorosso.it/",
+   "quote": "collaborando anche con i più grandi fornitori di servizi pubblici come Enel, Set, Tim, Dolomiti Reti, ecc."
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 5.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "pms-impianti-sportivi",
+ "company": "PMS Impianti Sportivi",
+ "first": "Veronica",
+ "fact": "PMS Impianti Sportivi realizza e mantiene impianti sportivi, palestre in gomma e PVC e campi da calcio, tennis e padel, soprattutto in Campania",
+ "idea": "Immagino che il margine di ogni campo da calcio o da padel si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza e mantiene impianti sportivi, palestre in gomma e PVC e campi da calcio, tennis e padel, soprattutto in Campania",
+   "url": "https://www.pmsimpianti.it/",
+   "quote": "PMS Impianti Sportivi è una dinamica azienda che opera prevalentemente sul territorio Campano e si occupa della realizzazione e della manutenzione di impianti sportivi, palestre in gomma, in PVC, campi da calcio, calciotto, calcetto, tennis e padel."
+  },
+  {
+   "claim": "realizza e mantiene impianti sportivi, palestre in gomma e PVC e campi da calcio, tennis e padel, soprattutto in Campania",
+   "url": "https://www.pmsimpianti.it/",
+   "quote": "Address Strada Vicinale Montespina, snc 80125 Napoli (NA)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}
