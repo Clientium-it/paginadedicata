@@ -1,0 +1,24 @@
+{
+ "slug": "demo-scavi",
+ "company": "Demo Scavi",
+ "first": "Ottavio",
+ "fact": "Demo Scavi opera principalmente nel settore degli scavi con un ampio parco macchine",
+ "idea": "Immagino che tenere sotto controllo un parco macchine così ampio, noleggi e manutenzioni sui cantieri di scavo richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "opera principalmente nel settore degli scavi con un ampio parco macchine",
+   "url": "https://www.demoscavisrl.it/azienda/",
+   "quote": "La DEMO SCAVI S.R.L. nasce nel 2015 ed opera principalmente nel settore degli scavi"
+  },
+  {
+   "claim": "opera principalmente nel settore degli scavi con un ampio parco macchine",
+   "url": "https://www.demoscavisrl.it/azienda/",
+   "quote": "un ampio parco macchine, composto da 17 unità"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 1.0,
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_L2)"
+}
