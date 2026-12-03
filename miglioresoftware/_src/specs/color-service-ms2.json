@@ -1,0 +1,18 @@
+{
+ "slug": "color-service-ms2",
+ "company": "Color Service",
+ "first": "Massimo",
+ "fact": "Color Service progetta e produce sistemi di dosaggio automatico",
+ "idea": "Immagino che quando un cliente chiede di dosare una materia prima nuova, ogni parametro da aggiungere nel software passi da uno o due specialisti, e che nel frattempo il cliente continui a pesare a mano.",
+ "evidence": [
+  {
+   "url": "https://colorservice.eu/history/",
+   "quote": "Color Service, world leader in the design and production of automatic dosing systems, is a renowned Italian company that has been operating since 1987."
+  },
+  {
+   "url": "https://colorservice.eu/",
+   "quote": "All processes are automatically monitored and data are recorded in our software system."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms2)"
+}

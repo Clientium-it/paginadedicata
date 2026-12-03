@@ -1,0 +1,18 @@
+{
+ "slug": "dem",
+ "company": "DEM",
+ "first": "Stefano",
+ "fact": "DEM sviluppa e produce macchine e impianti per la lavorazione del filo e dell'acciaio per cemento armato",
+ "idea": "Immagino che quando un cliente chiede di produrre una sagoma di staffa nuova sulla macchina, adattare il software passi da uno o due specialisti, e che nel frattempo il cantiere aspetti il ferro.",
+ "evidence": [
+  {
+   "url": "https://www.demgroup.com/company/",
+   "quote": "DEM is a mechanical engineering company with global operations specialized in the development and manufacture of machines and systems for processing wire and reinforcing steel."
+  },
+  {
+   "url": "https://www.demgroup.com/company/",
+   "quote": "In 2016 DEM join forces with TEI in order to develop \"in house\" software and automation with the aim of merging process and automation know-how."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms2)"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "seica-automation",
+ "company": "Seica Automation",
+ "first": "Franco",
+ "fact": "Seica Automation produce caricatori, scaricatori, trasportatori, buffer, shuttle e sistemi di movimentazione standard e personalizzati",
+ "idea": "Immagino che quando un cliente chiede di adattare un buffer o uno shuttle a un formato di scheda nuovo, la modifica al software passi da uno o due specialisti, e che nel frattempo la linea SMD rallenti.",
+ "evidence": [
+  {
+   "url": "https://www.seica-automation.it/",
+   "quote": "SEICA AUTOMATION manufactures loaders, unloaders, conveyors, buffers, shuttles, and has a wide range of standard handling systems as well as an infinite number of other customized solutions."
+  },
+  {
+   "url": "https://www.seica-automation.it/products/media/",
+   "quote": "L’interfaccia grafica in dotazione, permette una facile programmazione del PCB da tracciare; In pochi minuti si è in grado di generare un programma anche complesso di piazzamenti multipli di etichette su schede anche non simmetriche."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms2)"
+}

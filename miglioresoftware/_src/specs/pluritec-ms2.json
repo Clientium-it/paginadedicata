@@ -1,0 +1,18 @@
+{
+ "slug": "pluritec-ms2",
+ "company": "Pluritec",
+ "first": "Nicola",
+ "fact": "Pluritec sviluppa macchine per la fabbricazione di circuiti stampati PCB e PCBA",
+ "idea": "Immagino che quando un cliente chiede di lavorare un nuovo formato di circuito stampato, la modifica al software passi da uno o due specialisti, e che nel frattempo la linea PCB resti ferma in attesa.",
+ "evidence": [
+  {
+   "url": "https://pluritec.it/",
+   "quote": "we develop high end equipment for the printed circuits boards (PCB & PCBA) manufacturing, offering a wide range of equipment able to cover most of the PCB fabrication process"
+  },
+  {
+   "url": "https://pluritec.it/products/automation/",
+   "quote": "TECHNOLOGIES Advance manufacturing solutions are available on all systems: We use the latest technology in robotics and linear devices PLC or CNC controlled and ready for Factory 4.0 integration."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms2)"
+}

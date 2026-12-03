@@ -1,0 +1,22 @@
+{
+ "slug": "belotti-ms2",
+ "company": "Belotti",
+ "first": "Giorgio",
+ "fact": "Belotti progetta e produce centri di lavoro CNC per fresare compositi, leghe leggere e plastiche",
+ "idea": "Immagino che quando un cliente chiede di fresare un composito nuovo su un centro già installato, adattare il software passi da uno o due specialisti, e che nel frattempo la macchina resti ferma.",
+ "evidence": [
+  {
+   "url": "https://www.belotti.com/en/company/company/",
+   "quote": "Belotti designs and manufactures 3 and 5-axis CNC machining centers for the milling and trimming of composites, light alloys and plastics, as well as water jet cutting systems"
+  },
+  {
+   "url": "https://www.belotti.com/en/",
+   "quote": "Experience our latest hardware and software technologies in CNC machining and robotic automation for advanced materials processing."
+  },
+  {
+   "url": "https://www.belotti.com/en/company/history/",
+   "quote": "Within a digital transition landscape, the Software department releases “MyB”, the IoT Suite for integrated and optimized management of the cnc centers within the factory environment."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms2)"
+}

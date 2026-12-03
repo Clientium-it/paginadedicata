@@ -1,0 +1,22 @@
+{
+ "slug": "neptun-ms2",
+ "company": "Neptun",
+ "first": "Stefano",
+ "fact": "Neptun costruisce lavatrici, molatrici, centri di lavoro CNC e soluzioni robotiche per la lavorazione del vetro",
+ "idea": "Immagino che quando un cliente chiede una nuova sagoma o lavorazione del vetro sul centro CNC, ogni parametro da aggiungere nel software passi da uno o due specialisti, e che nel frattempo la commessa del cliente resti in attesa.",
+ "evidence": [
+  {
+   "url": "https://neptunglass.com/prodotti/",
+   "quote": "La nostra gamma attuale è composta da quattro linee di macchine: lavatrici verticali e orizzontali (con opzioni Intelligence 4.0) molatrici rettilinee centri di lavoro CNC verticali per foratura, fresatura e sfilettatura soluzioni robotiche per movimentazione e lavorazione del vetro"
+  },
+  {
+   "url": "https://neptunglass.com/",
+   "quote": "I sistemi sono gestiti da un software intelligente, sviluppato internamente dalla divisione Neptun Automation, in maniera molto evoluta per rendere le macchine non solo molto veloci nell’esecuzione ma anche veloci e facili da programmare."
+  },
+  {
+   "url": "https://neptunglass.com/prodotto/quick-2-t8-t10/",
+   "quote": "Sistema di programmazione parametrico Dotato di potente controllo numerico con piene funzionalità software anche quando si desidera effettuare la programmazione direttamente a bordo macchina, con oltre 1000 sagome parametriche."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms2)"
+}
