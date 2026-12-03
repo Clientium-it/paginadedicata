@@ -1,0 +1,28 @@
+{
+ "slug": "movinlog",
+ "company": "Movinlog",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Movinlog gestisce magazzini in outsourcing in tutto il Nord Italia da Reggio Emilia, con oltre 700 risorse e un ufficio engineering. Qui trova come lavoriamo e cosa potremmo fare per Movinlog.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Movinlog.",
+ "evidence": [
+  {
+   "claim": "Movinlog gestisce magazzini in outsourcing in tutto il Nord Italia da Reggio Emilia, con oltre 700 risorse e un ufficio engineering.",
+   "url": "https://movinlog.com/azienda/",
+   "quote": "Movinlog è una dinamica realtà di Reggio Emilia con decennale esperienza nella gestione outsourcing del magazzino, specializzata nel progettare le migliori soluzioni di handling e logistica in tutto il Nord Italia. || Questo ufficio engineering supporta il reparto operativo di oltre 700 risorse impiegate nella gestione esternalizzata dei magazzini."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

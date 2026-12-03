@@ -1,0 +1,28 @@
+{
+ "slug": "galardi",
+ "company": "Galardi",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Galardi fa spedizioni internazionali da Prato dal 1987 per clienti della moda con tessuti, scarpe, borse e abbigliamento ma anche chimici e macchinari. Qui trova come lavoriamo e cosa potremmo fare per Galardi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Galardi.",
+ "evidence": [
+  {
+   "claim": "Galardi fa spedizioni internazionali da Prato dal 1987 per clienti della moda con tessuti, scarpe, borse e abbigliamento ma anche chimici e macchinari.",
+   "url": "https://galardi-group.com/galardi-group-spedizione-internazionale/filiali-italia/",
+   "quote": "Gestisce importanti clienti operanti nel settore del fashion e dell’ alta moda: tessuti, scarpe, borse, accessori e abbigliamento, ma prestando la stessa attenzione a qualunque altro genere di merci: chimici, industriali, macchinari, merci deperibili || Prato è la sede legale della società Galardi SRL Spedizioni Internazionali. Nata nel 1987 || Gestisce importanti clienti operanti nel settore del fashion e dell’ alta moda"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

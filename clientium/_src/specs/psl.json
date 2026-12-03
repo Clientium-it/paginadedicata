@@ -1,0 +1,28 @@
+{
+ "slug": "psl",
+ "company": "PSL",
+ "first_name": "Vittorio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "PSL fa spedizioni internazionali da oltre 50 anni via mare, terra, aereo e ferrovia, con operazioni doganali e agenzia marittima su tutti i porti nazionali. Qui trova come lavoriamo e cosa potremmo fare per PSL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per PSL.",
+ "evidence": [
+  {
+   "claim": "PSL fa spedizioni internazionali da oltre 50 anni via mare, terra, aereo e ferrovia, con operazioni doganali e agenzia marittima su tutti i porti nazionali.",
+   "url": "https://pslgroup.it/azienda/",
+   "quote": "PSL è una società leader nel settore delle spedizioni internazionali, con una consolidata esperienza di oltre 50 anni nel trasporto marittimo, terrestre, aereo e ferroviario oltre ad essere specializzata nella gestione delle operazioni doganali. || Garantiamo i servizi di agenzia e raccomandatario marittimo su tutti i porti nazionali con sicurezza di controllo"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

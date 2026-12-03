@@ -1,0 +1,28 @@
+{
+ "slug": "toscoservice",
+ "company": "Toscoservice",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Toscoservice conta circa 250 operatori tra soci e dipendenti e fa logistica interna nel magazzino di proprietà a Pontedera. Qui trova come lavoriamo e cosa potremmo fare per Toscoservice.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Toscoservice.",
+ "evidence": [
+  {
+   "claim": "Toscoservice conta circa 250 operatori tra soci e dipendenti e fa logistica interna nel magazzino di proprietà a Pontedera.",
+   "url": "https://www.tosco-service.it/storia-e-mission/",
+   "quote": "hanno consentito alla società di avere una crescita generale costante che ha portato il numero degli operatori a circa 250 unità, tra soci e dipendenti. || Nel nuovo magazzino di proprietà situato in Pontedera, in posizione strategica per il traffico commerciale, la società inizia ad espletare l’attività di Logistica Interna."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

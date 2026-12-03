@@ -1,0 +1,28 @@
+{
+ "slug": "farmalog",
+ "company": "Farmalog",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Farmalog gestisce magazzini farmaceutici e centri di distribuzione territoriale per aziende farmaceutiche e sanitarie, con depositi certificati GDP e refrigerazione a diverse temperature. Qui trova come lavoriamo e cosa potremmo fare per Farmalog.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Farmalog.",
+ "evidence": [
+  {
+   "claim": "Farmalog gestisce magazzini farmaceutici e centri di distribuzione territoriale per aziende farmaceutiche e sanitarie, con depositi certificati GDP e refrigerazione a diverse temperature.",
+   "url": "https://www.farmalogsoccoop.eu/",
+   "quote": "Abbiamo raggiunto in poco tempo un’alta specializzazione nella gestione dei magazzini farmaceutici, con un particolare riferimento ai centri di distribuzione territoriale. || I nostri depositi sono certificati Healthcare QMS e GDP e i sistemi di refrigerazione sono disponibili per diverse temperature. || Sei un’azienda farmaceutica o dell'assistenza sanitaria e cerchi un partner affidabile?"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

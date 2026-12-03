@@ -1,0 +1,28 @@
+{
+ "slug": "bcs-5",
+ "company": "BCS",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BCS fa trasporti nazionali in 24h anche refrigerati, partendo da San Benedetto del Tronto con sedi distaccate a Montegranaro, Monteprandone, Mosciano Sant'Angelo e Sant'Omero. Qui trova come lavoriamo e cosa potremmo fare per BCS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BCS.",
+ "evidence": [
+  {
+   "claim": "BCS fa trasporti nazionali in 24h anche refrigerati, partendo da San Benedetto del Tronto con sedi distaccate a Montegranaro, Monteprandone, Mosciano Sant'Angelo e Sant'Omero.",
+   "url": "https://www.bcsitaly.it/chi-siamo-2/",
+   "quote": "Effettuiamo servizi di trasporto su tutto il territorio nazionale – trasporti di merci e trasporti nazionali in 24h, copriamo una ampia gamma merceologica, merci particolari e refrigerati. || La sede amministrativa è a San Benedetto del Tronto in Via Valtellina snc, in provincia di Ascoli Piceno, ma i servizi della BCS si espandono su tutto il territorio nazionale, grazie anche a delle sedi distaccate a Montegranaro (FM) , Monteprandone (AP), Mosciano Sant’Angelo (TE), Sant’Omero (TE) ."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

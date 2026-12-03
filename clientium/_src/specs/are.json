@@ -1,0 +1,28 @@
+{
+ "slug": "are",
+ "company": "ARE",
+ "first_name": "Chiara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ARE dal 1976 offre alle compagnie aeree servizi aeroportuali e ad aziende e agenzie di viaggio biglietteria e assistenza nei principali aeroporti italiani. Qui trova come lavoriamo e cosa potremmo fare per ARE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ARE.",
+ "evidence": [
+  {
+   "claim": "ARE dal 1976 offre alle compagnie aeree servizi aeroportuali e ad aziende e agenzie di viaggio biglietteria e assistenza nei principali aeroporti italiani.",
+   "url": "https://aregroup.com/sito/about-us/",
+   "quote": "The direct presence in the main Italian airports makes us a focal point for ticketing activities, civil and military flights supervision and customer assistance. || Since 1976 we are ARE – Airlines Representative Europe, a unique reality with a deep knowledge of the aviation world, offering a wide range of services. || For companies & travel agencies - smart travel Corporate & Business Travel 24/7 Support to Travel Agencies & Tour Operators Dynamic Planning & Ticketing For the airlines - airport services"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

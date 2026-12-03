@@ -1,0 +1,28 @@
+{
+ "slug": "sky-services",
+ "company": "Sky Services",
+ "first_name": "Clemente",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sky Services segue l'aviazione d'affari in Italia dall'handling completo fino alla manutenzione con sede a Napoli. Qui trova come lavoriamo e cosa potremmo fare per Sky Services.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sky Services.",
+ "evidence": [
+  {
+   "claim": "Sky Services segue l'aviazione d'affari in Italia dall'handling completo fino alla manutenzione con sede a Napoli.",
+   "url": "https://www.skyservices.it/",
+   "quote": "services focused on business aviation and offers the entire set of assistances to General Aviation. It represents the answer to business flights from full handling assistance until maintenance on the Italian territory. || Sky Services S.p.A. - Via Guantai Nuovi 16, Naples, Italy"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "alha",
+ "company": "Alha",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alha gestisce terminal cargo a Milano Malpensa e Roma Fiumicino con oltre 1000 collegamenti camion a settimana e servizi di handling su 15 stazioni. Qui trova come lavoriamo e cosa potremmo fare per Alha.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alha.",
+ "evidence": [
+  {
+   "claim": "Alha gestisce terminal cargo a Milano Malpensa e Roma Fiumicino con oltre 1000 collegamenti camion a settimana e servizi di handling su 15 stazioni.",
+   "url": "https://alhagroup.com/en/company/",
+   "quote": "With 2 main airport cargo terminals in Milan Malpensa and Rome Fiumicino and 1000+ trucking connections per week, Alha Group is a leading provider in the air cargo industry offering trucking, cargo handling and ramp services over a 15 network stations. || With 2 main airport cargo terminals in Milan Malpensa and Rome Fiumicino and 1000+ trucking connections per week"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}
