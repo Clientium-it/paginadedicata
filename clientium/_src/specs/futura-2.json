@@ -1,0 +1,28 @@
+{
+ "slug": "futura-2",
+ "company": "Futura",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Futura gestisce la logistica del settore alimentare e delle bevande per grandi clienti industriali in Italia. Qui trova come lavoriamo e cosa potremmo fare per Futura.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Futura.",
+ "evidence": [
+  {
+   "claim": "Futura gestisce la logistica del settore alimentare e delle bevande per grandi clienti industriali in Italia.",
+   "url": "https://futurasl.com/",
+   "quote": "Futura è una realtà specializzata nella gestione della filiera logistica || con un’esperienza ultradecennale nel Food & Beverage dove opera per grandi clienti industriali presenti su tutto il territorio nazionale"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

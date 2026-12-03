@@ -1,0 +1,28 @@
+{
+ "slug": "t-o-delta",
+ "company": "T.O. Delta",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "T.O. Delta offre logistica multimodale porta a porta a compagnie di navigazione e commercianti. Qui trova come lavoriamo e cosa potremmo fare per T.O. Delta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per T.O. Delta.",
+ "evidence": [
+  {
+   "claim": "T.O. Delta offre logistica multimodale porta a porta a compagnie di navigazione e commercianti.",
+   "url": "https://todelta.it/about/",
+   "quote": "T.O. DELTA S.P.A. is the group company dedicated to the multimodal logistic service, providing customers with door-to-door services. The company deals with both logistic and transport, providing services to shipping lines and merchants, through:"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

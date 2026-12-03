@@ -1,0 +1,28 @@
+{
+ "slug": "tralfo",
+ "company": "Tralfo",
+ "first_name": "Doriano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tralfo gestisce trasporto su gomma e logistica di magazzino, anche per prodotti vitivinicoli, igienici e sanitari. Qui trova come lavoriamo e cosa potremmo fare per Tralfo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tralfo.",
+ "evidence": [
+  {
+   "claim": "Tralfo gestisce trasporto su gomma e logistica di magazzino, anche per prodotti vitivinicoli, igienici e sanitari.",
+   "url": "https://tralfo.com/azienda/",
+   "quote": "si afferma come una solida realtà nel mondo della logistica e del trasporto su gomma, garantendo professionalità, esperienza e avanguardia nei servizi offerti. || Nell’autunno del 2018 Tralfo accresce nuovamente la sua presenza sul territorio in seguito all’acquisizione di una piattaforma logistica di 10.000 mq. Tale struttura viene riservata alla logistica di prodotti vitivinicoli, igienici e sanitari."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

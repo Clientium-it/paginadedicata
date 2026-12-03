@@ -1,0 +1,28 @@
+{
+ "slug": "dolomiti-bus",
+ "company": "Dolomiti Bus",
+ "first_name": "Martina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dolomiti Bus gestisce il trasporto pubblico locale in provincia di Belluno. Qui trova come lavoriamo e cosa potremmo fare per Dolomiti Bus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dolomiti Bus.",
+ "evidence": [
+  {
+   "claim": "Dolomiti Bus gestisce il trasporto pubblico locale in provincia di Belluno.",
+   "url": "https://dolomitibus.it/it/profilo",
+   "quote": "Dolomiti Bus occupa oggi una posizione di primaria importanza per quanto riguarda il trasporto pubblico locale, nell’ ambito della Provincia di Belluno."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

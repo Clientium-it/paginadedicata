@@ -1,0 +1,28 @@
+{
+ "slug": "nautilus-aviation-2",
+ "company": "Nautilus Aviation",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nautilus Aviation gestisce depositi di carburante negli aeroporti italiani e fornisce rifornimento e handling in aeroporti di tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Nautilus Aviation.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nautilus Aviation.",
+ "evidence": [
+  {
+   "claim": "Nautilus Aviation gestisce depositi di carburante negli aeroporti italiani e fornisce rifornimento e handling in aeroporti di tutto il mondo.",
+   "url": "https://www.nautilusaviation.com/",
+   "quote": "We operate fuel depots at Italy’s major strategic airports and, thanks to a global network of partners built over more than 25 years, provide fueling and handling services at airports around the world, in line with the highest industry standards."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "db-cargo",
+ "company": "DB Cargo",
+ "first_name": "Natalia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DB Cargo gestisce treni blocco tra Italia ed estero, soprattutto verso Germania e Nord Europa. Qui trova come lavoriamo e cosa potremmo fare per DB Cargo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DB Cargo.",
+ "evidence": [
+  {
+   "claim": "DB Cargo gestisce treni blocco tra Italia ed estero, soprattutto verso Germania e Nord Europa.",
+   "url": "https://it.dbcargo.com/rail-it-it/prodotti-e-servizi",
+   "quote": "DB Cargo Italia gestisce treni blocco tra l'Italia e l’estero principalmente sul Corridoio verso la Germania e il Nord Europa || attività di manovra ferroviaria nell’impianto RFI di Brescia Fascio Merci"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "granda-zuccheri",
+ "company": "Granda Zuccheri",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Granda Zuccheri confeziona e vende all'ingrosso ogni tipo di zucchero, dallo sfuso in cisterna alla bustina. Qui trova come lavoriamo e cosa potremmo fare per Granda Zuccheri.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Granda Zuccheri.",
+ "evidence": [
+  {
+   "claim": "Granda Zuccheri confeziona e vende all'ingrosso ogni tipo di zucchero, dallo sfuso in cisterna alla bustina.",
+   "url": "https://grandazuccheri.com/chi-siamo/",
+   "quote": "Confezionamento e vendita all’ingrosso di zucchero, dallo sfuso in cisterna al packaging in bustina. || La Granda Zuccheri è un’azienda che opera dal 1937 nel confezionamento e nella vendita in Italia e all’estero di tutti i tipi di zucchero."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

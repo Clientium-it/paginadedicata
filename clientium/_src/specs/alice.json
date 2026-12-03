@@ -1,0 +1,28 @@
+{
+ "slug": "alice",
+ "company": "Alice",
+ "first_name": "Teresa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alice Surgelati vende all'ingrosso e al dettaglio prodotti surgelati e congelati in Sardegna. Qui trova come lavoriamo e cosa potremmo fare per Alice.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alice.",
+ "evidence": [
+  {
+   "claim": "Alice Surgelati vende all'ingrosso e al dettaglio prodotti surgelati e congelati in Sardegna.",
+   "url": "https://alicesurgelati.it/",
+   "quote": "Alice Srl è un’azienda leader in Sardegna per la vendita all’ingrosso e al dettaglio di prodotti surgelati e congelati || 1500 mq di stoccaggio merce e vendita 6 Magazzini di stoccaggio 16 Punti vendita al dettaglio"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

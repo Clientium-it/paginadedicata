@@ -1,0 +1,28 @@
+{
+ "slug": "fertrans",
+ "company": "Fertrans",
+ "first_name": "Gianfranco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fertrans si occupa soprattutto del trasporto dell'acciaio e fa trasporti transfrontalieri di rifiuti con mezzi propri. Qui trova come lavoriamo e cosa potremmo fare per Fertrans.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fertrans.",
+ "evidence": [
+  {
+   "claim": "Fertrans si occupa soprattutto del trasporto dell'acciaio e fa trasporti transfrontalieri di rifiuti con mezzi propri.",
+   "url": "https://www.fertrans-eu.com/it/servizi/",
+   "quote": "ogni giorno portiamo a termine servizi di trasporti transfrontalieri di rifiuti di tutti i codici CER pericolosi || mettendo su strada mezzi di proprietà guidati da personale competente || Fertrans nasce per venire incontro alle esigenze dei più disparati settori || come il trasporto di elettrodomestici e di componentistica di diversa natura || Il cuore delle nostre attività è però orientato al trasporto dell’acciaio"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

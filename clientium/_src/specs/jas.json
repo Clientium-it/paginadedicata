@@ -1,0 +1,28 @@
+{
+ "slug": "jas",
+ "company": "JAS",
+ "first_name": "Gianpaolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "JAS crea soluzioni su misura per la supply chain e gestisce spedizioni internazionali complete. Qui trova come lavoriamo e cosa potremmo fare per JAS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per JAS.",
+ "evidence": [
+  {
+   "claim": "JAS crea soluzioni su misura per la supply chain e gestisce spedizioni internazionali complete.",
+   "url": "https://www.jas.com/company/",
+   "quote": "We power global commerce with precision and purpose. Through our network of 8,000 team members spanning over 100 countries, we create customized and innovative supply chain solutions. || Navigate the complexities of global logistics with our all-in-one freight forwarding services."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "chiggiato-2",
+ "company": "Chiggiato",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Chiggiato fa logistica e trasporto internazionale di prodotti ad alto valore aggiunto e gestisce un magazzino farmaceutico in Veneto. Qui trova come lavoriamo e cosa potremmo fare per Chiggiato.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Chiggiato.",
+ "evidence": [
+  {
+   "claim": "Chiggiato fa logistica e trasporto internazionale di prodotti ad alto valore aggiunto e gestisce un magazzino farmaceutico in Veneto.",
+   "url": "https://www.chiggiatospa.com/chi-siamo/",
+   "quote": "Il nostro obiettivo è diventare il punto di riferimento nella logistica e trasporto internazionale di prodotti ad alto valore aggiunto, offrendo soluzioni su misura e un servizio che fa la differenza. || Avvio del nuovo magazzino farmaceutico a Piombino Dese, Veneto"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

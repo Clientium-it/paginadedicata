@@ -1,0 +1,28 @@
+{
+ "slug": "fine-food-2",
+ "company": "Fine Food Group",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fine Food Group distribuisce alla ristorazione prodotti alimentari per la cucina etnica, messicana e americana. Qui trova come lavoriamo e cosa potremmo fare per Fine Food Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fine Food Group.",
+ "evidence": [
+  {
+   "claim": "Fine Food Group distribuisce alla ristorazione prodotti alimentari per la cucina etnica, messicana e americana.",
+   "url": "https://www.finefoodgroup.com/chi-siamo/",
+   "quote": "distribuisce per la ristorazione, prodotti alimentari per la || cucina etnica, messicana, americana e Tex-Mex da oltre 25 anni"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

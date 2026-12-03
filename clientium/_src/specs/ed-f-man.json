@@ -1,0 +1,28 @@
+{
+ "slug": "ed-f-man",
+ "company": "ED&F Man",
+ "first_name": "Giovan Battista",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ED&F Man acquista, lavora, immagazzina e distribuisce zucchero, melasso e prodotti liquidi per mangimi, fertilizzanti e impianti di biogas. Qui trova come lavoriamo e cosa potremmo fare per ED&F Man.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ED&F Man.",
+ "evidence": [
+  {
+   "claim": "ED&F Man acquista, lavora, immagazzina e distribuisce zucchero, melasso e prodotti liquidi per mangimi, fertilizzanti e impianti di biogas.",
+   "url": "https://www.edfman.it/chi-siamo/",
+   "quote": "Siamo specializzati nella gestione di materie prime e prodotti liquidi per il settore mangimistico, dei fertilizzanti, della fermentazione industriale e dei supplementi per gli impianti di biogas. || In particolare acquistiamo, lavoriamo, immagazziniamo e distribuiamo una vasta gamma di materie prime, tra cui caffè, zucchero, melasso e altri prodotti liquidi a valore aggiunto."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

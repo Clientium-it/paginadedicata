@@ -1,0 +1,28 @@
+{
+ "slug": "vignali",
+ "company": "Vignali",
+ "first_name": "Felice",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vignali trasporta merci dal singolo pallet al carico completo e gestisce prodotti deperibili in ambienti refrigerati. Qui trova come lavoriamo e cosa potremmo fare per Vignali.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vignali.",
+ "evidence": [
+  {
+   "claim": "Vignali trasporta merci dal singolo pallet al carico completo e gestisce prodotti deperibili in ambienti refrigerati.",
+   "url": "https://vignalilsp.it/",
+   "quote": "Dal trasporto del singolo pallet a quello completo. || Possiamo gestire qualsiasi tipo di prodotto deperibile e non grazie ad ambienti che garantiscono temperature da -20°C a +4°C ed altri a temperatura ambiente."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "clerici-2",
+ "company": "Clerici",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Clerici distribuisce prodotti idraulici e arredobagno attraverso numerosi punti vendita nel nord e centro Italia. Qui trova come lavoriamo e cosa potremmo fare per Clerici.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Clerici.",
+ "evidence": [
+  {
+   "claim": "Clerici distribuisce prodotti idraulici e arredobagno attraverso numerosi punti vendita nel nord e centro Italia.",
+   "url": "https://www.clerici.eu/",
+   "quote": "Siamo un network di professionisti del settore idrotermosanitario. || Le nostre aziende si specializzano nella distribuzione di prodotti idraulici e arredobagno in più di 100 punti vendita nel nord e centro Italia."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}

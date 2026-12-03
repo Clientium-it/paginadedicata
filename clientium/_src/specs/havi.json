@@ -1,0 +1,28 @@
+{
+ "slug": "havi",
+ "company": "HAVI",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "HAVI gestisce la catena di approvvigionamento alimentare integrata per retail, ristorazione veloce e ristoranti. Qui trova come lavoriamo e cosa potremmo fare per HAVI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per HAVI.",
+ "evidence": [
+  {
+   "claim": "HAVI gestisce la catena di approvvigionamento alimentare integrata per retail, ristorazione veloce e ristoranti.",
+   "url": "https://havi.com/about/",
+   "quote": "HAVI is a global, privately owned company specializing in integrated supply chain management for the food industry. Founded in 1974, we make connections that matter—linking ideas with data, supply with demand, and brands with the people who love them. || We provide end-to-end solutions for retailers, quick-service restaurants (QSR), full-service restaurants (FSR) and other foodservice businesses. Our core services include:"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwqr_pagefact.json)"
+}
