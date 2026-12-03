@@ -1,0 +1,25 @@
+{
+ "slug": "debiasi",
+ "company": "Debiasi",
+ "first": "Luca",
+ "fact": "Debiasi opera in tutti i settori dell'edilizia civile e industriale, dalle nuove costruzioni alle ristrutturazioni, in ambito privato e pubblico",
+ "idea": "Immagino che il margine di ogni commessa, dalle nuove costruzioni alle ristrutturazioni, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera in tutti i settori dell'edilizia civile e industriale, dalle nuove costruzioni alle ristrutturazioni, in ambito privato e pubblico",
+   "url": "https://www.debiasi.it/",
+   "quote": "opera in tutti i settori dell’edilizia civile ed industriale, dalle nuove costruzioni alle ristrutturazioni, in ambito privato, pubblico, nonché nella realizzazione di proprie operazioni immobiliari."
+  },
+  {
+   "claim": "opera in tutti i settori dell'edilizia civile e industriale, dalle nuove costruzioni alle ristrutturazioni, in ambito privato e pubblico",
+   "url": "https://www.debiasi.it/",
+   "quote": "SEDE AMMINISTRATIVA: via Baruffaldi 3 38066 Riva del Garda Trento - Italia SEDE LOGISTICA: Via Fornaci 80 38068 Rovereto Trento - Italia"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 9.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

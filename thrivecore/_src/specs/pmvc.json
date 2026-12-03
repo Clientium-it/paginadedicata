@@ -1,0 +1,25 @@
+{
+ "slug": "pmvc",
+ "company": "PMVC",
+ "first": "Pier",
+ "fact": "PMVC realizza nuove costruzioni, ristrutturazioni e recuperi di stabili vincolati, dal restauro di campanili alle cantine vinicole",
+ "idea": "Immagino che il margine di ogni recupero di stabili vincolati si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza nuove costruzioni, ristrutturazioni e recuperi di stabili vincolati, dal restauro di campanili alle cantine vinicole",
+   "url": "https://www.pmvclavoriedili.it/about-us/",
+   "quote": "Ristrutturazioni in generale, nuove costruzioni, recuperi di stabili vincolati, dalla messa in sicurezza e restauro di campanili alla ristrutturazione di cantine vinicole, ville padronali. Oltre a interventi di miglioramento energetico e sismico."
+  },
+  {
+   "claim": "realizza nuove costruzioni, ristrutturazioni e recuperi di stabili vincolati, dal restauro di campanili alle cantine vinicole",
+   "url": "https://www.pmvclavoriedili.it/about-us/",
+   "quote": "Nata nel 1981 dalla trasformazione dell’azienda famigliare “ Panieri Valeriano e figli” , presente nel territorio imolese già dal 1969"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

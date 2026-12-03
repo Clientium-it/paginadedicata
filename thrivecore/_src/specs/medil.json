@@ -1,0 +1,25 @@
+{
+ "slug": "medil",
+ "company": "Medil",
+ "first": "Giuseppe",
+ "fact": "Medil riunisce oltre 100 aziende che lavorano in edilizia civile, strade, autostrade e infrastrutture ferroviarie in Italia e all'estero",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF delle gare stradali e ferroviarie.",
+ "evidence": [
+  {
+   "claim": "riunisce oltre 100 aziende che lavorano in edilizia civile, strade, autostrade e infrastrutture ferroviarie in Italia e all'estero",
+   "url": "https://medilconsorzio.it/chi-siamo/profilo/",
+   "quote": "un portfolio ordini da 2,6 miliardi in tre asset fondamentali, totalmente bilanciati tra di loro: costruzioni ed edilizia civile, strade e autostrade e infrastrutture ferroviarie"
+  },
+  {
+   "claim": "riunisce oltre 100 aziende che lavorano in edilizia civile, strade, autostrade e infrastrutture ferroviarie in Italia e all'estero",
+   "url": "https://medilconsorzio.it/chi-siamo/profilo/",
+   "quote": "Siamo un gruppo composto da oltre 100 aziende riconosciute e operative in Italia e all’estero."
+  }
+ ],
+ "archetipo": "gare",
+ "revenue_m": 162.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

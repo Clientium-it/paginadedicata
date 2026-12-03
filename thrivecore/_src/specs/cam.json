@@ -1,0 +1,25 @@
+{
+ "slug": "cam",
+ "company": "CAM",
+ "first": "Alessandro",
+ "fact": "CAM pianifica e realizza residenze, edifici pubblici e parcheggi interrati nel mercato romano",
+ "idea": "Immagino che il margine di ogni commessa, dalle residenze ai parcheggi interrati, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "pianifica e realizza residenze, edifici pubblici e parcheggi interrati nel mercato romano",
+   "url": "https://www.camedilizia.it/gruppo",
+   "quote": "Nel corso degli anni la società si è specializzata nella pianificazione e realizzazione di residenze , edifici pubblici e di parcheggi interrati ."
+  },
+  {
+   "claim": "pianifica e realizza residenze, edifici pubblici e parcheggi interrati nel mercato romano",
+   "url": "https://www.camedilizia.it/gruppo",
+   "quote": "con una storia che affonda le radici nel 1860, consolidata in 160 anni di attività nel settore delle costruzioni e delle infrastrutture. Da questa tradizione con vista sul futuro il Gruppo CAM si è affermato negli ultimi due decenni come primario operatore nel mercato romano"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 9.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

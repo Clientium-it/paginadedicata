@@ -1,0 +1,25 @@
+{
+ "slug": "germana-costruzioni",
+ "company": "Germana Costruzioni",
+ "first": "Enzo",
+ "fact": "Germana Costruzioni opera nell'edilizia residenziale, sanitaria, ricettiva, commerciale e direzionale, partendo dal restauro di borghi in Chianti",
+ "idea": "Immagino che il margine di ogni commessa, fra cantieri residenziali, sanitari e ricettivi, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nell'edilizia residenziale, sanitaria, ricettiva, commerciale e direzionale, partendo dal restauro di borghi in Chianti",
+   "url": "https://www.germanacostruzioni.it/",
+   "quote": "Germana Costruzioni nasce nel 1986 come impresa edile specializzata nell'ambito del restauro di borghi in Chianti; oggi si è arricchita di esperienze in molteplici settori, dall'edilizia residenziale all'edilizia sanitaria, ricettiva, commerciale e direzionale."
+  },
+  {
+   "claim": "opera nell'edilizia residenziale, sanitaria, ricettiva, commerciale e direzionale, partendo dal restauro di borghi in Chianti",
+   "url": "https://www.germanacostruzioni.it/",
+   "quote": "Sede legale Via V Strada Poggilupi 105, 52028, Terranuova Bracciolini, (AR)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

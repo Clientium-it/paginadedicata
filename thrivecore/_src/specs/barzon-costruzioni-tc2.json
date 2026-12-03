@@ -1,0 +1,30 @@
+{
+ "slug": "barzon-costruzioni-tc2",
+ "company": "Barzon Costruzioni",
+ "first": "Matteo",
+ "fact": "Barzon Costruzioni opera nella manutenzione, nel restauro e nella ristrutturazione di edifici per clienti privati e pubblici in Veneto",
+ "idea": "Immagino che il margine di ogni cantiere di restauro e ristrutturazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nella manutenzione, nel restauro e nella ristrutturazione di edifici per clienti privati e pubblici in Veneto",
+   "url": "https://www.barzoncostruzionigenerali.it/",
+   "quote": "Operiamo per la manutenzione, per il restauro e per la ristrutturazione di edifici, offrendo i più alti standard di qualità"
+  },
+  {
+   "claim": "opera nella manutenzione, nel restauro e nella ristrutturazione di edifici per clienti privati e pubblici in Veneto",
+   "url": "https://www.barzoncostruzionigenerali.it/",
+   "quote": "Siamo presenti in tutte le province venete, anche se il nostro core business è concentrato a Padova e provincia."
+  },
+  {
+   "claim": "opera nella manutenzione, nel restauro e nella ristrutturazione di edifici per clienti privati e pubblici in Veneto",
+   "url": "https://www.barzoncostruzionigenerali.it/",
+   "quote": "ampliando la propria clientela tanto in ambito privato quanto in ambito pubblico"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 19.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

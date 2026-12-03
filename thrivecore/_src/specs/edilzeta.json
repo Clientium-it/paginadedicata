@@ -1,0 +1,25 @@
+{
+ "slug": "edilzeta",
+ "company": "Edilzeta",
+ "first": "Andrea",
+ "fact": "Edilzeta realizza costruzioni civili e industriali, ristrutturazioni, restauri e lavori stradali in tutto il Trentino",
+ "idea": "Immagino che il margine di ogni cantiere, fra edilizia e lavori stradali, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza costruzioni civili e industriali, ristrutturazioni, restauri e lavori stradali in tutto il Trentino",
+   "url": "https://www.edilzetacostruzioni.it/chi-siamo/",
+   "quote": "La nostra società ha per oggetto l’attività di realizzazione di costruzioni edilizie, civili ed industriali, l’attività di ristrutturazione, risanamento e restauro del patrimonio edilizio e l’esecuzione di lavori edili e stradali. Operiamo in tutto il Trentino"
+  },
+  {
+   "claim": "realizza costruzioni civili e industriali, ristrutturazioni, restauri e lavori stradali in tutto il Trentino",
+   "url": "https://www.edilzetacostruzioni.it/chi-siamo/",
+   "quote": "La Ditta EDILZETA ha sede in Denno (TN), è nata nel marzo 1996 come S.n.c."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

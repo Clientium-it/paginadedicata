@@ -1,0 +1,30 @@
+{
+ "slug": "eco3-toscana",
+ "company": "ECO3 Toscana",
+ "first": "Massimo",
+ "fact": "ECO3 Toscana interviene su coperture industriali, civili e commerciali in Toscana, dalla bonifica amianto alla manutenzione e ai sistemi anticaduta",
+ "idea": "Immagino che i rapportini delle squadre sulle coperture vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "interviene su coperture industriali, civili e commerciali in Toscana, dalla bonifica amianto alla manutenzione e ai sistemi anticaduta",
+   "url": "https://www.eco3toscana.it/",
+   "quote": "Siamo specializzati in interventi a strutture industriali, civili e commerciali in tutta la Toscana. Ci occupiamo di ogni aspetto delle coperture : dalla sostituzione alla manutenzione, dalla bonifica alla messa in sicurezza dalle lattonerie all’installazione e manutenzione dei sistemi anticaduta."
+  },
+  {
+   "claim": "interviene su coperture industriali, civili e commerciali in Toscana, dalla bonifica amianto alla manutenzione e ai sistemi anticaduta",
+   "url": "https://www.eco3toscana.it/",
+   "quote": "5.905.863 kg di amianto smaltiti 313.748 mq di coperture sostituite"
+  },
+  {
+   "claim": "interviene su coperture industriali, civili e commerciali in Toscana, dalla bonifica amianto alla manutenzione e ai sistemi anticaduta",
+   "url": "https://www.eco3toscana.it/",
+   "quote": "Da condomini ad abitazioni private, ci occupiamo della cura, la sostituzione e la ristrutturazione completa della copertura.. Coperture industriali Sostituzione, riparazione e manutenzione per le coperture di ampie dimensioni, come capannoni e strutture commerciali."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "edileco-telarucci",
+ "company": "Edileco Telarucci",
+ "first": "Giampaolo",
+ "fact": "Edileco Telarucci opera nell'edilizia civile, industriale e nei restauri, come quello del Castello Svevo di Porto Recanati",
+ "idea": "Immagino che il margine di ogni restauro si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nell'edilizia civile, industriale e nei restauri, come quello del Castello Svevo di Porto Recanati",
+   "url": "https://www.edilecotelarucci.it/",
+   "quote": "Dal 1946. Edilizia civile, industriale e restauri. 0 anni di cantieri 0 opere realizzate 0 metri quadri costruiti Le nostre realizzazioni più recenti Porto Recanati (MC) · 2026 · Restauro Castello Svevo di Porto Recanati"
+  },
+  {
+   "claim": "opera nell'edilizia civile, industriale e nei restauri, come quello del Castello Svevo di Porto Recanati",
+   "url": "https://www.edilecotelarucci.it/",
+   "quote": "Via Ferruccio Fioretti 23 60131 Ancona (AN) Sede legale: Viale Giovanni Maiani 5/D 62020 Ripe San Ginesio (MC)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "boato-costruzioni",
+ "company": "Boato Costruzioni",
+ "first": "Guido",
+ "fact": "Boato Costruzioni opera nel restauro edile e nel recupero di immobili a Venezia e isole, anche notificati dalla Soprintendenza",
+ "idea": "Immagino che il margine di ogni restauro a Venezia si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nel restauro edile e nel recupero di immobili a Venezia e isole, anche notificati dalla Soprintendenza",
+   "url": "https://www.boatodizane.it/",
+   "quote": "Opera nel restauro edile, nel recupero di immobili notificati dalla Soprintendenza, nel recupero di costruzioni a Venezia e isole, sia per le opere pubbliche che private."
+  },
+  {
+   "claim": "opera nel restauro edile e nel recupero di immobili a Venezia e isole, anche notificati dalla Soprintendenza",
+   "url": "https://www.boatodizane.it/",
+   "quote": "Costruzioni edili con sede in Venezia Cannaregio 2537, è stata fondata nel lontano 1940"
+  },
+  {
+   "claim": "opera nel restauro edile e nel recupero di immobili a Venezia e isole, anche notificati dalla Soprintendenza",
+   "url": "https://www.boatodizane.it/",
+   "quote": "per conto di alberghi, ristoranti ed attività commerciali, oltre a ristrutturazioni abitative private e condomini."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}

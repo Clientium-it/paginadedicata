@@ -1,0 +1,25 @@
+{
+ "slug": "ri-legno",
+ "company": "Ri-Legno",
+ "first": "Giulio",
+ "fact": "Ri-Legno progetta e realizza opere complesse in legno e si occupa di diagnostica e riabilitazione strutturale di costruzioni in legno esistenti",
+ "idea": "Immagino che il margine di ogni opera in legno si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza opere complesse in legno e si occupa di diagnostica e riabilitazione strutturale di costruzioni in legno esistenti",
+   "url": "https://ri-legno.it/azienda/",
+   "quote": "Siamo una realtà altamente specializzata nell’ edilizia in legno : progettiamo e realizziamo nuove opere ingegneristicamente e logisticamente complesse ponendo particolare attenzione all’aspetto della durabilità. Siamo da anni azienda leader nella diagnostica e nella riabilitazione strutturale di costruzioni in legno esistenti."
+  },
+  {
+   "claim": "progetta e realizza opere complesse in legno e si occupa di diagnostica e riabilitazione strutturale di costruzioni in legno esistenti",
+   "url": "https://ri-legno.it/azienda/",
+   "quote": "Via della Cooperazione, 163-167 38123 Trento"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW2)"
+}
