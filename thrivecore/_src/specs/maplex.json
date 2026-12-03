@@ -1,0 +1,30 @@
+{
+ "slug": "maplex",
+ "company": "Maplex",
+ "first": "Marco",
+ "fact": "Maplex costruisce strade, piazzali, acquedotti, fognature ed edilizia civile e industriale per Comuni, Province e privati",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF delle gare di Comuni e Province.",
+ "evidence": [
+  {
+   "claim": "costruisce strade, piazzali, acquedotti, fognature ed edilizia civile e industriale per Comuni, Province e privati",
+   "url": "https://maplex.it/company-profile.html",
+   "quote": "costruzione di strade, piazzali, aree di manovra industriali e civili, opere di urbanizzazioni, acquedotti, fognature di qualsiasi diametro ed edilizia civile e industriale."
+  },
+  {
+   "claim": "costruisce strade, piazzali, acquedotti, fognature ed edilizia civile e industriale per Comuni, Province e privati",
+   "url": "https://maplex.it/company-profile.html",
+   "quote": "azienda a conduzione familiare fondata nel 1982. Realtà dinamica, condotta da generazioni dalla Famiglia Paolillo, che opera in Piemonte e in particolare nella provincia di Torino."
+  },
+  {
+   "claim": "costruisce strade, piazzali, acquedotti, fognature ed edilizia civile e industriale per Comuni, Province e privati",
+   "url": "https://maplex.it/company-profile.html",
+   "quote": "si spazia da Enti Pubblici quali Comuni, Città Metropolitane e Province a privati."
+  }
+ ],
+ "archetipo": "gare",
+ "revenue_m": 2.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}

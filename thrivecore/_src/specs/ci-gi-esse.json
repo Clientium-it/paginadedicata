@@ -1,0 +1,30 @@
+{
+ "slug": "ci-gi-esse",
+ "company": "CI.GI.ESSE",
+ "first": "Eleonora",
+ "fact": "CI.GI.ESSE fornisce e posa segnaletica stradale verticale, orizzontale e complementare per pubbliche amministrazioni e privati",
+ "idea": "Immagino che i rapportini delle squadre di posa segnaletica vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "fornisce e posa segnaletica stradale verticale, orizzontale e complementare per pubbliche amministrazioni e privati",
+   "url": "https://www.cigiesse.com/azienda/",
+   "quote": "CI.GI.ESSE è specializzata nell'esecuzione, la fornitura e la posa in opera di segnaletica stradale verticale, orizzontale e complementare . Operiamo a Padova, Vicenza, Venezia e in tutto il territorio nazionale, fornendo prodotti e servizi sia a pubbliche amministrazioni"
+  },
+  {
+   "claim": "fornisce e posa segnaletica stradale verticale, orizzontale e complementare per pubbliche amministrazioni e privati",
+   "url": "https://www.cigiesse.com/azienda/",
+   "quote": "La nostra sede aziendale è in Via A. Volta 10 a Maserà di Padova , in cui sono presenti gli uffici e il magazzino."
+  },
+  {
+   "claim": "fornisce e posa segnaletica stradale verticale, orizzontale e complementare per pubbliche amministrazioni e privati",
+   "url": "https://www.cigiesse.com/azienda/",
+   "quote": "fornendo prodotti e servizi sia a pubbliche amministrazioni sia a privati."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1)"
+}
