@@ -1,0 +1,30 @@
+{
+ "slug": "mu-bre",
+ "company": "MU.BRE",
+ "first": "Italo",
+ "fact": "MU.BRE realizza opere di edilizia civile e infrastrutture per committenti pubblici e privati, soprattutto grandi spazi commerciali e industriali",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF delle gare pubbliche.",
+ "evidence": [
+  {
+   "claim": "realizza opere di edilizia civile e infrastrutture per committenti pubblici e privati, soprattutto grandi spazi commerciali e industriali",
+   "url": "https://www.mubre.it/ita/",
+   "quote": "Realizziamo opere di edilizia civile e infrastrutture per committenti pubblici e privati, nei più importanti settori economici"
+  },
+  {
+   "claim": "realizza opere di edilizia civile e infrastrutture per committenti pubblici e privati, soprattutto grandi spazi commerciali e industriali",
+   "url": "https://www.mubre.it/ita/",
+   "quote": "Sede amministrativa e operativa Via dell'Artigianato, 29 36064 Colceresa, Vicenza Tel. +39 0424 41 11 60 Fax. +39 0424 41 11 67 mubre@mubre.it Sede legale via Mantegna, 6 36063 Marostica, Vicenza"
+  },
+  {
+   "claim": "realizza opere di edilizia civile e infrastrutture per committenti pubblici e privati, soprattutto grandi spazi commerciali e industriali",
+   "url": "https://www.mubre.it/ita/",
+   "quote": "continuare ad essere un punto di riferimento nella realizzazione di grandi spazi commerciali per la GDO e in edifici per l’industria"
+  }
+ ],
+ "archetipo": "gare",
+ "revenue_m": 25.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

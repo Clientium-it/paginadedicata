@@ -1,0 +1,25 @@
+{
+ "slug": "ferrari-ing-ferruccio",
+ "company": "Ferrari Ing. Ferruccio",
+ "first": "Stefano",
+ "fact": "Ferrari Ing. Ferruccio realizza porti, moli, banchine e scogliere e si occupa della posa subacquea di condotte e cavi in tutta Italia",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF di gara per porti e opere marittime.",
+ "evidence": [
+  {
+   "claim": "realizza porti, moli, banchine e scogliere e si occupa della posa subacquea di condotte e cavi in tutta Italia",
+   "url": "https://www.ferrariferruccio.it/",
+   "quote": "la posa subacquea di condotte e cavi, l'installazione di impianti subacquei, la verifica delle opere di sostegno e delle fondazioni di fabbricati e opere marittime, la realizzazione di porti, la costruzione di moli, banchine e scogliere"
+  },
+  {
+   "claim": "realizza porti, moli, banchine e scogliere e si occupa della posa subacquea di condotte e cavi in tutta Italia",
+   "url": "https://www.ferrariferruccio.it/",
+   "quote": "opera non solo a Venezia ma in tutta Italia, e si occupa anche di lavori che esulano dall'ambito prettamente marittimo"
+  }
+ ],
+ "archetipo": "gare",
+ "revenue_m": null,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

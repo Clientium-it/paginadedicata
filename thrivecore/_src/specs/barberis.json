@@ -1,0 +1,30 @@
+{
+ "slug": "barberis",
+ "company": "Barberis",
+ "first": "Luca",
+ "fact": "Barberis segue progetti di edilizia residenziale e industriale, oltre a restauri e ristrutturazioni, per clienti pubblici e privati",
+ "idea": "Immagino che il margine di ogni ristrutturazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "segue progetti di edilizia residenziale e industriale, oltre a restauri e ristrutturazioni, per clienti pubblici e privati",
+   "url": "https://barberisgroup.it/",
+   "quote": "Da quattro generazioni siamo attivi nel settore delle costruzioni, seguendo progetti di edilizia residenziale e industriale, oltre che attività di restauro e ristrutturazioni."
+  },
+  {
+   "claim": "segue progetti di edilizia residenziale e industriale, oltre a restauri e ristrutturazioni, per clienti pubblici e privati",
+   "url": "https://barberisgroup.it/",
+   "quote": "BARBERIS SPA Società benefit, Corso Barolo 48/A | 12051 Alba (Cn)"
+  },
+  {
+   "claim": "segue progetti di edilizia residenziale e industriale, oltre a restauri e ristrutturazioni, per clienti pubblici e privati",
+   "url": "https://barberisgroup.it/",
+   "quote": "la massima soddisfazione dei nostri clienti pubblici e privati"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": null,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

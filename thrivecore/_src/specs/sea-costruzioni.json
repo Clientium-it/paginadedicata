@@ -1,0 +1,30 @@
+{
+ "slug": "sea-costruzioni",
+ "company": "Sea Costruzioni",
+ "first": "Paolo",
+ "fact": "Sea Costruzioni costruisce edifici pubblici e privati e installa e mantiene impianti elettrici, di climatizzazione e antincendio",
+ "idea": "Immagino che il margine di ogni commessa fra edifici e impianti si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "costruisce edifici pubblici e privati e installa e mantiene impianti elettrici, di climatizzazione e antincendio",
+   "url": "https://seacostruzioni.it/chi-siamo/",
+   "quote": "Sea Costruzioni opera nel campo dei lavori generali di costruzioni di edifici pubblici e privati , installazione e manutenzione di impianti elettrici ed elettronici, impianti di riscaldamento e di climatizzazione, idro-sanitari, gas, ascensori ed impianti antincendio."
+  },
+  {
+   "claim": "costruisce edifici pubblici e privati e installa e mantiene impianti elettrici, di climatizzazione e antincendio",
+   "url": "https://seacostruzioni.it/chi-siamo/",
+   "quote": "raggiunge la dimensione di circa cento dipendenti ed un fatturato di circa dieci milioni di Euro"
+  },
+  {
+   "claim": "costruisce edifici pubblici e privati e installa e mantiene impianti elettrici, di climatizzazione e antincendio",
+   "url": "https://seacostruzioni.it/chi-siamo/",
+   "quote": "attività ingegneristiche in settori, quali quello industriale, aeroportuale, civile e ospedaliero , consentono a Sea Costruzioni"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 10.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

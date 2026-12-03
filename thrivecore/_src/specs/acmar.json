@@ -1,0 +1,30 @@
+{
+ "slug": "acmar",
+ "company": "Acmar",
+ "first": "Matteo",
+ "fact": "Acmar progetta e realizza interventi di edilizia civile, industriale e infrastrutturale in Italia e all'estero per committenti pubblici e privati",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF delle gare infrastrutturali.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza interventi di edilizia civile, industriale e infrastrutturale in Italia e all'estero per committenti pubblici e privati",
+   "url": "https://www.acmar.it/",
+   "quote": "Ravenna il 5 Gennaio 1951, su iniziativa di 27 operai edili, l’Associazione Cooperativa Muratori & Affini Ravenna (ACMAR), progetta e realizza interventi di edilizia civile, industriale e infrastrutturale su tutto il territorio nazionale ed estero con committenti pubblici e privati"
+  },
+  {
+   "claim": "progetta e realizza interventi di edilizia civile, industriale e infrastrutturale in Italia e all'estero per committenti pubblici e privati",
+   "url": "https://www.acmar.it/",
+   "quote": "Centro operativo Via Faentina, 218/F – 48124 Ravenna C.F. P.IVA e Reg. Imprese RA n°: 00070280391 Sede di Tirana (Albania)"
+  },
+  {
+   "claim": "progetta e realizza interventi di edilizia civile, industriale e infrastrutturale in Italia e all'estero per committenti pubblici e privati",
+   "url": "https://www.acmar.it/",
+   "quote": "su tutto il territorio nazionale ed estero con committenti pubblici e privati"
+  }
+ ],
+ "archetipo": "gare",
+ "revenue_m": 25.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

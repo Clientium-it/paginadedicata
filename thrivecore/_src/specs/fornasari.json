@@ -1,0 +1,25 @@
+{
+ "slug": "fornasari",
+ "company": "Fornasari",
+ "first": "Luigi",
+ "fact": "Fornasari si occupa di ristrutturazioni, consolidamenti statici, rifacimenti tetti e nuove costruzioni in provincia di Piacenza",
+ "idea": "Immagino che il margine di ogni ristrutturazione o rifacimento tetto si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "si occupa di ristrutturazioni, consolidamenti statici, rifacimenti tetti e nuove costruzioni in provincia di Piacenza",
+   "url": "https://www.fornasaricostruzioni.it/",
+   "quote": "Attiva in tutta la provincia di Piacenza e zone limitrofe, l’impresa edile amministrata dal Geom. Fornasari Luigi, si occupa di ristrutturazioni, consolidamenti statici, rifacimenti tetti, coibentazione dell’involucro edilizio, nuove costruzioni."
+  },
+  {
+   "claim": "si occupa di ristrutturazioni, consolidamenti statici, rifacimenti tetti e nuove costruzioni in provincia di Piacenza",
+   "url": "https://www.fornasaricostruzioni.it/",
+   "quote": "Dal 1831 ad oggi, l’azienda si è tramandata di padre in figlio."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

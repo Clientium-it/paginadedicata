@@ -1,0 +1,25 @@
+{
+ "slug": "zini-elio",
+ "company": "Zini Elio",
+ "first": "Mattia",
+ "fact": "Zini Elio opera su scala nazionale in sette divisioni, fra cui edilizia e restauri, infrastrutture e impianti tecnologici",
+ "idea": "Immagino che con sette divisioni attive il margine di ogni commessa si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera su scala nazionale in sette divisioni, fra cui edilizia e restauri, infrastrutture e impianti tecnologici",
+   "url": "https://www.zinielio.it/chi-siamo/",
+   "quote": "Con oltre 50 anni di storia, l'azienda unisce la tradizione familiare a una struttura manageriale moderna, operando su scala nazionale con certificazioni d'eccellenza. Oggi la nostra azienda opera in sette divisioni: Edilizia & Restauri, Infrastrutture, Impianti Tecnologici"
+  },
+  {
+   "claim": "opera su scala nazionale in sette divisioni, fra cui edilizia e restauri, infrastrutture e impianti tecnologici",
+   "url": "https://www.zinielio.it/chi-siamo/",
+   "quote": "Dal 2001 la sede principale della società è a Imola via I° Maggio si sviluppa in 2500 mq di uffici e 7.000 mq di magazzini."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": null,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

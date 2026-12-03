@@ -1,0 +1,25 @@
+{
+ "slug": "edilfra",
+ "company": "EdilFra",
+ "first": "Francesco",
+ "fact": "EdilFra realizza nuove costruzioni, ristrutturazioni e opere in cartongesso e finiture, oltre a offrire consulenze tecniche",
+ "idea": "Immagino che il margine di ogni ristrutturazione e nuova costruzione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza nuove costruzioni, ristrutturazioni e opere in cartongesso e finiture, oltre a offrire consulenze tecniche",
+   "url": "https://edilfracostruzioni.com/",
+   "quote": "Consulenze tecniche, nuove costruzioni, ristrutturazioni, opere in cartongesso e finiture: il nostro è un lavoro a 360 gradi!"
+  },
+  {
+   "claim": "realizza nuove costruzioni, ristrutturazioni e opere in cartongesso e finiture, oltre a offrire consulenze tecniche",
+   "url": "https://edilfracostruzioni.com/",
+   "quote": "Via A. Toscanini, 36, 27039 Sannazzaro De’ Burgondi PV"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": null,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

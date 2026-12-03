@@ -1,0 +1,25 @@
+{
+ "slug": "bordignon",
+ "company": "Bordignon",
+ "first": "Adriano",
+ "fact": "Bordignon realizza costruzioni edili, restauri conservativi e infrastrutture stradali nel Triveneto e in tutta Italia",
+ "idea": "Immagino che fra cantieri edili, restauri e strade il margine di ogni commessa si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza costruzioni edili, restauri conservativi e infrastrutture stradali nel Triveneto e in tutta Italia",
+   "url": "https://www.costruzionibordignon.it/settori",
+   "quote": "Ci occupiamo di costruzioni edili, restauri conservativi e realizzazione di infrastrutture e sistemi stradali, nel Triveneto e in tutto il territorio nazionale."
+  },
+  {
+   "claim": "realizza costruzioni edili, restauri conservativi e infrastrutture stradali nel Triveneto e in tutta Italia",
+   "url": "https://www.costruzionibordignon.it/settori",
+   "quote": "Situata a Bressanone, è la sede che gestisce e cura tutte le commesse dell’area dell’Alto Adige, per offrire un servizio più puntuale"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": null,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

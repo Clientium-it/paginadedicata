@@ -1,0 +1,30 @@
+{
+ "slug": "frasson",
+ "company": "Frasson",
+ "first": "Luca",
+ "fact": "Frasson realizza lavori stradali, sottoservizi, demolizioni e movimento terra per enti pubblici e privati",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni tra lavori stradali e demolizioni richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "realizza lavori stradali, sottoservizi, demolizioni e movimento terra per enti pubblici e privati",
+   "url": "https://www.frassonlodovico.it/chisiamo/",
+   "quote": "L’impresa Lodovico Frasson srl. opera sia con enti pubblici che con privati. Il numero medio dei dipendenti è pari a 15 unità. L’azienda in particolare opera nei seguenti settori: Lavori stradali e realizzazione di sotto-servizi Demolizioni Movimento terra"
+  },
+  {
+   "claim": "realizza lavori stradali, sottoservizi, demolizioni e movimento terra per enti pubblici e privati",
+   "url": "https://www.frassonlodovico.it/chisiamo/",
+   "quote": "Viale della Repubblica 6, Selvazzano Dentro, Padova (PD) 35030 Italia"
+  },
+  {
+   "claim": "realizza lavori stradali, sottoservizi, demolizioni e movimento terra per enti pubblici e privati",
+   "url": "https://www.frassonlodovico.it/chisiamo/",
+   "quote": "L’impresa Lodovico Frasson srl. opera sia con enti pubblici che con privati."
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "anco",
+ "company": "ANCO",
+ "first": "Daniele",
+ "fact": "ANCO realizza pavimentazioni in resina per industria, imprese e privati",
+ "idea": "Immagino che il margine di ogni cantiere di pavimentazione in resina si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza pavimentazioni in resina per industria, imprese e privati",
+   "url": "https://www.ancosrl.it/chi-siamo/",
+   "quote": "Fondazione di Anco S.r.l. a Villarbasse, in provincia di Torino. L'azienda nasce con l'obiettivo di fornire soluzioni innovative nel settore delle pavimentazioni in resina."
+  },
+  {
+   "claim": "realizza pavimentazioni in resina per industria, imprese e privati",
+   "url": "https://www.ancosrl.it/chi-siamo/",
+   "quote": "il restauro e il rivestimento del prestigioso Museo Nazionale dell'Automobile di Torino. Un progetto ambizioso che ha riguardato circa 20.000 mq di pavimenti, interni ed esterni"
+  },
+  {
+   "claim": "realizza pavimentazioni in resina per industria, imprese e privati",
+   "url": "https://www.ancosrl.it/chi-siamo/",
+   "quote": "L’organizzazione aziendale rende la struttura in grado di affrontare realtà dell’industria, dell’impresa, del singolo privato."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

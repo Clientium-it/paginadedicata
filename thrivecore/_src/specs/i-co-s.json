@@ -1,0 +1,30 @@
+{
+ "slug": "i-co-s",
+ "company": "I.CO.S",
+ "first": "Enrico",
+ "fact": "I.CO.S si occupa di costruzioni, ristrutturazioni, manutenzioni e demolizioni come impresa edile di Novara",
+ "idea": "Immagino che il margine di ogni ristrutturazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "si occupa di costruzioni, ristrutturazioni, manutenzioni e demolizioni come impresa edile di Novara",
+   "url": "https://icosimpresa.com/",
+   "quote": "Ci occupiamo principalmente di costruzioni, ristrutturazioni, manutenzioni e demolizioni Chi siamo Professionalità ed esperienza I.CO.S. è un’ impresa edile di Novara"
+  },
+  {
+   "claim": "si occupa di costruzioni, ristrutturazioni, manutenzioni e demolizioni come impresa edile di Novara",
+   "url": "https://icosimpresa.com/",
+   "quote": "Indirizzo Via Precerutti, 3 28100 Novara (NO)"
+  },
+  {
+   "claim": "si occupa di costruzioni, ristrutturazioni, manutenzioni e demolizioni come impresa edile di Novara",
+   "url": "https://icosimpresa.com/",
+   "quote": "Euromoquette (controsoffitti, pavimenti, normali e sopraelevati per ambienti residenziali, scuole, ospedali, residenze per anziani e palestre)."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": null,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

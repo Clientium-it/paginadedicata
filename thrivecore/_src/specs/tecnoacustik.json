@@ -1,0 +1,30 @@
+{
+ "slug": "tecnoacustik",
+ "company": "Tecnoacustik",
+ "first": "Mattia",
+ "fact": "Tecnoacustik realizza cartongesso e controsoffitti di ogni genere con personale specializzato proprio in tutta Italia e all'estero",
+ "idea": "Immagino che i rapportini delle squadre di cartongesso sparse sui cantieri vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza cartongesso e controsoffitti di ogni genere con personale specializzato proprio in tutta Italia e all'estero",
+   "url": "https://www.tecnoacustik.it/",
+   "quote": "di cartongesso e controsoffitti di ogni genere. Costituita da una forza lavoro di n. 30 operai specializzati"
+  },
+  {
+   "claim": "realizza cartongesso e controsoffitti di ogni genere con personale specializzato proprio in tutta Italia e all'estero",
+   "url": "https://www.tecnoacustik.it/",
+   "quote": "Opera esclusivamente con personale specializzato alle proprie dipendenze ( Unico DURC ) su tutto il T erritorio Nazionale ed in tutti i Paesi"
+  },
+  {
+   "claim": "realizza cartongesso e controsoffitti di ogni genere con personale specializzato proprio in tutta Italia e all'estero",
+   "url": "https://www.tecnoacustik.it/",
+   "quote": "HOTEL UFFICI DIREZIONALI CAPANNONI INDUSTRIALI SUPERMERCATI SCUOLE RSA - CASE DI RIPOSO OSPEDALI"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 10.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

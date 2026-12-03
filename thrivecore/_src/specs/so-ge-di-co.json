@@ -1,0 +1,30 @@
+{
+ "slug": "so-ge-di-co",
+ "company": "So.Ge.Di.Co",
+ "first": "Rudi",
+ "fact": "So.Ge.Di.Co progetta e realizza impianti tecnologici, costruzioni edili e restauri per clienti pubblici e privati",
+ "idea": "Immagino che il margine di ogni commessa fra impianti, costruzioni e restauri si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza impianti tecnologici, costruzioni edili e restauri per clienti pubblici e privati",
+   "url": "https://sogedico.it/",
+   "quote": "So.Ge.Di.Co. è un’azienda specializzata nella progettazione e realizzazione di impianti tecnologici, costruzioni edili e restauri. Con oltre 24 anni di esperienza, garantiamo soluzioni di alta qualità per clienti pubblici e privati."
+  },
+  {
+   "claim": "progetta e realizza impianti tecnologici, costruzioni edili e restauri per clienti pubblici e privati",
+   "url": "https://sogedico.it/",
+   "quote": "Sede Legale: Via del Trifoglio 19/A, 30175 Marghera (VE)"
+  },
+  {
+   "claim": "progetta e realizza impianti tecnologici, costruzioni edili e restauri per clienti pubblici e privati",
+   "url": "https://sogedico.it/",
+   "quote": "garantiamo soluzioni di alta qualità per clienti pubblici e privati."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 5.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

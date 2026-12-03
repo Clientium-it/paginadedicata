@@ -1,0 +1,30 @@
+{
+ "slug": "remondini-impianti",
+ "company": "Remondini Impianti",
+ "first": "Leo",
+ "fact": "Remondini Impianti realizza impianti elettrici civili e industriali, automazioni, quadri elettrici e sistemi di allarme con pronto intervento in tutta la Lombardia",
+ "idea": "Immagino che i rapportini dei tecnici su impianti e pronti interventi vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici civili e industriali, automazioni, quadri elettrici e sistemi di allarme con pronto intervento in tutta la Lombardia",
+   "url": "https://www.remondini-impianti.it/services.html",
+   "quote": "Remondini Impianti realizza impianti elettrici civili ed industriali, sistemi di domotica, automazioni, antifurti, climatizzazione, illuminazione pubblica, quadri elettrici ed impianti a bordo macchina di qualsiasi dimensione"
+  },
+  {
+   "claim": "realizza impianti elettrici civili e industriali, automazioni, quadri elettrici e sistemi di allarme con pronto intervento in tutta la Lombardia",
+   "url": "https://www.remondini-impianti.it/services.html",
+   "quote": "sistemi di allarme e pronto intervento in tutta la Lombardia, in tempi rapidi e tecnologie all'avanguardia"
+  },
+  {
+   "claim": "realizza impianti elettrici civili e industriali, automazioni, quadri elettrici e sistemi di allarme con pronto intervento in tutta la Lombardia",
+   "url": "https://www.remondini-impianti.it/services.html",
+   "quote": "ha reso possibile la collaborazione con innumerevoli aziende e professionisti, oltre che svolgere lavori per privati e strutture pubbliche"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": null,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

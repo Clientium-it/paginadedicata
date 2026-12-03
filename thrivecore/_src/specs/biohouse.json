@@ -1,0 +1,25 @@
+{
+ "slug": "biohouse",
+ "company": "Biohouse",
+ "first": "Stefano",
+ "fact": "Biohouse progetta case in legno su misura e le prefabbrica nel proprio stabilimento in Veneto",
+ "idea": "Immagino che il margine di ogni casa in legno si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta case in legno su misura e le prefabbrica nel proprio stabilimento in Veneto",
+   "url": "https://www.bio-house.it/",
+   "quote": "600 case realizzate in 20 anni Case in legno progettate sulle tue esigenze, prefabbricate nel nostro stabilimento in Veneto"
+  },
+  {
+   "claim": "progetta case in legno su misura e le prefabbrica nel proprio stabilimento in Veneto",
+   "url": "https://www.bio-house.it/",
+   "quote": "Con lo stabilimento di prefabbricazione in legno più grande del Veneto, Biohouse coniuga la cura per il benessere abitativo alla massima precisione industriale"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 5.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "master-impianti",
+ "company": "Master Impianti",
+ "first": "Giacomo",
+ "fact": "Master Impianti installa automazioni per cancelli e portoni, sistemi di sicurezza, impianti a media e alta tensione e cabine elettriche",
+ "idea": "Immagino che i rapportini dei tecnici su automazioni e cabine elettriche vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa automazioni per cancelli e portoni, sistemi di sicurezza, impianti a media e alta tensione e cabine elettriche",
+   "url": "https://www.master-impianti.it/chi-siamo/",
+   "quote": "La nostra ditta opera da anni nel campo delle automazioni civili, industriali e sistemi di sicurezza: automazioni cancelli, automazioni portoni, automazioni serramenti, sistemi di sicurezza, citofoni, cancelli basculanti elettrici, portoni motorizzati, porte per garage."
+  },
+  {
+   "claim": "installa automazioni per cancelli e portoni, sistemi di sicurezza, impianti a media e alta tensione e cabine elettriche",
+   "url": "https://www.master-impianti.it/chi-siamo/",
+   "quote": "Eseguiamo interventi ed installiamo impianti a media e alta tensione; Provvediamo alla fornitura ed installazione di cabine elettriche;"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": null,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}

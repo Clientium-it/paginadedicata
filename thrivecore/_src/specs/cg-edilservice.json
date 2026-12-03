@@ -1,0 +1,30 @@
+{
+ "slug": "cg-edilservice",
+ "company": "CG Edilservice",
+ "first": "Fabio",
+ "fact": "CG Edilservice progetta e costruisce strutture, coperture e case in legno in bioedilizia per clienti in Italia e Svizzera",
+ "idea": "Immagino che il margine di ogni casa in legno si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e costruisce strutture, coperture e case in legno in bioedilizia per clienti in Italia e Svizzera",
+   "url": "https://legno-bioedilizia.it/",
+   "quote": "Siamo un’azienda edile di Verona con oltre 20 anni di esperienza nella bioedilizia . Progettiamo e costruiamo strutture, coperture e case in legno per clienti in Italia e Svizzera"
+  },
+  {
+   "claim": "progetta e costruisce strutture, coperture e case in legno in bioedilizia per clienti in Italia e Svizzera",
+   "url": "https://legno-bioedilizia.it/",
+   "quote": "Indirizzo Sede Operativa : Via della Metallurgia, 22 – 37139 Verona (VR)"
+  },
+  {
+   "claim": "progetta e costruisce strutture, coperture e case in legno in bioedilizia per clienti in Italia e Svizzera",
+   "url": "https://legno-bioedilizia.it/",
+   "quote": "Sei un privato o un progettista? Siamo al tuo fianco per ogni esigenza, che tu sia un privato alla ricerca di soluzioni sostenibili o un professionista del settore."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 5.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_T2.json)"
+}
