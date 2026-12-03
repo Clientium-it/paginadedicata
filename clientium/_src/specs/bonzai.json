@@ -1,0 +1,28 @@
+{
+ "slug": "bonzai",
+ "company": "Bonzai",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bonzai, business unit di BCUBE, fa logistica integrata e gestione della supply chain end to end per banche, trasporti, lusso, fashion e consumer. Qui trova come lavoriamo e cosa potremmo fare per Bonzai.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bonzai.",
+ "evidence": [
+  {
+   "claim": "Bonzai, business unit di BCUBE, fa logistica integrata e gestione della supply chain end to end per banche, trasporti, lusso, fashion e consumer.",
+   "url": "https://www.bonzaigroup.it/",
+   "quote": "Bonzai opera nel settore della logistica integrata e nella gestione avanzata della supply chain end to end. È una Business Unit di BCUBE || Bonzai è logistica sostenibile, dedicata a banche, trasporti, lusso, fashion, consumer... in uno schiocco di dita."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_m_clean.json)"
+}

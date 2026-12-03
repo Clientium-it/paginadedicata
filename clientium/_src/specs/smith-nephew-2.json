@@ -1,0 +1,28 @@
+{
+ "slug": "smith-nephew-2",
+ "company": "Smith & Nephew",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Smith & Nephew lavora nella tecnologia medica per la ricostruzione dei tessuti molli e la sostituzione delle articolazioni, in ortopedia e medicina dello sport. Qui trova come lavoriamo e cosa potremmo fare per Smith & Nephew.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Smith & Nephew.",
+ "evidence": [
+  {
+   "claim": "Smith & Nephew lavora nella tecnologia medica per la ricostruzione dei tessuti molli e la sostituzione delle articolazioni, in ortopedia e medicina dello sport.",
+   "url": "https://www.smith-nephew.com/de-de/health-care-professionals/products",
+   "quote": "Wir sind ein Medizintechnikunternehmen, das sich auf die Rekonstruktion von Weichteilgewebe und den Ersatz von Gelenken spezialisiert hat. || Wählen Sie ein Fachgebiet Fachgebiete Modernes Wundmanagement Orthopädie Sportmedizin"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_m_clean.json)"
+}

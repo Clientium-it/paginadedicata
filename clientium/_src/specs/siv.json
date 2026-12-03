@@ -1,0 +1,28 @@
+{
+ "slug": "siv",
+ "company": "SIV",
+ "first_name": "Piero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIV dal 1985 serve editori e distributori con servizi per la filiera editoriale e un trattamento rese da 100.000 pezzi al giorno. Qui trova come lavoriamo e cosa potremmo fare per SIV.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIV.",
+ "evidence": [
+  {
+   "claim": "SIV dal 1985 serve editori e distributori con servizi per la filiera editoriale e un trattamento rese da 100.000 pezzi al giorno.",
+   "url": "https://sivsrl.it/",
+   "quote": "Fondata nel 1985 , SIV srl è cresciuta costantemente puntando sull’innovazione . Oggi offre servizi completi per la filiera editoriale ed è dotata di uno dei sistemi di trattamento rese più moderni d’Europa, capace di processare fino a 100.000 pezzi al giorno || SIV distribuisce ordini in Italia e all’estero assicurando rapidità e precisione. || così che editori e distributori possano contare su flussi fluidi e tempi certi."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_m_clean.json)"
+}
