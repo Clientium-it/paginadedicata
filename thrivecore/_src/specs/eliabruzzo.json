@@ -1,0 +1,25 @@
+{
+ "slug": "eliabruzzo",
+ "company": "Eliabruzzo",
+ "first": "Beniamino",
+ "fact": "Eliabruzzo esegue con elicottero riparazioni di funi e conduttori e posa sfere di segnalazione su linee di Alta Tensione",
+ "idea": "Immagino che i rapportini degli interventi in elicottero sulle linee di Alta Tensione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "esegue con elicottero riparazioni di funi e conduttori e posa sfere di segnalazione su linee di Alta Tensione",
+   "url": "http://www.eliabruzzo.eu/azienda.php",
+   "quote": "Dal 2006 esegue, con utilizzo di elicottero e sistema certificato lavori di riparazione fune di guardia e conduttori e posa e sostituzione di sfere di segnalazione su linee elettriche di Alta Tensione in esercizio su tutto il territorio nazionale"
+  },
+  {
+   "claim": "esegue con elicottero riparazioni di funi e conduttori e posa sfere di segnalazione su linee di Alta Tensione",
+   "url": "http://www.eliabruzzo.eu/azienda.php",
+   "quote": "Pertanto la società durante questi anni ha effettuato oltre 22.000 ore di volo di lavoro aereo."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1m)"
+}

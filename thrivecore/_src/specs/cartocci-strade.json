@@ -1,0 +1,25 @@
+{
+ "slug": "cartocci-strade",
+ "company": "Cartocci Strade",
+ "first": "Gilberto",
+ "fact": "Cartocci Strade realizza opere stradali e urbanizzazioni e produce conglomerati bituminosi a caldo e a freddo",
+ "idea": "Immagino che tenere sotto controllo mezzi, noleggi e manutenzioni sui cantieri stradali sparsi richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "realizza opere stradali e urbanizzazioni e produce conglomerati bituminosi a caldo e a freddo",
+   "url": "http://www.cartoccistrade.it/",
+   "quote": "Realizziamo opere stradali, urbanizzazioni, costruzione e manutenzione edifici costruzione …materiali Produciamo e distribuiamo conglomerati bituminosi a caldo e a freddo. materiali …conferire Conferimento e frantumazione di materiali di scavo, di demolizione, di terre e rocce"
+  },
+  {
+   "claim": "realizza opere stradali e urbanizzazioni e produce conglomerati bituminosi a caldo e a freddo",
+   "url": "http://www.cartoccistrade.it/",
+   "quote": "Da cinquanta anni costruiamo le strade che percorri"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 7.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1m)"
+}

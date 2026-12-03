@@ -1,0 +1,30 @@
+{
+ "slug": "trivelsonda",
+ "company": "Trivelsonda",
+ "first": "Cosimo",
+ "fact": "Trivelsonda esegue trivellazioni ed esplorazioni del sottosuolo per società d'ingegneria e gruppi industriali in tutta Italia",
+ "idea": "Immagino che tenere sotto controllo mezzi di perforazione, noleggi e manutenzioni su cantieri sparsi in tutta Italia richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "esegue trivellazioni ed esplorazioni del sottosuolo per società d'ingegneria e gruppi industriali in tutta Italia",
+   "url": "https://www.trivelsonda.com/",
+   "quote": "Trivelsonda è una realtà consolidata nel settore delle trivellazioni e delle esplorazioni del sottosuolo dal 1958. Fondata dal Sig. Centonze Luigi a Squinzano, Lecce,"
+  },
+  {
+   "claim": "esegue trivellazioni ed esplorazioni del sottosuolo per società d'ingegneria e gruppi industriali in tutta Italia",
+   "url": "https://www.trivelsonda.com/",
+   "quote": "Oggi, Trivelsonda è un'impresa moderna e dinamica, capace di offrire soluzioni innovative e di alta qualità su tutto il territorio nazionale."
+  },
+  {
+   "claim": "esegue trivellazioni ed esplorazioni del sottosuolo per società d'ingegneria e gruppi industriali in tutta Italia",
+   "url": "https://www.trivelsonda.com/",
+   "quote": "la professionalità acquisita l’ha resa azienda di riferimento per importanti società d’ingegneria e gruppi industriali."
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 8.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1m)"
+}

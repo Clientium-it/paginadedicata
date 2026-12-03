@@ -1,0 +1,30 @@
+{
+ "slug": "giudici",
+ "company": "Giudici",
+ "first": "Massimo",
+ "fact": "Giudici estrae inerti dalle proprie cave e confeziona conglomerati cementizi e bituminosi per privati ed enti pubblici",
+ "idea": "Immagino che tenere sotto controllo mezzi, cave e manutenzioni degli impianti richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "estrae inerti dalle proprie cave e confeziona conglomerati cementizi e bituminosi per privati ed enti pubblici",
+   "url": "https://giudicispa.it/",
+   "quote": "Giudici S.p.A. possiede cave proprie per l’estrazione degli inerti, impianti per la frantumazione e la vagliatura degli stessi e impianti per il confezionamento dei conglomerati cementizi e bituminosi."
+  },
+  {
+   "claim": "estrae inerti dalle proprie cave e confeziona conglomerati cementizi e bituminosi per privati ed enti pubblici",
+   "url": "https://giudicispa.it/",
+   "quote": "Sede Amministrativa via Rondinera, 17, Rogno, (BG) Impianto Rogno via Montegrappa, 9, Rogno, (BG) Impianto Cazzago San Martino via Caduti, 125, Cazzago San Martino, (BS)"
+  },
+  {
+   "claim": "estrae inerti dalle proprie cave e confeziona conglomerati cementizi e bituminosi per privati ed enti pubblici",
+   "url": "https://giudicispa.it/",
+   "quote": "dal privato cittadino, alla pubblica amministrazione (enti comunali, enti provinciali, ANAS, Autostrade per l’Italia solo per citarne alcuni)"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 26.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1m)"
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "caroli-pietro-costruzioni",
+ "company": "Caroli Pietro Costruzioni",
+ "first": "Francesco",
+ "fact": "Caroli Pietro Costruzioni opera nel settore delle costruzioni con un ampio parco mezzi",
+ "idea": "Immagino che tenere sotto controllo un ampio parco mezzi fra noleggi e manutenzioni sui cantieri richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "opera nel settore delle costruzioni con un ampio parco mezzi",
+   "url": "https://www.carolipietrocostruzioni.it/progetto-racs/",
+   "quote": "fondata nel 1982 come impresa individuale e trasformata nel 2011 in società a responsabilità limitata unipersonale, opera nel settore delle costruzioni con un ampio parco mezzi."
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 4.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW1m)"
+}
