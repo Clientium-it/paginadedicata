@@ -1,0 +1,28 @@
+{
+ "slug": "oiki",
+ "company": "OIKI",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OIKI distribuisce da 50 anni acciaio inossidabile lavorato in qualsiasi forma come centro di servizio a Parma. Qui trova come lavoriamo e cosa potremmo fare per OIKI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OIKI.",
+ "evidence": [
+  {
+   "claim": "OIKI distribuisce da 50 anni acciaio inossidabile lavorato in qualsiasi forma come centro di servizio a Parma.",
+   "url": "https://www.oiki.com/",
+   "quote": "Siamo un centro di servizio che distribuisce acciaio inossidabile lavorato in qualsiasi forma da 50 anni. || OIKI Acciai Inossidabili S.p.A. Via Paradigna, 95/a - 43122 PARMA"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "johnson-health-tech",
+ "company": "Johnson Health Tech",
+ "first_name": "Philip",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Johnson Health Tech ha una filiale italiana costituita nel 2005 nella zona industriale di Ascoli Piceno che conta oltre 100 punti vendita in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per Johnson Health Tech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Johnson Health Tech.",
+ "evidence": [
+  {
+   "claim": "Johnson Health Tech ha una filiale italiana costituita nel 2005 nella zona industriale di Ascoli Piceno che conta oltre 100 punti vendita in tutta Italia.",
+   "url": "https://johnsonhealthtech.com:443/it/ita/about-us",
+   "quote": "La filiale Italiana della Johnson Health Tech è stata costituita nel marzo 2005, ha la sua sede nella Zona Industriale di Ascoli Piceno ed attualmente consta di oltre 100 punti vendita in tutta Italia || 5000 mq di Magazzino prodotti e Magazzino ricambi completamente informatizzato e 1600 mq di linee di montaggio || più di 3000 palestre e decine di Corporate e Hotel che apprezzano sia la qualità del prodotto che quella del servizio pre e post-vendita"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

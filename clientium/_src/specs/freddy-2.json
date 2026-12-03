@@ -1,0 +1,28 @@
+{
+ "slug": "freddy-2",
+ "company": "Freddy",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Freddy disegna in Italia ogni collezione dal 1976 e con la linea Teamwear veste palestre, associazioni e società sportive con divise personalizzate. Qui trova come lavoriamo e cosa potremmo fare per Freddy.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Freddy.",
+ "evidence": [
+  {
+   "claim": "Freddy disegna in Italia ogni collezione dal 1976 e con la linea Teamwear veste palestre, associazioni e società sportive con divise personalizzate.",
+   "url": "https://www.freddy.com/de-de",
+   "quote": "Seit 1976 wird jede Kollektion in Italien ausgedacht und entworfen. || From today with the Teamwear collection your gym, association or sports club can also have a personalized uniform, for any sport!"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

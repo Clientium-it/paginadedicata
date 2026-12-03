@@ -1,0 +1,28 @@
+{
+ "slug": "vicsam",
+ "company": "Vicsam",
+ "first_name": "Francesca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vicsam propone soluzioni cloud e on premise e protezione dagli attacchi informatici per clienti che vanno dalla grande azienda ai piccoli retailer. Qui trova come lavoriamo e cosa potremmo fare per Vicsam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vicsam.",
+ "evidence": [
+  {
+   "claim": "Vicsam propone soluzioni cloud e on premise e protezione dagli attacchi informatici per clienti che vanno dalla grande azienda ai piccoli retailer.",
+   "url": "https://vicsamgroup.it/bu-ict-cloud-security-services/",
+   "quote": "grazie alla propria struttura di collaboratori con vari livelli di certificazione ottenuti direttamente dai produttori, è in grado di proporre soluzioni cloud e onprem per tutti i tipi di clienti, dalla grande azienda fino ai piccoli retailer || è in grado di proporti soluzioni hardware e software per proteggere la tua attività dagli attacchi informatici || per tutti i tipi di clienti, dalla grande azienda fino ai piccoli retailer"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

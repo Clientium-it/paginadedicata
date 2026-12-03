@@ -1,0 +1,28 @@
+{
+ "slug": "elekta",
+ "company": "Elekta",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elekta lavora dal 1972 sulla cura del cancro e sul trattamento dei disturbi cerebrali e oggi conta oltre 4.500 persone. Qui trova come lavoriamo e cosa potremmo fare per Elekta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elekta.",
+ "evidence": [
+  {
+   "claim": "Elekta lavora dal 1972 sulla cura del cancro e sul trattamento dei disturbi cerebrali e oggi conta oltre 4.500 persone.",
+   "url": "https://www.elekta.com/company/about-us/story/",
+   "quote": "Founded by Lars and Laurent Leksell in 1972, we have dedicated ourselves to pioneering advances in cancer care and the treatment of brain disorders. Today, we are over 4,500 people"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

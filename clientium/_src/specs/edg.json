@@ -1,0 +1,28 @@
+{
+ "slug": "edg",
+ "company": "EDG",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "EDG propone piante e fiori artificiali, vasi, decori luminosi, pini e ghirlande e oggettistica come portacandele e lanterne. Qui trova come lavoriamo e cosa potremmo fare per EDG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EDG.",
+ "evidence": [
+  {
+   "claim": "EDG propone piante e fiori artificiali, vasi, decori luminosi, pini e ghirlande e oggettistica come portacandele e lanterne.",
+   "url": "https://edg.it/it/",
+   "quote": "PIANTE piante artificiali vasi e contenitori decori luminosi pini e ghirlande fiori artificiali decori da albero secco e stabilizzato OGGETTISTICA portacandele e lanterne"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "dac",
+ "company": "DAC",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DAC da Flero distribuisce alimenti a ristorazione commerciale e collettiva, catering e hotellerie con un parco di oltre 540 mezzi. Qui trova come lavoriamo e cosa potremmo fare per DAC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DAC.",
+ "evidence": [
+  {
+   "claim": "DAC da Flero distribuisce alimenti a ristorazione commerciale e collettiva, catering e hotellerie con un parco di oltre 540 mezzi.",
+   "url": "https://www.gruppodac.eu/asset/logistica-gruppo-dac/",
+   "quote": "Puntiamo al massimo dell’efficienza nella distribuzione alimentare e, con un parco mezzi composto da più di 540 veicoli, riusciamo ad essere capillari su tutto il territorio || Sede legale e amministrativa Via G. Marconi, n. 15 – 25020 Flero (BS) || Alcune delle nostre principali forniture specialistiche Ristorazione commerciale Di più Catering Di più Hotellerie Di più Ristorazione collettiva"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

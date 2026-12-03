@@ -1,0 +1,28 @@
+{
+ "slug": "don-camillo",
+ "company": "Don Camillo",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Don Camillo riunisce oltre 60 aziende agricole conferitrici e lavora i prodotti in tre magazzini, tra cui quello aperto nel 2020 a Ispica. Qui trova come lavoriamo e cosa potremmo fare per Don Camillo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Don Camillo.",
+ "evidence": [
+  {
+   "claim": "Don Camillo riunisce oltre 60 aziende agricole conferitrici e lavora i prodotti in tre magazzini, tra cui quello aperto nel 2020 a Ispica.",
+   "url": "https://www.agricoladoncamillo.it/chi-siamo/",
+   "quote": "L’Agricola Don Camillo è un’organizzazione di produttori con oltre 60 aziende agricole conferitrici, che condividono passione e obiettivi comuni || Nel 2020 viene aperto un ulteriore magazzino ad Ispica, in Sicilia, dove vengono lavorati tutti i prodotti del territorio. Ad oggi, Agricola Don Camillo conta su tre magazzini tecnologicamente avanzati"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

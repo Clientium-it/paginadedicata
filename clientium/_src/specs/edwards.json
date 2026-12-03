@@ -1,0 +1,28 @@
+{
+ "slug": "edwards",
+ "company": "Edwards",
+ "first_name": "Matteo Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Edwards sviluppa valvole cardiache transcatetere e chirurgiche, tecnologie per mitrale e tricuspide e sistemi impiantabili per lo scompenso cardiaco. Qui trova come lavoriamo e cosa potremmo fare per Edwards.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Edwards.",
+ "evidence": [
+  {
+   "claim": "Edwards sviluppa valvole cardiache transcatetere e chirurgiche, tecnologie per mitrale e tricuspide e sistemi impiantabili per lo scompenso cardiaco.",
+   "url": "https://edwards.com/",
+   "quote": "Our patient-focused innovative technologies Transcatheter heart valves Transcatheter mitral and tricuspid technologies Surgical valve technologies Implantable heart failure management"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "eurotherm",
+ "company": "Eurotherm",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurotherm commercializza dal 1984 sistemi radianti completi per residenze, edifici industriali e speciali con assistenza tecnica prima e dopo la vendita. Qui trova come lavoriamo e cosa potremmo fare per Eurotherm.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurotherm.",
+ "evidence": [
+  {
+   "claim": "Eurotherm commercializza dal 1984 sistemi radianti completi per residenze, edifici industriali e speciali con assistenza tecnica prima e dopo la vendita.",
+   "url": "https://www.eurotherm.info/ww/en/storia-inglese",
+   "quote": "Eurotherm handles the marketing of complete radiant systems and offers pre-sale and post-sale services to support the supply chain, as well as technical consultancy and specialist assistance. || From 1984 , we made the history of Smart Radiant. || Applications Single family residence Multi-family residence Services Industrial Special buildings"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

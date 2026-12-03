@@ -1,0 +1,28 @@
+{
+ "slug": "croda",
+ "company": "Croda",
+ "first_name": "Paola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Croda dal 1925 produce specialità chimiche per cosmetica, cura della persona, farmaceutica, colture e industria con un team presente in 37 paesi. Qui trova come lavoriamo e cosa potremmo fare per Croda.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Croda.",
+ "evidence": [
+  {
+   "claim": "Croda dal 1925 produce specialità chimiche per cosmetica, cura della persona, farmaceutica, colture e industria con un team presente in 37 paesi.",
+   "url": "https://www.croda.com/en-gb/about-us",
+   "quote": "We create, make and deliver speciality chemicals that industries and consumers worldwide rely on every day. Established in 1925, we have built a legacy of innovation, customer focus, and a forward-thinking approach that sets us apart. || Every day our global team, across 37 countries, work together to inspire our customers. || Whether it’s in beauty and personal care, pharmaceuticals, crop care, or industrial applications"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

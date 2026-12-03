@@ -1,0 +1,28 @@
+{
+ "slug": "fm",
+ "company": "FM",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FM serve rivenditori e ferramenta con un ecommerce dedicato, più di 110 dipendenti e 8 sedi in Italia. Qui trova come lavoriamo e cosa potremmo fare per FM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FM.",
+ "evidence": [
+  {
+   "claim": "FM serve rivenditori e ferramenta con un ecommerce dedicato, più di 110 dipendenti e 8 sedi in Italia.",
+   "url": "https://www.fmspa.com/chi-siamo",
+   "quote": "FM Metal Fasteners Group S.p.A. è uno dei più importanti player di mercato con più di 110 dipendenti || Il network del Gruppo FM 8 sedi in Italia per un servizio rapido e vicino || E-COMMERCE DEDICATO PER RIVENDITORI E FERRAMENTA"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}
