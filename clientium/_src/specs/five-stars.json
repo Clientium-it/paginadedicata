@@ -1,0 +1,28 @@
+{
+ "slug": "five-stars",
+ "company": "Five Stars",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Five Stars si occupa di consulenza logistica, formazione, servizi logistici e gestione delle strutture aziendali. Qui trova come lavoriamo e cosa potremmo fare per Five Stars.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Five Stars.",
+ "evidence": [
+  {
+   "claim": "Five Stars si occupa di consulenza logistica, formazione, servizi logistici e gestione delle strutture aziendali.",
+   "url": "https://www.fivestars-solutions.it/chi-siamo/la-nostra-azienda/",
+   "quote": "FIVE STARS SPA si occupa di consulenza Logistica, formazione, servizi logistici e facility management. || FIVE STARS è stata costituita nel 2007 successivamente ad una lunga esperienza di Direzione Logistica in varie aziende"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_m2_clean.json)"
+}

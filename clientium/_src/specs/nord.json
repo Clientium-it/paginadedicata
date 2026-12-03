@@ -1,0 +1,28 @@
+{
+ "slug": "nord",
+ "company": "NORD",
+ "first_name": "Cecilia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "NORD fornisce soluzioni di azionamento per oltre 100 settori, dalla logistica di magazzino all'alimentare. Qui trova come lavoriamo e cosa potremmo fare per NORD.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per NORD.",
+ "evidence": [
+  {
+   "claim": "NORD fornisce soluzioni di azionamento per oltre 100 settori, dalla logistica di magazzino all'alimentare.",
+   "url": "https://www.nord.com/de/home-de.jsp",
+   "quote": "Als Systemanbieter innovativer Antriebslösungen mit Kompetenz in über 100 Branchen liefern wir Ihnen flexiblen Service von höchster Qualität. || NORD hat eigene Gesellschaften in 36 Ländern mit 48 Tochtergesellschaften und weiteren Vertriebspartnern in mehr als 50 Ländern. || Intralogistik back Intralogistik Logistikzentren Flughafenlogistik Lagerlogistik Lebensmittel & Getränke back Lebensmittel & Getränke Lebensmittel Getränke Fleisch & Geflügel Molkerei Backwaren Fisch & Meeresfrüchte Schüttguthandling"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_m2_clean.json)"
+}

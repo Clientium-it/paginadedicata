@@ -1,0 +1,28 @@
+{
+ "slug": "phshop-3",
+ "company": "Phshop",
+ "first_name": "Walter",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Phshop distribuisce farmaci, dispositivi medici e prodotti parafarmaceutici a farmacie e ospedali in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per Phshop.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Phshop.",
+ "evidence": [
+  {
+   "claim": "Phshop distribuisce farmaci, dispositivi medici e prodotti parafarmaceutici a farmacie e ospedali in tutta Italia.",
+   "url": "https://www.phshop.it/",
+   "quote": "Ci occupiamo di commercializzare farmaci etici, ospedalieri, generici, SOP e OTC in primis, ma anche di dispositivi medici, cosmetici, prodotti per l’igiene personale e parafarmaceutici. || Sede Legale: Piazza della Repubblica,30 20124 – Milano Sede Operativa: Via Ferrante Imparato, 190, Complesso Industriale Napoli Est Interporto Campano Lotto H Edificio C1/C2 80035 Nola (NA) – ITALIA || Il raggio di azione copre farmacie e ospedali, su tutto il territorio nazionale."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_m2_clean.json)"
+}

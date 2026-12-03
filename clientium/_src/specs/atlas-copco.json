@@ -1,0 +1,28 @@
+{
+ "slug": "atlas-copco",
+ "company": "Atlas Copco",
+ "first_name": "Marcelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Atlas Copco offre compressori, sistemi per vuoto e trattamento aria, macchine edili, utensili elettrici e sistemi di assemblaggio. Qui trova come lavoriamo e cosa potremmo fare per Atlas Copco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Atlas Copco.",
+ "evidence": [
+  {
+   "claim": "Atlas Copco offre compressori, sistemi per vuoto e trattamento aria, macchine edili, utensili elettrici e sistemi di assemblaggio.",
+   "url": "https://www.atlascopco.com/",
+   "quote": "Customers benefit from our innovative compressors, vacuum solutions and air treatment systems, construction equipment, power tools and assembly systems."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_m2_clean.json)"
+}
