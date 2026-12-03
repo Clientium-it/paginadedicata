@@ -1,0 +1,28 @@
+{
+ "slug": "kolme",
+ "company": "Kolme",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Kolme è l'unico distributore nazionale di prodotti e servizi WindTre e dal 2020 distribuisce Very Mobile su tutto il territorio italiano. Qui trova come lavoriamo e cosa potremmo fare per Kolme.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Kolme.",
+ "evidence": [
+  {
+   "claim": "Kolme è l'unico distributore nazionale di prodotti e servizi WindTre e dal 2020 distribuisce Very Mobile su tutto il territorio italiano.",
+   "url": "https://www.kolme.it/negozi-telefonia",
+   "quote": "Kolme è l’unico distributore nazionale di prodotti e servizi WindTre, e dal 2020 gestisce la distribuzione di Very Mobile su tutto il territorio italiano. || V.le Famagosta 75, 20142 Milano (MI) || Kolme per i negozi di telefonia. Kolme per gli installatori."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

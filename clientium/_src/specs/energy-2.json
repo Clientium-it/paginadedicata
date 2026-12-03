@@ -1,0 +1,28 @@
+{
+ "slug": "energy-2",
+ "company": "Energy",
+ "first_name": "Daniele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Energy ha oltre 67.000 impianti installati in Italia per residenziale, commerciale, industria, utilities e mobilità elettrica, con sede operativa a Sant'Angelo di Piove di Sacco. Qui trova come lavoriamo e cosa potremmo fare per Energy.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Energy.",
+ "evidence": [
+  {
+   "claim": "Energy ha oltre 67.000 impianti installati in Italia per residenziale, commerciale, industria, utilities e mobilità elettrica, con sede operativa a Sant'Angelo di Piove di Sacco.",
+   "url": "https://www.energysynt.com/azienda",
+   "quote": "Ad oggi, sono oltre 67.000 gli impianti venduti da Energy e già installati sul territorio nazionale. Essi sono dedicati al mercato residenziale, commerciale ed industriale, alle Utilities e alla mobilità elettrica. || Sede legale: Piazza Manifattura, 1 - 38068 Rovereto TN – Italy Sede operativa: Via Zona Industriale, 10 - 35020 - Sant'Angelo di Piove di Sacco PD - Italy || Essi sono dedicati al mercato residenziale, commerciale ed industriale, alle Utilities e alla mobilità elettrica."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

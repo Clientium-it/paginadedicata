@@ -1,0 +1,28 @@
+{
+ "slug": "socaf-5",
+ "company": "Socaf",
+ "first_name": "Diego",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Socaf lavora dal 1982 nel cleaning professionale per industria, imprese di pulizia, retail, logistica e Ho.Re.Ca. con sedi a Osio Sotto e Castenedolo. Qui trova come lavoriamo e cosa potremmo fare per Socaf.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Socaf.",
+ "evidence": [
+  {
+   "claim": "Socaf lavora dal 1982 nel cleaning professionale per industria, imprese di pulizia, retail, logistica e Ho.Re.Ca. con sedi a Osio Sotto e Castenedolo.",
+   "url": "https://socaf.it/",
+   "quote": "Specialista dal 1982 in soluzioni per il cleaning professionale e per la qualità degli ambienti di lavoro || Socaf SPA lombardia Via Trieste, 14 | 24046 Osio Sotto (BG) T +39 035 4876054 info@socaf.it Via dei Ponticelli, 47 | 25014 Castenedolo (BS) || Settori Industriale Imprese di pulizia Retail Logistica Ho.Re.Ca."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

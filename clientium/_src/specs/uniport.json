@@ -1,0 +1,28 @@
+{
+ "slug": "uniport",
+ "company": "Uniport",
+ "first_name": "Jari",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Uniport dal 1980 offre carico e scarico navi, stivaggio, rizzaggio e carichi eccezionali ai terminalisti del porto di Livorno. Qui trova come lavoriamo e cosa potremmo fare per Uniport.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Uniport.",
+ "evidence": [
+  {
+   "claim": "Uniport dal 1980 offre carico e scarico navi, stivaggio, rizzaggio e carichi eccezionali ai terminalisti del porto di Livorno.",
+   "url": "https://www.uniportlivorno.it/",
+   "quote": "offrendo servizi di carico e scarico navi, stivaggio merce e rizzaggio e carichi eccezionali ai terminalisti del porto di Livorno. Nata nel 1980 come Unicoop || Porto Industriale Calata Bengasi 31 Amministrazione: Via Pieroni 26, 4° piano || ai terminalisti del porto di Livorno"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

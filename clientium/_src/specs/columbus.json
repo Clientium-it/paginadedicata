@@ -1,0 +1,28 @@
+{
+ "slug": "columbus",
+ "company": "Columbus",
+ "first_name": "Mariaelena",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Columbus fa logistica dal 1988 a Cormano con tre divisioni, oltre 250 professionisti e 150.000 mq di magazzini per aziende piccole, grandi e multinazionali. Qui trova come lavoriamo e cosa potremmo fare per Columbus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Columbus.",
+ "evidence": [
+  {
+   "claim": "Columbus fa logistica dal 1988 a Cormano con tre divisioni, oltre 250 professionisti e 150.000 mq di magazzini per aziende piccole, grandi e multinazionali.",
+   "url": "https://www.columbuslogistics.it/",
+   "quote": "Operiamo nella logistica dal 1988. Con tre divisioni specializzate, oltre 250 professionisti, 150.000 mq di magazzini || Dove Siamo Via dell’Artigianato 1 20032 Cormano (MI) || Lavoriamo con aziende piccole, medie, grandi, multinazionali."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

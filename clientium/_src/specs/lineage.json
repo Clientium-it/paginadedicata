@@ -1,0 +1,28 @@
+{
+ "slug": "lineage",
+ "company": "Lineage",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lineage è partita nel 2008 da un solo magazzino e lavora con aziende food e beverage per rendere più efficiente la catena del freddo. Qui trova come lavoriamo e cosa potremmo fare per Lineage.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lineage.",
+ "evidence": [
+  {
+   "claim": "Lineage è partita nel 2008 da un solo magazzino e lavora con aziende food e beverage per rendere più efficiente la catena del freddo.",
+   "url": "https://www.onelineage.com/about-us/heritage",
+   "quote": "Our story began in late 2008, with a simple but ambitious vision: to build a company we would want to own forever. We started the journey with a single warehouse || We partner with food and beverage companies to help make the cold chain more efficient, sustainable, reliable"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

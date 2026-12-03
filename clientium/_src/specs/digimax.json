@@ -1,0 +1,28 @@
+{
+ "slug": "digimax",
+ "company": "Digimax",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Digimax fornisce alimentatori industriali, driver led, strip led, pc industriali e display per vending, logistica, medicale e trasporti. Qui trova come lavoriamo e cosa potremmo fare per Digimax.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Digimax.",
+ "evidence": [
+  {
+   "claim": "Digimax fornisce alimentatori industriali, driver led, strip led, pc industriali e display per vending, logistica, medicale e trasporti.",
+   "url": "https://www.digimax.it/it",
+   "quote": "Digimax | Alimentatori industriali, driver led, strip led, pc industriali e display || Le nostre industries Vending Logistica Avanzata Medicale Trasporti Le nostre competenze al tuo servizio"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "porto-di-livorno-2000",
+ "company": "Porto di Livorno 2000",
+ "first_name": "Bruno",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Porto di Livorno 2000 gestisce i terminal crociere e traghetti con 11 banchine a Livorno, come home port e scalo di transito. Qui trova come lavoriamo e cosa potremmo fare per Porto di Livorno 2000.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Porto di Livorno 2000.",
+ "evidence": [
+  {
+   "claim": "Porto di Livorno 2000 gestisce i terminal crociere e traghetti con 11 banchine a Livorno, come home port e scalo di transito.",
+   "url": "https://portolivorno2000.it/it/azienda",
+   "quote": "La Porto di Livorno 2000 S.r.l. gestisce: 3 Terminal, il Terminal Crociere, il Terminal Crociere Alto Fondale e la Stazione Marittima per i traghetti; || 11 banchine dislocate su tutta l’area portuale del porto di Livorno, fornendo servizi di alta qualità ai passeggeri e alle navi che approdano a Livorno. || sia come Home Port, che come scalo di transito delle più importanti Compagnie di Navigazione a livello mondiale."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

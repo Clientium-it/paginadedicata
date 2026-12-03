@@ -1,0 +1,28 @@
+{
+ "slug": "rothoblaas-2",
+ "company": "Rothoblaas",
+ "first_name": "Reinhard",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rothoblaas progetta, produce e distribuisce soluzioni per le costruzioni in legno e per il lavoro in quota ed è presente in oltre 70 paesi. Qui trova come lavoriamo e cosa potremmo fare per Rothoblaas.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rothoblaas.",
+ "evidence": [
+  {
+   "claim": "Rothoblaas progetta, produce e distribuisce soluzioni per le costruzioni in legno e per il lavoro in quota ed è presente in oltre 70 paesi.",
+   "url": "https://www.rothoblaas.com/company-rothoblaas",
+   "quote": "Rothoblaas is an Italian multinational with Alpine roots and an active presence in more than 70 countries. We design, manufacture and distribute high-tech solutions for construction – in timber and beyond – and for safe work at height. || an active presence in more than 70 countries || We work alongside engineers, designers, carpenters and installers at every stage of the project, from design through to installation."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

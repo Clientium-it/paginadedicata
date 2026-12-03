@@ -1,0 +1,28 @@
+{
+ "slug": "alliance-healthcare",
+ "company": "Alliance Healthcare",
+ "first_name": "Diana",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alliance Healthcare opera con 21 depositi in tutta Italia e serve ogni giorno oltre 9000 clienti tra farmacisti indipendenti, produttori farmaceutici e strutture sanitarie. Qui trova come lavoriamo e cosa potremmo fare per Alliance Healthcare.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alliance Healthcare.",
+ "evidence": [
+  {
+   "claim": "Alliance Healthcare opera con 21 depositi in tutta Italia e serve ogni giorno oltre 9000 clienti tra farmacisti indipendenti, produttori farmaceutici e strutture sanitarie.",
+   "url": "https://www.alliance-healthcare.it/chi-siamo/",
+   "quote": "Alliance Healthcare Italia è leader nella vendita all’ingrosso di prodotti farmaceutici, nella logistica, nel supporto agli studi clinici e in altre soluzioni sanitarie innovative || Alliance Healthcare Italia opera con 21* depositi su tutto il territorio nazionale servendo oltre 9000* clienti ogni giorno. *dati al 31/08/2023 incluse le associate || per farmacisti indipendenti, produttori farmaceutici e strutture sanitarie"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

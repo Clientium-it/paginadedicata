@@ -1,0 +1,28 @@
+{
+ "slug": "hupac",
+ "company": "Hupac",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Hupac gestisce in Italia l'attività terminalistica con il terminal di Busto Arsizio come principale centro di trasbordo. Qui trova come lavoriamo e cosa potremmo fare per Hupac.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Hupac.",
+ "evidence": [
+  {
+   "claim": "Hupac gestisce in Italia l'attività terminalistica con il terminal di Busto Arsizio come principale centro di trasbordo.",
+   "url": "https://www.hupac.com/IT/Cronistoria-861f7d00",
+   "quote": "Nello stesso anno viene fondata la filiale italiana Hupac SpA che assicura la gestione dell’attività terminalistica in Italia. || Le attività di trasporto iniziano ad essere trasferite nel terminal di Busto Arsizio, che nel tempo diventerà il principale centro di trasbordo Hupac in Italia."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

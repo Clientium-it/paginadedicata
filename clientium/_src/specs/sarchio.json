@@ -1,0 +1,28 @@
+{
+ "slug": "sarchio",
+ "company": "Sarchio",
+ "first_name": "Cesare",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sarchio produce nello stabilimento di Carpi circa 160 prodotti bio su 8 linee tra gallette, barrette, biscotti e cioccolate, anche senza glutine e vegan. Qui trova come lavoriamo e cosa potremmo fare per Sarchio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sarchio.",
+ "evidence": [
+  {
+   "claim": "Sarchio produce nello stabilimento di Carpi circa 160 prodotti bio su 8 linee tra gallette, barrette, biscotti e cioccolate, anche senza glutine e vegan.",
+   "url": "https://www.sarchio.com/it/Chi-Siamo/",
+   "quote": "Grazie alle 8 linee dedicate alla produzione di gallette , barrette , biscotti , cioccolate e al confezionamento di cereali per la colazione, e farine , dalla sede produttiva Sarchio esce ogni giorno una gamma di circa 160 prodotti || All’interno del nostro stabilimento di Carpi produciamo un’ampia gamma di alimenti BIO che nel tempo si è ampliata includendo anche linee dedicate a esigenze specifiche, come prodotti senza glutine e vegan"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

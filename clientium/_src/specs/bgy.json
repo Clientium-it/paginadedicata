@@ -1,0 +1,28 @@
+{
+ "slug": "bgy",
+ "company": "BGY",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BGY è il principale handling agent di Milano Bergamo Airport, è nata nel 2017 come controllata di SACBO e ha sede a Grassobbio. Qui trova come lavoriamo e cosa potremmo fare per BGY.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BGY.",
+ "evidence": [
+  {
+   "claim": "BGY è il principale handling agent di Milano Bergamo Airport, è nata nel 2017 come controllata di SACBO e ha sede a Grassobbio.",
+   "url": "https://www.bgyinternationalservices.com/en/",
+   "quote": "BGY International Services is the main Handling Agent in Milan Bergamo Airport. Born on 1st January 2017 as a subsidiary of S.A.C.B.O. S.p.A. || BGY International Services S.r.l. Via Orio al Serio 49/51, 24050 Grassobbio (BG) || We have a reputation for providing the highest quality and a wide range of services for airlines."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

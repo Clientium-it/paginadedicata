@@ -1,0 +1,28 @@
+{
+ "slug": "la-bottega-5",
+ "company": "La Bottega",
+ "first_name": "Sandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Bottega da Trecastelli crea amenities per hotel di lusso come Badrutt's Palace e The Balmoral, collaborando con brand di moda e profumi. Qui trova come lavoriamo e cosa potremmo fare per La Bottega.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Bottega.",
+ "evidence": [
+  {
+   "claim": "La Bottega da Trecastelli crea amenities per hotel di lusso come Badrutt's Palace e The Balmoral, collaborando con brand di moda e profumi.",
+   "url": "https://www.labottega.com/en_EN/",
+   "quote": "La Bottega boasts important collaborations with renowned fashion, design, and perfume brands. Design represents our creative strength. || © Copyright 2025 La Bottega Via Marco Polo, 2 - 60012 Trecastelli (AN) Tel. +39 071791191 || HALL OF BEAUTY Luxury Hotel Amenities OUR CLIENTS BADRUTT'S PALACE, ST. MORITZ THE BALMORAL ROCCO FORTE, EDINBURGH"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

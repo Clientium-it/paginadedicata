@@ -1,0 +1,28 @@
+{
+ "slug": "eurobica",
+ "company": "Eurobica",
+ "first_name": "Fausto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurobica gestisce da Bergamo magazzino, movimentazione merci, confezionamento, logistica inversa e trasporti da e per stabilimenti. Qui trova come lavoriamo e cosa potremmo fare per Eurobica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurobica.",
+ "evidence": [
+  {
+   "claim": "Eurobica gestisce da Bergamo magazzino, movimentazione merci, confezionamento, logistica inversa e trasporti da e per stabilimenti.",
+   "url": "https://www.eurobica.it/cosa-offriamo/",
+   "quote": "Gestione magazzino e stoccaggio Gestione catena di approvvigionamento Lavori di movimentazione merce Lavori di confezionamento Logistica inversa Lavori di manutenzione ordinaria e straordinaria Soluzioni IT integrate Trasporti da e per stabilimenti e magazzini || Eurobica Soc. Coop. Via Dei Caniana 6/a 24127 - BERGAMO"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

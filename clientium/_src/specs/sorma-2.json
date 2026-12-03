@@ -1,0 +1,28 @@
+{
+ "slug": "sorma-2",
+ "company": "Sorma",
+ "first_name": "Giancarlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sorma, nata a Venezia nel 1950, distribuisce utensili per asportazione truciolo e per il taglio di pietra, vetro e metallo in 60 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Sorma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sorma.",
+ "evidence": [
+  {
+   "claim": "Sorma, nata a Venezia nel 1950, distribuisce utensili per asportazione truciolo e per il taglio di pietra, vetro e metallo in 60 Paesi.",
+   "url": "https://www.sorma.net/it/azienda/attivita",
+   "quote": "Fondata nel 1950 a Venezia Sorma è un'azienda italiana che opera nella distribuzione di utensili per l'asportazione truciolo rivolti all'industria meccanica e di utensili per il taglio e l'abrasione di pietra, vetro, ceramica, metallo e materiali compositi. || attualmente distribuisce i propri prodotti in 60 Paesi e conta sul supporto di 100 dipendenti"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

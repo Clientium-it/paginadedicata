@@ -1,0 +1,28 @@
+{
+ "slug": "port-mobility",
+ "company": "Port Mobility",
+ "first_name": "Gina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Port Mobility gestisce navette, parcheggi, viabilità di preimbarco e info point nei porti di Civitavecchia, Fiumicino e Gaeta per conto dell'Autorità di Sistema Portuale. Qui trova come lavoriamo e cosa potremmo fare per Port Mobility.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Port Mobility.",
+ "evidence": [
+  {
+   "claim": "Port Mobility gestisce navette, parcheggi, viabilità di preimbarco e info point nei porti di Civitavecchia, Fiumicino e Gaeta per conto dell'Autorità di Sistema Portuale.",
+   "url": "https://civitavecchia.portmobility.it/it/port-mobility-esperienza-movimento",
+   "quote": "Port Mobility S.p.A. con Socio Unico è una società che svolge servizi di interesse generale all’interno dei porti di Civitavecchia, Fiumicino e Gaeta per conto dell’ Autorità di Sistema Portuale (AdsP) || Nello specifico all’interno delle aree portuali la società gestisce: La mobilità (bus/navette) La viabilità nelle aree di pre-imbarco I parcheggi La manutenzione I Punti di Informazione Turistica (info-point)"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

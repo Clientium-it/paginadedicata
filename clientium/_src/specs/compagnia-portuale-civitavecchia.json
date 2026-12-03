@@ -1,0 +1,28 @@
+{
+ "slug": "compagnia-portuale-civitavecchia",
+ "company": "Compagnia Portuale Civitavecchia",
+ "first_name": "Patrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Compagnia Portuale Civitavecchia offre agli armatori personale qualificato per carico, scarico, trasbordo, stivaggio e rizzaggio delle merci dentro il porto. Qui trova come lavoriamo e cosa potremmo fare per Compagnia Portuale Civitavecchia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Compagnia Portuale Civitavecchia.",
+ "evidence": [
+  {
+   "claim": "Compagnia Portuale Civitavecchia offre agli armatori personale qualificato per carico, scarico, trasbordo, stivaggio e rizzaggio delle merci dentro il porto.",
+   "url": "https://cpcivitavecchia.it/Home/About",
+   "quote": "La Compagnia Portuale di Civitavecchia è in grado di offrire agli armatori personale qualificato in grado di effettuare all’interno del porto tutte le operazioni legate al ciclo nave. || nelle operazioni di carico, scarico, trasbordo, stivaggio, rizzaggio e di ogni movimento delle merci e di ogni altro materiale"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "elfi",
+ "company": "Elfi",
+ "first_name": "Rudi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elfi da oltre 25 anni fornisce a installatori, aziende e industrie materiale elettrico, illuminotecnica, automazione e rinnovabili con 29 filiali in Italia. Qui trova come lavoriamo e cosa potremmo fare per Elfi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elfi.",
+ "evidence": [
+  {
+   "claim": "Elfi da oltre 25 anni fornisce a installatori, aziende e industrie materiale elettrico, illuminotecnica, automazione e rinnovabili con 29 filiali in Italia.",
+   "url": "https://elfispa.it/chi-siamo/",
+   "quote": "Da oltre 25 anni supportiamo installatori, aziende e industrie fornendo prodotti nei settori delle elettroforniture , dell’illuminotecnica, dell’automazione industriale, della domotica, della sicurezza e delle energie rinnovabili. || Grazie a una rete di 29 Filiali sul territorio nazionale || Da oltre 25 anni supportiamo installatori, aziende e industrie"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}

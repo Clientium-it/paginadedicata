@@ -1,0 +1,28 @@
+{
+ "slug": "ati",
+ "company": "ATI",
+ "first_name": "Iris",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ATI da oltre 50 anni vende, noleggia e assiste carrelli elevatori e piattaforme aeree in Veneto, Friuli Venezia Giulia e Toscana. Qui trova come lavoriamo e cosa potremmo fare per ATI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ATI.",
+ "evidence": [
+  {
+   "claim": "ATI da oltre 50 anni vende, noleggia e assiste carrelli elevatori e piattaforme aeree in Veneto, Friuli Venezia Giulia e Toscana.",
+   "url": "https://www.atirent.com/",
+   "quote": "oltre 50 anni, ATI SpA è al tuo fianco nella progettazione di soluzioni tecnologiche. Operiamo in Veneto , Friuli Venezia Giulia e Toscana con i servizi di vendita , noleggio e assistenza di macchinari industriali : dai carrelli elevatori alle piattaforme aeree || Con le nostre sedi operiamo in tutto il Veneto , Friuli e Toscana TREVISO PADOVA VERONA UDINE FIRENZE PORDENONE BELLUNO VICENZA"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q2_clean.json)"
+}
