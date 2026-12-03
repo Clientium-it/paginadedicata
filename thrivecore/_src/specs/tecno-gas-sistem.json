@@ -1,0 +1,30 @@
+{
+ "slug": "tecno-gas-sistem",
+ "company": "Tecno Gas Sistem",
+ "first": "Luca",
+ "fact": "Tecno Gas Sistem installa, assiste e mantiene impianti termoidraulici ed elettrici per scuole, forze dell'ordine ed enti pubblici e privati",
+ "idea": "Immagino che i rapportini degli interventi di assistenza e manutenzione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa, assiste e mantiene impianti termoidraulici ed elettrici per scuole, forze dell'ordine ed enti pubblici e privati",
+   "url": "https://tecnogassistem.it/chi-siamo/",
+   "quote": "La nostra azienda Tecno Gas Sistem da 20 anni si occupa di assistenza, manutenzione e installazione di impianti termoidraulici ed elettrici"
+  },
+  {
+   "claim": "installa, assiste e mantiene impianti termoidraulici ed elettrici per scuole, forze dell'ordine ed enti pubblici e privati",
+   "url": "https://tecnogassistem.it/chi-siamo/",
+   "quote": "Via E. Majorana, 2/B 35010 Cadoneghe (PD)"
+  },
+  {
+   "claim": "installa, assiste e mantiene impianti termoidraulici ed elettrici per scuole, forze dell'ordine ed enti pubblici e privati",
+   "url": "https://tecnogassistem.it/chi-siamo/",
+   "quote": "molte scuole, forze dell’ordine e altri enti pubblici e privati"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

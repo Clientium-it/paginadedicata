@@ -1,0 +1,25 @@
+{
+ "slug": "ds-elettroimpianti",
+ "company": "DS Elettroimpianti",
+ "first": "Fabio",
+ "fact": "DS Elettroimpianti opera nell'impiantistica elettrica, meccanica e idraulica in ambito terziario e industriale su tutto il territorio nazionale",
+ "idea": "Immagino che il margine di ogni commessa impiantistica industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nell'impiantistica elettrica, meccanica e idraulica in ambito terziario e industriale su tutto il territorio nazionale",
+   "url": "https://www.dselettroimpianti.it/chi-siamo",
+   "quote": "La DS Elettroimpianti Ã¨ un'azienda italiana che opera su tutto il territorio nazionale nel settore dell'impiantistica elettrica, meccanica ed idraulica, sia in ambito terziario che industriale."
+  },
+  {
+   "claim": "opera nell'impiantistica elettrica, meccanica e idraulica in ambito terziario e industriale su tutto il territorio nazionale",
+   "url": "https://www.dselettroimpianti.it/chi-siamo",
+   "quote": "Via Montegrappa 142 66100 Chieti Scalo (CH)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

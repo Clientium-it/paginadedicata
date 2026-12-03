@@ -1,0 +1,30 @@
+{
+ "slug": "sarci",
+ "company": "Sarci",
+ "first": "Delia",
+ "fact": "Sarci progetta, installa e mantiene impianti termici e sistemi di contabilizzazione del calore e dell'acqua per condomini, hotel e industrie",
+ "idea": "Immagino che i rapportini dei tecnici sulla manutenzione degli impianti termici condominiali vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e mantiene impianti termici e sistemi di contabilizzazione del calore e dell'acqua per condomini, hotel e industrie",
+   "url": "https://sarci.it/",
+   "quote": "Sarci S.r.l. dal 1974 offre ai propri clienti la progettazione e manutenzione di impianti termici civili, industriali e condominiali; installazione, letture e ripartizioni di sistemi di contabilizzazione del calore e dell’acqua;"
+  },
+  {
+   "claim": "progetta, installa e mantiene impianti termici e sistemi di contabilizzazione del calore e dell'acqua per condomini, hotel e industrie",
+   "url": "https://sarci.it/",
+   "quote": "Abbiamo realizzato impianti termici e sistemi di contabilizzazione del calore a Roma e in tutta la regione curandone la progettazione, l’installazione e la manutenzione."
+  },
+  {
+   "claim": "progetta, installa e mantiene impianti termici e sistemi di contabilizzazione del calore e dell'acqua per condomini, hotel e industrie",
+   "url": "https://sarci.it/",
+   "quote": "gestiamo conduzione e manutenzione di impianti termici centralizzati di condomini e super condomini con sistemi energetici misti, hotel, ambasciate, scuole, chiese, case di cura, centri commerciali di medie dimensioni e capannoni industriali."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

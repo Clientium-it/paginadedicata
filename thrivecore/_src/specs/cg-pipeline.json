@@ -1,0 +1,20 @@
+{
+ "slug": "cg-pipeline",
+ "company": "CG Pipeline",
+ "first": "Davide",
+ "fact": "CG Pipeline installa e manutiene impianti per gas tecnici, puri e criogenici",
+ "idea": "Immagino che il margine di ogni impianto per gas tecnici si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "installa e manutiene impianti per gas tecnici, puri e criogenici",
+   "url": "https://cgpls.it/",
+   "quote": "C.G. Pipeline Systems - Installazione e manutenzione impianti per gas tecnici, puri, criogenici"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "main24",
+ "company": "MAIN24",
+ "first": "Dario",
+ "fact": "MAIN24 esegue manutenzione ordinaria e straordinaria con squadre specializzate nei presidi ospedalieri della ASST Bergamo Est",
+ "idea": "Immagino che i rapportini delle squadre nei presidi ospedalieri vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "esegue manutenzione ordinaria e straordinaria con squadre specializzate nei presidi ospedalieri della ASST Bergamo Est",
+   "url": "https://main24.it/",
+   "quote": "MAIN24 è un’azienda operante nel settore della manutenzione ordinaria e straordinaria , attiva nella provincia di Bergamo e in grado di fornire un servizio di pronto intervento 7 giorni su 7"
+  },
+  {
+   "claim": "esegue manutenzione ordinaria e straordinaria con squadre specializzate nei presidi ospedalieri della ASST Bergamo Est",
+   "url": "https://main24.it/",
+   "quote": "MAIN24 ha sede al centro della provincia di Bergamo e ad oggi le nostre squadre di personale specializzato sono dislocate nei maggiori presidi Ospedalieri dell’A.S.S.T. Bergamo EST."
+  },
+  {
+   "claim": "esegue manutenzione ordinaria e straordinaria con squadre specializzate nei presidi ospedalieri della ASST Bergamo Est",
+   "url": "https://main24.it/",
+   "quote": "target 7 scuole asili strutture ospedaliere rsa edifici pubblici aziende"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

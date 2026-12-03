@@ -1,0 +1,25 @@
+{
+ "slug": "meal",
+ "company": "Meal",
+ "first": "Gianluigi",
+ "fact": "Meal installa e mantiene impianti elettrici per il settore civile e industriale",
+ "idea": "Immagino che i rapportini delle manutenzioni elettriche vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa e mantiene impianti elettrici per il settore civile e industriale",
+   "url": "https://www.infomeal.it/",
+   "quote": "Dal 1989 , ci occupiamo dell’ installazione e della manutenzione di impianti elettrici per il settore civile e per quello industriale."
+  },
+  {
+   "claim": "installa e mantiene impianti elettrici per il settore civile e industriale",
+   "url": "https://www.infomeal.it/",
+   "quote": "SEDE: Via Melegnano n. 23 – Vizzolo Predabissi (MI)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

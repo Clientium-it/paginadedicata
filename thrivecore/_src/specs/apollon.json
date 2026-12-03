@@ -1,0 +1,25 @@
+{
+ "slug": "apollon",
+ "company": "Apollon",
+ "first": "Marco",
+ "fact": "Apollon installa impianti fotovoltaici pensati per le aziende energivore",
+ "idea": "Immagino che il margine di ogni impianto fotovoltaico per aziende energivore si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "installa impianti fotovoltaici pensati per le aziende energivore",
+   "url": "https://www.apollon.it/chi-siamo/",
+   "quote": "Dal 2007, ci impegniamo a contribuire al miglior risparmio energetico e alla promozione dell’autonomia energetica, guidando le aziende lungo un percorso di indipendenza energetica pulita . Specializzati nell’installazione di impianti fotovoltaici, miriamo a soddisfare le esigenze delle aziende energivore"
+  },
+  {
+   "claim": "installa impianti fotovoltaici pensati per le aziende energivore",
+   "url": "https://www.apollon.it/chi-siamo/",
+   "quote": "Sede principale: Via Guarneri 79, 47023 Cesena (FC) - Italia Sede secondaria: Vaglio, Basilicata (PZ)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

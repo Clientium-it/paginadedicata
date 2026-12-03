@@ -1,0 +1,25 @@
+{
+ "slug": "af-energie",
+ "company": "AF Energie",
+ "first": "Francesco",
+ "fact": "AF Energie installa impianti fotovoltaici, termici e di condizionamento puntando sull'efficienza energetica",
+ "idea": "Immagino che il margine di ogni impianto fotovoltaico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "installa impianti fotovoltaici, termici e di condizionamento puntando sull'efficienza energetica",
+   "url": "https://afenergie.it/",
+   "quote": "Siamo Specialisti dell’ Installazione di Impianti fotovoltaici, termici e di condizionamento con le ultime tecnologie puntando sull’efficienza energetica"
+  },
+  {
+   "claim": "installa impianti fotovoltaici, termici e di condizionamento puntando sull'efficienza energetica",
+   "url": "https://afenergie.it/",
+   "quote": "AF ENERGIE Via Le Prata 11, Giuliano di Roma (FR) 03020"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

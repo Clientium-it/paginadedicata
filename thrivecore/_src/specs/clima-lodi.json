@@ -1,0 +1,30 @@
+{
+ "slug": "clima-lodi",
+ "company": "Clima Lodi",
+ "first": "Cristian",
+ "fact": "Clima Lodi gestisce conduzione, manutenzione e assistenza tecnica di impianti di climatizzazione invernale ed estiva, dalle abitazioni ai grandi complessi",
+ "idea": "Immagino che i rapportini delle manutenzioni sugli impianti di climatizzazione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "gestisce conduzione, manutenzione e assistenza tecnica di impianti di climatizzazione invernale ed estiva, dalle abitazioni ai grandi complessi",
+   "url": "https://www.climalodi.com/azienda",
+   "quote": "Clima Lodi si occupa di conduzione, manutenzione e di assistenza tecnica specializzata per impianti tecnologici di climatizzazione invernale ed estiva"
+  },
+  {
+   "claim": "gestisce conduzione, manutenzione e assistenza tecnica di impianti di climatizzazione invernale ed estiva, dalle abitazioni ai grandi complessi",
+   "url": "https://www.climalodi.com/azienda",
+   "quote": "Clima Lodi è in grado di offrire la soluzione ideale con generatori di calore per tutte le fonti di energia nel campo di potenzialità da 1,5 a 20.000 kW."
+  },
+  {
+   "claim": "gestisce conduzione, manutenzione e assistenza tecnica di impianti di climatizzazione invernale ed estiva, dalle abitazioni ai grandi complessi",
+   "url": "https://www.climalodi.com/azienda",
+   "quote": "Dall’abitazione mono- o bifamiliare ai grandi complessi residenziali, dagli edifici commerciali e industriali alle reti di teleriscaldamento locali"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

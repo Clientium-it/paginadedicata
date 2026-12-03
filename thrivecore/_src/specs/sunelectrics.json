@@ -1,0 +1,25 @@
+{
+ "slug": "sunelectrics",
+ "company": "Sunelectrics",
+ "first": "Gianni",
+ "fact": "Sunelectrics sviluppa, costruisce e gestisce grandi impianti rinnovabili, soprattutto fotovoltaici, per investitori italiani e internazionali",
+ "idea": "Immagino che il margine di ogni grande impianto fotovoltaico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "sviluppa, costruisce e gestisce grandi impianti rinnovabili, soprattutto fotovoltaici, per investitori italiani e internazionali",
+   "url": "https://www.sunelectrics.it/",
+   "quote": "Italian and international investors to develop, build and operate large renewable power plants, with a focus on photovoltaics. With more than 50 power plants authorized and built amounting to 70 MW"
+  },
+  {
+   "claim": "sviluppa, costruisce e gestisce grandi impianti rinnovabili, soprattutto fotovoltaici, per investitori italiani e internazionali",
+   "url": "https://www.sunelectrics.it/",
+   "quote": "Registered Office: Piazza Fontana 6 - Milano (Italy) Tel +39 02 7639 0009 - Fax +39 02 7639 0009 Partita IVA. 03660390406 REA 1854625 Operational and Administrative Headquarters: Via Padre Pio 6 - Cassano delle Murge (Bari)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "night-day-service",
+ "company": "Night & Day Service",
+ "first": "Luca",
+ "fact": "Night & Day Service installa e mantiene impianti tecnologici per case, hotel, uffici e grandi impianti di processo fra Lombardia, Piemonte e Liguria",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni fra Lombardia, Piemonte e Liguria vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa e mantiene impianti tecnologici per case, hotel, uffici e grandi impianti di processo fra Lombardia, Piemonte e Liguria",
+   "url": "https://www.nightedayservice.it/chi-siamo/",
+   "quote": "Night & Day Service Srl nasce nel 1997 con l’obiettivo di diventare un punto di riferimento nel settore dell’installazione e manutenzione di impianti tecnologici."
+  },
+  {
+   "claim": "installa e mantiene impianti tecnologici per case, hotel, uffici e grandi impianti di processo fra Lombardia, Piemonte e Liguria",
+   "url": "https://www.nightedayservice.it/chi-siamo/",
+   "quote": "garantire una copertura capillare su tutto il territorio della Lombardia, Piemonte e Liguria, regioni che oggi rappresentano il nostro principale campo operativo."
+  },
+  {
+   "claim": "installa e mantiene impianti tecnologici per case, hotel, uffici e grandi impianti di processo fra Lombardia, Piemonte e Liguria",
+   "url": "https://www.nightedayservice.it/chi-siamo/",
+   "quote": "Case e Ville Hotel, Uffici, Ristoranti e Negozi Grandi impianti di processo"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

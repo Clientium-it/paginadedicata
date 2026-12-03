@@ -1,0 +1,30 @@
+{
+ "slug": "idrogas-service",
+ "company": "Idrogas Service",
+ "first": "Yuri",
+ "fact": "Idrogas Service fornisce manutenzione di contatori gas e acqua, allacciamenti e reti idriche per le aziende municipalizzate del nord Italia",
+ "idea": "Immagino che i rapportini delle squadre su contatori e allacciamenti vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "fornisce manutenzione di contatori gas e acqua, allacciamenti e reti idriche per le aziende municipalizzate del nord Italia",
+   "url": "https://www.idrogasservice.it/it/azienda/",
+   "quote": "fornisce servizi di manutenzione contatori gas/acqua, allacciamenti e costruzioni reti idriche per aziende municipalizzate del nord Italia. Leader anche nel settore installazione e riparazione impianti termoidraulici civili ed industriali"
+  },
+  {
+   "claim": "fornisce manutenzione di contatori gas e acqua, allacciamenti e reti idriche per le aziende municipalizzate del nord Italia",
+   "url": "https://www.idrogasservice.it/it/azienda/",
+   "quote": "Via Aristotele, 10 41012 Carpi MO Italia"
+  },
+  {
+   "claim": "fornisce manutenzione di contatori gas e acqua, allacciamenti e reti idriche per le aziende municipalizzate del nord Italia",
+   "url": "https://www.idrogasservice.it/it/azienda/",
+   "quote": "allacciamenti e costruzioni reti idriche per aziende municipalizzate del nord Italia. Leader anche nel settore installazione e riparazione impianti termoidraulici civili ed industriali, impianti di refrigerazione e condizionamento, sostituzione di caldaie per utenti privati"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

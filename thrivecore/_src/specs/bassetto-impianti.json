@@ -1,0 +1,25 @@
+{
+ "slug": "bassetto-impianti",
+ "company": "Bassetto Impianti",
+ "first": "Davide",
+ "fact": "Bassetto Impianti opera con squadre specializzate in tutto il Veneto nel settore elettrico, telefonico e degli impianti speciali",
+ "idea": "Immagino che i rapportini delle squadre sparse per il Veneto vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "opera con squadre specializzate in tutto il Veneto nel settore elettrico, telefonico e degli impianti speciali",
+   "url": "https://www.bassettoimpianti.it/azienda/",
+   "quote": "La Bassetto Impianti opera con squadre specializzate in tutto il territorio Veneto. Dispone di attrezzature avanzate, di studio di progettazione coordinato e di quant’altro serva per svolgere in modo preciso e tecnicamente ineccepibile qualsiasi lavoro nel settore elettrico, telefonico ed impianti speciali."
+  },
+  {
+   "claim": "opera con squadre specializzate in tutto il Veneto nel settore elettrico, telefonico e degli impianti speciali",
+   "url": "https://www.bassettoimpianti.it/azienda/",
+   "quote": "SEDE AMMINISTRATIVA Via Monte Abetone 4 – 30173 Favaro Veneto (VE) SEDE LEGALE E OPERATIVA Via Altinia, 246 A/B – Dese (VE)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

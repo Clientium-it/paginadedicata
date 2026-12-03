@@ -1,0 +1,30 @@
+{
+ "slug": "fframma",
+ "company": "Fframma",
+ "first": "Ivano",
+ "fact": "Fframma realizza impianti elettrici civili e industriali, climatizzazione, videosorveglianza, fotovoltaico e domotica",
+ "idea": "Immagino che il margine di ogni impianto, dai capannoni agli uffici, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici civili e industriali, climatizzazione, videosorveglianza, fotovoltaico e domotica",
+   "url": "https://effeframma.com/chi-siamo/",
+   "quote": "Oggi, siamo in grado di fornire soluzioni complete per impianti elettrici civili e industriali, climatizzazione, videocitofonia e videosorveglianza, sistemi antintrusione, reti dati e fonia, impianti TV e Sat, impianti fotovoltaici, domotica, automazione e progettazione."
+  },
+  {
+   "claim": "realizza impianti elettrici civili e industriali, climatizzazione, videosorveglianza, fotovoltaico e domotica",
+   "url": "https://effeframma.com/chi-siamo/",
+   "quote": "Indirizzo Via Roma 132, Gaggiano, Italy"
+  },
+  {
+   "claim": "realizza impianti elettrici civili e industriali, climatizzazione, videosorveglianza, fotovoltaico e domotica",
+   "url": "https://effeframma.com/chi-siamo/",
+   "quote": "Le nostre realizzazioni hanno spaziato da capannoni industriali a tipografie, officine meccaniche, autofficine, grandi magazzini, uffici e studi medici."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

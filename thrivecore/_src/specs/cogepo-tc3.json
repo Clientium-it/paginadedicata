@@ -1,0 +1,30 @@
+{
+ "slug": "cogepo-tc3",
+ "company": "Cogepo",
+ "first": "Ludovica",
+ "fact": "Cogepo opera nell'edilizia e nell'impiantistica ed esegue ristrutturazioni chiavi in mano per clienti pubblici e privati in tutta Italia",
+ "idea": "Immagino che il margine di ogni ristrutturazione chiavi in mano si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nell'edilizia e nell'impiantistica ed esegue ristrutturazioni chiavi in mano per clienti pubblici e privati in tutta Italia",
+   "url": "https://cogepo.it/",
+   "quote": "Cogepo è una società nata a Roma attiva da circa 30 anni nei settori dell’edilizia e dell’impiantistica nel corso dei quali ha progressivamente ampliato la propria attività eseguendo ristrutturazioni “chiavi in mano”"
+  },
+  {
+   "claim": "opera nell'edilizia e nell'impiantistica ed esegue ristrutturazioni chiavi in mano per clienti pubblici e privati in tutta Italia",
+   "url": "https://cogepo.it/",
+   "quote": "COGEPO Srl - Via Cristoforo Colombo 440 - 00145 Roma (RM)"
+  },
+  {
+   "claim": "opera nell'edilizia e nell'impiantistica ed esegue ristrutturazioni chiavi in mano per clienti pubblici e privati in tutta Italia",
+   "url": "https://cogepo.it/",
+   "quote": "contando numerosi clienti di spicco in ambito pubblico e privato su tutto il territorio Italiano"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 8.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

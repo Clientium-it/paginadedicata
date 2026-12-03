@@ -1,0 +1,30 @@
+{
+ "slug": "caberti",
+ "company": "Caberti",
+ "first": "Armando",
+ "fact": "Caberti fornisce impianti di distribuzione elettrica e sistemi di automazione per l'industria, con una filiale ad Addis Abeba",
+ "idea": "Immagino che il margine di ogni commessa di automazione o revamping si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "fornisce impianti di distribuzione elettrica e sistemi di automazione per l'industria, con una filiale ad Addis Abeba",
+   "url": "https://www.caberti.it/",
+   "quote": "Forniamo impianti di distribuzione elettrica e sistemi di automazione per l’industria e impianti di illuminazione per il settore civile industriale."
+  },
+  {
+   "claim": "fornisce impianti di distribuzione elettrica e sistemi di automazione per l'industria, con una filiale ad Addis Abeba",
+   "url": "https://www.caberti.it/",
+   "quote": "Grazie all’espansione intercontinentale dei nostri mercati, da una decina d’anni, abbiamo aggiunto una filiale operativa e commerciale anche ad Addis Abeba (Etiopia – Africa)."
+  },
+  {
+   "claim": "fornisce impianti di distribuzione elettrica e sistemi di automazione per l'industria, con una filiale ad Addis Abeba",
+   "url": "https://www.caberti.it/",
+   "quote": "Forniamo sistemi di automazione per l’industria meccanica, occupandoci di interventi di modifica o revamping di impianti esistenti destinati a lavorazioni diversificate, all’imbottigliamento di prodotti alimentari e farmaceutici e al loro confezionamento."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

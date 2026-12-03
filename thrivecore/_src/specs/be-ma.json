@@ -1,0 +1,30 @@
+{
+ "slug": "be-ma",
+ "company": "BE.MA",
+ "first": "Roberto",
+ "fact": "BE.MA progetta, costruisce, mantiene e conduce impianti di depurazione e sollevamento acque per amministrazioni pubbliche, enti e grandi industrie",
+ "idea": "Immagino che i rapportini dei tecnici sulla conduzione degli impianti di depurazione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, costruisce, mantiene e conduce impianti di depurazione e sollevamento acque per amministrazioni pubbliche, enti e grandi industrie",
+   "url": "https://www.be-masrl.it/chi-siamo/",
+   "quote": "Progettazione, costruzione, manutenzione e conduzione impianti di depurazione, sollevamento acque, telecontrollo: BE.MA s.r.l. interviene per risolvere problemi urgenti, a breve e a lungo periodo."
+  },
+  {
+   "claim": "progetta, costruisce, mantiene e conduce impianti di depurazione e sollevamento acque per amministrazioni pubbliche, enti e grandi industrie",
+   "url": "https://www.be-masrl.it/chi-siamo/",
+   "quote": "BE.MA SRL Sede di Roma: Via di Saponara, 636 00125 Roma (RM)"
+  },
+  {
+   "claim": "progetta, costruisce, mantiene e conduce impianti di depurazione e sollevamento acque per amministrazioni pubbliche, enti e grandi industrie",
+   "url": "https://www.be-masrl.it/chi-siamo/",
+   "quote": "L'azienda ha recepito le necessità di Amministrazioni Pubbliche, Enti, Grandi Industrie e fornisce loro un servizio chiavi in mano ad alto contenuto tecnologico."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 4.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "s-e-a-impianti",
+ "company": "S.E.A. Impianti",
+ "first": "Arianna",
+ "fact": "S.E.A. Impianti fornisce assistenza e manutenzione periodica su impianti elettrici, di illuminazione, videosorveglianza, antintrusione e fotovoltaici",
+ "idea": "Immagino che i rapportini delle squadre di manutenzione periodica vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "fornisce assistenza e manutenzione periodica su impianti elettrici, di illuminazione, videosorveglianza, antintrusione e fotovoltaici",
+   "url": "https://www.seaimpianti.net/azienda/",
+   "quote": "S.E.A. Impianti fornisce con competenza e affidabilità servizi di assistenza e manutenzione periodica di impianti elettrici e di illuminazione, impianti di video sorveglianza e antintrusione, impianti fotovoltaici."
+  },
+  {
+   "claim": "fornisce assistenza e manutenzione periodica su impianti elettrici, di illuminazione, videosorveglianza, antintrusione e fotovoltaici",
+   "url": "https://www.seaimpianti.net/azienda/",
+   "quote": "Via N.Sauro, 11 30020 Stretti di Eraclea - Venezia"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

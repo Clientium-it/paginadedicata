@@ -1,0 +1,30 @@
+{
+ "slug": "ci-elle-clima",
+ "company": "Ci.Elle Clima",
+ "first": "Marco",
+ "fact": "Ci.Elle Clima offre assistenza tecnica, installazione, conduzione e manutenzione di impianti climatici in tutta Italia",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti climatici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "offre assistenza tecnica, installazione, conduzione e manutenzione di impianti climatici in tutta Italia",
+   "url": "https://cielleclima.it/azienda/",
+   "quote": "La Ci.Elle Clima è presente dal 1999 sul territorio di Varese, Verbania e Novara offrendo il servizio di assistenza tecnica, installazione, conduzione e manutenzione di impianti climatici."
+  },
+  {
+   "claim": "offre assistenza tecnica, installazione, conduzione e manutenzione di impianti climatici in tutta Italia",
+   "url": "https://cielleclima.it/azienda/",
+   "quote": "Nel corso degli anni l’attività dell’azienda si è estesa a tutto il terriorio nazionale."
+  },
+  {
+   "claim": "offre assistenza tecnica, installazione, conduzione e manutenzione di impianti climatici in tutta Italia",
+   "url": "https://cielleclima.it/azienda/",
+   "quote": "nell’ambito della produzione di acqua calda sanitaria e riscaldamento per tutti i settori, dal residenziale al terziario, diventando centro assistenza del marchio."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

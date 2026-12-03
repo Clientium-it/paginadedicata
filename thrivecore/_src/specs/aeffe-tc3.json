@@ -1,0 +1,30 @@
+{
+ "slug": "aeffe-tc3",
+ "company": "AEFFE",
+ "first": "Matteo",
+ "fact": "AEFFE realizza costruzioni a secco, cappotti termici, cartongesso e tinteggiature per l'edilizia pubblica e privata",
+ "idea": "Immagino che il margine di ogni cantiere di cappotti e cartongesso si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza costruzioni a secco, cappotti termici, cartongesso e tinteggiature per l'edilizia pubblica e privata",
+   "url": "https://aefferistrutturazioni.it/chi-siamo/",
+   "quote": "AEFFE è un’azienda con lunga esperienza nell’ambito dell’edilizia, specializzata nelle costruzioni a secco e nella realizzazione di cappotti termici, cartongesso e tinteggiature."
+  },
+  {
+   "claim": "realizza costruzioni a secco, cappotti termici, cartongesso e tinteggiature per l'edilizia pubblica e privata",
+   "url": "https://aefferistrutturazioni.it/chi-siamo/",
+   "quote": "Via Eridania, 113/C 45030 Occhiobello (RO) Sede Legale Via Cà Rosa, 3 44122 Ferrara FE Sede Amministrativa / Uffici Via Cà Rosa, 3 44122 Ferrara FE Deposito"
+  },
+  {
+   "claim": "realizza costruzioni a secco, cappotti termici, cartongesso e tinteggiature per l'edilizia pubblica e privata",
+   "url": "https://aefferistrutturazioni.it/chi-siamo/",
+   "quote": "soddisfiamo le esigenze dell’edilizia pubblica e privata, realizzando dai piccoli ai grandi interventi di costruzione."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 6.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

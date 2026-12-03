@@ -1,0 +1,25 @@
+{
+ "slug": "dipia",
+ "company": "Dipia",
+ "first": "Domenico",
+ "fact": "Dipia produce e installa canali d'aria spiroidali e rettangolari in acciaio inox, pannello preisolato e lamiera zincata",
+ "idea": "Immagino che il margine di ogni fornitura e posa di canali d'aria si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "produce e installa canali d'aria spiroidali e rettangolari in acciaio inox, pannello preisolato e lamiera zincata",
+   "url": "https://www.dipia.it/",
+   "quote": "Dal 1993 produciamo e installiamo canali d'aria di forma spiroidali e rettangolari, utilizzando materiali come acciaio inox, pannello preisolato di poliuretano espanso e lamiera zincata."
+  },
+  {
+   "claim": "produce e installa canali d'aria spiroidali e rettangolari in acciaio inox, pannello preisolato e lamiera zincata",
+   "url": "https://www.dipia.it/",
+   "quote": "Via Piemonte, 33 - 40064 Ozzano Dell'Emilia (BO)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "etecla",
+ "company": "Etecla",
+ "first": "Emiliano",
+ "fact": "Etecla progetta e crea impianti di distribuzione e automazione per uso industriale",
+ "idea": "Immagino che il margine di ogni impianto di automazione industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e crea impianti di distribuzione e automazione per uso industriale",
+   "url": "https://www.etecla.it/",
+   "quote": "Siamo un’azienda con sede a Brescello che opera nella progettazione e creazione di impianti di distribuzione, automazione per uso industriale. Operiamo nel settore dell’installazione e progettazione industriale fin dagli anni Settanta"
+  },
+  {
+   "claim": "progetta e crea impianti di distribuzione e automazione per uso industriale",
+   "url": "https://www.etecla.it/",
+   "quote": "Via Leonardo da Vinci, 42 42041 – Brescello (RE)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}
