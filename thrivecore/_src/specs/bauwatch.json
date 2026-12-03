@@ -1,0 +1,30 @@
+{
+ "slug": "bauwatch",
+ "company": "BauWatch",
+ "first": "Laura",
+ "fact": "BauWatch protegge cantieri e infrastrutture da furti e vandalismo con videosorveglianza basata sull'intelligenza artificiale e torri mobili con telecamere",
+ "idea": "Immagino che tenere sotto controllo torri mobili, installazioni e assistenza su cantieri sparsi richieda un lavoro enorme fra fogli e telefonate.",
+ "evidence": [
+  {
+   "claim": "protegge cantieri e infrastrutture da furti e vandalismo con videosorveglianza basata sull'intelligenza artificiale e torri mobili con telecamere",
+   "url": "https://www.bauwatch.com/de-de/about-us/ueber-uns",
+   "quote": "Unsere KI-gestützte Videoüberwachung bringt Technik und Menschen zusammen - für intelligente Strategien gegen Diebstahl und Vandalismus. Mit über 15.000 mobilen Kameratürmen, eigenen Serviceteams, zertifizierten Leitstellen"
+  },
+  {
+   "claim": "protegge cantieri e infrastrutture da furti e vandalismo con videosorveglianza basata sull'intelligenza artificiale e torri mobili con telecamere",
+   "url": "https://www.bauwatch.com/de-de/about-us/ueber-uns",
+   "quote": "Mit über 17 Jahren Erfahrung, einer Präsenz in 12 Ländern und mehr als 50.000 erfolgreich abgeschlossenen Projekten"
+  },
+  {
+   "claim": "protegge cantieri e infrastrutture da furti e vandalismo con videosorveglianza basata sull'intelligenza artificiale e torri mobili con telecamere",
+   "url": "https://www.bauwatch.com/de-de/about-us/ueber-uns",
+   "quote": "Einsatzbereiche Bau Energie Kritische Infrastruktur Leerstände Rohstoffabbau"
+  }
+ ],
+ "archetipo": "gc_mezzi",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

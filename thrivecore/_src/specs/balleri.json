@@ -1,0 +1,30 @@
+{
+ "slug": "balleri",
+ "company": "Balleri",
+ "first": "Stefano",
+ "fact": "Balleri realizza impianti elettrici industriali, costruisce quadri di automazione e ripara motori elettrici per i settori cartario e metallurgico",
+ "idea": "Immagino che il margine di ogni quadro o impianto per le cartiere si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici industriali, costruisce quadri di automazione e ripara motori elettrici per i settori cartario e metallurgico",
+   "url": "https://www.ballerisrl.eu/chi-siamo/",
+   "quote": "La nostra azienda opera nel settore degli impianti elettrici industriali, progettazione e costruzione quadri elettrici di automazione e distribuzione e nella riparazione delle macchine elettriche da circa 50 anni."
+  },
+  {
+   "claim": "realizza impianti elettrici industriali, costruisce quadri di automazione e ripara motori elettrici per i settori cartario e metallurgico",
+   "url": "https://www.ballerisrl.eu/chi-siamo/",
+   "quote": "L’azienda attualmente dispone di una officina per il cablaggio dei quadri e la revisione/rifacimento di motori elettrici di 180 mq, con annessi uffici e magazzino"
+  },
+  {
+   "claim": "realizza impianti elettrici industriali, costruisce quadri di automazione e ripara motori elettrici per i settori cartario e metallurgico",
+   "url": "https://www.ballerisrl.eu/chi-siamo/",
+   "quote": "Dagli anni ‘90 l’attività si è concentrata nei settori cartari e metallurgici"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

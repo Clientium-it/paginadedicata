@@ -1,0 +1,30 @@
+{
+ "slug": "star-lift",
+ "company": "Star Lift",
+ "first": "Paolo",
+ "fact": "Star Lift fa manutenzione su ascensori e impianti elevatori e copre l'intero territorio nazionale con presenza diretta e una rete di colleghi",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli ascensori vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "fa manutenzione su ascensori e impianti elevatori e copre l'intero territorio nazionale con presenza diretta e una rete di colleghi",
+   "url": "https://www.starlift.it/home/presentazione",
+   "quote": "STAR LIFT nasce nel 2000 per volere di un gruppo imprenditori locali con esperienza decennale nel settore ascensoristico, con l'obiettivo comune di dare un SERVIZIO di MANUTENZIONE su ASCENSORI e impianti elevatori in genere"
+  },
+  {
+   "claim": "fa manutenzione su ascensori e impianti elevatori e copre l'intero territorio nazionale con presenza diretta e una rete di colleghi",
+   "url": "https://www.starlift.it/home/presentazione",
+   "quote": "Attualmente Star Lift è in grado di coprire l'intero territorio nazionale sia tramite presenza diretta, che tramite una ricca rete di qualificati colleghi"
+  },
+  {
+   "claim": "fa manutenzione su ascensori e impianti elevatori e copre l'intero territorio nazionale con presenza diretta e una rete di colleghi",
+   "url": "https://www.starlift.it/home/presentazione",
+   "quote": "Al nostro attivo abbiamo un gran numero di installazioni, tra le quali possiamo vantare diversi ospedali, banche e uffici pubblici"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

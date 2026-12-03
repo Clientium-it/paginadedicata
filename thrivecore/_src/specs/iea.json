@@ -1,0 +1,30 @@
+{
+ "slug": "iea",
+ "company": "IEA",
+ "first": "Luca",
+ "fact": "IEA opera nell'impiantistica industriale e offre prodotti e servizi ai clienti del settore industriale e civile",
+ "idea": "Immagino che il margine di ogni commessa di impiantistica industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nell'impiantistica industriale e offre prodotti e servizi ai clienti del settore industriale e civile",
+   "url": "https://www.ieasrl.com/",
+   "quote": "Operiamo da oltre 70 anni nel settore dell’impiantistica industriale e siamo in grado di mettere in campo esperienza tecnica ed innovazione tecnologica per offrire prodotti e servizi d’eccellenza ai clienti del settore industriale e civile."
+  },
+  {
+   "claim": "opera nell'impiantistica industriale e offre prodotti e servizi ai clienti del settore industriale e civile",
+   "url": "https://www.ieasrl.com/",
+   "quote": "Sede operativa Via Aldo Moro e Caduti di via Fani, 10 23900 Lecco (LC)"
+  },
+  {
+   "claim": "opera nell'impiantistica industriale e offre prodotti e servizi ai clienti del settore industriale e civile",
+   "url": "https://www.ieasrl.com/",
+   "quote": "per offrire prodotti e servizi d’eccellenza ai clienti del settore industriale e civile"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

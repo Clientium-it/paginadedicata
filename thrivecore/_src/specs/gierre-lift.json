@@ -1,0 +1,25 @@
+{
+ "slug": "gierre-lift",
+ "company": "Gierre Lift",
+ "first": "Roberto",
+ "fact": "Gierre Lift progetta, produce, installa e manutiene ascensori, montacarichi, piattaforme elevatrici e scale mobili",
+ "idea": "Immagino che i rapportini dei manutentori di ascensori e montacarichi vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, produce, installa e manutiene ascensori, montacarichi, piattaforme elevatrici e scale mobili",
+   "url": "https://gierrelift.com/",
+   "quote": "Il nostro core business è la progettazione, produzione, installazione e manutenzione di ascensori da interni e panoramici, montacarichi, piattaforme elevatrici e scale mobili."
+  },
+  {
+   "claim": "progetta, produce, installa e manutiene ascensori, montacarichi, piattaforme elevatrici e scale mobili",
+   "url": "https://gierrelift.com/",
+   "quote": "Indirizzo: Via Marconi, 28/1 20044 Arese (MI)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

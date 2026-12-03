@@ -1,0 +1,25 @@
+{
+ "slug": "ecoclima",
+ "company": "Ecoclima",
+ "first": "Loris",
+ "fact": "Ecoclima opera tra Vicenza e Verona come esperta di clima",
+ "idea": "Immagino che i rapportini delle installazioni fra Vicenza e Verona vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "opera tra Vicenza e Verona come esperta di clima",
+   "url": "https://ecoclimagroup.it/",
+   "quote": "Da oltre 20 anni operiamo tra Vicenza e Verona come esperti di clima!"
+  },
+  {
+   "claim": "opera tra Vicenza e Verona come esperta di clima",
+   "url": "https://ecoclimagroup.it/",
+   "quote": "Ecoclima srl via dell'industria, 25/b - 36071 Arzignano (VI)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "cva",
+ "company": "CVA",
+ "first": "Mauro",
+ "fact": "CVA realizza soluzioni speciali per ingressi automatici fra Veneto, Trentino Alto Adige, Friuli Venezia Giulia ed Emilia Romagna",
+ "idea": "Immagino che il margine di ogni soluzione speciale per ingressi automatici si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza soluzioni speciali per ingressi automatici fra Veneto, Trentino Alto Adige, Friuli Venezia Giulia ed Emilia Romagna",
+   "url": "https://cvasrl.it/",
+   "quote": "Cva Automatismi e Chiusure Srl realizza soluzioni speciali nel settore degli ingressi automatici con tecnologie presenti e future."
+  },
+  {
+   "claim": "realizza soluzioni speciali per ingressi automatici fra Veneto, Trentino Alto Adige, Friuli Venezia Giulia ed Emilia Romagna",
+   "url": "https://cvasrl.it/",
+   "quote": "Copre tutta le province di Treviso, Venezia, Padova, Belluno, Pordenone, Rovigo, Feltre, Vicenza, Verona, e le regioni Veneto, Trentino Alto Adige, Friuli Venezia Giulia, Emilia Romagna."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

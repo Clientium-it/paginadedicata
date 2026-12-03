@@ -1,0 +1,30 @@
+{
+ "slug": "sarma-impianti",
+ "company": "Sarma Impianti",
+ "first": "Antonio",
+ "fact": "Sarma Impianti progetta e costruisce carpenteria metallica e impianti elettrici e meccanici su misura per grandi industrie chimiche, farmaceutiche e alimentari",
+ "idea": "Immagino che il margine di ogni progetto su misura per i reparti produttivi si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e costruisce carpenteria metallica e impianti elettrici e meccanici su misura per grandi industrie chimiche, farmaceutiche e alimentari",
+   "url": "https://www.sarmaimpianti.it/",
+   "quote": "Fondata nel 2001, dopo 25 anni di esperienza nel settore dei montaggi industriali, Sarma Impianti è specializzata nella progettazione e costruzione di carpenteria metallica e di impianti elettrici e meccanici per grandi industrie."
+  },
+  {
+   "claim": "progetta e costruisce carpenteria metallica e impianti elettrici e meccanici su misura per grandi industrie chimiche, farmaceutiche e alimentari",
+   "url": "https://www.sarmaimpianti.it/",
+   "quote": "2005 Sarma Impianti si trasferisce nella nuova sede a Cinisello Balsamo, Milano, dotata di ampi uffici e officina più importante"
+  },
+  {
+   "claim": "progetta e costruisce carpenteria metallica e impianti elettrici e meccanici su misura per grandi industrie chimiche, farmaceutiche e alimentari",
+   "url": "https://www.sarmaimpianti.it/",
+   "quote": "Vent’anni di partnership con importanti industrie del settore chimico, farmaceutico ed alimentare creando progetti customizzati per i reparti produttivi."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 4.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

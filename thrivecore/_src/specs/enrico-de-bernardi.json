@@ -1,0 +1,25 @@
+{
+ "slug": "enrico-de-bernardi",
+ "company": "Enrico De Bernardi",
+ "first": "Massimo",
+ "fact": "Enrico De Bernardi opera nel settore degli impianti elettrici ed elettronici in genere",
+ "idea": "Immagino che il margine di ogni commessa di impianti elettrici si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nel settore degli impianti elettrici ed elettronici in genere",
+   "url": "https://www.enricodebernardi.it/index.php/azienda",
+   "quote": "La Enrico De Bernardi S.r.l. opera da oltre quarant’anni nel settore degli impianti elettrici ed elettronici in genere."
+  },
+  {
+   "claim": "opera nel settore degli impianti elettrici ed elettronici in genere",
+   "url": "https://www.enricodebernardi.it/index.php/azienda",
+   "quote": "Via Monte Fenera, 56/A - 13018 Valduggia (VC)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

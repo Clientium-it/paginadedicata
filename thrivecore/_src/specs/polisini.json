@@ -1,0 +1,25 @@
+{
+ "slug": "polisini",
+ "company": "Polisini",
+ "first": "Giuseppe",
+ "fact": "Polisini opera nelle costruzioni con sede principale e stabilimento a Montorio al Vomano",
+ "idea": "Immagino che il margine di ogni commessa edile si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nelle costruzioni con sede principale e stabilimento a Montorio al Vomano",
+   "url": "https://www.polisini.com/",
+   "quote": "L'impresa edilizia Polisini S.r.l. opera in campo costruttivo fin dal 1981, anno in cui il giovane imprenditore Fiorenzo dà vita all’omonima società."
+  },
+  {
+   "claim": "opera nelle costruzioni con sede principale e stabilimento a Montorio al Vomano",
+   "url": "https://www.polisini.com/",
+   "quote": "Sede principale e stabilimento Indirizzo: S.S. 150 bivio Leognano - 64046 Montorio al Vomano (TE)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 12.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

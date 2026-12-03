@@ -1,0 +1,25 @@
+{
+ "slug": "idro-termo-service",
+ "company": "Idro Termo Service",
+ "first": "Salvatore",
+ "fact": "Idro Termo Service installa impianti idrici, termici sanitari, elettrici, antincendio e di condizionamento dell'aria",
+ "idea": "Immagino che i rapportini delle squadre sugli impianti termici e antincendio vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa impianti idrici, termici sanitari, elettrici, antincendio e di condizionamento dell'aria",
+   "url": "https://www.idrotermoservice.it/",
+   "quote": "Opera nel settore degli impianti idrici, termici sanitari, elettrici, antincendio e del condizionamento dell’aria, in qualità di azienda installatrice."
+  },
+  {
+   "claim": "installa impianti idrici, termici sanitari, elettrici, antincendio e di condizionamento dell'aria",
+   "url": "https://www.idrotermoservice.it/",
+   "quote": "Via Rosa Agazzi, 17 Staranzano (GO) - 34079 (Friuli - Venezia Giulia)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

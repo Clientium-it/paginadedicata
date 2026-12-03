@@ -1,0 +1,25 @@
+{
+ "slug": "termocont",
+ "company": "Termocont",
+ "first": "Gianclaudio",
+ "fact": "Termocont si occupa della manutenzione di caldaie e scaldabagni a gas come Centro Assistenza Vaillant",
+ "idea": "Immagino che i rapportini dei tecnici sulle caldaie vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "si occupa della manutenzione di caldaie e scaldabagni a gas come Centro Assistenza Vaillant",
+   "url": "https://termocont.biz/azienda/",
+   "quote": "Fondata nel 1987 a Genova, Termocont si è affermata come un punto di riferimento nella manutenzione di caldaie e scaldabagni a gas"
+  },
+  {
+   "claim": "si occupa della manutenzione di caldaie e scaldabagni a gas come Centro Assistenza Vaillant",
+   "url": "https://termocont.biz/azienda/",
+   "quote": "l’azienda ha rapidamente evoluto il proprio modello di business, diventando nel 1988 Centro Assistenza Vaillant"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

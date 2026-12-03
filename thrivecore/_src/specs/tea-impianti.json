@@ -1,0 +1,30 @@
+{
+ "slug": "tea-impianti",
+ "company": "Tea Impianti",
+ "first": "Nicola",
+ "fact": "Tea Impianti progetta e realizza impianti elettrici e sistemi di automazione industriale per i settori siderurgico, chimico e farmaceutico",
+ "idea": "Immagino che il margine di ogni impianto di automazione industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza impianti elettrici e sistemi di automazione industriale per i settori siderurgico, chimico e farmaceutico",
+   "url": "https://www.teaimpianti.net/",
+   "quote": "Tea Impianti, attiva dal 1989, opera nella progettazione e realizzazione di impianti elettrici e sistemi di automazione industriale. Esperienza nei settori siderurgico, chimico e farmaceutico"
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici e sistemi di automazione industriale per i settori siderurgico, chimico e farmaceutico",
+   "url": "https://www.teaimpianti.net/",
+   "quote": "Zona ASI Pascarola S.S. 87 - 16,6 km, 80023 Caivano (NA)"
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici e sistemi di automazione industriale per i settori siderurgico, chimico e farmaceutico",
+   "url": "https://www.teaimpianti.net/",
+   "quote": "Esperienza nei settori siderurgico, chimico e farmaceutico, con soluzioni per il controllo dei processi produttivi"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

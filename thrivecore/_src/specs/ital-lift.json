@@ -1,0 +1,30 @@
+{
+ "slug": "ital-lift",
+ "company": "Ital-Lift",
+ "first": "Alessandro",
+ "fact": "Ital-Lift progetta, installa e mantiene ascensori, montacarichi e piattaforme residenziali per aziende, enti pubblici e privati",
+ "idea": "Immagino che i rapportini dei manutentori sugli ascensori vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e mantiene ascensori, montacarichi e piattaforme residenziali per aziende, enti pubblici e privati",
+   "url": "https://www.ital-lift.com/",
+   "quote": "ITAL-LIFT ha sede a Legnano, Milano e si occupa di progettazione, installazione, manutenzione di ascensori elettrici e oleodinamici, montacarichi, montavivande e piattaforme residenziali"
+  },
+  {
+   "claim": "progetta, installa e mantiene ascensori, montacarichi e piattaforme residenziali per aziende, enti pubblici e privati",
+   "url": "https://www.ital-lift.com/",
+   "quote": "ITAL-LIFT conta circa 2.000 impianti installati e oltre 1.000 in manutenzione al suo attivo."
+  },
+  {
+   "claim": "progetta, installa e mantiene ascensori, montacarichi e piattaforme residenziali per aziende, enti pubblici e privati",
+   "url": "https://www.ital-lift.com/",
+   "quote": "permettono a ITAL-LIFT di soddisfare le diverse esigenze di aziende, enti pubblici e singoli privati."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

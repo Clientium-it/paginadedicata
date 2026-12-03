@@ -1,0 +1,25 @@
+{
+ "slug": "biscontin-e-marcon",
+ "company": "Biscontin e Marcon",
+ "first": "Gabriele",
+ "fact": "Biscontin e Marcon realizza impianti civili, industriali e per il settore pubblico",
+ "idea": "Immagino che il margine di ogni impianto, civile o pubblico, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti civili, industriali e per il settore pubblico",
+   "url": "https://biscontinemarcon.it/azienda/",
+   "quote": "Dal 1991 realizziamo impianti civili, industriali e per il settore pubblico con competenza e professionalità."
+  },
+  {
+   "claim": "realizza impianti civili, industriali e per il settore pubblico",
+   "url": "https://biscontinemarcon.it/azienda/",
+   "quote": "L’acquisto della nuova sede aziendale – quella attualmente in uso – nella zona industriale di Porcia (PN)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

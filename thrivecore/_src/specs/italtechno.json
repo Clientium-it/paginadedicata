@@ -1,0 +1,25 @@
+{
+ "slug": "italtechno",
+ "company": "Italtechno",
+ "first": "Lorenzo",
+ "fact": "Italtechno segue tutte le fasi di realizzazione di impianti elettrici, automazione e meccanica industriale, dalla progettazione al prodotto finito",
+ "idea": "Immagino che il margine di ogni impianto di automazione industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "segue tutte le fasi di realizzazione di impianti elettrici, automazione e meccanica industriale, dalla progettazione al prodotto finito",
+   "url": "https://italtechno.it/azienda/",
+   "quote": "oggi ITALTECHNO è una realtà industriale strutturata per seguire tutte le fasi di realizzazione di impianti elettrici, automazione e meccanica industriale, dalla progettazione al prodotto finito"
+  },
+  {
+   "claim": "segue tutte le fasi di realizzazione di impianti elettrici, automazione e meccanica industriale, dalla progettazione al prodotto finito",
+   "url": "https://italtechno.it/azienda/",
+   "quote": "grazie all’esperienza del suo staff composto da circa 40 addetti ed al suo punto di forza di sinergia del lavoro di gruppo"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

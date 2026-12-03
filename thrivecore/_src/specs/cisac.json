@@ -1,0 +1,30 @@
+{
+ "slug": "cisac",
+ "company": "Cisac",
+ "first": "Massimo",
+ "fact": "Cisac progetta, installa e mantiene sistemi di protezione catodica per condotte gas, acquedotti e serbatoi interrati",
+ "idea": "Immagino che i rapportini dei tecnici sulle condotte gas sparse in tutta Italia vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e mantiene sistemi di protezione catodica per condotte gas, acquedotti e serbatoi interrati",
+   "url": "https://www.cisac.it/",
+   "quote": "Sistemi catodici per condotte gas, acquedotti, serbatoi e strutture metalliche interrate, dalla progettazione alla manutenzione programmata."
+  },
+  {
+   "claim": "progetta, installa e mantiene sistemi di protezione catodica per condotte gas, acquedotti e serbatoi interrati",
+   "url": "https://www.cisac.it/",
+   "quote": "Operiamo su tutto il territorio nazionale al servizio di società di distribuzione e trasporto del gas, multiutility e imprese di costruzione"
+  },
+  {
+   "claim": "progetta, installa e mantiene sistemi di protezione catodica per condotte gas, acquedotti e serbatoi interrati",
+   "url": "https://www.cisac.it/",
+   "quote": "al servizio di società di distribuzione e trasporto del gas, multiutility e imprese di costruzione"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}

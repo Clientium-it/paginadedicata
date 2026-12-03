@@ -1,0 +1,30 @@
+{
+ "slug": "gp-elevatori",
+ "company": "GP Elevatori",
+ "first": "Marco",
+ "fact": "GP Elevatori si occupa di manutenzione e assistenza di ascensori per privati, condomini, imprese ed enti pubblici fra Verona, Brescia, Mantova e Vicenza",
+ "idea": "Immagino che i rapportini dei tecnici sugli ascensori fra Verona, Brescia, Mantova e Vicenza vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "si occupa di manutenzione e assistenza di ascensori per privati, condomini, imprese ed enti pubblici fra Verona, Brescia, Mantova e Vicenza",
+   "url": "https://www.gpelevatori.it/azienda/",
+   "quote": "Negli ultimi anni GP Elevatori , in continua crescita , ha aperto i suoi servizi anche alle province di Brescia, Mantova e Vicenza , oltre a continuare ad essere il punto di riferimento per la città e la provincia di Verona ."
+  },
+  {
+   "claim": "si occupa di manutenzione e assistenza di ascensori per privati, condomini, imprese ed enti pubblici fra Verona, Brescia, Mantova e Vicenza",
+   "url": "https://www.gpelevatori.it/azienda/",
+   "quote": "l’ acquisto dell’attuale sede di oltre 1000mq tra magazzino e uffici"
+  },
+  {
+   "claim": "si occupa di manutenzione e assistenza di ascensori per privati, condomini, imprese ed enti pubblici fra Verona, Brescia, Mantova e Vicenza",
+   "url": "https://www.gpelevatori.it/azienda/",
+   "quote": "rivolte al servizio di privati, condomini, imprese ed enti pubblici nel settore della manutenzione e dell’assistenza di ascensori"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3m.json)"
+}
