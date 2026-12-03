@@ -1,0 +1,28 @@
+{
+ "slug": "svas-biosana-2",
+ "company": "SVAS Biosana",
+ "first_name": "Claudia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SVAS Biosana dal 1972 serve sanità pubblica e privata con 16.000 prodotti, 3 stabilimenti in Italia e circa 350 dipendenti. Qui trova come lavoriamo e cosa potremmo fare per SVAS Biosana.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SVAS Biosana.",
+ "evidence": [
+  {
+   "claim": "SVAS Biosana dal 1972 serve sanità pubblica e privata con 16.000 prodotti, 3 stabilimenti in Italia e circa 350 dipendenti.",
+   "url": "https://svas.it/chi-siamo/lazienda-svas/",
+   "quote": "oggi SVAS Biosana è una realtà internazionale con circa 350 dipendenti, 3 stabilimenti produttivi in Italia ed è presente direttamente in 5 paesi con un listino di 16.000 prodotti. || Fondata nel 1972 a Somma Vesuviana in provincia di Napoli dalla famiglia Perillo || Gli interlocutori di riferimento sono la sanità pubblica e privata ed i rivenditori italiani ed esteri."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "valcolatte-2",
+ "company": "Valcolatte",
+ "first_name": "Valentina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Valcolatte produce 36.500 ton di mozzarella e 9.000 di ricotta l'anno per Ho.Re.Ca. e grande distribuzione in Italia, Europa, Nord America e Asia. Qui trova come lavoriamo e cosa potremmo fare per Valcolatte.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Valcolatte.",
+ "evidence": [
+  {
+   "claim": "Valcolatte produce 36.500 ton di mozzarella e 9.000 di ricotta l'anno per Ho.Re.Ca. e grande distribuzione in Italia, Europa, Nord America e Asia.",
+   "url": "https://www.caseificiovalcolatte.it/caseificio-valcolatte/chi-siamo/",
+   "quote": "36.500 ton Mozzarella prodotta ogni anno 9.000 ton Ricotta prodotta ogni anno || diventando un Gruppo organizzato che opera nella produzione e nella distribuzione di prodotti lattiero-caseari in Italia, in Europa, nel Nord America, nel Middle East e Asia || attiva sia nel canale professionale Ho.Re.Ca. sia nella grande distribuzione"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

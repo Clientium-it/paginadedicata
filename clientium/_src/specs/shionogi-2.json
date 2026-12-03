@@ -1,0 +1,28 @@
+{
+ "slug": "shionogi-2",
+ "company": "Shionogi",
+ "first_name": "Simona",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Shionogi è un gruppo farmaceutico globale di 141 anni con sede a Osaka e lavora su infezioni, dolore e salute della donna. Qui trova come lavoriamo e cosa potremmo fare per Shionogi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Shionogi.",
+ "evidence": [
+  {
+   "claim": "Shionogi è un gruppo farmaceutico globale di 141 anni con sede a Osaka e lavora su infezioni, dolore e salute della donna.",
+   "url": "https://www.shionogi.com/eu-de/de/",
+   "quote": "Shionogi BV ist der europäische Hauptsitz eines 141 Jahre alten globalen Pharmaunternehmens mit Sitz in Osaka, Japan. || in unseren wichtigsten therapeutischen Schwerpunkten (diese beinhalten Infektionskrankheiten, Antiinfektiva, Schmerztherapie und Frauengesundheit)"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "terumo-2",
+ "company": "Terumo",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Terumo porta soluzioni in ambito medicale dagli ospedali fino alle case e ha a Heverlee in Belgio un sito riconosciuto Factory of the Future. Qui trova come lavoriamo e cosa potremmo fare per Terumo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Terumo.",
+ "evidence": [
+  {
+   "claim": "Terumo porta soluzioni in ambito medicale dagli ospedali fino alle case e ha a Heverlee in Belgio un sito riconosciuto Factory of the Future.",
+   "url": "https://www.terumo-europe.com/en",
+   "quote": "We bring solutions of value to medical settings through five businesses. || Terumo Europe in Heverlee (Belgium) recognised again as ‘Factory of the Future’ || Striving to improve safety, usability, and efficiency across all care environments—from hospitals to homes."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

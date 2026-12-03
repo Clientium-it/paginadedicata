@@ -1,0 +1,28 @@
+{
+ "slug": "dasit",
+ "company": "Dasit",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dasit affianca dal 1982 i laboratori di analisi con prodotti diagnostici dalla sede di Cornaredo, con oltre 20 centri di assistenza in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per Dasit.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dasit.",
+ "evidence": [
+  {
+   "claim": "Dasit affianca dal 1982 i laboratori di analisi con prodotti diagnostici dalla sede di Cornaredo, con oltre 20 centri di assistenza in tutta Italia.",
+   "url": "https://dasit.it/it/azienda",
+   "quote": "DASIT S.p.A. dal 1982 al fianco dei professionisti della Medicina di Laboratorio, proponendo soluzioni e prodotti diagnostici sviluppati per assicurare l'efficienza clinica dei Laboratori di Analisi || Oggi DASIT S.p.A. opera in una struttura sita in Cornaredo (MI) di oltre 8.000 m2 adibiti ad uffici, sale training, laboratori tecnici di controllo qualità e magazzini. Si avvale della collaborazione di oltre 55 operatori distribuiti capillarmente sul territorio nazionale, di una struttura Marketing forte di 45 professionisti e di una rete di Assistenze Tecniche con oltre 20 centri dislocati in tutte le regioni italiane."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

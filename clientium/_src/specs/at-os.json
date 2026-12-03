@@ -1,0 +1,28 @@
+{
+ "slug": "at-os",
+ "company": "AT OS",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AT OS produce a Colognola ai Colli macchine per il lavaggio e la disinfezione di dispositivi medici per ospedali, cliniche, studi dentistici e laboratori. Qui trova come lavoriamo e cosa potremmo fare per AT OS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AT OS.",
+ "evidence": [
+  {
+   "claim": "AT OS produce a Colognola ai Colli macchine per il lavaggio e la disinfezione di dispositivi medici per ospedali, cliniche, studi dentistici e laboratori.",
+   "url": "https://www.at-os.com/",
+   "quote": "Siamo specialisti nella produzione di macchine per il lavaggio e la disinfezione di dispositivi medici. || Viale del Lavoro, 19 Colognola ai Colli (37030) VR || I nostri prodotti al servizio di ospedali e cliniche medicali, case di riposo, studi dentistici, cliniche veterinarie e laboratori di analisi."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

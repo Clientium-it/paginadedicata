@@ -1,0 +1,28 @@
+{
+ "slug": "epson",
+ "company": "Epson",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Epson offre soluzioni industriali come robot, stampanti per etichette, stampa diretta su tessuto e testine per stampa industriale. Qui trova come lavoriamo e cosa potremmo fare per Epson.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Epson.",
+ "evidence": [
+  {
+   "claim": "Epson offre soluzioni industriali come robot, stampanti per etichette, stampa diretta su tessuto e testine per stampa industriale.",
+   "url": "https://www.epson.it/it_IT",
+   "quote": "Soluzioni industriali Indietro Soluzioni industriali Robot Stampanti industriali per etichette Stampa diretta su tessuto Testine per stampa industriale || Soluzioni per l’azienda Corporate Formazione Easypon Retail Settore sanitario Pubblica amministrazione Grafica professionale Tempo libero"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "spina",
+ "company": "Spina",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Spina da oltre 30 anni progetta e produce materiali bulk di strumentazione ed elettrici per impianti industriali con più di 100 dipendenti in 8 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Spina.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Spina.",
+ "evidence": [
+  {
+   "claim": "Spina da oltre 30 anni progetta e produce materiali bulk di strumentazione ed elettrici per impianti industriali con più di 100 dipendenti in 8 Paesi.",
+   "url": "https://www.spinagroup.com/about-us/",
+   "quote": "We are an Italian company with over 30 years of expertise in the design, production and procurement of instrumentation & electrical bulk materials for industrial plants. || Spina has more than 100 employees over 8 countries || dedicated to delivering tailor-made solutions across various sectors: Energy, Oil&Gas, Petrochemical, Infrastructure, Naval, Industrial."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

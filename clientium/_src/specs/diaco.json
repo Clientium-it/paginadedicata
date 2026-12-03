@@ -1,0 +1,28 @@
+{
+ "slug": "diaco",
+ "company": "Diaco",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Diaco da oltre cinquant'anni produce nei suoi stabilimenti soluzioni parenterali, siringhe preriempite e aerosol sterili per il settore medico ed estetico. Qui trova come lavoriamo e cosa potremmo fare per Diaco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Diaco.",
+ "evidence": [
+  {
+   "claim": "Diaco da oltre cinquant'anni produce nei suoi stabilimenti soluzioni parenterali, siringhe preriempite e aerosol sterili per il settore medico ed estetico.",
+   "url": "https://www.diaco.it/",
+   "quote": "offrendo prodotti liquidi sterili eccellenti sia al settore medico che a quello estetico. Diaco è un’azienda esperta nella produzione di prodotti liquidi sterili di alta qualità. Da oltre cinquant’anni || Produciamo nei nostri stabilimenti all’avanguardia la seguente gamma di prodotti Soluzioni parenterali di piccolo e grande volume Siringhe preriempite Aerosol || sia al settore medico che a quello estetico"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

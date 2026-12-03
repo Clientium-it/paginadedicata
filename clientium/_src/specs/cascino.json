@@ -1,0 +1,28 @@
+{
+ "slug": "cascino",
+ "company": "Cascino",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cascino rifornisce circa 1.000 rivenditori in Sicilia e Calabria di ferramenta, elettroutensili e colori, con sette punti vendita Expert e oltre 200 dipendenti. Qui trova come lavoriamo e cosa potremmo fare per Cascino.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cascino.",
+ "evidence": [
+  {
+   "claim": "Cascino rifornisce circa 1.000 rivenditori in Sicilia e Calabria di ferramenta, elettroutensili e colori, con sette punti vendita Expert e oltre 200 dipendenti.",
+   "url": "https://www.cascino.it/azienda/",
+   "quote": "Oggi l'azienda conta sette punti vendita a marchio Expert, due showroom di materiale edile, un negozio e un ingrosso per la termoidraulica, con un totale di più di 200 dipendenti. || Cascino offre prodotti in diversi settori merceologici, tra cui ferramenta, giardinaggio, elettroutensili, utensileria a mano, edilizia e colori, a circa 1.000 rivenditori in Sicilia e in Calabria. || L'azienda propone una vasta gamma di prodotti ai consumatori finali, che spaziano dall'elettronica di consumo agli elettrodomestici"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}

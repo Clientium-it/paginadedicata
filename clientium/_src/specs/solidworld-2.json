@@ -1,0 +1,28 @@
+{
+ "slug": "solidworld-2",
+ "company": "SolidWorld",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SolidWorld è rivenditore certificato SOLIDWORKS e segue oltre 10.000 aziende clienti dalla progettazione alla produzione con 9 sedi nazionali. Qui trova come lavoriamo e cosa potremmo fare per SolidWorld.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SolidWorld.",
+ "evidence": [
+  {
+   "claim": "SolidWorld è rivenditore certificato SOLIDWORKS e segue oltre 10.000 aziende clienti dalla progettazione alla produzione con 9 sedi nazionali.",
+   "url": "https://solidworld.it/chi-siamo/",
+   "quote": "È tra le più importanti aziende italiane di tecnologie a supporto dei processi aziendali, dalla progettazione e sviluppo prodotto alla produzione. SolidWorld è tra i principali rivenditori certificati di SOLIDWORKS in Italia. || Con oltre vent’anni di esperienza, la nostra Azienda può contare oggi su più di 10.000 aziende clienti, supportate dalle nostre 9 sedi nazionali. || Attraverso questo centro supportiamo cliniche e centri ospedalieri fornendo tecnologie, software, servizi e formazione"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q3_clean.json)"
+}
