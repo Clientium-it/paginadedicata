@@ -1,0 +1,28 @@
+{
+ "slug": "aeffe-lab",
+ "company": "AEFFE Lab",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AEFFE Lab gestisce in full outsourcing l'e-commerce delle aziende di moda, dagli ordini al cliente finale, con sedi a Milano, Chieti e Padova. Qui trova come lavoriamo e cosa potremmo fare per AEFFE Lab.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AEFFE Lab.",
+ "evidence": [
+  {
+   "claim": "AEFFE Lab gestisce in full outsourcing l'e-commerce delle aziende di moda, dagli ordini al cliente finale, con sedi a Milano, Chieti e Padova.",
+   "url": "https://www.aeffelab.com/it/chi-siamo-e-commerce-in-full-outsourcing/",
+   "quote": "AEFFE Lab è un’agenzia specializzata in e-commerce in full outsourcing, che vanta un’esperienza consolidata in materia di digital marketing e progetti B2B/B2C. || Milano Via V. Monti, 8 20123 MILANO Tel. +39.02 87177475 Chieti Via Capestrano, 10/4 66100 CHIETI Tel. +39.0871 574 866 Padova Via Savonarola, 217 35137 PADOVA || Grazie a questo know-how AEFFE Lab saprà come aiutare le aziende di moda in ogni passaggio, dalla fase di acquisizione ordini alla vendita al rapporto col cliente finale"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_c6_2_clean)"
+}

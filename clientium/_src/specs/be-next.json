@@ -1,0 +1,28 @@
+{
+ "slug": "be-next",
+ "company": "Be Next",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Be Next progetta e installa impianti per l'efficienza energetica come fotovoltaico, pompe di calore, pavimento radiante e illuminazione a Led per privati e aziende. Qui trova come lavoriamo e cosa potremmo fare per Be Next.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Be Next.",
+ "evidence": [
+  {
+   "claim": "Be Next progetta e installa impianti per l'efficienza energetica come fotovoltaico, pompe di calore, pavimento radiante e illuminazione a Led per privati e aziende.",
+   "url": "https://www.be-next.it/azienda/",
+   "quote": "Questo è quello che facciamo con Be Next: progettiamo e installiamo impianti per l’efficienza energetica come fotovoltaico, pompe di calore, pavimento radiante e illuminazione a Led. || Contatti Via Cinquefrondi 75, 00173 Roma || Proponiamo servizi, prodotti e soluzioni integrati per il risparmio e l’efficienza energetica per privati e aziende"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_c6_2_clean)"
+}

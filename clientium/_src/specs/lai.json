@@ -1,0 +1,28 @@
+{
+ "slug": "lai",
+ "company": "LAI",
+ "first_name": "Dino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LAI dal 2007 progetta, costruisce e mantiene impianti per il biogas e cogeneratori da 20 a 2.000 kWe costruiti nella sua officina toscana. Qui trova come lavoriamo e cosa potremmo fare per LAI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LAI.",
+ "evidence": [
+  {
+   "claim": "LAI dal 2007 progetta, costruisce e mantiene impianti per il biogas e cogeneratori da 20 a 2.000 kWe costruiti nella sua officina toscana.",
+   "url": "https://www.laisrl.org/",
+   "quote": "LAI Srl è specializzata nella progettazione, costruzione e manutenzione di impianti per la valorizzazione del biogas e per la produzione di energia da fonti rinnovabili. Nata nel 2007 a Cerreto Guidi, in provincia di Firenze || cogeneratori da 20 a 2.000 kWe, sottostazioni per discariche, containerizzazioni e quadri elettrici di gestione con PLC proprietario. Ogni componente viene costruito nella nostra officina toscana || aziende agricole con digestori anaerobici, gestori di discariche con captazione di biogas, industrie con impianti di cogenerazione a gas naturale, operatori di upgrading a biometano"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_c6_2_clean)"
+}

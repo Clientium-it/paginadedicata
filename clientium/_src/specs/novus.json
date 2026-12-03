@@ -1,0 +1,28 @@
+{
+ "slug": "novus",
+ "company": "Novus",
+ "first_name": "Renzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Novus dal 1997 progetta, costruisce e gestisce impianti di trattamento acque di processo, potabili e reflue e realizza piscine e SPA. Qui trova come lavoriamo e cosa potremmo fare per Novus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Novus.",
+ "evidence": [
+  {
+   "claim": "Novus dal 1997 progetta, costruisce e gestisce impianti di trattamento acque di processo, potabili e reflue e realizza piscine e SPA.",
+   "url": "https://www.novuscd.it/about-us/",
+   "quote": "Si occupa di progettazione, costruzione, manutenzione e gestione di impianti di trattamento acque di processo, potabili e reflue, costruzione di piscine e SPA || Fondata nel 1997, Novus srl è una Società Benefit specializzata in Tecnologie per il trattamento delle acque || Un team di specialisti sulle tecnologie per il trattamento delle acque offre supporto a progettisti, general contractors e clienti finali"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_c6_2_clean)"
+}

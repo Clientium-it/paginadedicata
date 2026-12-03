@@ -1,0 +1,28 @@
+{
+ "slug": "isi",
+ "company": "ISI",
+ "first_name": "Pierluigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ISI dal 2008 fa verifiche periodiche su messa a terra, scariche atmosferiche, cabine MT/BT, ATEX e sollevamento per imprese, enti e strutture sanitarie. Qui trova come lavoriamo e cosa potremmo fare per ISI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ISI.",
+ "evidence": [
+  {
+   "claim": "ISI dal 2008 fa verifiche periodiche su messa a terra, scariche atmosferiche, cabine MT/BT, ATEX e sollevamento per imprese, enti e strutture sanitarie.",
+   "url": "https://istitutoverifiche.it/",
+   "quote": "Dal 2008 conduciamo verifiche periodiche indipendenti su impianti di messa a terra, protezione da scariche atmosferiche, cabine MT/BT, ambienti ATEX e impianti di sollevamento || Sede Principale Via Torino, 3 Â· 92024 CanicattÃ¬ (AG) || al servizio delle imprese, delle pubbliche amministrazioni e delle strutture sanitarie."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_c6_2_clean)"
+}
