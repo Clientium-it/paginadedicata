@@ -1,0 +1,18 @@
+{
+ "slug": "italcarrelli",
+ "company": "Italcarrelli",
+ "first": "Alessandro",
+ "fact": "Italcarrelli produce macchine speciali per fonderie, acciaierie e vetrerie",
+ "idea": "Immagino che quando un cliente chiede di cambiare i percorsi di un AGV dopo una modifica al layout della fonderia, adattare il software passi da uno o due specialisti, e che nel frattempo la movimentazione torni manuale.",
+ "evidence": [
+  {
+   "url": "https://italcarrelli.eu/it/chi-siamo",
+   "quote": "Nella sede di Chiampo, molte macchine speciali vengono continuamente prodotte per una grande varietà di settori, come fonderie, acciaierie e vetrerie."
+  },
+  {
+   "url": "https://italcarrelli.eu/it/chi-siamo",
+   "quote": "STORIA Eccellenza in movimento da oltre 60 anni ITALCARRELLI, con oltre 60 anni di eccellenza, ha segnato il suo percorso evolutivo dall'innovativo carrello elevatore agli AGV autonomi e software logistici avanzati."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms)"
+}

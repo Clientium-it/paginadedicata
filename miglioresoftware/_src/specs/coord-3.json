@@ -1,0 +1,18 @@
+{
+ "slug": "coord-3",
+ "company": "Coord 3",
+ "first": "Riccardo",
+ "fact": "Coord 3 fornisce macchine di misura a coordinate",
+ "idea": "Immagino che quando un cliente chiede di adattare la macchina di misura a un pezzo con geometrie nuove, la modifica al software passi da uno o due specialisti, e che nel frattempo il controllo qualità resti fermo.",
+ "evidence": [
+  {
+   "url": "https://www.coord3.com/products/",
+   "quote": "A global leader in the supply of coordinate measuring machines. Since 1973 to date over 4.000 units successfully installed worldwide."
+  },
+  {
+   "url": "https://www.coord3.com/",
+   "quote": "Learn more SOFTWARE The new version of our metrology software TouchDMIS 6.1 SP2 has been released ; here are the main new features."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms)"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "friulmac-ms",
+ "company": "Friulmac",
+ "first": "Alessandro",
+ "fact": "Friulmac produce macchine per la lavorazione del legno",
+ "idea": "Immagino che quando un cliente vuole lavorare un nuovo profilo di legno, ogni parametro da aggiungere nel software passi da uno o due specialisti, e che nel frattempo la macchina resti ferma.",
+ "evidence": [
+  {
+   "url": "https://www.friulmac.it/",
+   "quote": "With six decades of experience, Friulmac has established itself as a highly specialized force in woodworking machinery. Our production system is organized into dedicated divisions"
+  },
+  {
+   "url": "https://www.friulmac.it/",
+   "quote": "Quality through every stage Our commitment to quality begins with a rigorous problem-solving approach that ensures the highest standards in design and manufacturing for each mechanical, electrical and software component."
+  },
+  {
+   "url": "https://www.friulmac.it/services/",
+   "quote": "Software upgrade Software upgrade and working applications configuration."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms)"
+}

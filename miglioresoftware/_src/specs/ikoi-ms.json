@@ -1,0 +1,18 @@
+{
+ "slug": "ikoi-ms",
+ "company": "IKOI",
+ "first": "Michela",
+ "fact": "IKOI realizza macchine e impianti chiavi in mano per raffinerie di metalli preziosi, lingotti e zecche",
+ "idea": "Immagino che quando un cliente chiede di raffinare una lega diversa o produrre un nuovo formato di lingotto, la modifica al software passi da uno o due specialisti, e che nel frattempo l'impianto lavori sotto capacità.",
+ "evidence": [
+  {
+   "url": "https://ikoi.it/",
+   "quote": "Complete range of equipment for precious metal refineries, bar manufacturing and mint products, from single machine to complete turn-key plants."
+  },
+  {
+   "url": "https://ikoi.it/products/prime-refining-unit-39/prime-refining-unit-p-12",
+   "quote": "Smart and simple The Prime Refining Plant is equipped with an advanced control system and easy HMI."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms)"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "fomet",
+ "company": "FOMET",
+ "first": "Francesco Maria",
+ "fact": "FOMET costruisce forni a induzione per la fonderia",
+ "idea": "Immagino che quando un cliente chiede di adattare il forno a induzione a una lega nuova, la modifica al software passi da uno o due specialisti, e che se sono su un'altra commessa la fonderia aspetti.",
+ "evidence": [
+  {
+   "url": "https://www.fomet.com/about-us/",
+   "quote": "FOMET was founded in 1963, thanks to knowledge, knowhow, experience and dedication to the construction of induction furnaces and application to the foundry industry"
+  },
+  {
+   "url": "https://www.fomet.com/about-us/",
+   "quote": "FOMET’s project team, which has specific experience in the field of ferrous and non-ferrous foundry applications, is able to provide collaboration in planning the layout of new production lines including developing automation software to suit each application."
+  },
+  {
+   "url": "https://www.fomet.com/services",
+   "quote": "We produce all our automation software."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (ms_pages_request_dwms)"
+}
