@@ -1,0 +1,25 @@
+{
+ "slug": "mgr-antincendio",
+ "company": "MGR Antincendio",
+ "first": "Giorgio",
+ "fact": "MGR Antincendio elabora soluzioni antincendio personalizzate per aziende, amministratori di condominio, enti pubblici e privati",
+ "idea": "Immagino che i rapportini dei tecnici antincendio vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "elabora soluzioni antincendio personalizzate per aziende, amministratori di condominio, enti pubblici e privati",
+   "url": "https://www.mgrantincendio.it/azienda/",
+   "quote": "Dal 1995 elaboriamo soluzioni personalizzate che soddisfano aziende, amministratori di condominio, enti pubblici e privati con servizi affidabili, pensati per garantire efficienza, sicurezza e risultati concreti."
+  },
+  {
+   "claim": "elabora soluzioni antincendio personalizzate per aziende, amministratori di condominio, enti pubblici e privati",
+   "url": "https://www.mgrantincendio.it/azienda/",
+   "quote": "Sede Legale e Operativa Via Enrico Fermi, 68 24050 Grassobbio (BG)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

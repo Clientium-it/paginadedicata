@@ -1,0 +1,25 @@
+{
+ "slug": "frigotech",
+ "company": "Frigotech",
+ "first": "Pietro",
+ "fact": "Frigotech installa sistemi di riscaldamento e raffreddamento per aziende e industrie e progetta climatizzazione, ventilazione e aria compressa",
+ "idea": "Immagino che il margine di ogni impianto industriale di climatizzazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "installa sistemi di riscaldamento e raffreddamento per aziende e industrie e progetta climatizzazione, ventilazione e aria compressa",
+   "url": "https://www.frigotechleone.it/servizi/",
+   "quote": "Installiamo sistemi di riscaldamento e raffreddamento degli edifici e degli ambienti di lavorazione per aziende e industrie. Progettiamo sistemi di climatizzazione, impianti di ventilazione, sistemi ad aria compressa."
+  },
+  {
+   "claim": "installa sistemi di riscaldamento e raffreddamento per aziende e industrie e progetta climatizzazione, ventilazione e aria compressa",
+   "url": "https://www.frigotechleone.it/servizi/",
+   "quote": "offre alle piccole e medie attività commerciali la possibilità di conservare carni fresche, salumi, formaggi, prodotti surgelati e fiori."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "plessi",
+ "company": "Plessi",
+ "first": "Claudio",
+ "fact": "Plessi realizza impianti elettrici, meccanici e speciali per industria, terziario, residenziale di pregio e infrastrutture critiche",
+ "idea": "Immagino che il margine di ogni commessa per datacenter e infrastrutture critiche si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici, meccanici e speciali per industria, terziario, residenziale di pregio e infrastrutture critiche",
+   "url": "https://plessi.it/chi-siamo.html",
+   "quote": "Oggi · Modena Un sistema di competenze Plessi è oggi un team strutturato che realizza impianti elettrici, meccanici e speciali per industria, terziario, residenziale di pregio e infrastrutture critiche."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

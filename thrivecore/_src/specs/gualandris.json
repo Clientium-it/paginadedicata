@@ -1,0 +1,25 @@
+{
+ "slug": "gualandris",
+ "company": "Gualandris",
+ "first": "Mauro",
+ "fact": "Gualandris è il centro assistenza e manutenzione Vaillant di riferimento per le province di Bergamo e Brescia",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni Vaillant vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "è il centro assistenza e manutenzione Vaillant di riferimento per le province di Bergamo e Brescia",
+   "url": "https://www.gualandrismariovaillant.com/azienda.php",
+   "quote": "L'azienda nasce a Sarnico da Gualandris Mario nel 1986, opera nel settore del riscaldamento e del condizionamento."
+  },
+  {
+   "claim": "è il centro assistenza e manutenzione Vaillant di riferimento per le province di Bergamo e Brescia",
+   "url": "https://www.gualandrismariovaillant.com/azienda.php",
+   "quote": "Gualandris è da sempre il centro assistenza e manutenzione Vaillant di riferimento per le provincie di Bergamo e Brescia"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

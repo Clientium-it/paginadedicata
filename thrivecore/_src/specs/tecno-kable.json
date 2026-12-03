@@ -1,0 +1,25 @@
+{
+ "slug": "tecno-kable",
+ "company": "Tecno Kable",
+ "first": "Mauro",
+ "fact": "Tecno Kable realizza impianti elettrici civili e industriali, quadri in bassa tensione e cabine di distribuzione in media e bassa tensione",
+ "idea": "Immagino che il margine di ogni impianto elettrico e di ogni cabina si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici civili e industriali, quadri in bassa tensione e cabine di distribuzione in media e bassa tensione",
+   "url": "https://www.tecnokable.it/",
+   "quote": "Realizziamo impianti elettrici civili ed industriali Quadri elettrici Realizziamo quadri elettrici in bassa tensione Cabine di distribuzione Realizziamo ed installiamo cabine di distribuzione in Media e Bassa Tensione"
+  },
+  {
+   "claim": "realizza impianti elettrici civili e industriali, quadri in bassa tensione e cabine di distribuzione in media e bassa tensione",
+   "url": "https://www.tecnokable.it/",
+   "quote": "Tecno Kable S.R.L. Via Moncalieri, 24 10029 Villastellone TO"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

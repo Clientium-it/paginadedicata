@@ -1,0 +1,25 @@
+{
+ "slug": "ingeco",
+ "company": "INGECO",
+ "first": "Fabio",
+ "fact": "INGECO realizza costruzioni edili residenziali, civili, industriali e commerciali a Brescia",
+ "idea": "Immagino che il margine di ogni cantiere residenziale o industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza costruzioni edili residenziali, civili, industriali e commerciali a Brescia",
+   "url": "https://ingecocostruzioni.com/",
+   "quote": "INGECO Impresa Edile Brescia"
+  },
+  {
+   "claim": "realizza costruzioni edili residenziali, civili, industriali e commerciali a Brescia",
+   "url": "https://ingecocostruzioni.com/",
+   "quote": "costruzioni edili residenziali civili industriali e commerciali"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 53.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_b.json)"
+}

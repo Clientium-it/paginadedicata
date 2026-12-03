@@ -1,0 +1,25 @@
+{
+ "slug": "masteri",
+ "company": "Masteri",
+ "first": "Mauro",
+ "fact": "Masteri progetta, installa e mantiene impianti elettrici, meccanici e speciali per committenti privati e pubblici",
+ "idea": "Immagino che il margine di ogni commessa impiantistica si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e mantiene impianti elettrici, meccanici e speciali per committenti privati e pubblici",
+   "url": "https://www.masteri.it/chi-siamo/",
+   "quote": "Masteri Srl è un’impresa di impiantistica tecnologica con sede a Melegnano, alle porte di Milano. Dal 2010 progetta, installa e mantiene impianti elettrici, meccanici e speciali per committenti privati e pubblici."
+  },
+  {
+   "claim": "progetta, installa e mantiene impianti elettrici, meccanici e speciali per committenti privati e pubblici",
+   "url": "https://www.masteri.it/chi-siamo/",
+   "quote": "Lavoriamo a fianco di studi di progettazione, general contractor e committenti diretti, integrando i nostri processi con i loro flussi di lavoro."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

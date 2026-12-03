@@ -1,0 +1,25 @@
+{
+ "slug": "cmi",
+ "company": "CMI",
+ "first": "Mauro",
+ "fact": "CMI gestisce come General Contractor ristrutturazioni e manutenzioni chiavi in mano di complessi industriali e commerciali",
+ "idea": "Immagino che i rapportini delle squadre sulle manutenzioni dei complessi industriali vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "gestisce come General Contractor ristrutturazioni e manutenzioni chiavi in mano di complessi industriali e commerciali",
+   "url": "https://www.cmionline.it/chisiamo",
+   "quote": "CMI nasce nel 1988 come impresa specializzata in edilizia e nel tempo si è evoluta fino a diventare un General Contractor, offrendo servizi \"chiavi in mano\" per ristrutturazioni, manutenzioni e gestione di complessi industriali e commerciali."
+  },
+  {
+   "claim": "gestisce come General Contractor ristrutturazioni e manutenzioni chiavi in mano di complessi industriali e commerciali",
+   "url": "https://www.cmionline.it/chisiamo",
+   "quote": "l'azienda opera oggi a livello nazionale e internazionale, garantendo elevati standard qualitativi"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 13.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

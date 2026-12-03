@@ -1,0 +1,25 @@
+{
+ "slug": "rosolen-impianti",
+ "company": "Rosolen Impianti",
+ "first": "Ilenia",
+ "fact": "Rosolen Impianti installa impianti elettrici civili e industriali e sviluppa software per il controllo dei processi industriali",
+ "idea": "Immagino che il margine di ogni progetto di automazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "installa impianti elettrici civili e industriali e sviluppa software per il controllo dei processi industriali",
+   "url": "https://rosolenimpianti.it/chi-siamo",
+   "quote": "si è specializzata nell’installazione di impianti elettrici civili, industriali, nello specifico nel settore dell’automazione sviluppando software per il controllo dei processi industriali."
+  },
+  {
+   "claim": "installa impianti elettrici civili e industriali e sviluppa software per il controllo dei processi industriali",
+   "url": "https://rosolenimpianti.it/chi-siamo",
+   "quote": "ciò è possibile grazie ad un team di 15 tecnici e operai precisi ed efficienti."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "thermosystem",
+ "company": "ThermoSystem",
+ "first": "Cristian",
+ "fact": "ThermoSystem si occupa di conduzione e manutenzione di impianti termici a Bologna e provincia come terzo responsabile",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti termici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "si occupa di conduzione e manutenzione di impianti termici a Bologna e provincia come terzo responsabile",
+   "url": "https://www.thermosystem.biz/",
+   "quote": "ThermoSystem S.r.l. – Conduzione e manutenzione impianti termici a Bologna e provincia. Dal 1996, la nostra forza è la soddisfazione del cliente"
+  },
+  {
+   "claim": "si occupa di conduzione e manutenzione di impianti termici a Bologna e provincia come terzo responsabile",
+   "url": "https://www.thermosystem.biz/",
+   "quote": "sono certificati dallo standard internazionale ISO 9001 per il campo di applicazione “conduzione e manutenzione di impianti termici con contratto di terzo responsabile”"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "sopim-energia",
+ "company": "Sopim Energia",
+ "first": "Matteo",
+ "fact": "Sopim Energia progetta e installa impianti fotovoltaici per privati e aziende nel Lazio, dai tetti residenziali ai grandi impianti industriali e agricoli",
+ "idea": "Immagino che il margine di ogni impianto fotovoltaico, dal tetto residenziale al grande impianto agricolo, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e installa impianti fotovoltaici per privati e aziende nel Lazio, dai tetti residenziali ai grandi impianti industriali e agricoli",
+   "url": "https://www.sopimenergia.it/azienda/",
+   "quote": "SOPIM Energia (SOPIM SRL) è un’azienda con sede a Roma, attiva dal 2004 nella progettazione e installazione di impianti fotovoltaici per privati e aziende nel Lazio."
+  },
+  {
+   "claim": "progetta e installa impianti fotovoltaici per privati e aziende nel Lazio, dai tetti residenziali ai grandi impianti industriali e agricoli",
+   "url": "https://www.sopimenergia.it/azienda/",
+   "quote": "SOPIM ha realizzato oltre 15 MW di impianti fotovoltaici, dai piccoli tetti residenziali ai grandi impianti industriali e agricoli."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "elettrotecnica-vigi",
+ "company": "Elettrotecnica Vigi",
+ "first": "Giuseppe",
+ "fact": "Elettrotecnica Vigi svolge lavori elettrici soprattutto nel settore industriale e terziario, ma anche in ambito civile, pubblico e delle energie rinnovabili",
+ "idea": "Immagino che il margine di ogni commessa industriale o pubblica si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "svolge lavori elettrici soprattutto nel settore industriale e terziario, ma anche in ambito civile, pubblico e delle energie rinnovabili",
+   "url": "https://www.elettrotecnicavigi.it/azienda/",
+   "quote": "Elettrotecnica Vigi s.r.l. svolge principalmente lavori nel settore industriale/terziario, ma si occupa anche di servizi in ambito civile, pubblico e delle energie rinnovabili."
+  },
+  {
+   "claim": "svolge lavori elettrici soprattutto nel settore industriale e terziario, ma anche in ambito civile, pubblico e delle energie rinnovabili",
+   "url": "https://www.elettrotecnicavigi.it/azienda/",
+   "quote": "Via A. Viterbo, 26 Castellana Grotte - Bari"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_a.json)"
+}

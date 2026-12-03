@@ -1,0 +1,25 @@
+{
+ "slug": "exim",
+ "company": "Exim",
+ "first": "Paolo",
+ "fact": "Exim lavora come contractor per grandi opere industriali e residenziali, realizzando impianti in Emilia Romagna e nel Nord Italia",
+ "idea": "Immagino che il margine di ogni grande opera industriale o residenziale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "lavora come contractor per grandi opere industriali e residenziali, realizzando impianti in Emilia Romagna e nel Nord Italia",
+   "url": "https://www.exim.it/chi-siamo/",
+   "quote": "Exim si occupa di impiantistica dal 1977. Pur operando oggi come contractor per grandi opere industriali e residenziali"
+  },
+  {
+   "claim": "lavora come contractor per grandi opere industriali e residenziali, realizzando impianti in Emilia Romagna e nel Nord Italia",
+   "url": "https://www.exim.it/chi-siamo/",
+   "quote": "Realizziamo impianti industriali e civili in tutta l’Emilia-Romagna e nel Nord Italia"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 6.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (req_c.json)"
+}
