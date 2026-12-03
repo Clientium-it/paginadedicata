@@ -1,0 +1,28 @@
+{
+ "slug": "gg",
+ "company": "GG",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GG ha un parco di 180 mezzi targati con aree a Pesaro, Treviso e Bari e 4 sedi logistiche tra cui Fossombrone e Tavullia. Qui trova come lavoriamo e cosa potremmo fare per GG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GG.",
+ "evidence": [
+  {
+   "claim": "GG ha un parco di 180 mezzi targati con aree a Pesaro, Treviso e Bari e 4 sedi logistiche tra cui Fossombrone e Tavullia.",
+   "url": "https://autotrasportigg.it/azienda/",
+   "quote": "La GG, oltre ad avere un parco mezzi composto da 180 targati , è in grado di svolgere qualsiasi servizio legato alla LOGISTICA: deposito in magazzino || Le tre aree sono localizzate in snodi e corridoi strategici per la logistica italiana: Pesaro, Treviso e Bari. A queste, si aggiungo le 4 sedi logistiche di Fossombrone, Bottega, Tavullia e Pesaro."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

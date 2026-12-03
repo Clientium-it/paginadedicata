@@ -1,0 +1,28 @@
+{
+ "slug": "cecchi",
+ "company": "Cecchi",
+ "first_name": "Marcello",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cecchi consegna merce in tutta Italia da oltre 40 anni e gestisce 5 stabilimenti per oltre 100.000 mq di logistica integrata. Qui trova come lavoriamo e cosa potremmo fare per Cecchi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cecchi.",
+ "evidence": [
+  {
+   "claim": "Cecchi consegna merce in tutta Italia da oltre 40 anni e gestisce 5 stabilimenti per oltre 100.000 mq di logistica integrata.",
+   "url": "https://www.cecchilogistica.com/",
+   "quote": "Gestiamo la logistica integrata a 360° di 5 stabilimenti, per un totale complessivo di oltre 100.000 mq di superficie. || Consegniamo la tua merce in tutta Italia e creiamo soluzioni logistiche insourcing e outsourcing su misura per il tuo business da oltre 40 anni. || lavoriamo con aziende leader nel settore del Food & Beverage, Hi-Tech, Parafarmaceutico e dell’Industria Cartaria."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "pizzinini",
+ "company": "Pizzinini",
+ "first_name": "Theo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pizzinini offre linee di autobus, pullman turistici e soluzioni di mobilità su misura con quasi 160 collaboratori in tutto l'Alto Adige e oltre. Qui trova come lavoriamo e cosa potremmo fare per Pizzinini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pizzinini.",
+ "evidence": [
+  {
+   "claim": "Pizzinini offre linee di autobus, pullman turistici e soluzioni di mobilità su misura con quasi 160 collaboratori in tutto l'Alto Adige e oltre.",
+   "url": "https://pizzinini.it/",
+   "quote": "Als eines der größten privaten Busunternehmen Südtirols bieten wir Ihnen vom Linienverkehr über Reisebusse bis hin zu individuellen Mobilitätslösungen alles aus einer Hand. || Mit knapp 160 Mitarbeitenden sind wir täglich für Sie unterwegs – in ganz Südtirol und darüber hinaus."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

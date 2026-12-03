@@ -1,0 +1,28 @@
+{
+ "slug": "start",
+ "company": "Start",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Start percorre circa 6,5 milioni di km l'anno con servizi urbani ad Ascoli Piceno e San Benedetto del Tronto e la linea per Roma. Qui trova come lavoriamo e cosa potremmo fare per Start.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Start.",
+ "evidence": [
+  {
+   "claim": "Start percorre circa 6,5 milioni di km l'anno con servizi urbani ad Ascoli Piceno e San Benedetto del Tronto e la linea per Roma.",
+   "url": "https://startspa.it/azienda/",
+   "quote": "Complessivamente la START SpA esercita annualmente una percorrenza di circa 6,5 milioni di chilometri. || Urbano nei Comuni di Ascoli Piceno, Folignano e San Benedetto Del Tronto Linea di San Benedetto Del Tronto – Ascoli Piceno – Roma via Salaria Servizi di noleggio autobus con conducente"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

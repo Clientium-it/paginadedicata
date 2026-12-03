@@ -1,0 +1,28 @@
+{
+ "slug": "perego-2",
+ "company": "Perego",
+ "first_name": "Nicolò",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Perego trasporta persone dal 1914, quando Carlo Perego la fondò a Tirano in Valtellina, e oggi fa trasporto pubblico, privato e noleggio bus. Qui trova come lavoriamo e cosa potremmo fare per Perego.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Perego.",
+ "evidence": [
+  {
+   "claim": "Perego trasporta persone dal 1914, quando Carlo Perego la fondò a Tirano in Valtellina, e oggi fa trasporto pubblico, privato e noleggio bus.",
+   "url": "https://www.busperego.com/azienda",
+   "quote": "Dal ceppo originario, negli anni è cresciuto il “Gruppo Perego” che oggi si occupa di servizi di trasporto pubblico e privato, nonché noleggio bus || Sono trascorsi cento anni da quando Carlo Perego fondò, nel 1914 a Tirano in Valtellina, la sua attività di trasporto persone e passeggeri"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

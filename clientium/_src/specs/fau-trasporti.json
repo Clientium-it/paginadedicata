@@ -1,0 +1,28 @@
+{
+ "slug": "fau-trasporti",
+ "company": "FAU Trasporti",
+ "first_name": "Denis",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FAU Trasporti fa trasporto nazionale su gomma con groupage di medie e piccole partite di merci, dalla sede operativa a Udine Sud nella ZAU. Qui trova come lavoriamo e cosa potremmo fare per FAU Trasporti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FAU Trasporti.",
+ "evidence": [
+  {
+   "claim": "FAU Trasporti fa trasporto nazionale su gomma con groupage di medie e piccole partite di merci, dalla sede operativa a Udine Sud nella ZAU.",
+   "url": "https://www.fautrasporti.com/it/azienda/chi-siamo",
+   "quote": "Core business aziendale Ã¨ il trasporto nazionale via gomma e in particolare il servizio a groupage di medie e piccole partite di merci. || La sede operativa si trova a Udine Sud presso la ZAU, in una zona strategica a livello di infrastrutture"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}
