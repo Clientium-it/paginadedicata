@@ -1,0 +1,28 @@
+{
+ "slug": "smet",
+ "company": "Smet",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Smet lavora nei trasporti e nella logistica dal 1947 per automotive, glass, industrial e food & beverage in Italia e nel resto d'Europa. Qui trova come lavoriamo e cosa potremmo fare per Smet.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Smet.",
+ "evidence": [
+  {
+   "claim": "Smet lavora nei trasporti e nella logistica dal 1947 per automotive, glass, industrial e food & beverage in Italia e nel resto d'Europa.",
+   "url": "https://www.smet.it/settori/",
+   "quote": "Grazie all’esperienza accumulata dal 1947 nel settore dei trasporti e della logistica, Smet è stata in grado di assumere il ruolo di leader nella logistica del settore Automotive. || Con il proprio know-how e la rete di servizi in Italia, come nel resto d’Europa, è in grado di fornire soluzioni complete ed efficaci nel settore Automotive, glass, industrial, food & beverage, ambiente e altri. || Dall’automotive al food, passando per il glass sono numerosi gli ambiti nei quali opera Smet"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

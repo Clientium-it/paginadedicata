@@ -1,0 +1,28 @@
+{
+ "slug": "fas",
+ "company": "FAS",
+ "first_name": "Francesca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FAS Trasporti nasce nel 1973 dalla fusione di due piccole aziende e dal 2006 fa anche trasporti eccezionali, distribuzione e intermodale. Qui trova come lavoriamo e cosa potremmo fare per FAS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FAS.",
+ "evidence": [
+  {
+   "claim": "FAS Trasporti nasce nel 1973 dalla fusione di due piccole aziende e dal 2006 fa anche trasporti eccezionali, distribuzione e intermodale.",
+   "url": "https://www.gruppofas.com/storia.html",
+   "quote": "Nel 2006 la FAS ha ulteriormente ampliato i suoi servizi inserendo i trasporti eccezionali, la distribuzione ed il trasporto intermodale. || La FAS Trasporti nasce nel 1973 dalla fusione di due piccole aziende gestite da due giovanissimi imprenditori"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

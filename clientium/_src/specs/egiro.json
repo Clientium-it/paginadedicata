@@ -1,0 +1,28 @@
+{
+ "slug": "egiro",
+ "company": "Egiro",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Egiro da Gizzeria trasporta merci su strada con 100 veicoli in tutta Italia e lavora con GLS e con COOP a temperatura controllata. Qui trova come lavoriamo e cosa potremmo fare per Egiro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Egiro.",
+ "evidence": [
+  {
+   "claim": "Egiro da Gizzeria trasporta merci su strada con 100 veicoli in tutta Italia e lavora con GLS e con COOP a temperatura controllata.",
+   "url": "https://www.egirosiestotrasporti.com/",
+   "quote": "Con un totale di 100 veicoli dedicati al trasporto di merci su strada, garantiamo una copertura estesa e una flessibilità senza pari su tutto il territorio nazionale. || L'azienda E.gi.ro. Srl ha la sua sede in Via delle Palme a Gizzeria, Catanzaro, e opera nel settore del trasporto di merci su strada || in particolare nel settore del corriere espresso con GLS e nel segmento della grande distribuzione di supermercati con COOP, offrendo trasporti a temperatura controllata."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

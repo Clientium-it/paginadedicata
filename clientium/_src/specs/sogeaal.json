@@ -1,0 +1,28 @@
+{
+ "slug": "sogeaal",
+ "company": "Sogeaal",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sogeaal gestisce l'Aeroporto di Alghero Fertilia, a 10 km dal centro di Alghero e a 33 km da Sassari. Qui trova come lavoriamo e cosa potremmo fare per Sogeaal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sogeaal.",
+ "evidence": [
+  {
+   "claim": "Sogeaal gestisce l'Aeroporto di Alghero Fertilia, a 10 km dal centro di Alghero e a 33 km da Sassari.",
+   "url": "https://www.aeroportodialghero.it/informazioni/come-arrivare/dove-siamo/",
+   "quote": "L’Aeroporto di Alghero Fertilia, la cui gestione è affidata alla SOGEAAL S.p.A. (Società di Gestione Aeroporto di Alghero), è situato in: Regione Nuraghe Biancu 07041 Alghero (SS) || L’Aeroporto di Alghero Fertilia si trova a 10 km dal centro della città di Alghero e a 33 km dalla città di Sassari"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

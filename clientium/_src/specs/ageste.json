@@ -1,0 +1,28 @@
+{
+ "slug": "ageste",
+ "company": "Ageste",
+ "first_name": "Paola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ageste lavora sul territorio emiliano con oltre 400 addetti tra gestione di magazzini, terminal container, movimentazione e trasporto merci per conto terzi. Qui trova come lavoriamo e cosa potremmo fare per Ageste.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ageste.",
+ "evidence": [
+  {
+   "claim": "Ageste lavora sul territorio emiliano con oltre 400 addetti tra gestione di magazzini, terminal container, movimentazione e trasporto merci per conto terzi.",
+   "url": "https://www.ageste.com/servizi/",
+   "quote": "AGESTE è una delle maggiori imprese qualificate che operano nel territorio emiliano con un organico che supera i 400 addetti || Logistica e gestione di magazzini , dalla progettazione alla gestione in e out, picking e bolletazione, gestione terminal container e gestione cargo; movimentazione manuale e meccanica e trasporto merci per conto terzi || di case, scuole, ospedali, case di cura, condomini, uffici, magazzini, negozi, stabilimenti industriali, artigianali e capannoni"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

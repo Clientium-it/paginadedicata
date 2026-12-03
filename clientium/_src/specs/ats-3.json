@@ -1,0 +1,28 @@
+{
+ "slug": "ats-3",
+ "company": "ATS",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ATS ha 30.000 mq di depositi nell'interporto sud Europa con confezionamento, etichettatura e picking e ha aperto 2 nuove sedi a Palermo e Catania. Qui trova come lavoriamo e cosa potremmo fare per ATS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ATS.",
+ "evidence": [
+  {
+   "claim": "ATS ha 30.000 mq di depositi nell'interporto sud Europa con confezionamento, etichettatura e picking e ha aperto 2 nuove sedi a Palermo e Catania.",
+   "url": "https://atsgruppo.eu/",
+   "quote": "30.000mq di depositi dedicati alla logistica , posizionati all'interno dell'interporto sud Europa, con un reparto che provvede inoltre a: confezionamento , etichettatura personalizzata, picking || Apertura di 2 nuove sedi del GRUPPO ATS in sicilia, a Palermo e Catania"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

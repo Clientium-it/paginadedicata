@@ -1,0 +1,28 @@
+{
+ "slug": "v-v-service",
+ "company": "V&V Service",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "V&V Service fa autotrasporto nazionale e internazionale per conto terzi da vent'anni ed è specializzata nel trasporto aereo e alimentare con magazzino a Vedelago. Qui trova come lavoriamo e cosa potremmo fare per V&V Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per V&V Service.",
+ "evidence": [
+  {
+   "claim": "V&V Service fa autotrasporto nazionale e internazionale per conto terzi da vent'anni ed è specializzata nel trasporto aereo e alimentare con magazzino a Vedelago.",
+   "url": "https://www.vevservice.it/profilo/",
+   "quote": "è specializzata nell’autotrasporto nazionale e internazionale di merci per conto terzi. L’esperienza ventennale nel settore dei trasporti ha consentito all’azienda di espandere il proprio parco mezzi e di specializzarsi nel settore del trasporto aereo ed alimentare. || MAGAZZINO OPERATIVO: Via Del Lavoro 6c - 31050 Vedelago (TV)"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "multilogistics",
+ "company": "Multilogistics",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Multilogistics dal 1999 fa spedizioni internazionali e dal 2022 ha a Vignate un hub di 55.000 mq con trasporto su camion e logistica. Qui trova come lavoriamo e cosa potremmo fare per Multilogistics.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Multilogistics.",
+ "evidence": [
+  {
+   "claim": "Multilogistics dal 1999 fa spedizioni internazionali e dal 2022 ha a Vignate un hub di 55.000 mq con trasporto su camion e logistica.",
+   "url": "https://multilogistics.net/about-us/",
+   "quote": "Multilogistics S.p.A. was founded in 1999 as an international Freight Forwarding company. Over time it has developed its expertise by integrating tailored service solutions for the Supply Chain of its customers. || In the 2022 is born the new hub in Vignate (MI), close to the main Headquarter; the new warehouse occupies 55000 m 2 and includes the Overland division (truck international) and the logistics department."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q1_clean.json)"
+}
