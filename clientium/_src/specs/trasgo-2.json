@@ -1,0 +1,28 @@
+{
+ "slug": "trasgo-2",
+ "company": "Trasgo",
+ "first_name": "Goffredo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Trasgo nasce a Novara nel 1983, ha aperto il primo centro logistico a Balocco nel 1998 e lavora per automotive, ecommerce, retail ed eventi. Qui trova come lavoriamo e cosa potremmo fare per Trasgo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trasgo.",
+ "evidence": [
+  {
+   "claim": "Trasgo nasce a Novara nel 1983, ha aperto il primo centro logistico a Balocco nel 1998 e lavora per automotive, ecommerce, retail ed eventi.",
+   "url": "https://www.trasgo.com/about-us",
+   "quote": "1983 TRASGO’s story begins in Novara with the founding of Notras S.r.l., a State Railways licensee. || 1998 The first logistics center of Trasgo opens in Balocco (VC) || Automotive, hi-tech, e-commerce, retail, events. Different markets, same approach: flexibility, speed, expertise."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "univex-2",
+ "company": "Univex",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Univex serve ogni giorno oltre 2200 farmacie in Italia con 9 sedi certificate GDP e più di 250 mezzi propri. Qui trova come lavoriamo e cosa potremmo fare per Univex.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Univex.",
+ "evidence": [
+  {
+   "claim": "Univex serve ogni giorno oltre 2200 farmacie in Italia con 9 sedi certificate GDP e più di 250 mezzi propri.",
+   "url": "https://univexsrl.com/servizi/",
+   "quote": "Serviamo ogni giorno oltre 2200 farmacie in tutta Italia con un servizio di eccellenza || Univex è presente con 9 sedi dislocate in tutta Italia, certificate GDP, con più di 250 mezzi propri e dipendenti diretti || Univex è punto di riferimento per le ASL e gli enti ospedalieri circa i servizi Home Care"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

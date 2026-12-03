@@ -1,0 +1,28 @@
+{
+ "slug": "fratelli-ferrara",
+ "company": "Fratelli Ferrara",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fratelli Ferrara gestisce 28500 mq di depositi tra Cantarana di Cona e Boara Pisani con 8000 mq per merce pericolosa e 42 carichi in contemporanea. Qui trova come lavoriamo e cosa potremmo fare per Fratelli Ferrara.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fratelli Ferrara.",
+ "evidence": [
+  {
+   "claim": "Fratelli Ferrara gestisce 28500 mq di depositi tra Cantarana di Cona e Boara Pisani con 8000 mq per merce pericolosa e 42 carichi in contemporanea.",
+   "url": "https://www.lffitalia.it/logistica-e-deposito/",
+   "quote": "I nostri depositi coprono una superficie totale di 28500 mq tra le due sedi Possiamo gestire contemporaneamente 42 carichi e scarichi Un’intera area dei nostri depositi 8000 mq è riservata alla merce pericolosa || A Cantarana di Cona …come a Boara Pisani"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

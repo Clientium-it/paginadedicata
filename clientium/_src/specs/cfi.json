@@ -1,0 +1,28 @@
+{
+ "slug": "cfi",
+ "company": "CFI",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CFI è un'impresa ferroviaria entrata nel gruppo FHP, che integra il treno nella logistica multimodale dai porti verso i poli industriali. Qui trova come lavoriamo e cosa potremmo fare per CFI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CFI.",
+ "evidence": [
+  {
+   "claim": "CFI è un'impresa ferroviaria entrata nel gruppo FHP, che integra il treno nella logistica multimodale dai porti verso i poli industriali.",
+   "url": "https://www.fhpgroup.it/servizi/servizi-ferroviari/",
+   "quote": "Grazie alla recente incorporazione di CFI, impresa ferroviaria leader in Italia, FHP integra il trasporto ferroviario nella logistica multimodale per garantire collegamenti fluidi, rapidi e sostenibili dai porti e i principali siti produttivi, verso i più importanti poli industriali || Grazie a una dotazione tecnica di proprietà – che include locomotive, carri ferroviari specializzati e proprio personale di condotta – il gruppo FHP assicura un servizio funzionale e flessibile, che garantisce, tramite la propria sala operativa e customer service un servizio h24 per 365 giorni all’anno. Le manovre in house, i convogli dedicati e le soluzioni tecniche avanzate, come l’autostrada viaggiante, completano l’offerta. Inoltre, il Gruppo è in possesso del certificato di sicurezza per la circolazione ferroviaria sull’intero territorio italiano e recentemente ha ottenuto l’autorizzazione a operare autonomamente anche sul mercato francese."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

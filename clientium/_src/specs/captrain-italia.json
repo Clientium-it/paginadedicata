@@ -1,0 +1,28 @@
+{
+ "slug": "captrain-italia",
+ "company": "Captrain Italia",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Captrain Italia trasporta merci su ferrovia per clienti industriali e logistici con treni completi e gruppi di carri in tutta Italia e sui corridoi europei. Qui trova come lavoriamo e cosa potremmo fare per Captrain Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Captrain Italia.",
+ "evidence": [
+  {
+   "claim": "Captrain Italia trasporta merci su ferrovia per clienti industriali e logistici con treni completi e gruppi di carri in tutta Italia e sui corridoi europei.",
+   "url": "https://captrain.it/chi-siamo/",
+   "quote": "Captrain Italia è un’impresa ferroviaria specializzata nel trasporto merci, che offre soluzioni logistiche ferroviarie su misura per clienti industriali e logistici in tutta Italia e lungo i principali corridoi europei. || Captrain Italia opera su tutta la rete ferroviaria italiana, collegando aree industriali strategiche, hub logistici e valichi di frontiera per supportare i flussi merci nazionali e internazionali. || Treni completi, gruppi di carri e trasporti speciali per chimica, acciaio, agroalimentare, materie prime e automotive, sulla rete nazionale e sui corridoi europei."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

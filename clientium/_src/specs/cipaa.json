@@ -1,0 +1,28 @@
+{
+ "slug": "cipaa",
+ "company": "CIPAA",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CIPAA nasce nel 1972 a Popoli come consorzio di autotrasportatori e ha oltre 30 trattori e oltre 100 semirimorchi tra cisterne, silos e centinati. Qui trova come lavoriamo e cosa potremmo fare per CIPAA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CIPAA.",
+ "evidence": [
+  {
+   "claim": "CIPAA nasce nel 1972 a Popoli come consorzio di autotrasportatori e ha oltre 30 trattori e oltre 100 semirimorchi tra cisterne, silos e centinati.",
+   "url": "https://www.cipaa.it/chi-siamo/",
+   "quote": "l’azienda si è dotata di un parco mezzi proprio che consta di oltre 30 trattori stradali e oltre 100 semirimorchi tra cisterne, tank containers, vasche, centinati e silos. || La C.I.P.A.A. è un’azienda fondata nel 1972 attraverso la costituzione da parte di un gruppo di autotrasportatori di una società consortile con sede a Popoli (PE)"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

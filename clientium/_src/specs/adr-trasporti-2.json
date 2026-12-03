@@ -1,0 +1,28 @@
+{
+ "slug": "adr-trasporti-2",
+ "company": "ADR Trasporti",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ADR Trasporti trasporta e smaltisce prodotti chimici liquidi e solidi, pericolosi e non, per enti pubblici e privati dalla zona industriale di Catania. Qui trova come lavoriamo e cosa potremmo fare per ADR Trasporti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ADR Trasporti.",
+ "evidence": [
+  {
+   "claim": "ADR Trasporti trasporta e smaltisce prodotti chimici liquidi e solidi, pericolosi e non, per enti pubblici e privati dalla zona industriale di Catania.",
+   "url": "https://www.adrtrasporti.com/la-nostra-azienda/",
+   "quote": "Quello che facciamo è semplice: trasportiamo e smaltiamo prodotti chimici, liquidi e solidi, pericolosi e non. || Oggi siamo nel cuore della zona industriale di Catania, dispone di uno spazio di circa 10,000 mq di cui circa 1200 mq coperti || Operiamo, ormai da anni, sul territorio nazionale ed internazionale sia per enti pubblici che privati."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

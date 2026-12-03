@@ -1,0 +1,28 @@
+{
+ "slug": "bommartini",
+ "company": "Bommartini",
+ "first_name": "Bruno",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bommartini dal 1960 trasporta merci in Italia e all'estero per settori come alimentare, chimico ADR e siderurgico con sedi a Soave e Loreo. Qui trova come lavoriamo e cosa potremmo fare per Bommartini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bommartini.",
+ "evidence": [
+  {
+   "claim": "Bommartini dal 1960 trasporta merci in Italia e all'estero per settori come alimentare, chimico ADR e siderurgico con sedi a Soave e Loreo.",
+   "url": "https://www.bommartini.it/",
+   "quote": "Dal 1960 ci occupiamo di trasporti nazionali ed internazionali , offrendo una vasta gamma di servizi di trasporto merci per aziende di ogni settore. || SEDE SOAVE Via Serenissima, 50 – 37038 Soave (VR) Tel. +39 045 610 8311 SEDE ROVIGO Strada Dogado, 300 – Z.I. AIA – 45017 Loreo (RO) Tel. +39 045 610 8311 DEPOSITO PADOVA Via Canada, 4 – Z.I. SUD – 35127 Padova (PD) | Via Gens Vassidia – 35044 Montagnana (PD) Tel. +39 045 610 8311 DEPOSITO BERGAMO Via Vienna – 24040 Bottanuco (BG) Tel. +39 045 610 8311 DEPOSITO ALESSANDRIA || Alimentare Chimico ADR Siderurgico Agricolo Specialisti nel trasporto merci"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}

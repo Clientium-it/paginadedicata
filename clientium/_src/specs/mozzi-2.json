@@ -1,0 +1,28 @@
+{
+ "slug": "mozzi-2",
+ "company": "Mozzi",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mozzi si occupa di carico, cernita e trasporto di rifiuti e materie prime secondarie per società private con sede a Cremona e uffici a Piacenza. Qui trova come lavoriamo e cosa potremmo fare per Mozzi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mozzi.",
+ "evidence": [
+  {
+   "claim": "Mozzi si occupa di carico, cernita e trasporto di rifiuti e materie prime secondarie per società private con sede a Cremona e uffici a Piacenza.",
+   "url": "https://www.autotrasportimozzi.it/azienda",
+   "quote": "Autotrasporti Mozzi svolge servizi di carico, cernita, trasporto di rifiuti e di materie prime secondarie per mezzo di gare d’appalto e contratti consolidati, collaborando con importanti Società private. || sede legale: viale Po, 11 - 26100 Cremona uffici: via Coppalati, 6 - 29122 Piacenza"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl_q0_clean.json)"
+}
