@@ -1,0 +1,25 @@
+{
+ "slug": "g-r-impianti",
+ "company": "G.R. Impianti",
+ "first": "Gaetano",
+ "fact": "G.R. Impianti offre supporto alla propria clientela nella gestione di immobili",
+ "idea": "Immagino che i rapportini degli interventi sugli immobili gestiti vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "offre supporto alla propria clientela nella gestione di immobili",
+   "url": "https://grimpianti.it/",
+   "quote": "Impianti nasce nel 2009 dalla fusione e dall'integrazione di precedenti attività imprenditoriali"
+  },
+  {
+   "claim": "offre supporto alla propria clientela nella gestione di immobili",
+   "url": "https://grimpianti.it/",
+   "quote": "diventando oggi una realtà imprenditoriale in grado di offrire un valido supporto alla propria clientela nel settore della gestione di immobili"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3r2.json)"
+}

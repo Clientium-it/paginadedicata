@@ -1,0 +1,30 @@
+{
+ "slug": "pro-energy",
+ "company": "PRO.Energy",
+ "first": "Gianpiero",
+ "fact": "PRO.Energy costruisce e mantiene impianti elettrici, tecnologici e da fonte rinnovabile come società EPC in tutto il territorio nazionale",
+ "idea": "Immagino che il margine di ogni commessa EPC sparsa per l'Italia si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "costruisce e mantiene impianti elettrici, tecnologici e da fonte rinnovabile come società EPC in tutto il territorio nazionale",
+   "url": "https://www.lavarra-proenergy.it/azienda/",
+   "quote": "tecnologici e di produzione di energia da fonte rinnovabile"
+  },
+  {
+   "claim": "costruisce e mantiene impianti elettrici, tecnologici e da fonte rinnovabile come società EPC in tutto il territorio nazionale",
+   "url": "https://www.lavarra-proenergy.it/azienda/",
+   "quote": "Siamo una società EPC in grado di offrire attività di costruzione e manutenzione di impianti elettrici"
+  },
+  {
+   "claim": "costruisce e mantiene impianti elettrici, tecnologici e da fonte rinnovabile come società EPC in tutto il territorio nazionale",
+   "url": "https://www.lavarra-proenergy.it/azienda/",
+   "quote": "tecnologici e di produzione di energia rinnovabile in tutto il territorio nazionale"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 4.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW3r2.json)"
+}
