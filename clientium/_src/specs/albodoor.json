@@ -1,0 +1,28 @@
+{
+ "slug": "albodoor",
+ "company": "Albodoor",
+ "first_name": "Igor",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Albodoor produce portoni sezionali per edilizia pubblica, privata, commerciale e di produzione. Qui trova come lavoriamo e cosa potremmo fare per Albodoor.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Albodoor.",
+ "evidence": [
+  {
+   "claim": "Albodoor produce portoni sezionali per edilizia pubblica, privata, commerciale e di produzione.",
+   "url": "https://www.albodoor.it/chi-siamo/",
+   "quote": "nella nuova sede di Crema che si estende su un’area di oltre 4.500 mq, su unità produttive dotate di moderni macchinari con tecnologie 4.0 per la lavorazione dei pannelli e sofisticati magazzini automatici || Albodoor nasce nel 1998 dall’idea di mettere a frutto conoscenze ed esperienze nel campo della produzione di portoni sezionali || ci permettono di seguire target molto differenziati per necessità ed esigenze: edilizia pubblica, privata, commerciale ed edilizia di produzione."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

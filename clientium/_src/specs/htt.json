@@ -1,0 +1,28 @@
+{
+ "slug": "htt",
+ "company": "HTT",
+ "first_name": "Natalino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "HTT produce utensili speciali in metallo duro per aerospazio, difesa e automotive, anche per programmi Boeing e Airbus. Qui trova come lavoriamo e cosa potremmo fare per HTT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per HTT.",
+ "evidence": [
+  {
+   "claim": "HTT produce utensili speciali in metallo duro per aerospazio, difesa e automotive, anche per programmi Boeing e Airbus.",
+   "url": "https://www.htt.tools/",
+   "quote": "HTT is a global leader manufacturer of special cutting tools for the Aerospace and the Automotive industry. We are specialized in patented solutions for One-Shot and One-Up applications on Composites + Metal stacks, for Boeing and Airbus programs. || Zona Industriale Ilici 83030 Venticano (AV) Italy || The HTT company is specialized in the production of solid-carbide cutting tools mainly for the aerospace , defence and automotive industries."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

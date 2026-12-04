@@ -1,0 +1,28 @@
+{
+ "slug": "elletielle-2",
+ "company": "Elletielle",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elletielle lavora e taglia prodotti piani e lunghi in ferro, acciaio inox, alluminio, rame e ottone. Qui trova come lavoriamo e cosa potremmo fare per Elletielle.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elletielle.",
+ "evidence": [
+  {
+   "claim": "Elletielle lavora e taglia prodotti piani e lunghi in ferro, acciaio inox, alluminio, rame e ottone.",
+   "url": "https://elletielle.it/it/chi-siamo",
+   "quote": "Elletielle è un'azienda specializzata nella lavorazione di prodotti piani e prodotti lunghi in ferro, acciaio INOX, acciaio speciale, lega d'alluminio, rame ed ottone. || La sede principale di Elletielle si trova a San Vito al Tagliamento dove vengono tagliati i prodotti piani con le relative lavorazioni."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

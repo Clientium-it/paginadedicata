@@ -1,0 +1,28 @@
+{
+ "slug": "metalstar",
+ "company": "Metalstar",
+ "first_name": "Oto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Metalstar fa taglio laser e lavorazioni metalmeccaniche per macchinari industriali, centri di lavoro, automazione e robotica. Qui trova come lavoriamo e cosa potremmo fare per Metalstar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Metalstar.",
+ "evidence": [
+  {
+   "claim": "Metalstar fa taglio laser e lavorazioni metalmeccaniche per macchinari industriali, centri di lavoro, automazione e robotica.",
+   "url": "https://www.metalstar2000.com/",
+   "quote": "45 Addetti e tecnici nell’officina metalmeccanica in 5000 mq di area produttiva tra più stabilimenti. 40 Anni di esperienza e continua crescita sul mercato || Stabilimento RIMINI (Via San Salvatore, 21) SEDE PRINCIPALE TAGLIO LASER CONTROLLO NUMERICO Stabilimenti CORIANO (Via Piane, 12-14) || nei più svariati settori merceologici di tutta Italia: macchinari industriali; centri di lavoro; automazione industriale; robotica"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

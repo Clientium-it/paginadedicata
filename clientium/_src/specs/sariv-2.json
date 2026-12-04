@@ -1,0 +1,28 @@
+{
+ "slug": "sariv-2",
+ "company": "Sariv",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sariv produce rivetti a strappo e inserti filettati per i settori automotive, oleodinamico e industriale. Qui trova come lavoriamo e cosa potremmo fare per Sariv.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sariv.",
+ "evidence": [
+  {
+   "claim": "Sariv produce rivetti a strappo e inserti filettati per i settori automotive, oleodinamico e industriale.",
+   "url": "https://www.sariv.it/chi-siamo",
+   "quote": "sede produttiva e amministrativa a Fontaniva in provincia di Padova, dove vengono prodotti circa 3 milioni di pezzi al giorno tra rivetti a strappo e inserti filettati. Esportiamo attualmente circa l’85% all’estero || Siamo presenti con cinque magazzini distributivi in Europa: Croazia, Polonia, Repubblica Ceca, Slovacchia e Russia. || Ideali per il settore automotive, oleodinamico e industriale"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

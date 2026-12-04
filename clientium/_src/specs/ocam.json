@@ -1,0 +1,28 @@
+{
+ "slug": "ocam",
+ "company": "OCAM",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OCAM realizza strutture in acciaio e vetro, coperture e skylight per centri commerciali e ospedali. Qui trova come lavoriamo e cosa potremmo fare per OCAM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OCAM.",
+ "evidence": [
+  {
+   "claim": "OCAM realizza strutture in acciaio e vetro, coperture e skylight per centri commerciali e ospedali.",
+   "url": "https://www.ocam.it/",
+   "quote": "OCAM nasce nel 1956, come O fficina di CA rpenteria M etallica. Oggi è in grado di lavorare 5.000 tonnellate di acciaio per anno, strutture complesse ad alto contenuto architettonico. || OCAM srl Via Pietro Giusti, 26 – 41043 Formigine (MO) Italy || La nostra attività si pone al mercato con strutture in acciaio e vetro, in acciaio e policarbonato, ristrutturazioni e consolidamento statico, ampie coperture, skylight, centri commerciali, ospedali e involucro edilizio in genere."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

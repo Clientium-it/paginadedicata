@@ -1,0 +1,28 @@
+{
+ "slug": "cleanair",
+ "company": "CleanAir",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CleanAir produce cestelli per maniche filtranti per l'abbattimento delle polveri industriali, dal cemento all'alimentare. Qui trova come lavoriamo e cosa potremmo fare per CleanAir.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CleanAir.",
+ "evidence": [
+  {
+   "claim": "CleanAir produce cestelli per maniche filtranti per l'abbattimento delle polveri industriali, dal cemento all'alimentare.",
+   "url": "https://www.cleanairworld.it/it/chi-siamo.html",
+   "quote": "CleanAir è la realtà industriale nata da Defim, specializzata nella fabbricazione di supporti per maniche filtranti per l'abbattimento di polveri industriali. || 26.000 km annui di cestelli prodotti 3 kg CO 2 equiv. per metro lineare di prodotto EcoAtex + 35 Paesi esteri serviti || CleanAir ha una notevole conoscenza delle applicazioni e una ricca esperienza in molteplici settori: lavorazione dei metalli, cemento e minerali, aziende alimentari, parafarmaceutici, energia, riciclaggio e trattamento dei rifiuti."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

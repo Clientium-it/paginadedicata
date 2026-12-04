@@ -1,0 +1,28 @@
+{
+ "slug": "atiu-2",
+ "company": "Atiu",
+ "first_name": "Martina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Atiu decora bottiglie per marchi di profumeria, distillati, profumi per la casa e olio d'oliva. Qui trova come lavoriamo e cosa potremmo fare per Atiu.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Atiu.",
+ "evidence": [
+  {
+   "claim": "Atiu decora bottiglie per marchi di profumeria, distillati, profumi per la casa e olio d'oliva.",
+   "url": "https://www.atiu.it/about/",
+   "quote": "Founded in 2019, ATIU employs 40 people and decorates up to 4,000 bottles per hour for perfumery, spirits, home fragrance and olive oil brands. || Today we operate two plants in Verona with a team of specialists || decorates up to 4,000 bottles per hour for perfumery, spirits, home fragrance and olive oil brands."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

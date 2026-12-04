@@ -1,0 +1,28 @@
+{
+ "slug": "gonzato",
+ "company": "Gonzato",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gonzato fa carpenteria metallica e costruisce e posa serramenti per aeroporti, banche, ospedali e abitazioni private. Qui trova come lavoriamo e cosa potremmo fare per Gonzato.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gonzato.",
+ "evidence": [
+  {
+   "claim": "Gonzato fa carpenteria metallica e costruisce e posa serramenti per aeroporti, banche, ospedali e abitazioni private.",
+   "url": "https://www.gonzato.it/lazienda/la-storia/",
+   "quote": "Da piccola azienda artigiana nata nel 1961 può forgiarsi ormai a pieno titolo della definizione di vera e propria industria con più di 40 dipendenti altamente qualificati || nel settore della carpenteria metallica e nella costruzione e posa di serramenti, rivestimenti strutturali, schermature solari, balconi, cancelli e recinzioni. || può vantare la realizzazione di serramenti per importanti aeroporti, banche, ospedali, impianti sportivi, centri commerciali e abitazioni private."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}
