@@ -1,0 +1,28 @@
+{
+ "slug": "eurostampi",
+ "company": "Eurostampi",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurostampi produce stampi per sapone per le grandi multinazionali dei prodotti per l'igiene personale. Qui trova come lavoriamo e cosa potremmo fare per Eurostampi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurostampi.",
+ "evidence": [
+  {
+   "claim": "Eurostampi produce stampi per sapone per le grandi multinazionali dei prodotti per l'igiene personale.",
+   "url": "https://eurostampi.eu/",
+   "quote": "300+ Soap molds delivered per year 30+ Countries served || Eurostampi Co. is moved to Olgiate Olona (Va), where it is currently located, in a larger building able to house the new machinery. || In these years began the production for the major multinationals in the personal hygiene products sector."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}
