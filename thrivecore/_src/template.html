@@ -68,6 +68,13 @@ html.phone mark.phd{font-size:.72em;padding:0 .2em;border-radius:3px}html.phone 
 .nonum{margin-top:26px;max-width:900px}.nonum p{font-size:19px;margin-top:14px}.nonum ul{list-style:none;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 30px}
 .nonum li{font-size:16px;padding-left:20px;position:relative;line-height:1.4}.nonum li:before{content:"";position:absolute;left:0;top:.45em;width:9px;height:9px;border-radius:2px;background:var(--green)}
 /* caso */
+.case2{margin-top:30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;max-width:1100px}
+.case2 .big{font-size:120px;font-weight:800;line-height:.9;letter-spacing:-.04em}
+.case2 p{font-size:21px;line-height:1.35;font-weight:600;margin-top:12px;max-width:480px}
+.casesrc{font-size:15px;color:var(--mute);margin-top:26px}
+.tcbtn{display:inline-block;align-self:flex-start;margin-top:18px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:999px;padding:11px 22px}
+.tclink a{color:var(--teal);font-weight:700;text-decoration:underline}
+html.phone .case2{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:16px}html.phone .case2 .big{font-size:64px}html.phone .case2 p{font-size:15.5px;margin-top:6px}html.phone .casesrc{font-size:12.5px;margin-top:12px}html.phone .tcbtn{font-size:13px;padding:8px 13px;margin-top:10px}
 .case{margin-top:34px;display:flex;align-items:center;gap:44px}
 .case .big{font-size:150px;font-weight:800;line-height:.9;letter-spacing:-.04em}
 .case p{font-size:24px;line-height:1.35;max-width:560px;font-weight:600}
@@ -144,11 +151,13 @@ html.phone .talk p.q{font-size:17px}html.phone .talk p.alt{font-size:14.5px}
 
 <section data-i="4" aria-label="Un caso concreto"><div class="s" style="justify-content:center">
   <div class="eyebrow">Un caso concreto</div>
-  <h2>Computi metrici estratti dai PDF di gare pubbliche reali</h2>
-  <div class="case">
-    <div class="big gr">94%</div>
-    <p>Su 34 gare il 94% dei computi è uscito già pronto dai PDF.<small>Gare pubbliche reali. I nomi dei clienti restano riservati.</small></p>
+  <h2>Computi metrici ricavati dallo storico dei vostri dati</h2>
+  <div class="case2">
+    <div><div class="big gr">−94%</div><p>Su 34 gare pubbliche, il 94% del tempo per l'analisi e la generazione dei PDF delle gare pubbliche.</p></div>
+    <div><div class="big gr">−83%</div><p>Sulla scrittura di 45 preventivi per privati, l'83% del tempo per l'analisi e la scrittura.</p></div>
   </div>
+  <p class="casesrc">Dati reali ottenuti da clienti che usano Thrive Construction™</p>
+  <a class="tcbtn" href="https://thriveconstruction.it" target="_blank" rel="noopener">Scopra Thrive Construction su thriveconstruction.it</a>
 </div></section>
 
 <section data-i="5" aria-label="Parliamone"><div class="s talk">
@@ -158,6 +167,7 @@ html.phone .talk p.q{font-size:17px}html.phone .talk p.alt{font-size:14.5px}
     <h2>{{CTA_H2}}</h2>
     <p class="q">{{CTA_Q}}</p>
     <p class="alt">Se le va, mi risponda direttamente al messaggio che ha ricevuto su LinkedIn e troviamo un momento.</p>
+    <p class="alt tclink"><a href="https://thriveconstruction.it" target="_blank" rel="noopener">thriveconstruction.it</a></p>
     <div class="sig"><img src="../assets/logo-thrivecore.svg" alt="Thrive Core"><div><b>Thrive Core</b><span>{{SIG}}</span></div></div>
   </div>
 </div></section>
