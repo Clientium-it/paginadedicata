@@ -1,0 +1,28 @@
+{
+ "slug": "eliopig-2",
+ "company": "Eliopig",
+ "first_name": "Emanuele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eliopig realizza impianti di biogas, strippaggio dell'azoto e attrezzature zootecniche per allevamenti di suini e bovini. Qui trova come lavoriamo e cosa potremmo fare per Eliopig.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eliopig.",
+ "evidence": [
+  {
+   "claim": "Eliopig realizza impianti di biogas, strippaggio dell'azoto e attrezzature zootecniche per allevamenti di suini e bovini.",
+   "url": "https://www.eliopig.com/chi-siamo/",
+   "quote": "Eliopig è un'azienda fondata da tecnici specializzati nella realizzazione di impianti di biogas, impianti di strippaggio dell'azoto e attrezzature zootecniche per allevamenti di suini e bovini. Dalla sua fondazione nel 1988 || Via Artigianale, 33 - 25025 Manerbio (BS) Italy || attrezzature zootecniche per allevamenti di suini e bovini"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

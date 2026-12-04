@@ -1,0 +1,28 @@
+{
+ "slug": "bertoni",
+ "company": "Bertoni",
+ "first_name": "Alessio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bertoni produce e vende articoli per la lavorazione del terreno nel settore agricolo. Qui trova come lavoriamo e cosa potremmo fare per Bertoni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bertoni.",
+ "evidence": [
+  {
+   "claim": "Bertoni produce e vende articoli per la lavorazione del terreno nel settore agricolo.",
+   "url": "https://www.bertoniforgiati.com/it/chi-siamo/",
+   "quote": "Produciamo e vendiamo articoli per la lavorazione del terreno nel settore agricolo, seguendo costantemente la soddisfazione del cliente come nostra linea guida || Il nostro è un gruppo solido e strutturato, con oltre 130 risorse che operano in tutto il mondo, dall’Europa agli USA."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

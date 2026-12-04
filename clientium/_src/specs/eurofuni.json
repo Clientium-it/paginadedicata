@@ -1,0 +1,28 @@
+{
+ "slug": "eurofuni",
+ "company": "Eurofuni",
+ "first_name": "Carmine",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurofuni produce funi e cavi di acciaio per macchine da cava di marmo e granito e per la nautica. Qui trova come lavoriamo e cosa potremmo fare per Eurofuni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurofuni.",
+ "evidence": [
+  {
+   "claim": "Eurofuni produce funi e cavi di acciaio per macchine da cava di marmo e granito e per la nautica.",
+   "url": "https://www.eurofuni.com/",
+   "quote": "eurofuni produce funi & cavi di acciaio di alta qualità || LO STABILIMENTO HA SEDE AD ACQUAVIVA PICENA E SI ESPANDE SU UNA SUPERFICIE DI OLTRE 20.000 METRI QUADRATI. || Funi calibrate in acciaio zincato a caldo per macchine da cava per il taglio pietre e materiali lapidei (marmi e graniti). vai ai prodotti Nautica Funi in acciaio inox AISI-316 per il settore nautico"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

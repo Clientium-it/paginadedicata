@@ -1,0 +1,28 @@
+{
+ "slug": "maitech",
+ "company": "Maitech",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Maitech lavora nella carpenteria metallica e produce arredi in ferro, acciaio e legno per strutture ricettive e commerciali. Qui trova come lavoriamo e cosa potremmo fare per Maitech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Maitech.",
+ "evidence": [
+  {
+   "claim": "Maitech lavora nella carpenteria metallica e produce arredi in ferro, acciaio e legno per strutture ricettive e commerciali.",
+   "url": "https://www.maitechrail.com/chi-siamo/",
+   "quote": "La Maitech S.r.l., fondata nel 2015 da Francesco Maiellaro, è un’Azienda ben referenziata e ben affermata nel settore metalmeccanico e nella carpenteria metallica leggera e pesante || Sede Legale e Operativa Via Baione, snc, Monopoli (BA) || è rinomata per la produzione di arredi e mobili in ferro, acciaio e legno per il settore ricettivo e commerciale"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

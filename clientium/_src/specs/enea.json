@@ -1,0 +1,28 @@
+{
+ "slug": "enea",
+ "company": "Enea",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Enea costruisce, lavora e collauda strutture meccaniche complesse in acciaio per i settori chimico, farmaceutico, navale e vuoto. Qui trova come lavoriamo e cosa potremmo fare per Enea.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Enea.",
+ "evidence": [
+  {
+   "claim": "Enea costruisce, lavora e collauda strutture meccaniche complesse in acciaio per i settori chimico, farmaceutico, navale e vuoto.",
+   "url": "https://eneaworks.it/",
+   "quote": "Enea S.r.l. è un’azienda nata nel 2007 locata in provincia di Vicenza, specializzata nella costruzione, lavorazione meccanica, montaggio e collaudo di strutture meccaniche complesse in acciaio e materiali speciali. || Via Dell'Artigianato, 11 36030 San Vito di Leguzzano (VI) ITALIA || I principali settori per i quali Enea lavora sono: Chimico, Farmaceutico, Navale, Vuoto"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

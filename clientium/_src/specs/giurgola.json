@@ -1,0 +1,28 @@
+{
+ "slug": "giurgola",
+ "company": "Giurgola",
+ "first_name": "Feliciano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Giurgola produce serbatoi per acque potabili, reflue e idrocarburi per installatori, progettisti e distributori. Qui trova come lavoriamo e cosa potremmo fare per Giurgola.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Giurgola.",
+ "evidence": [
+  {
+   "claim": "Giurgola produce serbatoi per acque potabili, reflue e idrocarburi per installatori, progettisti e distributori.",
+   "url": "https://giurgola.com/",
+   "quote": "Giurgola Serbatoi è un produttore italiano specializzato nella realizzazione di serbatoi per lo stoccaggio di acque potabili, reflue e idrocarburi. || SEDE LEGALE Via Pavia 36 – 73013 Galatina (LE) Italy UFFICI Via Strasburgo 11 (Z.I.) – 73010 Soleto (LE) MAGAZZINO E STABILIMENTO Via Barcellona 6 (Z.I.) – 73010 Soleto (LE) || Offriamo soluzioni certificate per installatori, progettisti, uffici acquisti e distributori"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}
