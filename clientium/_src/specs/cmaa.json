@@ -1,0 +1,28 @@
+{
+ "slug": "cmaa",
+ "company": "CMAA",
+ "first_name": "Diego",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CMAA lavora rulli, mantelli e ralle di mulini e parti di frantoi di grandi dimensioni e costruisce valvole. Qui trova come lavoriamo e cosa potremmo fare per CMAA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CMAA.",
+ "evidence": [
+  {
+   "claim": "CMAA lavora rulli, mantelli e ralle di mulini e parti di frantoi di grandi dimensioni e costruisce valvole.",
+   "url": "https://cmaasrl.it/azienda/",
+   "quote": "L’azienda effettua lavorazioni di medie e grosse dimensioni di rulli di corone, testate, mantelli, ralle di mulini, particolari di frantoi a martelli e pendolari, costruzione completa di valvole, colonne, dadi, basamenti, alberi turbina ecc. || occupa un’area complessiva di 13.200 mq coperti. La sua attuale dislocazione è posta a sud di Bergamo, nella zona industriale N°1 del comune di Zanica"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "cgm-2",
+ "company": "CGM",
+ "first_name": "Gaetano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CGM costruisce macchine su misura per produrre manufatti in calcestruzzo per edilizia e infrastrutture. Qui trova come lavoriamo e cosa potremmo fare per CGM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CGM.",
+ "evidence": [
+  {
+   "claim": "CGM costruisce macchine su misura per produrre manufatti in calcestruzzo per edilizia e infrastrutture.",
+   "url": "https://www.cgm-srl.com/company/",
+   "quote": "CGM is an active company with 60 years in the market and present in more than 40 countries. || Construction of machines for the manufacturing of concrete products. Head office Viale De’ Brozzi 87/2 48022 Lugo (Ravenna) – Italia || To deliver the best products and services to the building and infrastructure segment, specializing in custom made design"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}

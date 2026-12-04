@@ -1,0 +1,28 @@
+{
+ "slug": "cassetto",
+ "company": "Cassetto",
+ "first_name": "Pier",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cassetto produce carpenteria e lavorazioni su lamiera per costruttori esteri di macchine movimento terra e macchine utensili. Qui trova come lavoriamo e cosa potremmo fare per Cassetto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cassetto.",
+ "evidence": [
+  {
+   "claim": "Cassetto produce carpenteria e lavorazioni su lamiera per costruttori esteri di macchine movimento terra e macchine utensili.",
+   "url": "https://www.cassetto.com/it/storia/",
+   "quote": "nasce nel 1966 come azienda artigianale per la produzione di telai per impianti galvanici. Nel tempo la gamma di lavorazioni si è sempre accresciuta, inizialmente con la produzione di carpenteria e poi con lavorazioni su lamiera. || Attualmente il 100% delle produzione è destinata al mercato estero ed in particolare a FRANCIA, BELGIO, GERMANIA, AMERICA, GIAPPONE, OLANDA, BRASILE. || fra i clienti la ditta può vantare industrie fra le più innovative nei seguenti campi : • Macchine movimento terra • Macchine utensili • Industria elettromeccanica • Industria elettronica"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}

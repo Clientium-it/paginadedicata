@@ -1,0 +1,28 @@
+{
+ "slug": "com-stamp-2",
+ "company": "Com.Stamp",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Com.Stamp progetta e produce attrezzature e parti volo con trattamenti termici e saldature per aerospazio e automobile. Qui trova come lavoriamo e cosa potremmo fare per Com.Stamp.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Com.Stamp.",
+ "evidence": [
+  {
+   "claim": "Com.Stamp progetta e produce attrezzature e parti volo con trattamenti termici e saldature per aerospazio e automobile.",
+   "url": "https://www.comstamp.it/azienda/",
+   "quote": "Alla progettazione e produzione di attrezzature si aggiungono la realizzazione di parti volo, l’erogazione di processi speciali come il trattamento termico, saldatura e saldobrasatura. || 11000mq L’estensione dell’area in cui si sviluppa l’azienda di Com.Stamp., dislocata in tre differenti plants. || Nel 1996 l’azienda compie i primi passi nel settore automotive e nel 2006 entra nel settore aerospace."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}

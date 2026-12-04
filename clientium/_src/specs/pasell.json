@@ -1,0 +1,28 @@
+{
+ "slug": "pasell",
+ "company": "Pasell",
+ "first_name": "Angelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pasell produce contrappesi in calcestruzzo, tubi di carico e scarico in plastica e componenti metallici stampati e saldati. Qui trova come lavoriamo e cosa potremmo fare per Pasell.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pasell.",
+ "evidence": [
+  {
+   "claim": "Pasell produce contrappesi in calcestruzzo, tubi di carico e scarico in plastica e componenti metallici stampati e saldati.",
+   "url": "https://www.pasell.it/",
+   "quote": "Our divisions Concrete COUNTERWEIGHT PRODUCTION Plastic INLET & OUTLET HOSES INJECTION MOULDING Metal STAMPING & WELDING || 4 Countries 5 Plants The group Italy Forino | Montoro PASELL s.r.l."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}
