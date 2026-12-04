@@ -1,0 +1,39 @@
+{
+ "slug": "frick",
+ "company": "Frick",
+ "first": "Jonas",
+ "fact": "Frick segue come azienda artigiana di famiglia bagni, riscaldamento, solare e impiantistica degli edifici in Alto Adige",
+ "idea": "Immagino che il margine di ogni lavoro su bagni e riscaldamento si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "segue come azienda artigiana di famiglia bagni, riscaldamento, solare e impiantistica degli edifici in Alto Adige",
+   "url": "https://www.linkedin.com/company/frickgmbh/",
+   "quote": "Frick ist ein moderner Handwerksbetrieb aus Südtirol.",
+   "proof": "/Users/stevenkoja5/linkedin-campaigns/thrivecore-li/deploy/lorenzo/harvest_company/frick.json"
+  },
+  {
+   "claim": "segue come azienda artigiana di famiglia bagni, riscaldamento, solare e impiantistica degli edifici in Alto Adige",
+   "url": "https://www.linkedin.com/company/frickgmbh/",
+   "quote": "Als Familienunternehmen kümmern wir uns um Bad, Heizung, Solar und Gebäudetechnik.",
+   "proof": "/Users/stevenkoja5/linkedin-campaigns/thrivecore-li/deploy/lorenzo/harvest_company/frick.json"
+  },
+  {
+   "claim": "segue come azienda artigiana di famiglia bagni, riscaldamento, solare e impiantistica degli edifici in Alto Adige",
+   "url": "https://www.linkedin.com/company/frickgmbh/",
+   "quote": "Persönlich in der Beratung, durchdacht in der Planung und verlässlich in der Umsetzung.",
+   "proof": "/Users/stevenkoja5/linkedin-campaigns/thrivecore-li/deploy/lorenzo/harvest_company/frick.json"
+  },
+  {
+   "claim": "segue come azienda artigiana di famiglia bagni, riscaldamento, solare e impiantistica degli edifici in Alto Adige",
+   "url": "https://www.linkedin.com/company/frickgmbh/",
+   "quote": "Wir sagen klar, was möglich ist.",
+   "proof": "/Users/stevenkoja5/linkedin-campaigns/thrivecore-li/deploy/lorenzo/harvest_company/frick.json"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 4.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_B2a.json)"
+}
