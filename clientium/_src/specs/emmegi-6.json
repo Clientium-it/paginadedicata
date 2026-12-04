@@ -1,0 +1,28 @@
+{
+ "slug": "emmegi-6",
+ "company": "Emmegi",
+ "first_name": "Margherita",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Emmegi fa lavorazioni metalliche e saldature su misura per i settori ferroviario, cartario, alimentare e navale. Qui trova come lavoriamo e cosa potremmo fare per Emmegi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Emmegi.",
+ "evidence": [
+  {
+   "claim": "Emmegi fa lavorazioni metalliche e saldature su misura per i settori ferroviario, cartario, alimentare e navale.",
+   "url": "https://www.emmegiscs.com/",
+   "quote": "15 postazioni di saldatura Tig/MiG manuale Isola di saldatura Mig robotizzata Hyundai 11 assi con processo CMT integrato || Emmegi s.c.s. Via Domenico Millelire angolo via Caboto snc 07046 Porto Torres || Serviamo con successo una vasta gamma di settori. Siamo in grado di adattarci alle esigenze specifiche di ogni settore, garantendo lavorazioni metalliche di alta qualità e soluzioni su misura per i nostri clienti. FERROVIARIO CARTARIO ALIMENTARE NAVALE"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}

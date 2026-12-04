@@ -1,0 +1,28 @@
+{
+ "slug": "supermonte",
+ "company": "Supermonte",
+ "first_name": "Joly",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Supermonte produce serbatoi inox per stoccare e trasportare alimenti come miele, olio di oliva e latte. Qui trova come lavoriamo e cosa potremmo fare per Supermonte.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Supermonte.",
+ "evidence": [
+  {
+   "claim": "Supermonte produce serbatoi inox per stoccare e trasportare alimenti come miele, olio di oliva e latte.",
+   "url": "https://supermonte.com/",
+   "quote": "Produciamo a livello industriale serbatoi inox per stoccaggio e trasporto di alimenti come il miele, olio di oliva, latte ed altri prodotti alimentari. || I prodotti della gamma sono disegnati e collaudati nella nostra unità produttiva industriale di Leverano, in provincia di Lecce."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}

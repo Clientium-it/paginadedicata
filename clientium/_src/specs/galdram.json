@@ -1,0 +1,28 @@
+{
+ "slug": "galdram",
+ "company": "Galdram",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Galdram fornisce imballi metallici ai produttori di prodotti chimici, lubrificanti, farmaceutici, alimentari e cosmetici. Qui trova come lavoriamo e cosa potremmo fare per Galdram.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Galdram.",
+ "evidence": [
+  {
+   "claim": "Galdram fornisce imballi metallici ai produttori di prodotti chimici, lubrificanti, farmaceutici, alimentari e cosmetici.",
+   "url": "https://www.galdram.com/chi-siamo/",
+   "quote": "Fornisce imballi metallici ai più grandi produttori di prodotti chimici, lubrificanti, farmaceutici, alimentari e cosmetici, garantendo nei trasporti sicurezza e qualità. || Oggi l’azienda opera su tre differenti location tutte situate a Tribiano (Mi) su una superfice globale di 36.000 mq || Fornisce imballi metallici ai più grandi produttori di prodotti chimici, lubrificanti, farmaceutici, alimentari e cosmetici"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "firmac",
+ "company": "Firmac",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Firmac progetta, costruisce e monta componenti per impianti beverage, alimentari, energetici e oil and gas. Qui trova come lavoriamo e cosa potremmo fare per Firmac.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Firmac.",
+ "evidence": [
+  {
+   "claim": "Firmac progetta, costruisce e monta componenti per impianti beverage, alimentari, energetici e oil and gas.",
+   "url": "https://www.firmac.it/chi-siamo/",
+   "quote": "Firmac s.r.l., attiva dal 1990 nel settore Beverage, è specializzata nella progettazione, costruzione e montaggio di componenti per impianti alimentari e industriali in genere. || Con oltre 5000 m² distribuiti su cinque stabilimenti || soddisfare le esigenze più specifiche dei costruttori di macchine, anche in settori esigenti e di consolidare partnership durature. Parti e moduli per impianti Oil & Gas Parti e moduli per impianti energetici"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}

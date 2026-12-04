@@ -1,0 +1,28 @@
+{
+ "slug": "sicurpal",
+ "company": "Sicurpal",
+ "first_name": "Giampiero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sicurpal realizza sistemi anticaduta per proteggere i lavoratori in quota dalle cadute dall'alto. Qui trova come lavoriamo e cosa potremmo fare per Sicurpal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sicurpal.",
+ "evidence": [
+  {
+   "claim": "Sicurpal realizza sistemi anticaduta per proteggere i lavoratori in quota dalle cadute dall'alto.",
+   "url": "https://www.sicurpal.it/it/chisiamo/",
+   "quote": "Da oltre ventotto anni l'azienda modenese tutela la sicurezza dei lavoratori in quota realizzando sistemi anticaduta di elevata qualità contro le cadute dall’alto || Sicurpal inaugura a Bastiglia, in provincia di Modena, la nuova sede aziendale, 1800 mq al servizio della sicurezza con una rinnovata officina"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}

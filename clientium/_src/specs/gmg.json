@@ -1,0 +1,28 @@
+{
+ "slug": "gmg",
+ "company": "GMG",
+ "first_name": "Moh",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GMG produce alberi motore per motori endotermici a due e quattro tempi. Qui trova come lavoriamo e cosa potremmo fare per GMG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GMG.",
+ "evidence": [
+  {
+   "claim": "GMG produce alberi motore per motori endotermici a due e quattro tempi.",
+   "url": "https://www.gmg-srl.com/",
+   "quote": "Produzione alberi motore per motori endotermici a due e quattro tempi"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q2_clean.json)"
+}
