@@ -1,0 +1,28 @@
+{
+ "slug": "ceredi",
+ "company": "Ceredi",
+ "first_name": "Gilberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ceredi produce imballaggi metallici, dal barattolo alla latta, per aziende chimiche, petrolchimiche, agricole e alimentari. Qui trova come lavoriamo e cosa potremmo fare per Ceredi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ceredi.",
+ "evidence": [
+  {
+   "claim": "Ceredi produce imballaggi metallici, dal barattolo alla latta, per aziende chimiche, petrolchimiche, agricole e alimentari.",
+   "url": "https://www.ceredi.it/it/home/",
+   "quote": "1964 aiutiamo le aziende dei settori chimico, petrolchimico, agricolo ed alimentare a diffondere i loro prodotti in tutto il mondo. Produciamo e studiamo imballaggi metallici per risolvere i problemi specifici di ogni partner. Dal barattolo da 0,5L alla latta da 27L. || F.CEREDI SPA | VIA RIGOSA 19 . 40069 ZOLA PREDOSA (BO) ITALY || aiutiamo le aziende dei settori chimico, petrolchimico, agricolo ed alimentare"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

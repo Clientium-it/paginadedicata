@@ -1,0 +1,28 @@
+{
+ "slug": "cgr",
+ "company": "CGR",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CGR fornisce attrezzature per la perforazione del sottosuolo. Qui trova come lavoriamo e cosa potremmo fare per CGR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CGR.",
+ "evidence": [
+  {
+   "claim": "CGR fornisce attrezzature per la perforazione del sottosuolo.",
+   "url": "https://www.cgr.it/chi-siamo/",
+   "quote": "Nati nel 1977, rappresentiamo oggi un indiscusso riferimento del mercato nel settore delle attrezzature per la perforazione del sottosuolo. || Via Galvani 11-13, Segrate (MI) +39 022138973 info@cgr.it Dove siamo CGR S.r.l. | Sede legale: Corso Lodi 5 – 20135 Milano (MI)"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

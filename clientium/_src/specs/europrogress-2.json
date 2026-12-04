@@ -1,0 +1,28 @@
+{
+ "slug": "europrogress-2",
+ "company": "Europrogress",
+ "first_name": "Jean",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Europrogress produce serre e fornisce impianti per colture protette ad aziende agricole e cooperative. Qui trova come lavoriamo e cosa potremmo fare per Europrogress.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Europrogress.",
+ "evidence": [
+  {
+   "claim": "Europrogress produce serre e fornisce impianti per colture protette ad aziende agricole e cooperative.",
+   "url": "https://europrogress.it/",
+   "quote": "Dal 1986, il gruppo Europrogress è leader nella produzione di serre e nella commercializzazione di impianti e tecnologie per le colture protette. || Vantiamo una rete di distribuzione che copre buona parte dell’Europa e arriva negli Stati Uniti, in Medio Oriente e Sud America. || tutelare piccole e grandi aziende agricole, cooperative ed Enti di Sviluppo Agricolo che si affidano a noi."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "amadio",
+ "company": "Amadio",
+ "first_name": "Cristina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Amadio fornisce e noleggia attrezzature da cantiere a imprese edili e noleggiatori. Qui trova come lavoriamo e cosa potremmo fare per Amadio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Amadio.",
+ "evidence": [
+  {
+   "claim": "Amadio fornisce e noleggia attrezzature da cantiere a imprese edili e noleggiatori.",
+   "url": "https://www.amadio.com/chi-siamo/",
+   "quote": "Fondata nel 1988, l’azienda si è guadagnata una reputazione per la qualità e l’affidabilità nella fornitura e noleggio di attrezzature edili || La nostra vocazione è quella di servire mercati diversificati, dall’Europa agli Stati Uniti, dal Canada all’Australia, estendendo la nostra expertise anche all’America Latina, al Nord Africa, al Sud America e al Medio Oriente. || Operiamo ovunque ci siano imprese edili e noleggiatori che necessitano di attrezzature da cantiere moderne, sicure e performanti"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}
