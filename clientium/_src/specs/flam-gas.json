@@ -1,0 +1,28 @@
+{
+ "slug": "flam-gas",
+ "company": "Flam Gas",
+ "first_name": "Mara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Flam Gas sviluppa e produce bruciatori a gas per cucine domestiche e professionali. Qui trova come lavoriamo e cosa potremmo fare per Flam Gas.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Flam Gas.",
+ "evidence": [
+  {
+   "claim": "Flam Gas sviluppa e produce bruciatori a gas per cucine domestiche e professionali.",
+   "url": "https://flamgas.com/",
+   "quote": "We specialize in gas systems development & manufacturing of gas burners for cooking, designed both for domestic and professional use. Having in line more than 900 different models and an annual production of 1.000.000 pcs || HQ Via Malignani, 14 33080 Fiume Veneto (PN) ITALY"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

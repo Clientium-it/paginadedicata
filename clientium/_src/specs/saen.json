@@ -1,0 +1,28 @@
+{
+ "slug": "saen",
+ "company": "SAEN",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SAEN progetta e costruisce stampi per pressocolata e tranciatura per fonderie di alluminio, magnesio e zinco. Qui trova come lavoriamo e cosa potremmo fare per SAEN.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SAEN.",
+ "evidence": [
+  {
+   "claim": "SAEN progetta e costruisce stampi per pressocolata e tranciatura per fonderie di alluminio, magnesio e zinco.",
+   "url": "https://saen.it/",
+   "quote": "dalla sua fondazione nel 1971, è quella di essere un partner chiavi in mano nella progettazione e costruzione di stampi per pressocolata e stampi di tranciatura per fonderie e utilizzatori di componenti pressocolati in alluminio, magnesio e zinco || SAEN Srl Via Leonardo da Vinci, 2 – Z.I. 35020 Brugine (Padova) Italy || stampi di tranciatura per fonderie e utilizzatori di componenti pressocolati in alluminio, magnesio e zinco"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

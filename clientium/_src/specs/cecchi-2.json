@@ -1,0 +1,28 @@
+{
+ "slug": "cecchi-2",
+ "company": "Cecchi",
+ "first_name": "Valeria",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cecchi produce molle e minuterie metalliche per l'industria meccanica, elettronica e tessile. Qui trova come lavoriamo e cosa potremmo fare per Cecchi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cecchi.",
+ "evidence": [
+  {
+   "claim": "Cecchi produce molle e minuterie metalliche per l'industria meccanica, elettronica e tessile.",
+   "url": "https://cecchi.com/",
+   "quote": "Cecchi srl è una società nata nel 1967 a Firenze. Produttori di molle e minuterie metalliche per diversi settori, in particolare l'industria meccanica, elettronica e tessile. || L'azienda si è sviluppata negli anni fino a raggiungere l'attuale dimensione di 5.000 mq dei quali 3.600 coperti ed impiega un organico di 30 persone tra dirigenti, impiegati e operai. || Produttori di molle e minuterie metalliche per diversi settori, in particolare l'industria meccanica, elettronica e tessile."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

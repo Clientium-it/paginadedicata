@@ -1,0 +1,28 @@
+{
+ "slug": "asticher",
+ "company": "Asticher",
+ "first_name": "Ezio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Asticher fa meccanica di precisione, dal prototipo alla media serie, per energia, compressori e siderurgia. Qui trova come lavoriamo e cosa potremmo fare per Asticher.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Asticher.",
+ "evidence": [
+  {
+   "claim": "Asticher fa meccanica di precisione, dal prototipo alla media serie, per energia, compressori e siderurgia.",
+   "url": "https://astichersrl.com/",
+   "quote": "Carpentry, turning, boring, milling, assembling, final testing. The production range goes from the single prototype to the average series. || Precision mechanics since 1946 || Energy and Compressor Learn more LNG & Oil and Gas Learn more Special Equipment Learn more Iron and Steel Learn more"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}

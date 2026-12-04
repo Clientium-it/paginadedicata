@@ -1,0 +1,28 @@
+{
+ "slug": "officine-piki",
+ "company": "Officine Piki",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Officine Piki produce serbatoi e recipienti per acqua e bevande calde e fredde per i settori alimentare, idraulico e arredo esterno. Qui trova come lavoriamo e cosa potremmo fare per Officine Piki.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Officine Piki.",
+ "evidence": [
+  {
+   "claim": "Officine Piki produce serbatoi e recipienti per acqua e bevande calde e fredde per i settori alimentare, idraulico e arredo esterno.",
+   "url": "https://www.officinepiki.it/",
+   "quote": "Produciamo da 40 anni un’ampia gamma di serbatoi e recipienti per acqua e bevande fredde e calde sviluppando costantemente nuove tecnologie || OFFICINE PIKI S.r.l. Località Termen Ciarelin 70 int.1 – 23836 Valvarrone (LC) Italia || SETTORE ALIMENTARE SETTORE IDRAULICO SETTORE COMPONENTISTICA SETTORE ARREDO OUTDOOR"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q0_clean.json)"
+}
