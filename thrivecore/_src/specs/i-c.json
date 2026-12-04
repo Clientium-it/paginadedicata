@@ -1,0 +1,33 @@
+{
+ "slug": "i-c",
+ "company": "I.C",
+ "first": "Fulvio",
+ "fact": "I.C realizza e mantiene impianti tecnologici e infrastrutture per la trasmissione di segnali ed energia",
+ "idea": "Immagino che i rapportini dei tecnici sugli impianti in manutenzione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza e mantiene impianti tecnologici e infrastrutture per la trasmissione di segnali ed energia",
+   "url": "https://www.linkedin.com/company/integration-company/",
+   "quote": "We create and maintain technological plants and unified infrastructures for the trasmission of signals and energy in all their forms.",
+   "proof": "/Users/stevenkoja5/linkedin-campaigns/thrivecore-li/deploy/lorenzo/harvest_company/integration-company.json"
+  },
+  {
+   "claim": "realizza e mantiene impianti tecnologici e infrastrutture per la trasmissione di segnali ed energia",
+   "url": "https://www.linkedin.com/company/integration-company/",
+   "quote": "We engage reliable partners to design our projects and together we propose our customers those solutions and applications they really need, which are easy to use, scalable over time and simple to be managed.",
+   "proof": "/Users/stevenkoja5/linkedin-campaigns/thrivecore-li/deploy/lorenzo/harvest_company/integration-company.json"
+  },
+  {
+   "claim": "realizza e mantiene impianti tecnologici e infrastrutture per la trasmissione di segnali ed energia",
+   "url": "https://www.linkedin.com/company/integration-company/",
+   "quote": "We do run as fast as technology evolution.",
+   "proof": "/Users/stevenkoja5/linkedin-campaigns/thrivecore-li/deploy/lorenzo/harvest_company/integration-company.json"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_B2ar.json)"
+}
