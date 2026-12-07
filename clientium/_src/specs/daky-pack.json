@@ -1,0 +1,28 @@
+{
+ "slug": "daky-pack",
+ "company": "Daky Pack",
+ "first_name": "Attilio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Daky Pack progetta e installa macchine automatiche per confezionare dadi da brodo, lievito, burrini, margarina e formaggini. Qui trova come lavoriamo e cosa potremmo fare per Daky Pack.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Daky Pack.",
+ "evidence": [
+  {
+   "claim": "Daky Pack progetta e installa macchine automatiche per confezionare dadi da brodo, lievito, burrini, margarina e formaggini.",
+   "url": "https://www.dakypack.com/it/index.php",
+   "quote": "con sede nella Packaging Valley bolognese, che progetta, realizza, installa, collauda e revisiona macchine automatiche e linee dedicate al confezionamento di dadi da brodo in pasta e pressati, lievito, burrini e margarina, formaggini. || Via del Lavoro, 5 - 40050 Argelato - Bologna - Italia"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

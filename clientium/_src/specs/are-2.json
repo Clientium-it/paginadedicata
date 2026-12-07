@@ -1,0 +1,28 @@
+{
+ "slug": "are-2",
+ "company": "ARE",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ARE realizza ascensori e piattaforme a risparmio energetico per condomini, uffici e attività commerciali. Qui trova come lavoriamo e cosa potremmo fare per ARE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ARE.",
+ "evidence": [
+  {
+   "claim": "ARE realizza ascensori e piattaforme a risparmio energetico per condomini, uffici e attività commerciali.",
+   "url": "https://areascensori.it/chi-siamo/",
+   "quote": "nella fondazione nel 2009 di A.R.E. Srl, una realtà industriale all’avanguardia e di successo internazionale specializzata nella realizzazione di ascensori e piattaforme a risparmio energetico 100% Made in Italy || ARE S.r.l. Via E. Fermi, 29 51010 Massa e Cozzile Pistoia, Italy || dalla singola casa ai condomìni, dagli uffici alle attività commerciali, le nostre soluzioni sono sicure e performanti"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "coord3",
+ "company": "Coord3",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coord3 costruisce macchine di misura a coordinate per controllare scocche, pannelli e componenti meccanici auto e aerospaziali. Qui trova come lavoriamo e cosa potremmo fare per Coord3.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coord3.",
+ "evidence": [
+  {
+   "claim": "Coord3 costruisce macchine di misura a coordinate per controllare scocche, pannelli e componenti meccanici auto e aerospaziali.",
+   "url": "https://www.coord3.com/products/",
+   "quote": "A global leader in the supply of coordinate measuring machines. Since 1973 to date over 4.000 units successfully installed worldwide. || Strada Statale 25, n°3 – 10050 – Bruzolo (To) – Italy || CMMS WITH HORIZONTAL ARM ARCHITECTURE PERFECT FOR MEASURING COMPONENTS SUCH AS AUTOMOTIVE BODIES, PANELS, DOORS, CAR WINDOWS, DASHBOARDS, AND DIMENSIONAL INSPECTION OF MECHANICAL PARTS SUCH AS ENGINE BLOCKS, GEARBOXES, CASTINGS, AUTOMOTIVE AND AEROSPACE COMPONENTS."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

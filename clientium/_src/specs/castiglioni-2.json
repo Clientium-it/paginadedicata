@@ -1,0 +1,28 @@
+{
+ "slug": "castiglioni-2",
+ "company": "Castiglioni",
+ "first_name": "Diego",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Castiglioni produce macchine per pasta fresca e impianti per pastifici, dai laboratori artigianali alle grandi industrie alimentari. Qui trova come lavoriamo e cosa potremmo fare per Castiglioni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Castiglioni.",
+ "evidence": [
+  {
+   "claim": "Castiglioni produce macchine per pasta fresca e impianti per pastifici, dai laboratori artigianali alle grandi industrie alimentari.",
+   "url": "https://www.castiglioninedo.it/azienda/",
+   "quote": "Dal 1955 la Castiglioni S.R.L. produce macchine per pasta fresca ed impianti per pastifici. || Castiglioni è in grado di soddisfare le esigenze di un mercato globale, operando con successo sia in Italia che all’estero. || raggiungendo una vasta gamma di clienti, dai piccoli laboratori artigianali alle grandi industrie alimentari"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

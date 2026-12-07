@@ -1,0 +1,28 @@
+{
+ "slug": "italdes-2",
+ "company": "Italdes",
+ "first_name": "Egidio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Italdes produce casseforti intelligenti per il deposito del contante nei punti vendita delle catene e nelle filiali bancarie. Qui trova come lavoriamo e cosa potremmo fare per Italdes.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Italdes.",
+ "evidence": [
+  {
+   "claim": "Italdes produce casseforti intelligenti per il deposito del contante nei punti vendita delle catene e nelle filiali bancarie.",
+   "url": "https://www.italdes.it/it/chi-siamo",
+   "quote": "siamo diventati un punto di riferimento per la produzione e la fornitura di casseforti intelligenti dedicate al deposito del denaro contante, all'interno del punto vendita delle catene retail o delle filiali bancarie. || Dal 2010 Italdes offre soluzioni innovative e tecnologiche per la gestione del denaro contante e l’automazione dei processi. || all'interno del punto vendita delle catene retail o delle filiali bancarie."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "imcar",
+ "company": "IMCAR",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMCAR produce curvatrici, curvaprofili, bordatrici e banchi di saldatura per la lavorazione della lamiera. Qui trova come lavoriamo e cosa potremmo fare per IMCAR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMCAR.",
+ "evidence": [
+  {
+   "claim": "IMCAR produce curvatrici, curvaprofili, bordatrici e banchi di saldatura per la lavorazione della lamiera.",
+   "url": "https://imcar.it/",
+   "quote": "Dal 1955 IMCAR produce macchine per la lavorazione della lamiera: curvatrici, curvaprofili, bordatrici, banchi di saldatura e molto altro. || IMCAR è 100% made in Italy e progetta, realizza ed esporta macchinari e soluzioni tecnologiche in tutto il mondo. || Applicazioni Serbatoi per lo stoccaggio Industria aerospaziale Cisterne camion Scambiatori di calore Riscaldamento e ventilazione Barriere stradali Industria automobilistica Industria navale"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

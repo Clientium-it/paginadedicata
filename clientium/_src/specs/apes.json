@@ -1,0 +1,28 @@
+{
+ "slug": "apes",
+ "company": "APES",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "APES costruisce macchinari industriali per produrre lavelli in acciaio, boiler, forni, lavastoviglie, lavatrici e cappe. Qui trova come lavoriamo e cosa potremmo fare per APES.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per APES.",
+ "evidence": [
+  {
+   "claim": "APES costruisce macchinari industriali per produrre lavelli in acciaio, boiler, forni, lavastoviglie, lavatrici e cappe.",
+   "url": "https://www.apes.it/",
+   "quote": "costruiamo macchinari industriali per la produzione di lavelli in acciaio, acciaio inox e carbonio, boiler, muffole forni elettrici, a gas e a microonde, lavastoviglie, lavatrici e cappe di aspirazione per le cucine. || La società APES SRL nasce nel 1984 per volontà del suo fondatore Luciano Rossi."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

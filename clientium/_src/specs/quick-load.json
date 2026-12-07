@@ -1,0 +1,28 @@
+{
+ "slug": "quick-load",
+ "company": "Quick Load",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Quick Load fornisce isole robotizzate chiavi in mano per l'asservimento di macchine utensili. Qui trova come lavoriamo e cosa potremmo fare per Quick Load.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Quick Load.",
+ "evidence": [
+  {
+   "claim": "Quick Load fornisce isole robotizzate chiavi in mano per l'asservimento di macchine utensili.",
+   "url": "https://quickload.it/",
+   "quote": "Operiamo dal 1997 nel settore dell’automazione industriale e robotica, con un particolare focus in ambito asservimento macchine utensili e fornitura di isole robotizzate chiavi in mano || Via Fornace, 20 40023 Castel Guelfo – Bologna Zona industriale POGGIO PICCOLO"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

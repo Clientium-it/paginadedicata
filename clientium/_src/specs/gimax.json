@@ -1,0 +1,28 @@
+{
+ "slug": "gimax",
+ "company": "Gimax",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gimax produce macchine per la ribobinatura e la movimentazione del filo destinate all'industria del filo. Qui trova come lavoriamo e cosa potremmo fare per Gimax.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gimax.",
+ "evidence": [
+  {
+   "claim": "Gimax produce macchine per la ribobinatura e la movimentazione del filo destinate all'industria del filo.",
+   "url": "https://www.gimaxgroup.com/about-us",
+   "quote": "Today, after 46 years of activity in the wire industry, Gimax has firmly established itself as the world leader when it comes to respooling and handling wire, with more than 3200 machines sold worldwide. || Gimax Srl - Via della Tecnica, 1 - 36049 Sovizzo (VI) ITALY"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "bake-off",
+ "company": "Bake Off",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bake Off sviluppa forni professionali elettrici e a gas per pizzerie, panifici e pasticcerie. Qui trova come lavoriamo e cosa potremmo fare per Bake Off.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bake Off.",
+ "evidence": [
+  {
+   "claim": "Bake Off sviluppa forni professionali elettrici e a gas per pizzerie, panifici e pasticcerie.",
+   "url": "https://www.bakeoff.it/",
+   "quote": "Forni professionali elettrici e a gas per pane e pasticceria Esperienza 30 anni di ricerca, collaborazione e sviluppo per proporre al mercato nuove soluzioni || BAKE OFF ITALIANA srl HEADQUARTER Via Angelo Castelbolognesi, 6 Zona P.M.I. - 44124 Ferrara - Italy || creati per pizzerie, panifici e pasticcerie che hanno bisogno di grande versatilità"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

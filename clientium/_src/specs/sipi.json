@@ -1,0 +1,28 @@
+{
+ "slug": "sipi",
+ "company": "SIPI",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIPI progetta e produce sistemi di pesatura e rilevazione peso volume di pacchi e pallet per logistiche e magazzini. Qui trova come lavoriamo e cosa potremmo fare per SIPI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIPI.",
+ "evidence": [
+  {
+   "claim": "SIPI progetta e produce sistemi di pesatura e rilevazione peso volume di pacchi e pallet per logistiche e magazzini.",
+   "url": "https://www.sipi.it/chi-siamo/",
+   "quote": "SIPI Gallarate, 1974 SIPI, Società Impianti di Pesatura Industriale, da quasi 50 anni progetta e produce sistemi elettronici di pesatura e rilevazione peso-volume di pacchi e pallets, impianti di movimentazione merci || Abbiamo infatti deciso di procedere con la locazione di un nuovo capannone di 2.500 m², situato nelle immediate vicinanze della nostra sede principale. || progettiamo e realizziamo sistemi di pesatura, impianti di rilevazione peso-volume e movimentazioni di colli o pallet per logistiche, magazzini e di fine linea"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}
