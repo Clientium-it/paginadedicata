@@ -1,0 +1,14 @@
+{
+ "slug": "symach",
+ "company": "Symach",
+ "first": "Fabio",
+ "fact": "Symach progetta processi di riparazione e sistemi integrati di produzione, con una linea di preparazione e verniciatura",
+ "idea": "Immagino che quando un cliente chiede di adattare la linea FixLine a un nuovo ciclo di verniciatura, la modifica al software passi da uno o due specialisti, e che nel frattempo la carrozzeria lavori più lenta.",
+ "evidence": [
+  {
+   "url": "https://symach.com/",
+   "quote": "We design repair processes and integrated production systems that increase throughput, reduce labor dependency and deliver predictable results. FixLine is our integrated preparation and painting line"
+  }
+ ],
+ "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_smsnb1)"
+}

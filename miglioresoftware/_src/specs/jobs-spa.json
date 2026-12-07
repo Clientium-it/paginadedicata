@@ -1,0 +1,18 @@
+{
+ "slug": "jobs-spa",
+ "company": "Jobs",
+ "first": "Sandro",
+ "fact": "Jobs produce macchine e impianti automatizzati per fresatura a 3 e 5 assi ad alta velocità",
+ "idea": "Immagino che quando un cliente chiede di adattare un centro di fresatura a un nuovo tipo di pezzo, la modifica al software passi da uno o due specialisti, e che nel frattempo la macchina resti ferma.",
+ "evidence": [
+  {
+   "url": "https://jobs.it/it/azienda",
+   "quote": "Dal 1979 Jobs produce macchine e impianti automatizzati per fresatura a 3 e 5 assi ad alta velocità e ad alta potenza"
+  },
+  {
+   "url": "https://jobs.it/it/azienda",
+   "quote": "L'impiego sistematico di tecniche di progettazione assistite dai più moderni software CAD e d'Analisi Strutturale consente a Jobs di realizzare prodotti d'assoluta avanguardia funzionale e prestazionale."
+  }
+ ],
+ "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_smsnb1)"
+}
