@@ -1,0 +1,28 @@
+{
+ "slug": "cardi",
+ "company": "Cardi",
+ "first_name": "Daniele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cardi progetta e produce carotatrici, seghe a lama e motoseghe per idraulici, elettricisti e imprese di foratura e taglio. Qui trova come lavoriamo e cosa potremmo fare per Cardi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cardi.",
+ "evidence": [
+  {
+   "claim": "Cardi progetta e produce carotatrici, seghe a lama e motoseghe per idraulici, elettricisti e imprese di foratura e taglio.",
+   "url": "https://cardi.biz/about-us/",
+   "quote": "Since 1985, we have been designing and manufacturing core drills, blade saws, and chainsaws for the construction industry. All products are made in Italy || CARDI s.r.l. Via Leonardo da Vinci 21, I-24030 Pontida (BG), Italy || Professionals such as plumbers, electricians, fitters, and construction workers, as well as professional drilling and cutting companies, rely on our products."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}
