@@ -1,0 +1,28 @@
+{
+ "slug": "ikoi-2",
+ "company": "Ikoi",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ikoi fornisce attrezzature e impianti chiavi in mano per raffinerie di metalli preziosi, lingotti e conio. Qui trova come lavoriamo e cosa potremmo fare per Ikoi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ikoi.",
+ "evidence": [
+  {
+   "claim": "Ikoi fornisce attrezzature e impianti chiavi in mano per raffinerie di metalli preziosi, lingotti e conio.",
+   "url": "https://ikoi.it/",
+   "quote": "Complete range of equipment for precious metal refineries, bar manufacturing and mint products, from single machine to complete turn-key plants. || IKOI SPA - Via L. Einaudi, 45 – 36056 Tezze sul Brenta (VI) - Italy || we provide innovative products and sustainable solutions for precious metal refiners and recyclers."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

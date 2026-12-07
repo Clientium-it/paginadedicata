@@ -1,0 +1,28 @@
+{
+ "slug": "hemaco-2",
+ "company": "Hemaco",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Hemaco progetta e costruisce scambiatori a fascio tubiero, colonne, filtri e recipienti in pressione per chimica e petrolchimica. Qui trova come lavoriamo e cosa potremmo fare per Hemaco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Hemaco.",
+ "evidence": [
+  {
+   "claim": "Hemaco progetta e costruisce scambiatori a fascio tubiero, colonne, filtri e recipienti in pressione per chimica e petrolchimica.",
+   "url": "https://www.hemaco.it/company/",
+   "quote": "Hemaco was founded in 2008 by a team already experienced in the design, manufacture, control and testing of shell and tubes heat exchangers, columns, filters, air coolers and pressure vessels || Our workshop is situated in a strategic point, the industrial area of San Pietro Mosezzo, about 50 km away from Milan (motorway and rail) || The chemical and petrochemical industry, a world in constant development and relentless expansion, the constant search for new forms of energy, this is our natural environment"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}
