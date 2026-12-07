@@ -1,0 +1,28 @@
+{
+ "slug": "feda",
+ "company": "Feda",
+ "first_name": "Valerio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Feda produce attrezzature per sollevare i chiusini, usate da squadre di manutenzione, imprese ed enti. Qui trova come lavoriamo e cosa potremmo fare per Feda.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Feda.",
+ "evidence": [
+  {
+   "claim": "Feda produce attrezzature per sollevare i chiusini, usate da squadre di manutenzione, imprese ed enti.",
+   "url": "https://www.valifter.com/chi-siamo/",
+   "quote": "Nel 1991 l’imprenditore fonda FEDA incentrando la produzione dell’azienda proprio sulle attrezzature per il sollevamento dei chiusini. || Via Mario Corrieri, 16 – 05100 Terni TR – Italia || Una presenza consolidata presso squadre operative, imprese, enti, utility e professionisti della manutenzione."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

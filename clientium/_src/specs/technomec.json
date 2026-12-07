@@ -1,0 +1,28 @@
+{
+ "slug": "technomec",
+ "company": "Technomec",
+ "first_name": "Gianpiero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Technomec fa lavorazioni meccaniche di precisione su disegno del cliente per aerospazio, petrolio e gas ed energia. Qui trova come lavoriamo e cosa potremmo fare per Technomec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Technomec.",
+ "evidence": [
+  {
+   "claim": "Technomec fa lavorazioni meccaniche di precisione su disegno del cliente per aerospazio, petrolio e gas ed energia.",
+   "url": "https://www.technomec.it/",
+   "quote": "Technomec S.r.l. è specializzata in lavorazioni meccaniche di precisione e nella realizzazione di componenti per l’industria. Operiamo su disegno cliente || Technomec S.r.l. opera attraverso due stabilimenti altamente attrezzati , situati in Sant’Egidio alla Vibrata (TE) e Ancarano (TE) || Settori industriali di riferimento AEROSPAZIALE • OIL & GAS • ENERGIA"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

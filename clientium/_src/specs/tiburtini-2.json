@@ -1,0 +1,28 @@
+{
+ "slug": "tiburtini-2",
+ "company": "Tiburtini",
+ "first_name": "Piera",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tiburtini lavora filo metallico e minuterie tornite per elettrodomestici, arredamento, pelletteria e automotive. Qui trova come lavoriamo e cosa potremmo fare per Tiburtini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tiburtini.",
+ "evidence": [
+  {
+   "claim": "Tiburtini lavora filo metallico e minuterie tornite per elettrodomestici, arredamento, pelletteria e automotive.",
+   "url": "https://www.tiburtini.com/azienda/",
+   "quote": "Siamo specializzati nella lavorazione del filo metallico e minuterie tornite ed offriamo servizi di rivestimento combinato in base alle specifiche richieste dei clienti. || La nostra azienda è stata fondata nel 1969 da Isidoro Tiburtini, operante tuttora alla guida dell’azienda insieme ai suoi figli ed al suo staff composto da circa 30 dipendenti qualificati. || I prodotti finiti sono rivolti al mercato degli elettrodomestici professionali e casalinghi, arredamento, pelletteria, cartotecnica, elettronica, serramenti, automotive."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "metval",
+ "company": "Metval",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Metval esegue riporti a spruzzo termico al plasma e HVOF su componenti per auto, valvole e pompe. Qui trova come lavoriamo e cosa potremmo fare per Metval.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Metval.",
+ "evidence": [
+  {
+   "claim": "Metval esegue riporti a spruzzo termico al plasma e HVOF su componenti per auto, valvole e pompe.",
+   "url": "https://www.metval.it/",
+   "quote": "La nostra sede di Talamona (SO) è il cuore delle nostre operazioni, dove eseguiamo riporti a spruzzo termico mediante processi quali: riporti a spruzzo termico a filo (gas ed arco elettrico); thermal spraying coating al plasma; riporti HVOF || Metval , con oltre cinquant’anni di esperienza nel campo del thermal spraying || Operiamo principalmente nei settori della componentistica automotive (ricambi e OEM), produzione di valvole a sfera , meccanotessile, pompe, lavorazione del filo metallico e componenti per saldatura"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

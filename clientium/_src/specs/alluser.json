@@ -1,0 +1,28 @@
+{
+ "slug": "alluser",
+ "company": "Alluser",
+ "first_name": "Barbara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alluser progetta e produce portali automatici antiproiettile per centri dati, aeroporti ed edifici governativi. Qui trova come lavoriamo e cosa potremmo fare per Alluser.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alluser.",
+ "evidence": [
+  {
+   "claim": "Alluser progetta e produce portali automatici antiproiettile per centri dati, aeroporti ed edifici governativi.",
+   "url": "https://www.alluserindustrie.com/",
+   "quote": "At Alluser Industrie, we design and manufacture high security automatic portals certified for critical access control. Our bulletproof, attack-resistant solutions comply with RC3, RC4 (EN 1627) and LPS 1175 standards, ensuring reliable protection for data centers, airports, government buildings || Currently, we are present in more than 40 Countries around the world. || ensuring reliable protection for data centers, airports, government buildings, and other sensitive facilities."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

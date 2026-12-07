@@ -1,0 +1,28 @@
+{
+ "slug": "beltrami",
+ "company": "Beltrami",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Beltrami progetta e produce caldaie e sistemi riscaldanti per macchine da caffè, ristorazione ed erogatori di acqua calda. Qui trova come lavoriamo e cosa potremmo fare per Beltrami.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Beltrami.",
+ "evidence": [
+  {
+   "claim": "Beltrami progetta e produce caldaie e sistemi riscaldanti per macchine da caffè, ristorazione ed erogatori di acqua calda.",
+   "url": "https://www.beltrami-felice.it/index.php/pages-2/chi-siamo/",
+   "quote": "Beltrami è un’azienda italiana leader di mercato per qualità ed innovazione nella progettazione e produzione di caldaie e sistemi riscaldanti per il settore macchine da caffè, food service ed erogatori acqua calda. || Ad oggi Beltrami è un marchio globale che fornisce clienti leader di mercato in Italia, Europa, Asia e USA. || caldaie e sistemi riscaldanti per il settore macchine da caffè, food service ed erogatori acqua calda"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

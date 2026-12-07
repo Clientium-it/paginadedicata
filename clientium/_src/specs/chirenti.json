@@ -1,0 +1,28 @@
+{
+ "slug": "chirenti",
+ "company": "Chirenti",
+ "first_name": "Vito",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Chirenti produce vetrate panoramiche per ristoranti, bar con dehor, hotel e sale fitness. Qui trova come lavoriamo e cosa potremmo fare per Chirenti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Chirenti.",
+ "evidence": [
+  {
+   "claim": "Chirenti produce vetrate panoramiche per ristoranti, bar con dehor, hotel e sale fitness.",
+   "url": "https://www.chirenti.it/",
+   "quote": "Produciamo Vetrate Panoramiche VePa Esperienza Made in Italy Cinquant’anni di esperienza nel settore dell’Outdoor e delle Vetrate Panoramiche || CHIRENTI SRL Uffici e Stabilimento Produzione 73020 Castri di Lecce (LE) Viale Risorgimento,9 – Zona PIP || Ristoranti con sale ricevimento, bar e dehor, hotel e sale fitness."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

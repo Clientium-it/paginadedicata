@@ -1,0 +1,28 @@
+{
+ "slug": "moreschi-2",
+ "company": "Moreschi",
+ "first_name": "Sebastiano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Moreschi progetta, produce e mantiene lame da taglio su misura per acciaierie, tubifici e grandi gruppi industriali. Qui trova come lavoriamo e cosa potremmo fare per Moreschi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Moreschi.",
+ "evidence": [
+  {
+   "claim": "Moreschi progetta, produce e mantiene lame da taglio su misura per acciaierie, tubifici e grandi gruppi industriali.",
+   "url": "https://www.moreschi.eu/azienda/",
+   "quote": "Moreschi è un’azienda italiana specializzata nella progettazione, produzione e manutenzione di lame da taglio su misura per acciaio, leghe leggere, legno e altri materiali. || mantenendo un forte legame con la Val di Scalve, dove si trova la sede principale. || L’azienda si afferma come partner per acciaierie, tubifici e grandi gruppi industriali."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}
