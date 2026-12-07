@@ -1,0 +1,28 @@
+{
+ "slug": "march-networks-2",
+ "company": "March Networks",
+ "first_name": "Claus",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "March Networks fornisce videosorveglianza aziendale con telecamere intelligenti alle grandi banche e catene di negozi. Qui trova come lavoriamo e cosa potremmo fare per March Networks.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per March Networks.",
+ "evidence": [
+  {
+   "claim": "March Networks fornisce videosorveglianza aziendale con telecamere intelligenti alle grandi banche e catene di negozi.",
+   "url": "https://www.marchnetworks.com/",
+   "quote": "AI security cameras and enterprise video surveillance trusted by the world’s largest banks and retailers. || 10000 + distributed sites managed 1000000 connected video channels globally 1730 + financial institutions secured || AI security cameras and enterprise video surveillance trusted by the world’s largest banks and retailers."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

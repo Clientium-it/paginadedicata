@@ -1,0 +1,28 @@
+{
+ "slug": "solari-2",
+ "company": "Solari",
+ "first_name": "Jacopo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Solari lavora per stazioni, aeroporti e luoghi pubblici nel mondo con grandi commesse per ferrovie e aeroporti. Qui trova come lavoriamo e cosa potremmo fare per Solari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Solari.",
+ "evidence": [
+  {
+   "claim": "Solari lavora per stazioni, aeroporti e luoghi pubblici nel mondo con grandi commesse per ferrovie e aeroporti.",
+   "url": "https://www.solari.it/dare-il-tempo-al-mondo-a-pordenone-il-racconto-di-tre-secoli-di-storia-solari/",
+   "quote": "un cammino iniziato nel 1725 a Pesariis, nel cuore delle Alpi friulane, e che nel corso di tre secoli ci ha portati nelle stazioni, negli aeroporti e nei luoghi pubblici di tutto il mondo. || Siamo lieti di annunciare l’avvio dei nuovi impianti fotovoltaici nei nostri stabilimenti di Udine e di Pesariis || con le grandi Commesse per le Ferrovie e gli aeroporti italiani e francesi oltre che marocchini"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

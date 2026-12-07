@@ -1,0 +1,28 @@
+{
+ "slug": "led-2",
+ "company": "LED",
+ "first_name": "Aurora",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LED progetta e produce apparecchiature per elettrochirurgia, fisioterapia, veterinaria ed estetica professionale. Qui trova come lavoriamo e cosa potremmo fare per LED.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LED.",
+ "evidence": [
+  {
+   "claim": "LED progetta e produce apparecchiature per elettrochirurgia, fisioterapia, veterinaria ed estetica professionale.",
+   "url": "https://www.led.it/company/about/",
+   "quote": "Le apparecchiature progettate ed attualmente in produzione comprendono linee di prodotti per elettrochirurgia, fisioterapia, veterinaria, estetica professionale e dispositivi domestici per la cura del proprio corpo. || ESPORTIAMO IL MADE IN ITALY IN OLTRE 100 NAZIONI NEL MONDO || 100000 chirurghi utilizzano i nostri elettrobisturi"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

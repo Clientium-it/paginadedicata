@@ -1,0 +1,28 @@
+{
+ "slug": "filmet",
+ "company": "Filmet",
+ "first_name": "Corrado",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Filmet produce film metallizzato per condensatori usati in auto, treni, mobilità elettrica ed eolico. Qui trova come lavoriamo e cosa potremmo fare per Filmet.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Filmet.",
+ "evidence": [
+  {
+   "claim": "Filmet produce film metallizzato per condensatori usati in auto, treni, mobilità elettrica ed eolico.",
+   "url": "https://www.filmet.it/",
+   "quote": "High level supplier and manufacturer of metallized film for standard and special capacitors. Filmet offers solutions for automotive, power factor correction, trains, e-mobility, wind turbines and other applications. || Factory Nucleo Industriale di Bazzano 67100 L’Aquila Italy Tel. +39 0862 441525 Head office Via Baschenis, 1 20157 Milano Italy || Our products can be used in a wide range of products and sectors, including: automotive, traction, motors, power factor correction, mv/ht, green energy, medical application, dc link."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

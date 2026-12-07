@@ -1,0 +1,28 @@
+{
+ "slug": "trial-2",
+ "company": "Trial",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Trial progetta e fabbrica motori elettrici e ventilatori per riscaldamento, refrigerazione e distributori automatici. Qui trova come lavoriamo e cosa potremmo fare per Trial.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trial.",
+ "evidence": [
+  {
+   "claim": "Trial progetta e fabbrica motori elettrici e ventilatori per riscaldamento, refrigerazione e distributori automatici.",
+   "url": "https://www.trial.it/it/chi-siamo/",
+   "quote": "Fondata nel 1961, Trial è un’azienda specializzata nella progettazione e fabbricazione di motori elettrici , ventilatori tangenziali , centrifughi ed assiali. || siamo oggi uno dei principali produttori internazionali nel campo dei ventilatori che vendiamo in tutta Europa e in diversi paesi del mondo. || consentono l’impiego dei prodotti Trial in numerosi ambiti quali Riscaldamento , Ventilazione , Refrigerazione , Ho . Re . Ca . e Vending oltre che in numerose Applicazioni Industriali ."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

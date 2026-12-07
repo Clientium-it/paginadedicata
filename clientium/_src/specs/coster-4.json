@@ -1,0 +1,28 @@
+{
+ "slug": "coster-4",
+ "company": "Coster",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coster progetta e produce sistemi per l'automazione e l'efficienza energetica degli edifici, dalle centrali termiche alla supervisione. Qui trova come lavoriamo e cosa potremmo fare per Coster.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coster.",
+ "evidence": [
+  {
+   "claim": "Coster progetta e produce sistemi per l'automazione e l'efficienza energetica degli edifici, dalle centrali termiche alla supervisione.",
+   "url": "https://www.costergroup.eu/",
+   "quote": "Progettiamo e produciamo sistemi per l’automazione e l’efficienza energetica degli edifici. La nostra offerta va dai controllori preconfigurati per centrale termica ai Building Management System. || Dal 1967 progettiamo, innoviamo e produciamo in Italia. || Edifici pubblici – Salute e sanità – Building Automation"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

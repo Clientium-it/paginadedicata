@@ -1,0 +1,28 @@
+{
+ "slug": "saccardo-2",
+ "company": "Saccardo",
+ "first_name": "Francesca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Saccardo progetta e produce elettromandrini industriali per la lavorazione di pietra, vetro, legno, polimeri e ceramica. Qui trova come lavoriamo e cosa potremmo fare per Saccardo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Saccardo.",
+ "evidence": [
+  {
+   "claim": "Saccardo progetta e produce elettromandrini industriali per la lavorazione di pietra, vetro, legno, polimeri e ceramica.",
+   "url": "https://saccardo.it/",
+   "quote": "specializzata nella progettazione e produzione di elettromandrini per applicazioni industriali. Nata nel settore della lavorazione della pietra, nel tempo ha sviluppato una conoscenza tecnica trasversale, lavorando su materiali e processi differenti: vetro, legno, polimeri, ceramica e metalli leggeri. || Saccardo GCF S.r.l.u. Via Lago di Costanza, 67/69 36015 Schio (VI) – Italy"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

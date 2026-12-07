@@ -1,0 +1,28 @@
+{
+ "slug": "faital",
+ "company": "Faital",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Faital produce altoparlanti per auto e per l'audio professionale ed è fornitore di varie case automobilistiche. Qui trova come lavoriamo e cosa potremmo fare per Faital.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Faital.",
+ "evidence": [
+  {
+   "claim": "Faital produce altoparlanti per auto e per l'audio professionale ed è fornitore di varie case automobilistiche.",
+   "url": "https://faital.com/it/company/",
+   "quote": "Stabilimento produttivo in cui vengono realizzati sia altoparlanti automotive che professionali. || Un nuovo stabilimento altamente automatizzato viene aperto in Ungheria per soddisfare la sempre maggiore richiesta del mercato automotive. || viene scelta come fornitore ufficiale da varie case automobilistiche internazionali."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

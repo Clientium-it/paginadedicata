@@ -1,0 +1,28 @@
+{
+ "slug": "stm-5",
+ "company": "STM",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "STM progetta e produce elettronica su misura per settori dalla panificazione al ferroviario e all'automotive. Qui trova come lavoriamo e cosa potremmo fare per STM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per STM.",
+ "evidence": [
+  {
+   "claim": "STM progetta e produce elettronica su misura per settori dalla panificazione al ferroviario e all'automotive.",
+   "url": "https://www.stm-products.com/stm/chi-siamo/",
+   "quote": "Dal 1983 progettiamo e produciamo elettronica su misura a Verona. || Il risultato è una presenza in oltre 60 paesi nel mondo, con più del 50% della produzione esportata ogni anno dall’Italia. || dalla panificazione al ferroviario, dall’automotive all’industria della pesca, fino alla sicurezza, al bancario e ad applicazioni speciali."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

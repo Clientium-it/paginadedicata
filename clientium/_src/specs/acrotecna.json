@@ -1,0 +1,28 @@
+{
+ "slug": "acrotecna",
+ "company": "Acrotecna",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Acrotecna fornisce sistemi di controllo dei processi produttivi per vetro, semiconduttori, farmaceutico e chimico. Qui trova come lavoriamo e cosa potremmo fare per Acrotecna.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Acrotecna.",
+ "evidence": [
+  {
+   "claim": "Acrotecna fornisce sistemi di controllo dei processi produttivi per vetro, semiconduttori, farmaceutico e chimico.",
+   "url": "https://www.acrotecna.it/",
+   "quote": "Acrotecna è un fornitore di sistemi di controllo dei processi produttivi in ambito industriale. Si occupa di Hardware, Software, Impiantistica, Progettazione e Manutenzione. || Acrotecna Srl Via Grado 12 20821 Meda - MB || Acrotecna opera principalmente, ma non solo, nei seguenti mercati: VETRO SEMICONDUTTORI FARMACEUTICO CHIMICO TRATTAMENTO TERMICO DEI METALLI"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

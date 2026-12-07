@@ -1,0 +1,28 @@
+{
+ "slug": "cae-7",
+ "company": "CAE",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CAE progetta, realizza e manutiene sistemi di monitoraggio in tempo reale e allertamento per le emergenze. Qui trova come lavoriamo e cosa potremmo fare per CAE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CAE.",
+ "evidence": [
+  {
+   "claim": "CAE progetta, realizza e manutiene sistemi di monitoraggio in tempo reale e allertamento per le emergenze.",
+   "url": "https://www.cae.it/",
+   "quote": "Dal 1977 progettiamo, realizziamo e manuteniamo sistemi affidabili ed efficaci per il monitoraggio in tempo reale, il supporto alle decisioni e l’allertamento durante le emergenze. || Grazie a questo posizionamento siamo leader in Italia e operiamo in numerosi paesi nel mondo. || fornire a enti pubblici e privati tecnologie evolute per il monitoraggio del rischio ambientale dovuto ai fenomeni naturali"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}
