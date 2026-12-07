@@ -2,7 +2,7 @@
  "slug": "ergolines-lab-innovation-partner",
  "company": "ergolines lab",
  "first": "Stefano",
- "fact": "ergolines lab realizza agitatori elettromagnetici per le linee di colata continua delle billette",
+ "fact": "ergolines lab ha installato i suoi agitatori elettromagnetici su oltre 350 linee di colata continua per billette",
  "idea": "Immagino che quando un cliente chiede di adattare l'agitatore a una nuova qualità di acciaio, ogni parametro da aggiungere nel software passi da uno o due specialisti, e che nel frattempo la colata continui con impostazioni non ottimali.",
  "evidence": [
   {
@@ -14,5 +14,5 @@
    "quote": "We have installed our electromagnetic stirrers on more than 350 continuous casting strands for billets"
   }
  ],
- "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_smsnb1)"
+ "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_smsnb1); fact aligned to Builder gate 2026-12-07"
 }

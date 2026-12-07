@@ -2,7 +2,7 @@
  "slug": "corob",
  "company": "COROB",
  "first": "Andrea",
- "fact": "COROB sviluppa attrezzature per dosare, miscelare e agitare destinate alla tintometria di vernici e coatings",
+ "fact": "COROB sviluppa attrezzature per dosare, miscelare e agitare, principalmente per la tintometria di vernici e coatings",
  "idea": "Immagino che quando un cliente vuole aggiungere una nuova gamma di coloranti al dispenser, ogni parametro da aggiungere nel software passi da uno o due specialisti, e che intanto il punto vendita non possa servire quelle tinte.",
  "evidence": [
   {
@@ -14,5 +14,5 @@
    "quote": "Our solutions span from entry-level to high-performance paint dispensers , mixers , shakers , and software ."
   }
  ],
- "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_smsnb1)"
+ "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_smsnb1); fact aligned to Builder gate 2026-12-07"
 }

@@ -2,7 +2,7 @@
  "slug": "imesa-spa",
  "company": "Imesa",
  "first": "Enrico",
- "fact": "Imesa progetta e costruisce macchine per tutto il ciclo di lavanderia, dal lavaggio allo stiro",
+ "fact": "Imesa progetta e costruisce in Italia tutto il ciclo di lavanderia, dal lavaggio allo stiro",
  "idea": "Immagino che quando un cliente chiede un programma di lavaggio nuovo per un tessuto particolare, ogni parametro da aggiungere nel software passi da uno o due specialisti, e che nel frattempo la lavanderia lavori con programmi non adatti.",
  "evidence": [
   {
@@ -10,5 +10,5 @@
    "quote": "Progettiamo e costruiamo in Italia tutto il ciclo di lavanderia, dal lavaggio allo stiro."
   }
  ],
- "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_smsnb1)"
+ "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_smsnb1); fact aligned to Builder gate 2026-12-07"
 }
