@@ -1,0 +1,28 @@
+{
+ "slug": "favero",
+ "company": "Favero",
+ "first_name": "Mirko",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Favero progetta e produce apparecchiature elettroniche per lo sport, per palestre e grandi centri sportivi. Qui trova come lavoriamo e cosa potremmo fare per Favero.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Favero.",
+ "evidence": [
+  {
+   "claim": "Favero progetta e produce apparecchiature elettroniche per lo sport, per palestre e grandi centri sportivi.",
+   "url": "https://favero.com/info-it_azienda_chi_siamo-1.html",
+   "quote": "Favero Electronics progetta e produce apparecchiature elettroniche per lo sport dal 1978. In oltre quattro decenni di attività, l'azienda ha sviluppato una solida esperienza tecnica e una presenza commerciale consolidata in oltre 110 Paesi || L'intero processo produttivo, dalla progettazione al collaudo, fino alla spedizione, avviene internamente presso la nostra sede in Italia || adatti alla gestione di impianti sportivi di ogni dimensione – dalle piccole palestre ai grandi centri sportivi."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

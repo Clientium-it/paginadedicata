@@ -1,0 +1,28 @@
+{
+ "slug": "bruno-3",
+ "company": "Bruno",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bruno Generators progetta e produce soluzioni di energia per cantieri, noleggio, eventi e telecomunicazioni. Qui trova come lavoriamo e cosa potremmo fare per Bruno.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bruno.",
+ "evidence": [
+  {
+   "claim": "Bruno Generators progetta e produce soluzioni di energia per cantieri, noleggio, eventi e telecomunicazioni.",
+   "url": "https://www.brunogenerators.it/",
+   "quote": "Bruno Generators designs, manufactures and distributes power solutions for construction, rental, events, telecommunications, industry and critical infrastructure, with 40 years of experience and an international distribution network. || Distribution network in more than 70 different countries || power solutions for construction, rental, events, telecommunications, industry and critical infrastructure"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

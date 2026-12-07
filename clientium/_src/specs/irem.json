@@ -1,0 +1,28 @@
+{
+ "slug": "irem",
+ "company": "IREM",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IREM progetta e costruisce apparecchi per il controllo e la generazione di energia elettrica. Qui trova come lavoriamo e cosa potremmo fare per IREM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IREM.",
+ "evidence": [
+  {
+   "claim": "IREM progetta e costruisce apparecchi per il controllo e la generazione di energia elettrica.",
+   "url": "https://www.irem.it/azienda/",
+   "quote": "IREM è un’Azienda italiana, fondata nel 1947, leader mondiale nella progettazione e costruzione di apparecchi per il controllo e la generazione di energia elettrica. || IREM SpA Via Abegg 75 - 10050 Borgone Susa - Torino - ITALY"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "trafimet-2",
+ "company": "Trafimet",
+ "first_name": "Carla",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Trafimet produce torce per saldatura e taglio pensate per i saldatori professionisti. Qui trova come lavoriamo e cosa potremmo fare per Trafimet.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trafimet.",
+ "evidence": [
+  {
+   "claim": "Trafimet produce torce per saldatura e taglio pensate per i saldatori professionisti.",
+   "url": "https://www.trafimet.com/en/about-us/company",
+   "quote": "Trafimet is globally renowned for its wide range of welding and cutting torches, designed for maximising comfort, performance and accessibility for professional welders worldwide. Founded as an artisan workshop 50 years ago, || the company has evolved to more than 22,000 square meters of cutting-edge production facilities located in Italy."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "effecto-2",
+ "company": "Effecto",
+ "first_name": "Flavio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Effecto realizza utensili di presa per robot e sistemi di bloccaggio dei pezzi. Qui trova come lavoriamo e cosa potremmo fare per Effecto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Effecto.",
+ "evidence": [
+  {
+   "claim": "Effecto realizza utensili di presa per robot e sistemi di bloccaggio dei pezzi.",
+   "url": "https://effecto.com/company/effecto/",
+   "quote": "EFFECTO is proud to be your global experts in EOAT and workholding, with offices and manufacturing facilities in North America, Italy, and Germany and partners worldwide. || with offices and manufacturing facilities in North America, Italy, and Germany and partners worldwide"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

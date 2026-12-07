@@ -1,0 +1,28 @@
+{
+ "slug": "caron",
+ "company": "Caron",
+ "first_name": "Giulio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Caron progetta e realizza macchine per la stesura e il taglio di tessuti per abbigliamento, arredamento e uso tecnico. Qui trova come lavoriamo e cosa potremmo fare per Caron.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Caron.",
+ "evidence": [
+  {
+   "claim": "Caron progetta e realizza macchine per la stesura e il taglio di tessuti per abbigliamento, arredamento e uso tecnico.",
+   "url": "https://www.carontechnology.com/",
+   "quote": "Caron da oltre 35 anni progetta e realizza macchine per la stesura ed il taglio dei tessuti di tipo tecnico, per l’abbigliamento e l’arredamento. || Via Alberon, 6 31030 Castello di Godego (TV) ITALY || Un’esperienza ultratrentennale nella progettazione e realizzazione di impianti per la stesura ed il taglio di materiali flessibili; abbigliamento, arredamento sino ai tessuti tecnici."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

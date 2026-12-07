@@ -1,0 +1,28 @@
+{
+ "slug": "italpast-2",
+ "company": "Italpast",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Italpast costruisce impianti per la produzione di pasta alimentare per artigiani della pasta e grandi pastifici. Qui trova come lavoriamo e cosa potremmo fare per Italpast.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Italpast.",
+ "evidence": [
+  {
+   "claim": "Italpast costruisce impianti per la produzione di pasta alimentare per artigiani della pasta e grandi pastifici.",
+   "url": "https://www.italpast.com/",
+   "quote": "La presenza dei nostri impianti per la produzione di pasta alimentare in oltre 80 paesi nel mondo è la migliore garanzia di affidabilità ed efficienza. || Sede amministrativa e stabilimento Via G.B. della Chiesa, 10 43036 Fidenza (PR) – Italia Sede legale Strada Repubblica, 41 43121 Parma – Italia || sono diventate un punto di riferimento per artigiani della pasta e grandi pastifici nel mercato italiano ed internazionale."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "general-cab-3",
+ "company": "General Cab",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "General Cab fornisce elettroventilatori e soluzioni meccatroniche ai costruttori di camion, autobus e macchine agricole. Qui trova come lavoriamo e cosa potremmo fare per General Cab.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per General Cab.",
+ "evidence": [
+  {
+   "claim": "General Cab fornisce elettroventilatori e soluzioni meccatroniche ai costruttori di camion, autobus e macchine agricole.",
+   "url": "https://generalcab.com/general-cab-group/",
+   "quote": "Established in 1982, General Cab is a privately owned Italian company delivering electric motor-fans and integrated mechatronic solutions to global OEMs operating in truck, bus, agricultural, off-highway and heavy-duty equipment sectors. || With production facilities in Italy , Tunisia and China , and a U.S. -based warehouse and commercial team supporting the North American market || global OEMs operating in truck, bus, agricultural, off-highway and heavy-duty equipment sectors."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "bluergo",
+ "company": "Bluergo",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bluergo progetta e produce componenti elettromagnetici ed elettronici per settori come cucina, climatizzazione e automotive. Qui trova come lavoriamo e cosa potremmo fare per Bluergo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bluergo.",
+ "evidence": [
+  {
+   "claim": "Bluergo progetta e produce componenti elettromagnetici ed elettronici per settori come cucina, climatizzazione e automotive.",
+   "url": "https://bluergo.it/chi-siamo",
+   "quote": "Specializzata nella progettazione e produzione di componenti elettromagnetici ed elettronici, l’azienda rappresenta una risposta completa alle esigenze dei più diversi settori || Strutturata in uno stabilimento in Veneto ed uno in Slovacchia, per essere vicini ai propri clienti in Italia, in Europa e nel mondo || l’azienda propone soluzioni anche in altri settori, nei quali cresce sempre di più la diffusione di dispositivi intelligenti: dal cooking, alla climatizzazione, all’automotive."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

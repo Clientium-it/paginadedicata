@@ -1,0 +1,28 @@
+{
+ "slug": "amg-5",
+ "company": "AMG",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AMG produce e distribuisce stufe ad aria, termostufe, caldaie, climatizzatori e pompe di calore. Qui trova come lavoriamo e cosa potremmo fare per AMG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AMG.",
+ "evidence": [
+  {
+   "claim": "AMG produce e distribuisce stufe ad aria, termostufe, caldaie, climatizzatori e pompe di calore.",
+   "url": "https://www.amg-spa.com/azienda/",
+   "quote": "PRODUCIAMO E DISTRIBUIAMO OGNI ANNO + 90000 STUFE AD ARIA + 12000 TERMOSTUFE E CALDAIE + 45000 CLIMA E POMPE DI CALORE || AMG è un punto di riferimento italiano nei settori del riscaldamento e della climatizzazione, con 40 anni di esperienza alle spalle e una rete distributiva che tocca oltre 15 paesi || Operiamo in particolare nell’ambito della biomassa, delle pompe di calore e delle caldaie a condensazione, collaborando con i maggiori player della grande distribuzione internazionale."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

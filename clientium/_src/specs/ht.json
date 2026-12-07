@@ -1,0 +1,28 @@
+{
+ "slug": "ht",
+ "company": "HT",
+ "first_name": "Mattia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "HT produce resistenze a cartuccia per macchine industriali e soluzioni per il riscaldamento domestico. Qui trova come lavoriamo e cosa potremmo fare per HT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per HT.",
+ "evidence": [
+  {
+   "claim": "HT produce resistenze a cartuccia per macchine industriali e soluzioni per il riscaldamento domestico.",
+   "url": "https://www.htspa.it/en/about-ht",
+   "quote": "CARTRIDGE ELECTRIC HEATERS SINCE 1978 , YEAR OF ITS FOUNDATION. The range of products, initially conceived for applications on industrial machineries, was quickly extended with solutions for domestic heating (towel rails and radiators) and with the introduction of PTC heaters || 2010 HT EST DIVISION established the second Plant in Romania in the city of GURAHONT. || Industrial applications Plastic Foodtech HVAC Transport Health Tec Vending Process Pellet Stoves"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}
