@@ -1,0 +1,28 @@
+{
+ "slug": "biatel",
+ "company": "Biatel",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Biatel realizza componenti e gruppi completi per macchine industriali, dal taglio laser al montaggio finale. Qui trova come lavoriamo e cosa potremmo fare per Biatel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Biatel.",
+ "evidence": [
+  {
+   "claim": "Biatel realizza componenti e gruppi completi per macchine industriali, dal taglio laser al montaggio finale.",
+   "url": "https://www.biatel.it/",
+   "quote": "Dal taglio laser alla carpenteria, dalla saldatura alla verniciatura fino al montaggio finale: realizziamo componenti e gruppi completi per macchine industriali || Biatel opera su tre stabilimenti per un totale di 12.000 mq adibiti alla produzione con oltre 40 addetti operativi. || Principali settori Agricolo e Alimentare Arredamento Costruzioni industriali Macchine per l’industria Metalmeccanico Petrolchimico"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

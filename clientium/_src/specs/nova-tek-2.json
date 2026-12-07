@@ -1,0 +1,28 @@
+{
+ "slug": "nova-tek-2",
+ "company": "Nova Tek",
+ "first_name": "William",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nova Tek lavora la lamiera in conto terzi per settori dall'auto all'arredamento agli elettrodomestici. Qui trova come lavoriamo e cosa potremmo fare per Nova Tek.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nova Tek.",
+ "evidence": [
+  {
+   "claim": "Nova Tek lavora la lamiera in conto terzi per settori dall'auto all'arredamento agli elettrodomestici.",
+   "url": "https://www.novatek-spa.com/",
+   "quote": "Dal 2004 Nova Tek si occupa di lavorazione meccanica della lamiera in conto terzi per qualunque settore e applicazione. Il nostro team è formato da oltre cinquanta fra tecnici e professionisti || Situata a Casaloldo, nella provincia di Mantova, la nostra azienda lavora come terzista per clienti soprattutto nelle zone del Centro e del Nord Italia. || Dall'automotive all'arredamento, dal riscaldamento al condizionamento dell'aria, dal movimento terra agli elettrodomestici."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}
