@@ -1,0 +1,28 @@
+{
+ "slug": "mekar-2",
+ "company": "Mekar",
+ "first_name": "Shebin",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mekar progetta e produce unità di trattamento aria per ospedali, industria alimentare e farmaceutica. Qui trova come lavoriamo e cosa potremmo fare per Mekar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mekar.",
+ "evidence": [
+  {
+   "claim": "Mekar progetta e produce unità di trattamento aria per ospedali, industria alimentare e farmaceutica.",
+   "url": "https://www.mekar.it/ita/azienda",
+   "quote": "specializzata nella progettazione, nello sviluppo e nella produzione di unità e soluzioni integrate per il trattamento dell’aria. || Mekar is a Company of the Aliseo Group Via Caduti sul Lavoro, 25 37063 Isola della Scala (VR) Italy || Unità di trattamento aria per applicazioni ospedaliere 23MK-H UTA per l'industria alimentare UTA per l'industria alimentare Unità di trattamento aria per l’industria alimentare 23MK-Food UTA per l’industria farmaceutica"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

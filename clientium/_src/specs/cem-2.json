@@ -1,0 +1,28 @@
+{
+ "slug": "cem-2",
+ "company": "CEM",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CEM realizza carenature e protezioni per macchine utensili, centri di lavoro e macchine automatiche. Qui trova come lavoriamo e cosa potremmo fare per CEM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CEM.",
+ "evidence": [
+  {
+   "claim": "CEM realizza carenature e protezioni per macchine utensili, centri di lavoro e macchine automatiche.",
+   "url": "https://cemsrl.it/azienda-domani/",
+   "quote": "L’azienda inizia con la produzione di carpenteria per elettrotecnica e poi si espande nella produzione di carenature e protezioni per macchine utensili , centri di lavoro e macchine automatiche . || Con gli importanti investimenti del 2018, la CEM srl dispone di una nuova sede a Fiorano Modenese e di impianti di ultima generazione in linea con il progetto Industria 4.0 . || Questa espansione ci permette di supportare con massima competenza il settore alimentare e quello industriale"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

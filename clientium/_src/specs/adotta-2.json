@@ -1,0 +1,28 @@
+{
+ "slug": "adotta-2",
+ "company": "Adotta",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Adotta produce pareti divisorie smontabili per spazi commerciali, lavorando con committenti, architetti e imprese generali. Qui trova come lavoriamo e cosa potremmo fare per Adotta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Adotta.",
+ "evidence": [
+  {
+   "claim": "Adotta produce pareti divisorie smontabili per spazi commerciali, lavorando con committenti, architetti e imprese generali.",
+   "url": "https://adottawalls.com/company/",
+   "quote": "ADOTTA is a manufacturer, innovator, leader in the commercial demountable partition marketplace. Since 2000 we have successfully managed and installed 1,500+ projects in North America and in over 30 countries around the world. || The North American headquarters are in Englewood, NJ. The Italian engineering, design and technical office is in Thiene (VI) in the Veneto region, Italy. || maximize satisfaction of “the three customers” client, architects/designer and general contractor."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}

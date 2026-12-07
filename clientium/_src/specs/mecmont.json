@@ -1,0 +1,28 @@
+{
+ "slug": "mecmont",
+ "company": "Mecmont",
+ "first_name": "Guglielmo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mecmont costruisce componenti, gruppi e macchinari completi per macchine utensili, automazione, settore automobilistico e imballaggio. Qui trova come lavoriamo e cosa potremmo fare per Mecmont.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mecmont.",
+ "evidence": [
+  {
+   "claim": "Mecmont costruisce componenti, gruppi e macchinari completi per macchine utensili, automazione, settore automobilistico e imballaggio.",
+   "url": "https://www.mecmont.com/",
+   "quote": "Lo stabilimento occupa un’area di 54.000 mq. di cui 6.700 mq. coperti, servita da appositi mezzi di sollevamento, attrezzature specifiche per montaggio meccanico-idraulico-elettrico-elettronico, è in grado di costruire componenti, gruppi o macchinari completi || Indirizzo Via la Piana, 3, 41045 Montefiorino MO || per i settori: Macchine utensili, Automazioni, Automotive, Packaging. Logistic."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q1_clean.json)"
+}
