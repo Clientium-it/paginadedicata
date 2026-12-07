@@ -1,0 +1,28 @@
+{
+ "slug": "coelbo",
+ "company": "Coelbo",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coelbo progetta e produce custodie, interruttori e stazioni di comando antideflagranti per impianti in atmosfere esplosive. Qui trova come lavoriamo e cosa potremmo fare per Coelbo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coelbo.",
+ "evidence": [
+  {
+   "claim": "Coelbo progetta e produce custodie, interruttori e stazioni di comando antideflagranti per impianti in atmosfere esplosive.",
+   "url": "https://www.coelbo.it/",
+   "quote": "COELBO designs and manufactures Explosion Proof Electrical Equipment for the construction of a plants in potentially explosive atmospheres , such as: enclosures, switches, local control station || Direct sales are constantly increasing in all five continents thanks to local distribution network || COELBO’s products are distributed all over the national territory to domestic users and export dealers."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

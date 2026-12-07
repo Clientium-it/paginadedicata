@@ -1,0 +1,28 @@
+{
+ "slug": "scae-3",
+ "company": "SCAE",
+ "first_name": "Cinzia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SCAE progetta, produce e installa apparecchiature e sistemi per la gestione e la sicurezza del traffico stradale. Qui trova come lavoriamo e cosa potremmo fare per SCAE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SCAE.",
+ "evidence": [
+  {
+   "claim": "SCAE progetta, produce e installa apparecchiature e sistemi per la gestione e la sicurezza del traffico stradale.",
+   "url": "https://www.scae.net/azienda/",
+   "quote": "la sua attività è sempre stata rivolta alla progettazione, produzione, vendita ed installazione di apparecchiature, componenti, dispositivi e sistemi per la gestione e la sicurezza del traffico stradale || Situata nel comune di Segrate, periferia di Milano, in una zona facilmente accessibile, a cinque minuti dall’aeroporto di Milano Linate e a 500 m dalla tangenziale per raggiungere qualsiasi direzione. L’azienda occupa una superficie di oltre 13.000 m2"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "aj-ba",
+ "company": "AJ.BA",
+ "first_name": "Parthasaradi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AJ.BA produce fanali, girofari, catarifrangenti e fari lavoro per veicoli agricoli, rimorchi e portabiciclette. Qui trova come lavoriamo e cosa potremmo fare per AJ.BA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AJ.BA.",
+ "evidence": [
+  {
+   "claim": "AJ.BA produce fanali, girofari, catarifrangenti e fari lavoro per veicoli agricoli, rimorchi e portabiciclette.",
+   "url": "https://ajba.it/azienda/",
+   "quote": "AJ.BA Srl è dal 1993 leader europeo nella produzione di fanali, girofari, catarifrangenti, fari lavoro e impianti di illuminazione per veicoli agricoli, rimorchi e portabiciclette. || AJ.BA svolge l’intera sua attività produttiva presso lo stabilimento sito in Ospedaletto Lodigiano (LO). || impianti di illuminazione per veicoli agricoli, rimorchi e portabiciclette."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

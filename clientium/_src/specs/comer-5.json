@@ -1,0 +1,28 @@
+{
+ "slug": "comer-5",
+ "company": "Comer",
+ "first_name": "Ferdinando",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Comer progetta e personalizza motori elettrici in Italia e produce generatori per l'energia eolica e idrica. Qui trova come lavoriamo e cosa potremmo fare per Comer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Comer.",
+ "evidence": [
+  {
+   "claim": "Comer progetta e personalizza motori elettrici in Italia e produce generatori per l'energia eolica e idrica.",
+   "url": "https://www.comergroup.it/",
+   "quote": "Siamo esperti nella progettazione e personalizzazione di motori elettrici Made in Italy. || Produciamo generatori elettrici per l’energia eolica e idrica, con potenze fino ai 200kW."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

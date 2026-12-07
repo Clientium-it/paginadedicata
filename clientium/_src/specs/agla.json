@@ -1,0 +1,28 @@
+{
+ "slug": "agla",
+ "company": "AGLA",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AGLA sviluppa insegne LED e pannelli a messaggio variabile per stazioni di ricarica, distributori di carburante e parcheggi. Qui trova come lavoriamo e cosa potremmo fare per AGLA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AGLA.",
+ "evidence": [
+  {
+   "claim": "AGLA sviluppa insegne LED e pannelli a messaggio variabile per stazioni di ricarica, distributori di carburante e parcheggi.",
+   "url": "https://www.aglagroup.com/about-us-2/",
+   "quote": "Since its foundation, the company has developed LED signs, variable message signs and integrated communication systems where technology, design and manufacturing work together as part of a single vision. || The production site, located near Milan, covers over 2,500 square meters. A qualified team of employees, supported by a network of certified partners, enables AGLA to distribute its products and services worldwide. || Its technologies are used across different fields of application, ranging from EV stations to filling station communication, from sports to industrial plants and parking management, worldwide."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ice-3",
+ "company": "ICE",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ICE sviluppa e produce componenti avvolti su specifica per ferroviario, aerospaziale, medicale, telecomunicazioni ed energie rinnovabili. Qui trova come lavoriamo e cosa potremmo fare per ICE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ICE.",
+ "evidence": [
+  {
+   "claim": "ICE sviluppa e produce componenti avvolti su specifica per ferroviario, aerospaziale, medicale, telecomunicazioni ed energie rinnovabili.",
+   "url": "https://www.icetransformers.com/it/azienda.html",
+   "quote": "Fondata nel 1976 da Erasmo Di Tonno, ICE sviluppa e produce componenti avvolti custom su specifica del Cliente. || Zona Industriale Remartello, 22 65014 Loreto Aprutino (PE), Italia || sistemi di bordo e segnalamento ferroviario, power supply, e-mobility, sistemi di energia, aerospace, energie rinnovabili, medicale, telecom"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}

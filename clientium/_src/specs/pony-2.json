@@ -1,0 +1,28 @@
+{
+ "slug": "pony-2",
+ "company": "Pony",
+ "first_name": "William",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pony produce sistemi di cablaggio a bordo macchina, connettori, sensori e scatole di distribuzione modulari. Qui trova come lavoriamo e cosa potremmo fare per Pony.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pony.",
+ "evidence": [
+  {
+   "claim": "Pony produce sistemi di cablaggio a bordo macchina, connettori, sensori e scatole di distribuzione modulari.",
+   "url": "https://www.shieldpony.com/chi-siamo/",
+   "quote": "SHIELD Pony S.R.L. produce da oltre trent’anni in Italia sistemi integrati per il cablaggio a bordo macchina: connettori, sensori, sistemi di cablaggio, scatole di distribuzione modulari e costampate. || Ha sede operativa a Cavaglietto, in provincia di Novara. Lo stabilimento occupa un’area di 43.000 mq, di cui 5.000 coperti"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q2_clean.json)"
+}
