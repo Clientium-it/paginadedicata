@@ -1,0 +1,28 @@
+{
+ "slug": "cmf-2",
+ "company": "CMF",
+ "first_name": "Guido",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CMF realizza carpenteria strutturale in acciaio marcata CE, capannoni ed edifici industriali. Qui trova come lavoriamo e cosa potremmo fare per CMF.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CMF.",
+ "evidence": [
+  {
+   "claim": "CMF realizza carpenteria strutturale in acciaio marcata CE, capannoni ed edifici industriali.",
+   "url": "https://cmf-ud.com/chi-siamo/",
+   "quote": "ha sede a Campoformido in provincia di Udine e da oltre trent’anni opera nel settore della carpenteria in acciaio e suoi derivati. L’azienda conta oggi su un organico di circa 40 persone || Realizzazione di carpenteria strutturale in acciaio marcata CE Strutture in acciaio, capannoni ed edifici industriali fabbricati con criteri di qualità certificati dalle norme UNI EN 1090-1"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

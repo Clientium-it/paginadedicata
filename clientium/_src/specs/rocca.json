@@ -1,0 +1,28 @@
+{
+ "slug": "rocca",
+ "company": "Rocca",
+ "first_name": "Gabriele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rocca fa zincatura elettrolitica conto terzi a statico e a rotobarile per oleodinamica, carpenteria e ferroviario. Qui trova come lavoriamo e cosa potremmo fare per Rocca.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rocca.",
+ "evidence": [
+  {
+   "claim": "Rocca fa zincatura elettrolitica conto terzi a statico e a rotobarile per oleodinamica, carpenteria e ferroviario.",
+   "url": "https://www.roccazincatura.it/chi-siamo/",
+   "quote": "Nata nel 1974, Rocca S.r.l. , svolge l’attività di zincatura elettrolitica metalli per conto terzi con impianti a Statico e a Roto-Barile . || Via G. Di Vittorio, 29/31/35 40053 VALSAMOGGIA, Loc. CRESPELLANO (Bologna) || opera nei più svariati settori, dall’Automotive all’oleodinamica, dalla Meccanica di precisione alla Carpenteria e ancora il Ferroviario"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

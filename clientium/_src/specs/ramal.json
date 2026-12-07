@@ -1,0 +1,28 @@
+{
+ "slug": "ramal",
+ "company": "Ramal",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ramal progetta e costruisce attrezzature chiavi in mano per aerospazio, stampi per lamiera e ferroviario. Qui trova come lavoriamo e cosa potremmo fare per Ramal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ramal.",
+ "evidence": [
+  {
+   "claim": "Ramal progetta e costruisce attrezzature chiavi in mano per aerospazio, stampi per lamiera e ferroviario.",
+   "url": "https://ramal.com/",
+   "quote": "Founded in 1977, RAMAL is skilled in design and manufacturing of turn-key tooling chains for AEROSPACE, SHEET METAL DIES and RAILWAYS industries. || RAMAL S.r.l. Via Calabria 7 06019 Umbertide (PG) – Italy || becoming a Strategic Key Supplier and Partner for Manufacturers and TIER-1 Companies."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

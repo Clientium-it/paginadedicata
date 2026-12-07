@@ -1,0 +1,28 @@
+{
+ "slug": "tekno",
+ "company": "Tekno",
+ "first_name": "Gianni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tekno produce riduttori per carrelli da magazzino, macchine per la pulizia industriale e veicoli a guida automatica. Qui trova come lavoriamo e cosa potremmo fare per Tekno.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tekno.",
+ "evidence": [
+  {
+   "claim": "Tekno produce riduttori per carrelli da magazzino, macchine per la pulizia industriale e veicoli a guida automatica.",
+   "url": "https://www.tekno-mp.com/company.html",
+   "quote": "Tekno has consolidated its market position and today has a production capacity of about 25,000 gearboxes a year and covers an area of about 10.000 square meters. The main target markets are warehouse trucks, industrial cleaning machines, AGVs || Indirizzo via Morandi 10, 21040 Caronno Varesino (VA) ITALIA || The main target markets are warehouse trucks, industrial cleaning machines, AGVs and potentially any other electric-driven application."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

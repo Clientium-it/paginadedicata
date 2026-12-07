@@ -1,0 +1,28 @@
+{
+ "slug": "valmus",
+ "company": "Valmus",
+ "first_name": "Michel",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Valmus produce serpentine per scambio termico per grandi gruppi industriali e collettori solari e accumulatori a marchio proprio. Qui trova come lavoriamo e cosa potremmo fare per Valmus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Valmus.",
+ "evidence": [
+  {
+   "claim": "Valmus produce serpentine per scambio termico per grandi gruppi industriali e collettori solari e accumulatori a marchio proprio.",
+   "url": "https://www.valmus.it/azienda/",
+   "quote": "Valmus nasce nel 2007 per la produzione di scambiatori di calore e per la produzione e commercializzazione a marchio Valmus di componenti per impianti termici ad energie alternative: Accumulatori termici (pufffer e bollitori) – Collettori Solari (in rame e polipropilene) || Via Brodolini, 20 60037 Monte San Vito (AN), Italia || Nel 2007 la valmus inizia la propria attività producendo e fornendo a grossi gruppi industriali serpentine per lo scambio termico in accumulatori di acqua calda. Dal 2010 a questa attività, che rimane il core business dell’azienda, la valmus affianca la produzione e la vendita con proprio marchio dei componenti per impianti solari termici in una vasta gamma di modelli e soluzioni tecniche proposte. La vendita di prodotti a marchio valmus viene effettuata in Italia attraverso una costituenda rete commerciale di agenti diretta a grossisti del settore termoidraulico."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

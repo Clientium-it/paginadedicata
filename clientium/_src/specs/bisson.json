@@ -1,0 +1,28 @@
+{
+ "slug": "bisson",
+ "company": "Bisson",
+ "first_name": "Max",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bisson fa carpenteria meccanica e produce muffole, tubi radianti e forni a campana per i trattamenti termici. Qui trova come lavoriamo e cosa potremmo fare per Bisson.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bisson.",
+ "evidence": [
+  {
+   "claim": "Bisson fa carpenteria meccanica e produce muffole, tubi radianti e forni a campana per i trattamenti termici.",
+   "url": "https://www.bissonimpianti.com/it/company/",
+   "quote": "si è dedicata sin da subito sia alla continuazione delle opere di costruzioni di carpenteria meccanica parte del proprio DNA famigliare e sia all’espansione e sviluppo di prodotti inerenti ai trattamenti termici quali muffole, tubi radianti, forni a campana || continuando con successo una storia e “tradizione famigliare” iniziata nel 1963 || Sono stati anche siglati degli accordi con alcuni Steel Makers e Gruppi di Ingegneria al fine di sviluppare assieme dei prodotti"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}
