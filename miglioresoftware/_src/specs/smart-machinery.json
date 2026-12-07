@@ -1,0 +1,18 @@
+{
+ "slug": "smart-machinery",
+ "company": "Smart Machinery",
+ "first": "Simone",
+ "fact": "Smart Machinery progetta e produce rullatrici per filettature e macchine appuntatrici con tecnologia servo brevettata",
+ "idea": "Immagino che quando un cliente chiede di rullare una filettatura su una vite di misura nuova, ogni parametro da aggiungere nel software passi da uno o due specialisti, e che nel frattempo il suo ordine resti in attesa.",
+ "evidence": [
+  {
+   "url": "https://www.smartmachinery.com/",
+   "quote": "SMART decided to design and to manufacture a totally new machine. SMART thread rollers and pointing machines were the first secondary operation machines on the market able to satisfy the customers’ needs utilizing low maintenance, patented servo technology."
+  },
+  {
+   "url": "https://www.smartmachinery.com/flat-die-thread-rolling",
+   "quote": "Auto-Setup – dedicated software that allows for job storage of over 2000 programs and the technology for quick setup of several functions such as Die Match, Injector position, and vertical position of rails and vibe bowl."
+  }
+ ],
+ "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_dwms3)"
+}

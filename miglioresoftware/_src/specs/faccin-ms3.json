@@ -1,0 +1,18 @@
+{
+ "slug": "faccin-ms3",
+ "company": "Faccin",
+ "first": "Alberto",
+ "fact": "Faccin produce calandre per lamiera, curvaprofili e macchine per fondi bombati",
+ "idea": "Immagino che quando un cliente chiede di calandrare uno spessore o un raggio nuovo, adattare il software passi da uno o due specialisti, e che se sono su un'altra commessa il cliente aspetti.",
+ "evidence": [
+  {
+   "url": "https://www.faccingroup.com/products/",
+   "quote": "Mastering metal forming with 17.000 installed machines worldwide Faccin Group stands out as a leader in the manufacturing of high-quality plate rolls, angle rolls, and dished head machinery"
+  },
+  {
+   "url": "https://www.faccingroup.com/products/plate-rolls/",
+   "quote": "Automation We adopt the Siemens platform PLC and industrial PC SIMATIC IPC277 HMI for the whole automation process."
+  }
+ ],
+ "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_dwms3)"
+}

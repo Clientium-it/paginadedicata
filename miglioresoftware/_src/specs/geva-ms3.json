@@ -1,0 +1,18 @@
+{
+ "slug": "geva-ms3",
+ "company": "GEVA",
+ "first": "Giorgio",
+ "fact": "GEVA studia e realizza automazioni specifiche per lo stampaggio a caldo dei metalli",
+ "idea": "Immagino che quando un cliente chiede di adattare l'automazione a uno stampo nuovo, la modifica al software passi da uno o due specialisti, e che nel frattempo la pressa resti ferma.",
+ "evidence": [
+  {
+   "url": "https://gevaonline.com/it/3",
+   "quote": "GEVA da più di quaranta anni contribuisce alla trasformazione della tecnologia dello stampaggio a caldo dei metalli con lo studio e la realizzazione di automazioni specifiche."
+  },
+  {
+   "url": "https://gevaonline.com/it/prodotti/2",
+   "quote": "La gestione elettronica è affidata ad un controllore programmabile SIEMENS S7 con autodiagnostica e visualizzazione degli allarmi."
+  }
+ ],
+ "checked": "2026-12-07 VPS playwright verbatim check (ms_pages_request_dwms3)"
+}
