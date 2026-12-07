@@ -1,0 +1,28 @@
+{
+ "slug": "carer",
+ "company": "Carer",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Carer costruisce carrelli elevatori elettrici controbilanciati per usi standard e speciali, dalle acciaierie ai porti. Qui trova come lavoriamo e cosa potremmo fare per Carer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Carer.",
+ "evidence": [
+  {
+   "claim": "Carer costruisce carrelli elevatori elettrici controbilanciati per usi standard e speciali, dalle acciaierie ai porti.",
+   "url": "https://carerforklift.com/it/",
+   "quote": "Una realtà globale specializzata nella costruzione di carrelli elevatori controbilanciati elettrici , un'azienda flessibile e dinamica capace di proporre soluzioni ottimali sia per applicazioni standard che per esigenze di movimentazione speciali || Una rete di aziende partner e distributori presente in tutti i principali paesi, in grado di coprire tutte le maggiori esigenze pre e post-vendita. || Dalle acciaierie alla produzione industriale, passando per grandi componenti e manufatti pesanti fino ai porti"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

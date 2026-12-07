@@ -1,0 +1,28 @@
+{
+ "slug": "enteco",
+ "company": "Enteco",
+ "first_name": "Renzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Enteco progetta e costruisce attrezzature per fondazioni e perforatrici per pali di grande diametro. Qui trova come lavoriamo e cosa potremmo fare per Enteco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Enteco.",
+ "evidence": [
+  {
+   "claim": "Enteco progetta e costruisce attrezzature per fondazioni e perforatrici per pali di grande diametro.",
+   "url": "https://www.entecodrill.com/company/",
+   "quote": "Drilling rigs for large diameter piles, from 25 up to 200 Ton operating weight || wide range of foundation equipment designed and manufactured by Enteco in Italy."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

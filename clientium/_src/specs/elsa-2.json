@@ -1,0 +1,28 @@
+{
+ "slug": "elsa-2",
+ "company": "Elsa",
+ "first_name": "Salvatore",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elsa progetta e costruisce alesatrici portatili per riparazioni sul posto nell'eolico, nel navale e nel ferroviario. Qui trova come lavoriamo e cosa potremmo fare per Elsa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elsa.",
+ "evidence": [
+  {
+   "claim": "Elsa progetta e costruisce alesatrici portatili per riparazioni sul posto nell'eolico, nel navale e nel ferroviario.",
+   "url": "https://elsasrl.com/it/chi-siamo",
+   "quote": "Elsa progetta e costruisce alesatrici portatili per effettuare interventi di riparazione e manutenzione rapidamente ed in situ. || Siamo una azienda di famiglia nata negli anni ’90 che si è evoluta in una dimensione globale: il 97% della nostra produzione è oggi destinata all’esportazione. || Da anni, sono impiegate con successo nei più svariati settori industriali: dall'Eolico, Ferroviario, Idroelettrico, Movimento terra, Navale, Nucleare, Oil & Gas, Minerario, Ecologia."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

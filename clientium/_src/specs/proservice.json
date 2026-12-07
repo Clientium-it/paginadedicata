@@ -1,0 +1,28 @@
+{
+ "slug": "proservice",
+ "company": "Proservice",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Proservice crea sensori e macchine per l'immersione delle anime in fonderia, per getti automotive e minerari. Qui trova come lavoriamo e cosa potremmo fare per Proservice.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Proservice.",
+ "evidence": [
+  {
+   "claim": "Proservice crea sensori e macchine per l'immersione delle anime in fonderia, per getti automotive e minerari.",
+   "url": "https://www.proservicetech.it/company/",
+   "quote": "So we create sensors where information is lacking. New machines and new control systems designed to minimize process variance in the phases where controls are most deficient. || Year 2020 Establishment of ProserviceTech Inc. in Cleveland, Ohio, USA. Year 2021 Establishment of ProserviceTech GmbH, Germany. || cores dipping on cold box cores for steel castings for mining Discover more Automation on shell cores dipping for automotive castings"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

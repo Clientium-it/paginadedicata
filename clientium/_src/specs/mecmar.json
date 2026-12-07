@@ -1,0 +1,28 @@
+{
+ "slug": "mecmar",
+ "company": "Mecmar",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mecmar produce essiccatoi mobili e a torre e tostatrici per cereali. Qui trova come lavoriamo e cosa potremmo fare per Mecmar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mecmar.",
+ "evidence": [
+  {
+   "claim": "Mecmar produce essiccatoi mobili e a torre e tostatrici per cereali.",
+   "url": "https://www.mecmargroup.com/it/azienda",
+   "quote": "L’azienda Mecmar rappresenta oggi un punto di riferimento per la produzione di essiccatoi mobili e a torre e tostatrici per cereali, di cui si occupa da lunghissimo tempo. || 1994 Trasferimento dell'azienda dalla corte di famiglia a zona industriale Minerbe"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

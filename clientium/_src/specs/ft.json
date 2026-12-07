@@ -1,0 +1,28 @@
+{
+ "slug": "ft",
+ "company": "FT",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FT costruisce attrezzature per vuoto e gas refrigeranti per frigoriferi, chiller e pompe di calore. Qui trova come lavoriamo e cosa potremmo fare per FT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FT.",
+ "evidence": [
+  {
+   "claim": "FT costruisce attrezzature per vuoto e gas refrigeranti per frigoriferi, chiller e pompe di calore.",
+   "url": "https://www.ftonweb.com/",
+   "quote": "FT S.r.l. is the ideal partner for the handling of Vacuum and Refrigerant gasses in the Cold Industry. All the equipment is made in-house || FT S.r.l. was founded in 1995, with experience and expertise in vacuum technology, fluids dosing, industrial automation, data processing and communications. Future Technologies’ headquarters and production facility is located in Castel del Piano (GR) || Applications Domestic refrigerators and freezers Professional refrigerators Refrigerators/food sales point Refrigerating units in transportation Machinery for ice cream Chillers Dehydrating systems Domestic air conditioning/heat pumps"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "saccardo",
+ "company": "Saccardo",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Saccardo progetta confezionatrici sottovuoto e linee di confezionamento su misura per i grandi marchi alimentari. Qui trova come lavoriamo e cosa potremmo fare per Saccardo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Saccardo.",
+ "evidence": [
+  {
+   "claim": "Saccardo progetta confezionatrici sottovuoto e linee di confezionamento su misura per i grandi marchi alimentari.",
+   "url": "https://saccardo.com/la-nostra-storia/",
+   "quote": "La nostra storia inizia nel 1975, quando il Signor Arturo Saccardo, con passione e determinazione, decise di trasformare un’idea in un progetto concreto. Da allora, l’azienda che porta il suo nome ha sede nel cuore del nord Italia e ha sempre avuto un’unica missione: progettare e realizzare confezionatrici sottovuoto || Le nostre macchine sono installate in oltre 40 Paesi in Europa, Asia, America e Australia, grazie a una rete commerciale capillare composta da filiali estere e distributori qualificati. || A chi ci rivolgiamo Brand alimentari Saccardo collabora con grandi marchi del settore food sviluppando linee di confezionamento su misura."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

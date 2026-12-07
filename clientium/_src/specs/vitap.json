@@ -1,0 +1,28 @@
+{
+ "slug": "vitap",
+ "company": "Vitap",
+ "first_name": "Vito",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vitap produce macchine per la lavorazione del legno, dei pannelli sandwich e dei materiali compositi. Qui trova come lavoriamo e cosa potremmo fare per Vitap.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vitap.",
+ "evidence": [
+  {
+   "claim": "Vitap produce macchine per la lavorazione del legno, dei pannelli sandwich e dei materiali compositi.",
+   "url": "https://www.vitap.it/azienda",
+   "quote": "Vitap è un’azienda specializzata nella produzione di macchinari per la lavorazione del legno, pannelli sandwich e materiali compositi situata a Poggibonsi. || Vitap vanta una rete di vendita globale : ci danno fiducia aziende e artigiani di quasi 80 paesi. || creare macchine intelligenti che permettano ad aziende che operano nell’industria del legno, falegnami e artigiani di tutto il mondo"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "wmi",
+ "company": "WMI",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "WMI realizza attrezzature in acciaio inox su misura per la ricerca e l'industria chimica, cosmetica e farmaceutica. Qui trova come lavoriamo e cosa potremmo fare per WMI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per WMI.",
+ "evidence": [
+  {
+   "claim": "WMI realizza attrezzature in acciaio inox su misura per la ricerca e l'industria chimica, cosmetica e farmaceutica.",
+   "url": "https://www.wmindustry.eu/carpenteria-realizzazione-autoclavi-e-serbatoi-su-misura",
+   "quote": "L'area produttiva di 7.300 mq, sita a Zanè, contempla: || 7.300 mq area coperta 18.000 mq area scoperta || attrezzature in acciaio inox personalizzate per la Ricerca e per impianti industriali per l'Industria Chimica, Cosmetica, Farmaceutica, Medicale, Progetti Speciali e Riscaldamento."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

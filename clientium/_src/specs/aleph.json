@@ -1,0 +1,28 @@
+{
+ "slug": "aleph",
+ "company": "Aleph",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Aleph sviluppa e produce stampanti a getto d'inchiostro su tessuto e carta per il tessile e la comunicazione visiva. Qui trova come lavoriamo e cosa potremmo fare per Aleph.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Aleph.",
+ "evidence": [
+  {
+   "claim": "Aleph sviluppa e produce stampanti a getto d'inchiostro su tessuto e carta per il tessile e la comunicazione visiva.",
+   "url": "https://alephteam.com/about-us/",
+   "quote": "aleph is a Durst Group company that specialises in developing and manufacturing advanced direct-to-fabric and direct to paper inkjet printers for the textile and visual communication industries || Founded in 1999 and headquartered at the heart of the Italian textile district of Como, the company has grown to become one of the leading international players in the digital printing space || inkjet printers for the textile and visual communication industries and provides its customers with total, integrated solutions"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

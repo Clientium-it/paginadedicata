@@ -1,0 +1,28 @@
+{
+ "slug": "monteco",
+ "company": "Monteco",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Monteco lavora nel settore navale e petrolifero e realizza stazioni di rifornimento a idrogeno. Qui trova come lavoriamo e cosa potremmo fare per Monteco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Monteco.",
+ "evidence": [
+  {
+   "claim": "Monteco lavora nel settore navale e petrolifero e realizza stazioni di rifornimento a idrogeno.",
+   "url": "https://www.montecosrl.com/azienda/",
+   "quote": "2023 Realizzazione prime stazioni per rifornimento H2 e primi Skid AFCU 2025 Monteco compie 30 anni di attività || Via delle Rovedine, 48 23899 Robbiate (Lc) ITALY || Introduzione settore navale 1999 Nuovo stabilimento a Verderio 2000 Introduzione progettazione cad 3D 2005 Ottenimento certificazione ISO 9001:2008 2008 Costruzione sala collaudi e introduzione settore oil&gas"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

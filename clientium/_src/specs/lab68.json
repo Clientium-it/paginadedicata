@@ -1,0 +1,28 @@
+{
+ "slug": "lab68",
+ "company": "Lab68",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lab68 installa e mantiene locker, distributori automatici, totem, pareti video e colonnine elettriche. Qui trova come lavoriamo e cosa potremmo fare per Lab68.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lab68.",
+ "evidence": [
+  {
+   "claim": "Lab68 installa e mantiene locker, distributori automatici, totem, pareti video e colonnine elettriche.",
+   "url": "https://www.lab68.eu/it/chi-siamo/",
+   "quote": "LAB68 è una società che si occupa di installazione e manutenzione di locker, vending machine, totem, videowall e colonnine elettriche. || Lab68 Italia Via Oreficeria, 36, 36100 Vicenza – Italy +39 0444 183 2600 info@lab68.eu Lab68 Spagna Via Augusta, Num 2 BIS, Planta 3, Puerta 3 08006 Barcelona España +34 931842150 info@lab68.es Lab68 Spagna Calle Veracruz, 62 29006 Malaga España info@lab68.es Lab68 Deutschland LAB68 Niederlassung Deutschland Friedrich-Ebert-Anlage, 36 60325 Frankfurt am Main +49 69 96 75 80 32 info@lab68.de Lab68 Portogallo Rua Tenente Valadim 252 H84 4100-476 Porto +351 308 803 578 info@lab68.pt Lab68 Francia 4-14 rue Ferrus 75014 Paris"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}
