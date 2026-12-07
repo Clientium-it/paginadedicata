@@ -1,0 +1,28 @@
+{
+ "slug": "d-ambrosio",
+ "company": "D'Ambrosio",
+ "first_name": "Soccorso",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "D'Ambrosio progetta, realizza e fornisce sistemi oscuranti venduti solo a rivenditori autorizzati. Qui trova come lavoriamo e cosa potremmo fare per D'Ambrosio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per D'Ambrosio.",
+ "evidence": [
+  {
+   "claim": "D'Ambrosio progetta, realizza e fornisce sistemi oscuranti venduti solo a rivenditori autorizzati.",
+   "url": "https://www.persianedambrosio.it/",
+   "quote": "La nostra azienda è specializzata in progettazione realizzazione e fornitura di sistemi oscuranti. Offriamo una vasta gamma di prodotti destinati esclusivamente a rivenditori autorizzati (B2B). || D'Ambrosio s.r.l. Discesa Madonna del Ponte 84022 Campagna (SA)"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

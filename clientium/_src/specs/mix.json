@@ -1,0 +1,28 @@
+{
+ "slug": "mix",
+ "company": "Mix",
+ "first_name": "Atul",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mix produce idropulitrici e impianti di depurazione delle acque per autolavaggi, concessionari auto e officine. Qui trova come lavoriamo e cosa potremmo fare per Mix.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mix.",
+ "evidence": [
+  {
+   "claim": "Mix produce idropulitrici e impianti di depurazione delle acque per autolavaggi, concessionari auto e officine.",
+   "url": "https://www.mixcarwash.it/azienda/",
+   "quote": "La nostra storia inizia nel 1987 con la produzione di idropulitrici ad alta pressione ed impianti speciali di lavaggio e di depurazione delle acque. || Ad oggi sono più di 500 gli impianti realizzati ed installati su territorio nazionale ed estero || per il trattamento delle acque reflue derivanti dagli scarichi di attività produttive di autolavaggi, concessionari auto e officine."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

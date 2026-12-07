@@ -1,0 +1,28 @@
+{
+ "slug": "zanella-2",
+ "company": "Zanella",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Zanella produce collari, staffe per climatizzatori e pompe di calore e sistemi di fissaggio per la termoidraulica. Qui trova come lavoriamo e cosa potremmo fare per Zanella.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Zanella.",
+ "evidence": [
+  {
+   "claim": "Zanella produce collari, staffe per climatizzatori e pompe di calore e sistemi di fissaggio per la termoidraulica.",
+   "url": "https://zanellasrl.it/it/azienda",
+   "quote": "Produciamo sistemi di fissaggio per il settore della termoidraulica quali collari, collari inox asi 304 316, collari per tubi pvc e per canne fumarie, staffe per climatizzatori e pompe di calore || nasce a Fiume Veneto (PN), Friuli Venezia Giulia, nel 1993."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

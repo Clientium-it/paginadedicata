@@ -1,0 +1,28 @@
+{
+ "slug": "parmatec",
+ "company": "Parmatec",
+ "first_name": "Vincenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Parmatec realizza, installa e mantiene impianti di processo in acciaio inox per caseifici, birrifici e pastifici. Qui trova come lavoriamo e cosa potremmo fare per Parmatec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Parmatec.",
+ "evidence": [
+  {
+   "claim": "Parmatec realizza, installa e mantiene impianti di processo in acciaio inox per caseifici, birrifici e pastifici.",
+   "url": "https://parmatec.com/chi-siamo/",
+   "quote": "con sede a Pilastro di Langhirano, in provincia di Parma, nel cuore della Food Valley. Realizziamo, installiamo e manteniamo impianti di processo in acciaio inox AISI 304 e AISI 316 per l’industria alimentare || con cantieri in Italia, in Europa e nei paesi extra UE || per l’industria alimentare, caseifici, birrifici, pastifici, stabilimenti per la lavorazione del cioccolato, la produzione di succhi di frutta e di gelati"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

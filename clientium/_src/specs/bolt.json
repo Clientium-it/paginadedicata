@@ -1,0 +1,28 @@
+{
+ "slug": "bolt",
+ "company": "Bolt",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bolt realizza componenti e strutture in metallo con lavorazioni CNC per aerospaziale, navale, ferroviario e automobilistico. Qui trova come lavoriamo e cosa potremmo fare per Bolt.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bolt.",
+ "evidence": [
+  {
+   "claim": "Bolt realizza componenti e strutture in metallo con lavorazioni CNC per aerospaziale, navale, ferroviario e automobilistico.",
+   "url": "https://boltpalmese.it/",
+   "quote": "BOLT Srl è una realtà metalmeccanica con sede a Pomigliano d’Arco, specializzata nella realizzazione di componenti e strutture in metallo, utilizzando tecnologie CNC e integrando lavorazioni di saldatura e assemblaggio. || BOLT Srl è una realtà metalmeccanica con sede a Pomigliano d’Arco || Meccanica di precisione e carpenteria metallica per i settori Aerospace, Navale, Ferroviario e Automotive."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

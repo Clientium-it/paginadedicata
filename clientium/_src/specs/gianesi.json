@@ -1,0 +1,28 @@
+{
+ "slug": "gianesi",
+ "company": "Gianesi",
+ "first_name": "Patrizia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gianesi produce serbatoi a pressione per aria compressa e separatori d'olio, fino a oltre 2000 litri. Qui trova come lavoriamo e cosa potremmo fare per Gianesi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gianesi.",
+ "evidence": [
+  {
+   "claim": "Gianesi produce serbatoi a pressione per aria compressa e separatori d'olio, fino a oltre 2000 litri.",
+   "url": "https://www.gianesiedilio.it/chi-siamo/l-azienda",
+   "quote": "nella produzione di serbatoi a pressione per aria compressa e separatori d'olio, con capacità che vanno dai modelli più piccoli fino a quelli oltre i 2000 litri. || Gianesi Edilio S.r.l. Via Cavalier Edilio Gianesi, 1 - 27059 Zavattarello (PV)"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}

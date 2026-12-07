@@ -1,0 +1,28 @@
+{
+ "slug": "giussani",
+ "company": "Giussani",
+ "first_name": "Silvano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Giussani produce serrature per l'industria e per il mobile metallico. Qui trova come lavoriamo e cosa potremmo fare per Giussani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Giussani.",
+ "evidence": [
+  {
+   "claim": "Giussani produce serrature per l'industria e per il mobile metallico.",
+   "url": "https://www.giussanilocks.com/it/chi-siamo/la-strategia-di-crescita.html",
+   "quote": "Giussani Techniques nasce nel 1956 a Muggiò , a pochi chilometri da Milano, capitale industriale ed economica del nord Italia, e si specializza nella produzione di serrature per l'industria ed il mobile metallico. || Dal 2005 è presente a Desio con un nuovo stabilimento produttivo."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl2_q3_clean.json)"
+}
