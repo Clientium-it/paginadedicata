@@ -1,0 +1,28 @@
+{
+ "slug": "capetti",
+ "company": "Capetti",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Capetti progetta e produce sistemi elettronici, tra cui reti di sensori senza fili per il monitoraggio strutturale. Qui trova come lavoriamo e cosa potremmo fare per Capetti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Capetti.",
+ "evidence": [
+  {
+   "claim": "Capetti progetta e produce sistemi elettronici, tra cui reti di sensori senza fili per il monitoraggio strutturale.",
+   "url": "https://www.capetti.it/company",
+   "quote": "Con ben 50 anni di esperienza nell’innovazione tecnologica CAPETTI ELETTRONICA progetta, industrializza e produce sistemi e dispositivi con alto valore aggiunto. || Nell’ambito del monitoraggio strutturale e geotecnico, invece, i sistemi WSN (Wireless Sensor Network) – grazie anche a partnership strategiche – sono diffusi in tutti i continenti. || Nel campo del monitoraggio energetico ed ambientale, CAPETTI ELETTRONICA è partner dei principali player europei del settore nonché di importanti multiutility italiane."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

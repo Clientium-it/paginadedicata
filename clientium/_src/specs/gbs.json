@@ -1,0 +1,28 @@
+{
+ "slug": "gbs",
+ "company": "GBS",
+ "first_name": "Emiliana",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GBS vende, noleggia e ripara risonanze magnetiche, TC, ecografi e sistemi di radiologia nuovi e ricondizionati. Qui trova come lavoriamo e cosa potremmo fare per GBS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GBS.",
+ "evidence": [
+  {
+   "claim": "GBS vende, noleggia e ripara risonanze magnetiche, TC, ecografi e sistemi di radiologia nuovi e ricondizionati.",
+   "url": "https://www.gbsmed.it/it/",
+   "quote": "Attraverso la vendita, il noleggio, l’installazione, l’assistenza e la riparazione di apparecchiature nuove e refurbished, come risonanze magnetiche a basso ed alto campo, TC multislice, ecografi, sistemi di radiologia e gabbie di Faraday || Via R. Livatino, 6/IX 84083 Castel San Giorgio (SA)"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

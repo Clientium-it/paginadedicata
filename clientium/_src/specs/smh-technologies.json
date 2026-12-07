@@ -1,0 +1,28 @@
+{
+ "slug": "smh-technologies",
+ "company": "SMH Technologies",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SMH Technologies sviluppa i programmatori FlashRunner per programmare ogni tipo di microcontrollore e memoria. Qui trova come lavoriamo e cosa potremmo fare per SMH Technologies.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SMH Technologies.",
+ "evidence": [
+  {
+   "claim": "SMH Technologies sviluppa i programmatori FlashRunner per programmare ogni tipo di microcontrollore e memoria.",
+   "url": "https://smh-tech.com/",
+   "quote": "FlashRunner products are universal programming engines which allow to program all types of microcontrollers and memories. || SMH Technologies is supported by an established global network of Distributors, System Integrators, Channel Partners and Industry Experts in more than 30 Countries. || The target market for FlashRunner programmers is the automotive sector, industrial, white goods, military, medical and aerospace fields."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

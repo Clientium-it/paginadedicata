@@ -1,0 +1,28 @@
+{
+ "slug": "ads-international",
+ "company": "ADS International",
+ "first_name": "Daniele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ADS International produce specchi deformabili per grandi osservatori, esapodi di posizionamento e antenne per telecomunicazioni e difesa. Qui trova come lavoriamo e cosa potremmo fare per ADS International.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ADS International.",
+ "evidence": [
+  {
+   "claim": "ADS International produce specchi deformabili per grandi osservatori, esapodi di posizionamento e antenne per telecomunicazioni e difesa.",
+   "url": "https://www.ads-int.com/",
+   "quote": "A.D.S. International is an independent private firm specialized in designing and manufacturing advanced systems for astronomy, communication and defense. || A.D.S. International s.r.l. - Via Pio Galli sindacalista 3 - 23841 Annone di Brianza (Lc) - ITALY || Our astronomy activity is focused on large Deformable Mirrors for Adaptive Optics systems, for which we are leading suppliers of major observatories. In the same field we provide high-precision high-payload hexapod positioner systems . IMAGE CREDITS: Large Binocular Telescope SATCOM & DEFENSE For defense and telecom application we developed a new suit of high-end antenna systems"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

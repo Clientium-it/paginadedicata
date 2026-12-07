@@ -1,0 +1,28 @@
+{
+ "slug": "velex",
+ "company": "Velex",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Velex progetta schede elettroniche per condizioni estreme e firmware, e le produce su scala industriale. Qui trova come lavoriamo e cosa potremmo fare per Velex.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Velex.",
+ "evidence": [
+  {
+   "claim": "Velex progetta schede elettroniche per condizioni estreme e firmware, e le produce su scala industriale.",
+   "url": "https://velex.it/en_gb/",
+   "quote": "Electronic circuit boards engineered to endure extreme conditions, firmware and SMT production at industrial scale. We are the electronics inside every Unox oven."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

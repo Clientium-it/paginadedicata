@@ -1,0 +1,28 @@
+{
+ "slug": "dave-2",
+ "company": "DAVE",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DAVE Embedded Systems progetta e produce sistemi embedded per automazione industriale, medicale, domotica, trasporti, difesa e aerospaziale. Qui trova come lavoriamo e cosa potremmo fare per DAVE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DAVE.",
+ "evidence": [
+  {
+   "claim": "DAVE Embedded Systems progetta e produce sistemi embedded per automazione industriale, medicale, domotica, trasporti, difesa e aerospaziale.",
+   "url": "https://www.dave.eu/it/azienda/chi-siamo",
+   "quote": "DAVE Embedded Systems è un'azienda italiana fondata nel 1998 a Porcia, in provincia di Pordenone, specializzata nella progettazione e produzione di sistemi embedded || Headquarter Indirizzo: via Talponedo, 29/A Città: Porcia Provincia: Pordenone ZIP code: I-33080, Country: ITALY Telefono: +39 0434 921215 Magazzino Indirizzo: via Antonio Pacinotti, 1 Città: Porcia || I principali settori di impiego dei nostri sistemi embedded sono automazione industriale , medicale , domotica , trasporti , automotive , difesa e aerospaziale"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

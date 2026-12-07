@@ -1,0 +1,28 @@
+{
+ "slug": "media-lario",
+ "company": "Media Lario",
+ "first_name": "Jeff",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Media Lario produce componenti e sistemi ottici per telescopi spaziali, osservazione della Terra e comunicazioni laser. Qui trova come lavoriamo e cosa potremmo fare per Media Lario.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Media Lario.",
+ "evidence": [
+  {
+   "claim": "Media Lario produce componenti e sistemi ottici per telescopi spaziali, osservazione della Terra e comunicazioni laser.",
+   "url": "https://www.medialario.com/",
+   "quote": "Media Lario produces optical components and systems, custom-made or in high volumes for Space Telescopes Satellite Earth Observation Systems Laser Optical Communications Systems || Media Lario S.r.l. Via al Pascolo 10 23842 Bosisio Parini (LC) ITALY || We work with leading space agencies such as the European Space Agency, NASA, and the Italian Space Agency as well as with leading industrial partners such as Airbus Defence and Space, Leonardo, and Thales Alenia Space."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "samec",
+ "company": "Samec",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Samec produce schede elettroniche, cablaggi e assemblaggi per ferroviario, medicale, automazione industriale e settore auto. Qui trova come lavoriamo e cosa potremmo fare per Samec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Samec.",
+ "evidence": [
+  {
+   "claim": "Samec produce schede elettroniche, cablaggi e assemblaggi per ferroviario, medicale, automazione industriale e settore auto.",
+   "url": "https://www.samecelettronica.it/azienda-di-produzione-schede-elettroniche/",
+   "quote": "DAL 1980 NELLA PRODUZIONE SCHEDE ELETTRONICHE Samec è specializzata nella produzione di schede elettronich e con montaggio di componenti THT e SMT, montaggi meccanici ed assemblaggi elettromeccanici, cablaggi e collaudi. || Sede: Via delle Prese, 16/18, 36015, Schio (Vicenza) || Le nostre collaborazioni vanno dall’automotive, al ferroviario, al medicale, all’elettronica di potenza, all’automazione industriale"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}
