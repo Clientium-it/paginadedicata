@@ -1,0 +1,28 @@
+{
+ "slug": "wisycom-2",
+ "company": "Wisycom",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Wisycom sviluppa apparecchiature audio in radiofrequenza per televisione, radio, eventi dal vivo e presa diretta. Qui trova come lavoriamo e cosa potremmo fare per Wisycom.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Wisycom.",
+ "evidence": [
+  {
+   "claim": "Wisycom sviluppa apparecchiature audio in radiofrequenza per televisione, radio, eventi dal vivo e presa diretta.",
+   "url": "https://wisycom.com/about-us/",
+   "quote": "Founded in 1999, Wisycom has decades of experience in RF technology and is recognized as one of the main player in the worldwide market of Audio equipment for Broadcast, Live and Location Sound applications. || All Wisycom products are 100% Made in Italy || International TV, Radio broadcasters, Audio operators and Sound engineers can find in Wisycom team a true partner"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

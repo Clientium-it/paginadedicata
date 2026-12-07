@@ -1,0 +1,28 @@
+{
+ "slug": "icel",
+ "company": "ICEL",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ICEL progetta e produce condensatori a film plastico per applicazioni industriali, professionali e per le rinnovabili. Qui trova come lavoriamo e cosa potremmo fare per ICEL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ICEL.",
+ "evidence": [
+  {
+   "claim": "ICEL progetta e produce condensatori a film plastico per applicazioni industriali, professionali e per le rinnovabili.",
+   "url": "https://www.icelcapacitor.com/company.html",
+   "quote": "ICEL S.r.l., specialized in the design, manufacturing and marketing of plastic film capacitors since 1960. || ICEL srl is located in Castellanza, in the province of Varese, at about 25km from Milan Malpensa airport. The company’s facilities spread over an area of over 8000 sqm. || We are able to meet the needs of many application areas for energy conversion and management in the industrial, professional and renewable energy fields."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

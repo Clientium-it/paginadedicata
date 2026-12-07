@@ -1,0 +1,28 @@
+{
+ "slug": "hospital-service",
+ "company": "Hospital Service",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Hospital Service sviluppa sistemi per termoablazione, aghi per biopsia, pompe elastomeriche e cateteri per terapie percutanee ecoguidate. Qui trova come lavoriamo e cosa potremmo fare per Hospital Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Hospital Service.",
+ "evidence": [
+  {
+   "claim": "Hospital Service sviluppa sistemi per termoablazione, aghi per biopsia, pompe elastomeriche e cateteri per terapie percutanee ecoguidate.",
+   "url": "https://hshospitalservice.com/",
+   "quote": "offrendo sistemi a radiofrequenza e a microonde per termoablazione, una gamma completa di aghi per biopsia dei tessuti molli e del midollo osseo, pompe elastomeriche infusionali, cateteri per drenaggio percutaneo e accessori. || Dal 1980, siamo protagonisti dell’innovazione nelle terapie percutanee e nella diagnostica minimamente invasiva ecoguidata || collaboriamo ogni giorno con specialisti e operatori sanitari per sviluppare dispositivi sicuri, efficaci e all’avanguardia"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

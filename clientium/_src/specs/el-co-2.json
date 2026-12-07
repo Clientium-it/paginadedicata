@@ -1,0 +1,28 @@
+{
+ "slug": "el-co-2",
+ "company": "El.Co",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "El.Co. progetta, assembla e collauda apparati elettronici ed elettromeccanici con cablaggi speciali per automazione, avionica e aerospazio. Qui trova come lavoriamo e cosa potremmo fare per El.Co.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per El.Co.",
+ "evidence": [
+  {
+   "claim": "El.Co. progetta, assembla e collauda apparati elettronici ed elettromeccanici con cablaggi speciali per automazione, avionica e aerospazio.",
+   "url": "https://www.coopelco.it/chi-siamo/",
+   "quote": "El.Co. Società Cooperativa opera dal 2004 nel settore dell’elettronica, offrendo servizi altamente qualificati di progettazione, sviluppo, supporto tecnico, assistenza e manutenzione di apparati elettrici ed elettronici. || El.Co. è oggi in grado di offrire un servizio completo che comprende assemblaggio elettronico ed elettromeccanico, realizzazione di cablaggi speciali, attività di collaudo, manutenzione e supporto tecnico specialistico. || Nel corso degli anni l’azienda ha consolidato competenze specialistiche nei settori dell’elettronica industriale, dell’automazione, dell’avionica e dell’aerospazio"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

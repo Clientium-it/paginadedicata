@@ -1,0 +1,28 @@
+{
+ "slug": "nes",
+ "company": "NES",
+ "first_name": "Alessio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "NES segue tutto il ciclo dell'elettronica, dalla progettazione al montaggio finale, per difesa, ferroviario e aerospazio. Qui trova come lavoriamo e cosa potremmo fare per NES.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per NES.",
+ "evidence": [
+  {
+   "claim": "NES segue tutto il ciclo dell'elettronica, dalla progettazione al montaggio finale, per difesa, ferroviario e aerospazio.",
+   "url": "https://www.nesitalia.com/company/",
+   "quote": "NES partners with you across the entire electronics lifecycle—design (electronic, mechanical, PCB) and engineering (DFA, DFM, DFT) through assembly, testing, repair, and electromechanical integration with wiring and final enclosure. || 30mln € 2025 turnover sales 5branches 10,000m3 of total area 170 employees || REFERENCE DEFENCE LEONARDO ELECTRONICS MBDA RHEINMETALL HONEYWELL WASS LARIMART RAILWAY HITACHI ALSTOM MERMEC STE SPII WEGH AEROSPACE"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}
