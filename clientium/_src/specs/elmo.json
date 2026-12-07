@@ -1,0 +1,28 @@
+{
+ "slug": "elmo",
+ "company": "Elmo",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elmo produce motori a immersione per ascensori idraulici. Qui trova come lavoriamo e cosa potremmo fare per Elmo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elmo.",
+ "evidence": [
+  {
+   "claim": "Elmo produce motori a immersione per ascensori idraulici.",
+   "url": "https://elmoitaly.com/",
+   "quote": "1979 Nasce Elmo Italy A Pavia nasce Elmo specializzata nella produzione di motori ad immersione per ascensori idraulici. || I motori Elmo sollevano gli elevatori idraulici di tutto il mondo: dagli Stati Uniti all'Estremo oriente"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

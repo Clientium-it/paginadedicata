@@ -1,0 +1,28 @@
+{
+ "slug": "eelectron",
+ "company": "eelectron",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eelectron sviluppa e produce hardware e software per l'automazione di abitazioni, hotel, uffici e spazi pubblici. Qui trova come lavoriamo e cosa potremmo fare per eelectron.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per eelectron.",
+ "evidence": [
+  {
+   "claim": "Eelectron sviluppa e produce hardware e software per l'automazione di abitazioni, hotel, uffici e spazi pubblici.",
+   "url": "https://www.eelectron.com/chi-siamo/",
+   "quote": "Fondata nel 1995 e con sede a Legnano, in Italia, eelectron sviluppa e produce hardware e software per l’automazione degli edifici utilizzando standard globali come KNX®, DALI, Bluetooth, MQTT, Modbus e Bacnet. || Presente in più di 90 paesi, eelectron continua a espandersi a livello internazionale || per offrire soluzioni intelligenti dedicate al comfort e al controllo in abitazioni, hotel, uffici e spazi pubblici in tutto il mondo."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

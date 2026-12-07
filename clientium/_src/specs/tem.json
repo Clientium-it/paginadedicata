@@ -1,0 +1,28 @@
+{
+ "slug": "tem",
+ "company": "TEM",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TEM progetta e realizza armadi, cassette e componenti per la distribuzione di energia elettrica. Qui trova come lavoriamo e cosa potremmo fare per TEM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TEM.",
+ "evidence": [
+  {
+   "claim": "TEM progetta e realizza armadi, cassette e componenti per la distribuzione di energia elettrica.",
+   "url": "https://temelettromeccanica.it/it/azienda.asp?area=1",
+   "quote": "Dal 1964 progettiamo e realizziamo armadi e componenti destinati alla distribuzione di energia. || a Grassobbio (BG), specializzata nello stampaggio a compressione di cassette, armadi, quadri ed accessori || Il nostro catalogo offre articoli destinati non solo all'impiantistica elettrica ed elettronica, ma anche all'industria manifatturiera, automotive e delle energie alternative."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

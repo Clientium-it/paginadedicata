@@ -1,0 +1,28 @@
+{
+ "slug": "cep",
+ "company": "CEP",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CEP progetta e produce cabine elettriche prefabbricate e soluzioni in container per la distribuzione dell'energia. Qui trova come lavoriamo e cosa potremmo fare per CEP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CEP.",
+ "evidence": [
+  {
+   "claim": "CEP progetta e produce cabine elettriche prefabbricate e soluzioni in container per la distribuzione dell'energia.",
+   "url": "https://www.cepsrl.it/about/",
+   "quote": "l'azienda continua a essere un punto di riferimento per la progettazione e la produzione di soluzioni all’avanguardia per la distribuzione dell’energia elettrica || CEP production plant and HQ 15 prefabricated electrical substations for week CEP K2 production plant 80 containerized integrated solution for week CEP USA Inc - Arkansas 20 containerized integrated solution for week Montichiari production plant || ampliando la propria presenza nei segmenti del fotovoltaico e dell’idrogeno."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

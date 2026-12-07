@@ -1,0 +1,28 @@
+{
+ "slug": "martignoni",
+ "company": "Martignoni",
+ "first_name": "Barbara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Martignoni produce trattamenti corona, sistemi antistatici e trasformatori elettrici. Qui trova come lavoriamo e cosa potremmo fare per Martignoni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Martignoni.",
+ "evidence": [
+  {
+   "claim": "Martignoni produce trattamenti corona, sistemi antistatici e trasformatori elettrici.",
+   "url": "https://martignoni-srl.com/it/chi-siamo.html",
+   "quote": "Siamo un’azienda familiare fondata nel 1970, specializzata nella produzione, sviluppo e commercializzazione di Trattamenti Corona, Sistemi antistatici e Trasformatori Elettrici. || Nel nostro sito produttivo di Vanzaghello, i tre reparti indipendenti e altamente automatizzati"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

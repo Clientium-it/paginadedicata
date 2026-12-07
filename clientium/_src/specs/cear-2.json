@@ -1,0 +1,28 @@
+{
+ "slug": "cear-2",
+ "company": "Cear",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cear produce motori e generatori in corrente continua per plastica, gomma e laminazione della lamiera. Qui trova come lavoriamo e cosa potremmo fare per Cear.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cear.",
+ "evidence": [
+  {
+   "claim": "Cear produce motori e generatori in corrente continua per plastica, gomma e laminazione della lamiera.",
+   "url": "https://cearmotors.com/",
+   "quote": "Dal 1971, CEAR è leader nella produzione di motori e generatori a corrente continua per diverse applicazioni. || La nostra produzione si concentra su motori per applicazioni industriali da 1 a 2300 kW, con un peso che può variare da 40 a 10.000 kg. || Sono utilizzati in tutti i processi legati alla trasformazione della plastica e della gomma. Nel comparto metallurgico le applicazioni comprendono la laminazione della lamiera e della vergella"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

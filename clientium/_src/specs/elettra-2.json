@@ -1,0 +1,28 @@
+{
+ "slug": "elettra-2",
+ "company": "Elettra",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elettra progetta macchine per la cosmetica, forte dell'esperienza nei sistemi per macchine da stampa. Qui trova come lavoriamo e cosa potremmo fare per Elettra.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elettra.",
+ "evidence": [
+  {
+   "claim": "Elettra progetta macchine per la cosmetica, forte dell'esperienza nei sistemi per macchine da stampa.",
+   "url": "https://elettracosmetic.it/",
+   "quote": "i principali stampatori mondiali di libri, riviste e volantini pubblicitari scegliessero di attrezzare le loro macchine da stampa con i nostri sistemi. Ora abbiamo riversato tutto il nostro know-how, la nostra esperienza e dedizione nella progettazione di queste macchine per la cosmetica || DOVE SIAMO Via A. De Gasperi, 2 23887 Olgiate Molgora LC"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

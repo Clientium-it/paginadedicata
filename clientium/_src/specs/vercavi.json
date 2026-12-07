@@ -1,0 +1,28 @@
+{
+ "slug": "vercavi",
+ "company": "Vercavi",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vercavi produce cavi elettrici di bassa tensione per elettrodomestici, motori elettrici, illuminazione e termotecnica. Qui trova come lavoriamo e cosa potremmo fare per Vercavi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vercavi.",
+ "evidence": [
+  {
+   "claim": "Vercavi produce cavi elettrici di bassa tensione per elettrodomestici, motori elettrici, illuminazione e termotecnica.",
+   "url": "https://vercavi.it/azienda-e-produzione.html",
+   "quote": "costituita nel 1980, produce cavi elettrici per bassa tensione isolati con PVC e poliolefine prive di alogeni, rivolti principalmente al mercato degli elettrodomestici, motori elettrici, illuminazione e termotecnica. || produttive situate a Morimondo (MI) per un totale di 6000 mq di stabilimenti con 11 linee di estrusione e occupa 50 dipendenti. || rivolti principalmente al mercato degli elettrodomestici, motori elettrici, illuminazione e termotecnica."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

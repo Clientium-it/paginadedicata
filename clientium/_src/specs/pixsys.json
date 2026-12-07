@@ -1,0 +1,28 @@
+{
+ "slug": "pixsys",
+ "company": "Pixsys",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pixsys progetta e produce regolatori PID, logiche PLC, sistemi di acquisizione dati e interfacce touchscreen. Qui trova come lavoriamo e cosa potremmo fare per Pixsys.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pixsys.",
+ "evidence": [
+  {
+   "claim": "Pixsys progetta e produce regolatori PID, logiche PLC, sistemi di acquisizione dati e interfacce touchscreen.",
+   "url": "https://www.pixsys.net/",
+   "quote": "+30 anni di esperienza Progettiamo e produciamo interamente in Italia Soluzioni di misura e controllo, regolazione PID, logiche PLC, acquisizione dati, interfacce di visualizzazione Touchscreen || Via Po, 16 I - 30030 - Mellaredo di Pianiga (VE)"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

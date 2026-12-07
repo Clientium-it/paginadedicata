@@ -1,0 +1,28 @@
+{
+ "slug": "patelec-2",
+ "company": "Patelec",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Patelec produce cavi e cordoni di alimentazione per applicazioni industriali, professionali e di consumo. Qui trova come lavoriamo e cosa potremmo fare per Patelec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Patelec.",
+ "evidence": [
+  {
+   "claim": "Patelec produce cavi e cordoni di alimentazione per applicazioni industriali, professionali e di consumo.",
+   "url": "https://www.patelec.eu/about-us",
+   "quote": "Since the 1950s, the PATELEC GROUP has gained solid technical experience in the production of electrical power cables and cords. Our range of products, approved worldwide for industrial, professional and consumer applications || PATELEC Group is a global company with headquarters in Italy and production plants in Europe and China. Our Polish branch is strategically located in the heart of Europe, providing ideal access to major European markets. Our sales network extends to over 40 countries"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "norton",
+ "company": "Gruppo Norton",
+ "first_name": "Salvatore",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gruppo Norton produce motori per serrande, motoriduttori per cancelli scorrevoli e attuatori oleodinamici per cancelli a battente. Qui trova come lavoriamo e cosa potremmo fare per Gruppo Norton.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gruppo Norton.",
+ "evidence": [
+  {
+   "claim": "Gruppo Norton produce motori per serrande, motoriduttori per cancelli scorrevoli e attuatori oleodinamici per cancelli a battente.",
+   "url": "https://grupponorton.it/",
+   "quote": "La Gruppo Norton produce all’interno del proprio stabilimento una vasta gamma di automazioni, in particolare motori centrali per serrande, motoriduttori per cancelli scorrevoli e attuatori oleodinamici per cancelli ad ante battenti || La Gruppo Norton si trova nell’area industriale di Altofonte, nella provincia di Palermo."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}

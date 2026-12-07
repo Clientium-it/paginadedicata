@@ -1,0 +1,28 @@
+{
+ "slug": "eurolam-2",
+ "company": "Eurolam",
+ "first_name": "Walter",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurolam progetta cabine di trasformazione per impianti fotovoltaici e ne segue installazione e messa in servizio. Qui trova come lavoriamo e cosa potremmo fare per Eurolam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurolam.",
+ "evidence": [
+  {
+   "claim": "Eurolam progetta cabine di trasformazione per impianti fotovoltaici e ne segue installazione e messa in servizio.",
+   "url": "https://eurolam.srl/about",
+   "quote": "cabine di trasformazione in configurazione skid /shelter per gli impianti fotovoltaici. Oltre alla progettazione, che si adatta alle specifiche esigenze del cliente, siamo in grado di seguire il processo di installazione sul posto e la messa in servizio || +10 I PAESI SERVITI"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q1_clean.json)"
+}
