@@ -1,0 +1,20 @@
+{
+ "slug": "tetra-service",
+ "company": "Tetra Service",
+ "first": "Roberto",
+ "fact": "Tetra Service gestisce impianti di pubblica illuminazione e costruisce e gestisce impianti fotovoltaici",
+ "idea": "Immagino che i rapportini dei tecnici sulla gestione dell'illuminazione pubblica vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "gestisce impianti di pubblica illuminazione e costruisce e gestisce impianti fotovoltaici",
+   "url": "https://www.gruppotetra.it/",
+   "quote": "Attualmente si occupa di servizi energetici, con particolare focalizzazione sulla gestione degli impianti di pubblica illuminazione e sulla costruzione e gestione di impianti fotovoltaici."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

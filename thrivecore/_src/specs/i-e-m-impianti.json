@@ -1,0 +1,25 @@
+{
+ "slug": "i-e-m-impianti",
+ "company": "I.E.M. Impianti",
+ "first": "Alfonso",
+ "fact": "I.E.M. Impianti realizza impianti elettrici civili, industriali e commerciali",
+ "idea": "Immagino che il margine di ogni impianto elettrico civile o industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici civili, industriali e commerciali",
+   "url": "https://www.iem-impianti.com/",
+   "quote": "I.E.M. IMPANTI SRL realizza impianti elettrici civili, industriali e commerciali, ponendo come sua missione aziendale la massima attenzione alla sicurezza"
+  },
+  {
+   "claim": "realizza impianti elettrici civili, industriali e commerciali",
+   "url": "https://www.iem-impianti.com/",
+   "quote": "Sede legale: via E. De Amicis, 6/E/F 20089 ROZZANO (MI)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

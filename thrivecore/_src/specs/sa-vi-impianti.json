@@ -1,0 +1,30 @@
+{
+ "slug": "sa-vi-impianti",
+ "company": "Sa.Vi. Impianti",
+ "first": "Cristina",
+ "fact": "Sa.Vi. Impianti opera nella progettazione, manutenzione e installazione di impianti civili e industriali per la committenza pubblica e privata",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti civili e industriali vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "opera nella progettazione, manutenzione e installazione di impianti civili e industriali per la committenza pubblica e privata",
+   "url": "https://www.saviimpianti.it/chi-siamo/",
+   "quote": "La Sa.Vi. Impianti società cooperativa viene costituita nel 2011. La società opera nel settore della progettazione, manutenzione ed installazione di impianti per uso civile ed industriale, per la committenza pubblica e privata."
+  },
+  {
+   "claim": "opera nella progettazione, manutenzione e installazione di impianti civili e industriali per la committenza pubblica e privata",
+   "url": "https://www.saviimpianti.it/chi-siamo/",
+   "quote": "Via Bezzecca, 54 70022 Altamura (BA) Italy"
+  },
+  {
+   "claim": "opera nella progettazione, manutenzione e installazione di impianti civili e industriali per la committenza pubblica e privata",
+   "url": "https://www.saviimpianti.it/chi-siamo/",
+   "quote": "295 Abitazioni Private 128 Pubblica Amministrazione 57 Centri Commerciali 151 Impianti Fotovoltaici"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

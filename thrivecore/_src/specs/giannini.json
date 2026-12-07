@@ -1,0 +1,25 @@
+{
+ "slug": "giannini",
+ "company": "Giannini",
+ "first": "Francesco",
+ "fact": "Giannini installa e cura la manutenzione di impianti elettrici, cancelli automatici, citofonici e fotovoltaici",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di impianti elettrici e fotovoltaici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa e cura la manutenzione di impianti elettrici, cancelli automatici, citofonici e fotovoltaici",
+   "url": "https://www.impiantigiannini.it/chi-siamo-azienda-impianti-elettrici/",
+   "quote": "La Giannini S.r.l. è un’azienda storica specializzata in installazione e manutenzione di impianti elettrici civili e industriali, cancelli automatici, impianti videocitofonici e citofonici, impianti TV, impianti fotovoltaici fin dal lontano 1984."
+  },
+  {
+   "claim": "installa e cura la manutenzione di impianti elettrici, cancelli automatici, citofonici e fotovoltaici",
+   "url": "https://www.impiantigiannini.it/chi-siamo-azienda-impianti-elettrici/",
+   "quote": "Nel 2024 , Giannini Srl apre una nuova sede operativa a Rho"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 5.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

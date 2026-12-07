@@ -1,0 +1,30 @@
+{
+ "slug": "sudelettra",
+ "company": "Sudelettra",
+ "first": "Lorenzo",
+ "fact": "Sudelettra opera nella progettazione, costruzione e manutenzione di impianti industriali, con divisione meccanica ed elettrostrumentale presso raffinerie e centri di estrazione",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti nelle raffinerie vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "opera nella progettazione, costruzione e manutenzione di impianti industriali, con divisione meccanica ed elettrostrumentale presso raffinerie e centri di estrazione",
+   "url": "https://www.sudelettra.com/lazienda/",
+   "quote": "Sudelettra S.p.A., nata il 6 Giugno del 1974, opera nel settore della progettazione e dell’impiantistica industriale. La società ha al suo interno due divisioni, quella meccanica e quella elettrostrumentale, impegnate nell’ambito dell’ingegneria, della costruzione e della manutenzione degli impianti industriali."
+  },
+  {
+   "claim": "opera nella progettazione, costruzione e manutenzione di impianti industriali, con divisione meccanica ed elettrostrumentale presso raffinerie e centri di estrazione",
+   "url": "https://www.sudelettra.com/lazienda/",
+   "quote": "Subsidiaries & Branches ITALY Sudelettra S.p.A. Sede legale Via del Commercio – Zona PAIP 2, Matera BRAZIL Sudelettra S.p.A. Pernabuco Recife MOZAMBICO MA Selettra LDA Matola B Maputo SAUDI ARABIA Sudelettra Saudi Arabia LLC"
+  },
+  {
+   "claim": "opera nella progettazione, costruzione e manutenzione di impianti industriali, con divisione meccanica ed elettrostrumentale presso raffinerie e centri di estrazione",
+   "url": "https://www.sudelettra.com/lazienda/",
+   "quote": "La società è oggi presente presso raffinerie, centri di estrazione gas e petrolio e siti industriali del terziario."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

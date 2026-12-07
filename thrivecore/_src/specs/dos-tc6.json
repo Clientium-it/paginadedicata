@@ -1,0 +1,30 @@
+{
+ "slug": "dos-tc6",
+ "company": "DOS",
+ "first": "Marco",
+ "fact": "DOS progetta e installa sistemi di sicurezza per famiglie e imprese",
+ "idea": "Immagino che il margine di ogni sistema di sicurezza si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e installa sistemi di sicurezza per famiglie e imprese",
+   "url": "https://gruppodos.it/servizi/",
+   "quote": "Specializzata nella progettazione e nell’installazione dei sistemi di sicurezza più innovativi, DOS è a fianco di famiglie e imprese per garantire loro prestazioni di alto livello."
+  },
+  {
+   "claim": "progetta e installa sistemi di sicurezza per famiglie e imprese",
+   "url": "https://gruppodos.it/servizi/",
+   "quote": "SEDE OPERATIVA Via E. Fermi, 49 – Tavagnacco (UD) NUMERO VERDE 800 317 922 SEDE COMMERCIALE Piazzale D’Annunzio, 3 – Udine"
+  },
+  {
+   "claim": "progetta e installa sistemi di sicurezza per famiglie e imprese",
+   "url": "https://gruppodos.it/servizi/",
+   "quote": "DOS è a fianco di famiglie e imprese per garantire loro prestazioni di alto livello."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

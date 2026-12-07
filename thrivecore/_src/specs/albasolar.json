@@ -1,0 +1,30 @@
+{
+ "slug": "albasolar",
+ "company": "Albasolar",
+ "first": "Massimo",
+ "fact": "Albasolar progetta, realizza e fa manutenzione del fotovoltaico, dei sistemi di accumulo e delle stazioni di ricarica per aziende e industrie",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di fotovoltaico e stazioni di ricarica vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, realizza e fa manutenzione del fotovoltaico, dei sistemi di accumulo e delle stazioni di ricarica per aziende e industrie",
+   "url": "https://www.albasolar.it/it/",
+   "quote": "Albasolar è il partner che affianca aziende ed industrie nello sviluppo di sistemi energetici integrati. Ci occupiamo di consulenza strategica, progettazione, realizzazione e manutenzione di soluzioni complete: fotovoltaico, sistemi di accumulo (BESS) e stazioni di ricarica rapida."
+  },
+  {
+   "claim": "progetta, realizza e fa manutenzione del fotovoltaico, dei sistemi di accumulo e delle stazioni di ricarica per aziende e industrie",
+   "url": "https://www.albasolar.it/it/",
+   "quote": "60 anni di attività 20 anni di esperienza FTV 400 MW realizzati 200 MW in assistenza"
+  },
+  {
+   "claim": "progetta, realizza e fa manutenzione del fotovoltaico, dei sistemi di accumulo e delle stazioni di ricarica per aziende e industrie",
+   "url": "https://www.albasolar.it/it/",
+   "quote": "Albasolar è il partner che affianca aziende ed industrie nello sviluppo di sistemi energetici integrati."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 16.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

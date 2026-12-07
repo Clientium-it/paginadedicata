@@ -1,0 +1,30 @@
+{
+ "slug": "elektro-pernthaler",
+ "company": "Elektro Pernthaler",
+ "first": "Roland",
+ "fact": "Elektro Pernthaler realizza installazioni elettriche e impianti fotovoltaici per il settore privato, commerciale e pubblico",
+ "idea": "Immagino che il margine di ogni installazione elettrica o impianto fotovoltaico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza installazioni elettriche e impianti fotovoltaici per il settore privato, commerciale e pubblico",
+   "url": "https://www.pernthaler.eu/it/azienda/profilo",
+   "quote": "Fin dal 1993 realizziamo installazioni elettriche ed impianti fotovoltaici su misura secondo i più recenti standard tecnologici. Operiamo nel settore privato, commerciale e pubblico"
+  },
+  {
+   "claim": "realizza installazioni elettriche e impianti fotovoltaici per il settore privato, commerciale e pubblico",
+   "url": "https://www.pernthaler.eu/it/azienda/profilo",
+   "quote": "rendono la nostra azienda certificata SOA, con sede a Bolzano"
+  },
+  {
+   "claim": "realizza installazioni elettriche e impianti fotovoltaici per il settore privato, commerciale e pubblico",
+   "url": "https://www.pernthaler.eu/it/azienda/profilo",
+   "quote": "Operiamo nel settore privato, commerciale e pubblico, affrontando incarichi speciali o soluzioni complete."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

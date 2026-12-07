@@ -1,0 +1,30 @@
+{
+ "slug": "mab",
+ "company": "MAB",
+ "first": "Biagio",
+ "fact": "MAB offre consulenze dalla progettazione alla realizzazione di edifici, dall'impiantistica elettrica e idraulica all'arredo",
+ "idea": "Immagino che il margine di ogni edificio, tra impiantistica elettrica e arredo, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "offre consulenze dalla progettazione alla realizzazione di edifici, dall'impiantistica elettrica e idraulica all'arredo",
+   "url": "https://www.mabservizi.com/it/azienda-chi-siamo",
+   "quote": "In sostanza MAB offre ad ognuno di voi consulenze dalla progettazione alla realizzazione degli edifici, dall'impiantistica, sia elettrica che idraulica, all'arredo."
+  },
+  {
+   "claim": "offre consulenze dalla progettazione alla realizzazione di edifici, dall'impiantistica elettrica e idraulica all'arredo",
+   "url": "https://www.mabservizi.com/it/azienda-chi-siamo",
+   "quote": "Dove siamo Via Strada della Selva, 12 San Bonifacio (VR)"
+  },
+  {
+   "claim": "offre consulenze dalla progettazione alla realizzazione di edifici, dall'impiantistica elettrica e idraulica all'arredo",
+   "url": "https://www.mabservizi.com/it/azienda-chi-siamo",
+   "quote": "MAB è un unico referente di fiducia al servizio di: industria, artigiani e attività commerciali come bar, negozi, centri estetici, uffici, palestre, ristoranti, hotel"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "equa",
+ "company": "Equa",
+ "first": "Roberto",
+ "fact": "Equa realizza impianti fotovoltaici e impianti di riscaldamento a pompa di calore aria acqua",
+ "idea": "Immagino che il margine di ogni impianto fotovoltaico o pompa di calore si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti fotovoltaici e impianti di riscaldamento a pompa di calore aria acqua",
+   "url": "https://equaenergia.it/",
+   "quote": "EQUA nasce nel 2010 a Como dalla passione e dall’esperienza dei suoi soci, esperti del settore delle energie rinnovabili e del risparmio energetico. Realizziamo impianti fotovoltaici, impianti di riscaldamento a pompa di calore aria-acqua"
+  },
+  {
+   "claim": "realizza impianti fotovoltaici e impianti di riscaldamento a pompa di calore aria acqua",
+   "url": "https://equaenergia.it/",
+   "quote": "Sede Legale : Via A. Volta, 5/7 - 22034 Brunate (CO) – Italia Sede Operativa : via Cantoniga, 11 - 22100 COMO (CO) Località Albate"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

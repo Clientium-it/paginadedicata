@@ -1,0 +1,30 @@
+{
+ "slug": "gruppo-cosola",
+ "company": "Gruppo Cosola",
+ "first": "Damiano",
+ "fact": "Gruppo Cosola realizza impianti elettrici e speciali per ospedali, musei e beni culturali, hotel, complessi residenziali, infrastrutture e opere pubbliche",
+ "idea": "Immagino che il margine di ogni impianto elettrico per ospedali, hotel o opere pubbliche si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici e speciali per ospedali, musei e beni culturali, hotel, complessi residenziali, infrastrutture e opere pubbliche",
+   "url": "https://www.cosola.it/clienti.html",
+   "quote": "Dal 2011 Gruppo Cosola affianca imprese di costruzioni, general contractor e committenti pubblici e privati nella realizzazione di impianti elettrici e speciali: ospedali, musei e beni culturali, hotel, complessi residenziali, infrastrutture e opere pubbliche in tutta Italia."
+  },
+  {
+   "claim": "realizza impianti elettrici e speciali per ospedali, musei e beni culturali, hotel, complessi residenziali, infrastrutture e opere pubbliche",
+   "url": "https://www.cosola.it/clienti.html",
+   "quote": "2011 anno di fondazione, sede a Matera SOA"
+  },
+  {
+   "claim": "realizza impianti elettrici e speciali per ospedali, musei e beni culturali, hotel, complessi residenziali, infrastrutture e opere pubbliche",
+   "url": "https://www.cosola.it/clienti.html",
+   "quote": "Gruppo Cosola affianca imprese di costruzioni, general contractor e committenti pubblici e privati nella realizzazione di impianti elettrici e speciali"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

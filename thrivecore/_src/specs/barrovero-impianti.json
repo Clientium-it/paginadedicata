@@ -1,0 +1,25 @@
+{
+ "slug": "barrovero-impianti",
+ "company": "Barrovero Impianti",
+ "first": "Silvano",
+ "fact": "Barrovero Impianti offre soluzioni per impianti elettrici industriali e grandi aree, con installazione, assistenza e manutenzione di impianti tecnologici",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti tecnologici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "offre soluzioni per impianti elettrici industriali e grandi aree, con installazione, assistenza e manutenzione di impianti tecnologici",
+   "url": "https://www.barroveroimpianti.it/",
+   "quote": "Da oltre 15 anni offriamo soluzioni per Impianti Elettrici industriali e Grandi Aree: dalla consulenza all’installazione, dall’assistenza alla manutenzione e conduzione di impianti tecnologici."
+  },
+  {
+   "claim": "offre soluzioni per impianti elettrici industriali e grandi aree, con installazione, assistenza e manutenzione di impianti tecnologici",
+   "url": "https://www.barroveroimpianti.it/",
+   "quote": "Strada Valdomenica, 9 - 10060 BRICHERASIO (TO)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 7.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

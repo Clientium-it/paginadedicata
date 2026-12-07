@@ -1,0 +1,30 @@
+{
+ "slug": "el-co-impianti",
+ "company": "El.Co. Impianti",
+ "first": "Umberto",
+ "fact": "El.Co. Impianti fornisce servizi negli impianti elettrici e strumentali, in zone con pericolo di esplosione e nell'automazione industriale",
+ "idea": "Immagino che il margine di ogni impianto in zone con pericolo di esplosione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "fornisce servizi negli impianti elettrici e strumentali, in zone con pericolo di esplosione e nell'automazione industriale",
+   "url": "https://www.elcoimpianti.it/",
+   "quote": "La società è nata nel 1991 con la filosofia di fornire servizi sempre più specializzati negli impianti elettrici, strumentali, in zone con pericolo esplosione e nell’automazione industriale"
+  },
+  {
+   "claim": "fornisce servizi negli impianti elettrici e strumentali, in zone con pericolo di esplosione e nell'automazione industriale",
+   "url": "https://www.elcoimpianti.it/",
+   "quote": "Lo sede sorge a Montemarciano (AN) nella Zona Industriale “Gabella” su un’area di 3000 mq. di cui 1400 mq. coperti tra officina e uffici."
+  },
+  {
+   "claim": "fornisce servizi negli impianti elettrici e strumentali, in zone con pericolo di esplosione e nell'automazione industriale",
+   "url": "https://www.elcoimpianti.it/",
+   "quote": "Il ns. servizio è destinato ad industrie meccaniche, chimiche, petrolchimiche, nonché ai privati"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 10.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "nuova-cei",
+ "company": "Nuova Cei",
+ "first": "Gianluca",
+ "fact": "Nuova Cei realizza, fa manutenzione e verifica impianti elettrici complessi per grandi aziende, terziario, ricettivo e civile",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni e verifiche degli impianti elettrici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza, fa manutenzione e verifica impianti elettrici complessi per grandi aziende, terziario, ricettivo e civile",
+   "url": "https://www.nuovacei.it/il-gruppo/lazienda/",
+   "quote": "Nuova Cei è presente sul mercato da oltre 50 anni ed è considerata l’azienda “storica” della Romagna per quanto riguarda il mercato degli impianti elettrici industriali"
+  },
+  {
+   "claim": "realizza, fa manutenzione e verifica impianti elettrici complessi per grandi aziende, terziario, ricettivo e civile",
+   "url": "https://www.nuovacei.it/il-gruppo/lazienda/",
+   "quote": "Siamo altamente specializzati nella realizzazione, manutenzione e verifica di impianti elettrici complessi e per grandi aziende, ma ci rivolgiamo anche al settore terziario (attività commerciali), ricettivo (Hotel) e civile."
+  },
+  {
+   "claim": "realizza, fa manutenzione e verifica impianti elettrici complessi per grandi aziende, terziario, ricettivo e civile",
+   "url": "https://www.nuovacei.it/il-gruppo/lazienda/",
+   "quote": "impianti elettrici complessi e per grandi aziende, ma ci rivolgiamo anche al settore terziario (attività commerciali), ricettivo (Hotel) e civile"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 4.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

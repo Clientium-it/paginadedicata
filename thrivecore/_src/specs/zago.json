@@ -1,0 +1,30 @@
+{
+ "slug": "zago",
+ "company": "Zago",
+ "first": "Denis",
+ "fact": "Zago crea sistemi civili e industriali nel settore elettrico, si occupa di manutenzione e installa sistemi antifurto e antincendio",
+ "idea": "Immagino che i rapportini delle manutenzioni antincendio e antifurto vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "crea sistemi civili e industriali nel settore elettrico, si occupa di manutenzione e installa sistemi antifurto e antincendio",
+   "url": "https://www.zagosrl.net/chi-siamo",
+   "quote": "Oggi, Zago srl, opera nel settore elettrico, creando sistemi civili e industriali per piccole, medie e grandi industrie, si occupa di manutenzione, offre e installa sistemi antifurto e antincendio."
+  },
+  {
+   "claim": "crea sistemi civili e industriali nel settore elettrico, si occupa di manutenzione e installa sistemi antifurto e antincendio",
+   "url": "https://www.zagosrl.net/chi-siamo",
+   "quote": "Le aree in cui l'azienda opera sono nazionali ed estere. La crescita, resa possibile dall'aggiunta di persone buone e operose al personale, ha richiesto, nel tempo, più spazio, spostando così la sede in Via F.lli Rosselli a Villorba di Treviso."
+  },
+  {
+   "claim": "crea sistemi civili e industriali nel settore elettrico, si occupa di manutenzione e installa sistemi antifurto e antincendio",
+   "url": "https://www.zagosrl.net/chi-siamo",
+   "quote": "creando sistemi civili e industriali per piccole, medie e grandi industrie"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 9.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

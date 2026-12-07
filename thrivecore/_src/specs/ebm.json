@@ -1,0 +1,25 @@
+{
+ "slug": "ebm",
+ "company": "EBM",
+ "first": "Francesca",
+ "fact": "EBM opera nel settore degli impianti elettrici civili e industriali e delle opere di edilizia",
+ "idea": "Immagino che il margine di ogni impianto elettrico o opera di edilizia si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nel settore degli impianti elettrici civili e industriali e delle opere di edilizia",
+   "url": "https://www.ebmsrl.com/",
+   "quote": "Leader nel settore degli impianti elettrici civili ed industriali e nelle opere di edilizia per edifici civili ed industriali."
+  },
+  {
+   "claim": "opera nel settore degli impianti elettrici civili e industriali e delle opere di edilizia",
+   "url": "https://www.ebmsrl.com/",
+   "quote": "EBM SRL Via Provinciale Pianura 2 – 80078 Pozzuoli (NA"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

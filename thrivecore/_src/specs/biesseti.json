@@ -1,0 +1,30 @@
+{
+ "slug": "biesseti",
+ "company": "BiesseTI",
+ "first": "Luigi",
+ "fact": "BiesseTI progetta e realizza impianti elettrici tradizionali, sistemi di sicurezza e impianti speciali, con assistenza tecnica",
+ "idea": "Immagino che i rapportini dei tecnici sull'assistenza tecnica agli impianti elettrici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza impianti elettrici tradizionali, sistemi di sicurezza e impianti speciali, con assistenza tecnica",
+   "url": "https://www.biesseti.it/",
+   "quote": "La BIESSETI S.r.l. progetta e realizza impianti elettrici tradizionali, sistemi di sicurezza e impianti speciali. Fornisce ai propri clienti supporto remoto e assistenza tecnica H24 per 365 giorni all'anno."
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici tradizionali, sistemi di sicurezza e impianti speciali, con assistenza tecnica",
+   "url": "https://www.biesseti.it/",
+   "quote": "Via Sacerdote Antonio da Fiore, 12 88046 - Lamezia terme (CZ)"
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici tradizionali, sistemi di sicurezza e impianti speciali, con assistenza tecnica",
+   "url": "https://www.biesseti.it/",
+   "quote": "La nostra azienda realizza impianti elettrici per il settore civile e terziario"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "automazione-sud",
+ "company": "Automazione Sud",
+ "first": "Daniele",
+ "fact": "Automazione Sud progetta, installa e fa manutenzione di impianti di regolazione automatica per il condizionamento e il trattamento delle acque",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti di regolazione automatica vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e fa manutenzione di impianti di regolazione automatica per il condizionamento e il trattamento delle acque",
+   "url": "https://www.automazionesud.it/",
+   "quote": "Progettazione, installazione & manutenzione di impianti di regolazione automatica per applicazioni civili come: condizionamento, depurazione, recupero energetico e industriali: processi produttivi, trattamento acque"
+  },
+  {
+   "claim": "progetta, installa e fa manutenzione di impianti di regolazione automatica per il condizionamento e il trattamento delle acque",
+   "url": "https://www.automazionesud.it/",
+   "quote": "Via della Torre, 14 00041 Albano Laziale (RM)"
+  },
+  {
+   "claim": "progetta, installa e fa manutenzione di impianti di regolazione automatica per il condizionamento e il trattamento delle acque",
+   "url": "https://www.automazionesud.it/",
+   "quote": "installatori di impianti tecnologici con esigenze specifiche, committenti finali, industrie o enti che necessitano di un unico interlocutore"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

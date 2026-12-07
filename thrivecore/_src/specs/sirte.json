@@ -1,0 +1,30 @@
+{
+ "slug": "sirte",
+ "company": "Sirte",
+ "first": "Giordano",
+ "fact": "Sirte opera su cablaggi strutturati in rame e fibre ottiche e sulla manutenzione di impianti elettrici e idrotermosanitari",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di impianti elettrici e idrotermosanitari vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "opera su cablaggi strutturati in rame e fibre ottiche e sulla manutenzione di impianti elettrici e idrotermosanitari",
+   "url": "https://www.sirteimpianti.it/",
+   "quote": "La SIRTE IMPIANTI dispone delle adeguate risorse professionali e tecnologiche, che la pongono in grado di operare con la stessa competenza e completezza d’offerta in: ITC – TELECOMUNICAZIONI E TRASMISSIONE DATI Cablaggi strutturati, con cavi in rame e fibre ottiche"
+  },
+  {
+   "claim": "opera su cablaggi strutturati in rame e fibre ottiche e sulla manutenzione di impianti elettrici e idrotermosanitari",
+   "url": "https://www.sirteimpianti.it/",
+   "quote": "Sirte Impianti Via R. Benini, 18/D 50013 – Campi Bisenzio (FI)"
+  },
+  {
+   "claim": "opera su cablaggi strutturati in rame e fibre ottiche e sulla manutenzione di impianti elettrici e idrotermosanitari",
+   "url": "https://www.sirteimpianti.it/",
+   "quote": "CAPANNONI E STABILIMENTI INDUSTRIALI Manutenzione impianti elettrici e speciali Manutenzione impianti idrotermosanitari Manutenzione aperture automatizzate (cancelli, sbarre, barriere) STABILI AD USO COMMERCIALE E UFFICI"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 10.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

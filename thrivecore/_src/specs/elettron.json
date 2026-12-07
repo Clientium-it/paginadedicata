@@ -1,0 +1,30 @@
+{
+ "slug": "elettron",
+ "company": "Elettron",
+ "first": "Angelo",
+ "fact": "Elettron si occupa di impianti e quadri elettrici, automazione, termoidraulici, fotovoltaici e assistenza tecnica",
+ "idea": "Immagino che i rapportini dei tecnici sull'assistenza tecnica e post vendita vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "si occupa di impianti e quadri elettrici, automazione, termoidraulici, fotovoltaici e assistenza tecnica",
+   "url": "https://www.elettron.net/",
+   "quote": "Si occupa di impianti e quadri elettrici, automazione, impianti termoidraulici, fotovoltaici per il settore industriale e civile, fornendo assistenza tecnica e post vendita."
+  },
+  {
+   "claim": "si occupa di impianti e quadri elettrici, automazione, termoidraulici, fotovoltaici e assistenza tecnica",
+   "url": "https://www.elettron.net/",
+   "quote": "Si progettano e producono quadri elettrici per diversi mercati internazionali."
+  },
+  {
+   "claim": "si occupa di impianti e quadri elettrici, automazione, termoidraulici, fotovoltaici e assistenza tecnica",
+   "url": "https://www.elettron.net/",
+   "quote": "in strutture adibite ad attività produttive, al commercio, scuole, strutture alberghiere, locali di pubblico spettacolo ed edifici pubblici."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 5.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

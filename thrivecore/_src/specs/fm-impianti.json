@@ -1,0 +1,25 @@
+{
+ "slug": "fm-impianti",
+ "company": "FM Impianti",
+ "first": "Maria",
+ "fact": "FM Impianti progetta e installa impianti elettrici civili, industriali e a uso commerciale e monta climatizzatori",
+ "idea": "Immagino che il margine di ogni impianto elettrico o montaggio di climatizzatori si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e installa impianti elettrici civili, industriali e a uso commerciale e monta climatizzatori",
+   "url": "https://fmimpiantisilea.it/chi-siamo/",
+   "quote": "Noi di FM IMPIANTI S.R.L. siamo specializzati in impianti elettrici, che siano civili, industriali o a uso commerciale. Inoltre possiamo supportarti in qualsiasi tipo di servizio inerente all'installazione e al montaggio di climatizzatori, progettazione e design di impianti elettrici"
+  },
+  {
+   "claim": "progetta e installa impianti elettrici civili, industriali e a uso commerciale e monta climatizzatori",
+   "url": "https://fmimpiantisilea.it/chi-siamo/",
+   "quote": "La nostra sede si trova in Via Galileo Galilei 2/i a Silea, in provincia di Treviso e siamo particolarmente attivi su tutto il territorio e nelle zone limitrofe"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

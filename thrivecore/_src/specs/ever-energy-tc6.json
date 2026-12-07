@@ -1,0 +1,30 @@
+{
+ "slug": "ever-energy-tc6",
+ "company": "Ever Energy",
+ "first": "Nicola",
+ "fact": "Ever Energy realizza impianti industriali e data center e segue la manutenzione e l'assistenza continua",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di impianti industriali e data center vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza impianti industriali e data center e segue la manutenzione e l'assistenza continua",
+   "url": "https://everenergy.it/it/",
+   "quote": "Ever Energy è specializzata nella realizzazione di impianti industriali e Data Center su misura."
+  },
+  {
+   "claim": "realizza impianti industriali e data center e segue la manutenzione e l'assistenza continua",
+   "url": "https://everenergy.it/it/",
+   "quote": "in grado di gestire le diverse fasi costruttive, dalla progettazione all’organizzazione dei lavori, dall’installazione fino al collaudo, la manutenzione e l’assistenza continua."
+  },
+  {
+   "claim": "realizza impianti industriali e data center e segue la manutenzione e l'assistenza continua",
+   "url": "https://everenergy.it/it/",
+   "quote": "La trasmissione di informazioni e di dati è essenziale per qualunque azienda, industria e pubblica amministrazione"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

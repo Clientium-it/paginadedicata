@@ -1,0 +1,25 @@
+{
+ "slug": "felma",
+ "company": "Felma",
+ "first": "Mario",
+ "fact": "Felma progetta e installa impianti di sicurezza per logistica, retail e industria e ne cura la manutenzione",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti di sicurezza vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta e installa impianti di sicurezza per logistica, retail e industria e ne cura la manutenzione",
+   "url": "https://www.felma.it/chi-siamo/",
+   "quote": "Felma offre servizi e soluzioni di consulenza, progettazione e installazione di impianti di sicurezza su misura e per ogni campo di applicazione, garantendo inoltre un eccellente servizio di assistenza e manutenzione."
+  },
+  {
+   "claim": "progetta e installa impianti di sicurezza per logistica, retail e industria e ne cura la manutenzione",
+   "url": "https://www.felma.it/chi-siamo/",
+   "quote": "Soluzioni Retail e Grande Distribuzione Piattaforme logistiche, trasporto merci e centri intermodali Aree ed edifici pubblici, viabilità e gestione del patrimonio pubblico Residenziale e supercondomini Business park e Business center Industrie e lavorazioni materiali"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 6.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

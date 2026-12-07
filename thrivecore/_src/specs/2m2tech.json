@@ -1,0 +1,25 @@
+{
+ "slug": "2m2tech",
+ "company": "2M2Tech",
+ "first": "Michele",
+ "fact": "2M2Tech realizza e installa impianti residenziali, commerciali e industriali",
+ "idea": "Immagino che il margine di ogni impianto residenziale, commerciale o industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza e installa impianti residenziali, commerciali e industriali",
+   "url": "https://www.2m2tech.com/about-3",
+   "quote": "•più di 400 impianti realizzati tra residenziali, commerciali e industriali. •Più di 3 Megawatt di potenza installati"
+  },
+  {
+   "claim": "realizza e installa impianti residenziali, commerciali e industriali",
+   "url": "https://www.2m2tech.com/about-3",
+   "quote": "2M2TECH srl Via dei Fabbri 9 - 33085 Maniago (PN)"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

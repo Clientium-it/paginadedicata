@@ -1,0 +1,30 @@
+{
+ "slug": "maurizio-bredy",
+ "company": "Maurizio Bredy",
+ "first": "Gianni",
+ "fact": "Maurizio Bredy si specializza negli impianti di riscaldamento e condizionamento per appartamenti, condomini e alberghi",
+ "idea": "Immagino che il margine di ogni impianto di riscaldamento o condizionamento si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "si specializza negli impianti di riscaldamento e condizionamento per appartamenti, condomini e alberghi",
+   "url": "https://mauriziobredy.it/",
+   "quote": "attiva dal 1966 e specializzata negli impianti di riscaldamento e condizionamento ad alta efficienza energetica"
+  },
+  {
+   "claim": "si specializza negli impianti di riscaldamento e condizionamento per appartamenti, condomini e alberghi",
+   "url": "https://mauriziobredy.it/",
+   "quote": "Via Pasteur 151, 18012 Bordighera (IM)"
+  },
+  {
+   "claim": "si specializza negli impianti di riscaldamento e condizionamento per appartamenti, condomini e alberghi",
+   "url": "https://mauriziobredy.it/",
+   "quote": "dagli appartamenti privati ai complessi condominiali, dai locali commerciali alle strutture alberghiere"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

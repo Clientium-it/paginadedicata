@@ -1,0 +1,30 @@
+{
+ "slug": "pit",
+ "company": "PIT",
+ "first": "Agnese",
+ "fact": "PIT realizza e gestisce impianti tecnologici per abitazioni, aziende, attività commerciali e strutture ricettive",
+ "idea": "Immagino che il margine di ogni impianto tecnologico, anche per le strutture ricettive, si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza e gestisce impianti tecnologici per abitazioni, aziende, attività commerciali e strutture ricettive",
+   "url": "https://pitsrl.eu/azienda/",
+   "quote": "PIT è un’azienda di Bussolengo, in provincia di Verona, specializzata nella realizzazione e gestione di impianti tecnologici per abitazioni, aziende, attività commerciali e strutture ricettive."
+  },
+  {
+   "claim": "realizza e gestisce impianti tecnologici per abitazioni, aziende, attività commerciali e strutture ricettive",
+   "url": "https://pitsrl.eu/azienda/",
+   "quote": "Da oltre quindici anni operiamo in Veneto, Trentino-Alto Adige, Emilia-Romagna e Lombardia"
+  },
+  {
+   "claim": "realizza e gestisce impianti tecnologici per abitazioni, aziende, attività commerciali e strutture ricettive",
+   "url": "https://pitsrl.eu/azienda/",
+   "quote": "Lavoriamo ogni giorno con privati, condomini, aziende, attività commerciali, strutture ricettive e realtà produttive."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "set-impianti",
+ "company": "SET Impianti",
+ "first": "Gianluca",
+ "fact": "SET Impianti esegue montaggi elettromeccanici ed elettrici per stazioni di trasformazione di impianti eolici o fotovoltaici e per cabine primarie",
+ "idea": "Immagino che il margine di ogni stazione di trasformazione o cabina primaria si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "esegue montaggi elettromeccanici ed elettrici per stazioni di trasformazione di impianti eolici o fotovoltaici e per cabine primarie",
+   "url": "https://set.at.it/",
+   "quote": "La SET Impianti S.r.l. si occupa di Montaggi Elettromeccanici ed Elettrici in Alta, Media e Bassa Tensione 380/220/150 kV, per le Stazioni di Trasformazione di Energia a servizio di Impianti Eolici o Fotovoltaici e Cabine Primarie"
+  },
+  {
+   "claim": "esegue montaggi elettromeccanici ed elettrici per stazioni di trasformazione di impianti eolici o fotovoltaici e per cabine primarie",
+   "url": "https://set.at.it/",
+   "quote": "SET Impianti s.r.l. ha la sede amministrativa presso gli uffici di Via Mario Sena n.30 e la sede legale in via Appia n.4 a Maddaloni (CE)."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

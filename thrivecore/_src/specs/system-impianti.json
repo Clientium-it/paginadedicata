@@ -1,0 +1,30 @@
+{
+ "slug": "system-impianti",
+ "company": "System Impianti",
+ "first": "Giuseppe",
+ "fact": "System Impianti opera su impianti elettrici e tecnologici per industria, residenziale, terziario e commerciale",
+ "idea": "Immagino che il margine di ogni impianto elettrico o tecnologico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera su impianti elettrici e tecnologici per industria, residenziale, terziario e commerciale",
+   "url": "https://www.systemimpianti.it/chi-siamo/",
+   "quote": "La nostra storia inizia negli anni Ottanta con gli impianti elettrici ai quali si sono aggiunti, nel tempo, impianti tecnologici."
+  },
+  {
+   "claim": "opera su impianti elettrici e tecnologici per industria, residenziale, terziario e commerciale",
+   "url": "https://www.systemimpianti.it/chi-siamo/",
+   "quote": "System Impianti S.r.l. Viale dell'Industria, 17 37036 San Martino Buon Albergo (VR) - ITALIA"
+  },
+  {
+   "claim": "opera su impianti elettrici e tecnologici per industria, residenziale, terziario e commerciale",
+   "url": "https://www.systemimpianti.it/chi-siamo/",
+   "quote": "Siamo l’interlocutore unico in grado di soddisfare le esigenze tecniche articolate dell’industria e la cura del dettaglio per il residenziale nonché la complessità e la personalizzazione richieste da terziario e commerciale."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 12.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

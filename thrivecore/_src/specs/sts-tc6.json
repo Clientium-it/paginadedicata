@@ -1,0 +1,25 @@
+{
+ "slug": "sts-tc6",
+ "company": "STS",
+ "first": "Mazhar",
+ "fact": "STS progetta, installa e assiste sistemi di allarme, tvcc, domotica, fotovoltaico, rilevazione incendio e impianti termoidraulici",
+ "idea": "Immagino che i rapportini dei tecnici sull'assistenza agli impianti di allarme vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, installa e assiste sistemi di allarme, tvcc, domotica, fotovoltaico, rilevazione incendio e impianti termoidraulici",
+   "url": "https://www.stsgroupsrl.com/",
+   "quote": "Sistema di Allarme Impianti Tvcc Controllo Accessi Sistema Nebbiogeno Soluzione Domotica Fotovoltaico Rilevazione Incendio Videocomunicazione Impianti termoidraulici SERVIZI OFFERTI Progettazione Installazione Assistenza"
+  },
+  {
+   "claim": "progetta, installa e assiste sistemi di allarme, tvcc, domotica, fotovoltaico, rilevazione incendio e impianti termoidraulici",
+   "url": "https://www.stsgroupsrl.com/",
+   "quote": "Sede di Legnano (MI) Via Arezzo ,20 – 20025 Legnano Sede di Caltagirone (CT) Via Al Idrisi 71- 95041 Caltagirone"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

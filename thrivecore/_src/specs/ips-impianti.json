@@ -1,0 +1,30 @@
+{
+ "slug": "ips-impianti",
+ "company": "IPS Impianti",
+ "first": "Fausto",
+ "fact": "IPS Impianti realizza centri commerciali, parchi industriali, strade, ponti e parchi solari fotovoltaici",
+ "idea": "Immagino che una parte importante del tempo dell'ufficio tecnico vada ancora nel ribattere a mano i computi dai PDF delle gare per strade e ponti.",
+ "evidence": [
+  {
+   "claim": "realizza centri commerciali, parchi industriali, strade, ponti e parchi solari fotovoltaici",
+   "url": "https://www.ips-impianti.com/",
+   "quote": "IPS IMPIANTI è una società fondata nel 1976"
+  },
+  {
+   "claim": "realizza centri commerciali, parchi industriali, strade, ponti e parchi solari fotovoltaici",
+   "url": "https://www.ips-impianti.com/",
+   "quote": "Centri commerciali, parchi industriali, strade e ponti, fontane, parcheggi e parchi solari fotovoltaici sono stati realizzati in tutto il nord d’Italia."
+  },
+  {
+   "claim": "realizza centri commerciali, parchi industriali, strade, ponti e parchi solari fotovoltaici",
+   "url": "https://www.ips-impianti.com/",
+   "quote": "la realizzazione di impiantistiche importanti sia nel campo delle costruzioni civili, sia nel campo delle infrastrutture"
+  }
+ ],
+ "archetipo": "gare",
+ "revenue_m": 3.8,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

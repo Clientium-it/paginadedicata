@@ -1,0 +1,25 @@
+{
+ "slug": "grin",
+ "company": "Grin",
+ "first": "Alessandro",
+ "fact": "Grin progetta e realizza quadri elettrici, linee elettriche, illuminazione e montaggi elettrostrumentali in sottostazioni",
+ "idea": "Immagino che il margine di ogni quadro elettrico o montaggio in sottostazione si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza quadri elettrici, linee elettriche, illuminazione e montaggi elettrostrumentali in sottostazioni",
+   "url": "https://www.grinsrl.it/?page_id=3074&lang=it",
+   "quote": "Dal 2005 Grin s.r.l. opera sul mercato nazionale ed internazionale nel settore delle installazioni industriali ed elettrostrumentali"
+  },
+  {
+   "claim": "progetta e realizza quadri elettrici, linee elettriche, illuminazione e montaggi elettrostrumentali in sottostazioni",
+   "url": "https://www.grinsrl.it/?page_id=3074&lang=it",
+   "quote": "progettiamo e realizziamo quadri elettrici, realizziamo installazione di linee elettriche in MT e BT, impianti di distribuzione forza motrice ed illuminazione, montaggi e collegamenti elettrostrumentali all’interno di Sottostazioni AT"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 3.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "teknoclima",
+ "company": "Teknoclima",
+ "first": "Moreno",
+ "fact": "Teknoclima fornisce manutenzione, riparazione e collaudi e installa impianti civili e industriali di climatizzazione ed elettrici",
+ "idea": "Immagino che i rapportini dei tecnici sui contratti di manutenzione della climatizzazione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "fornisce manutenzione, riparazione e collaudi e installa impianti civili e industriali di climatizzazione ed elettrici",
+   "url": "http://teknoclimaservice.com/azienda.php",
+   "quote": "fornisce alla clientela un servizio globale completo di manutenzione impianti, riparazione, contratti di manutenzione, collaudi. Progettazione e installazione di nuovi impianti civili e industriali, nel settore della climatizzazione ed elettrico."
+  },
+  {
+   "claim": "fornisce manutenzione, riparazione e collaudi e installa impianti civili e industriali di climatizzazione ed elettrici",
+   "url": "http://teknoclimaservice.com/azienda.php",
+   "quote": "Sede Operativa Via Antiniana, 115 80078 Pozzuoli (NA) Sede Operativa Regione Lazio Via Gino Capponi, 69/A 00179 Roma Sede Operativa Regione Lombardia Corso Lodi, 36 20135 Milano"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 13.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

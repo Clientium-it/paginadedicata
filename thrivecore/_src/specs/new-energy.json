@@ -1,0 +1,30 @@
+{
+ "slug": "new-energy",
+ "company": "New Energy",
+ "first": "Antonio",
+ "fact": "New Energy realizza impianti fotovoltaici per imprese, investitori, famiglie e la pubblica amministrazione",
+ "idea": "Immagino che il margine di ogni impianto fotovoltaico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti fotovoltaici per imprese, investitori, famiglie e la pubblica amministrazione",
+   "url": "https://www.newenergyitaly.com/chi-siamo/",
+   "quote": "New Energy nasce nel 2008 in Abruzzo e in 18 anni è passata da installatore di impianti fotovoltaici a Energy Service Company strutturata: oltre 15.000 impianti realizzati"
+  },
+  {
+   "claim": "realizza impianti fotovoltaici per imprese, investitori, famiglie e la pubblica amministrazione",
+   "url": "https://www.newenergyitaly.com/chi-siamo/",
+   "quote": "tre sedi — San Giovanni Teatino, Treglio e Milano — e progetti in tutta Italia per imprese, Pubblica Amministrazione, investitori e famiglie"
+  },
+  {
+   "claim": "realizza impianti fotovoltaici per imprese, investitori, famiglie e la pubblica amministrazione",
+   "url": "https://www.newenergyitaly.com/chi-siamo/",
+   "quote": "progetti in tutta Italia per imprese, Pubblica Amministrazione, investitori e famiglie"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 9.9,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

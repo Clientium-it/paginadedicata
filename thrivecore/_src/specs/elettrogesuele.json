@@ -1,0 +1,25 @@
+{
+ "slug": "elettrogesuele",
+ "company": "Elettrogesuele",
+ "first": "Vincenzo",
+ "fact": "Elettrogesuele cura impiantistica elettrica civile e industriale e la manutenzione di fognature e strade",
+ "idea": "Immagino che i rapportini dei tecnici sulla manutenzione di fognature e strade vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "cura impiantistica elettrica civile e industriale e la manutenzione di fognature e strade",
+   "url": "https://www.elettrogesuele.com/chisiamo.html",
+   "quote": "tipiche di impiantistica elettrica strutturale a livello civile e industriale, di opere edili civili e stradali quali costruzione e manutenzione fognature e manutenzione stradale in genere."
+  },
+  {
+   "claim": "cura impiantistica elettrica civile e industriale e la manutenzione di fognature e strade",
+   "url": "https://www.elettrogesuele.com/chisiamo.html",
+   "quote": "Sede di Casalnuovo di Napoli (NA), dove in circa 20.000 mq. vengono ospitati il magazzino centrale, l'autoparco, l'officina quadristica"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 6.0,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

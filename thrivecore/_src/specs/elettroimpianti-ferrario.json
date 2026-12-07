@@ -1,0 +1,30 @@
+{
+ "slug": "elettroimpianti-ferrario",
+ "company": "Elettroimpianti Ferrario",
+ "first": "Riccardo",
+ "fact": "Elettroimpianti Ferrario progetta e installa impianti elettrici civili e industriali, cabine di bassa e media tensione, automazione e domotica, e fa manutenzione",
+ "idea": "Immagino che i rapportini dei tecnici sulla manutenzione degli impianti elettrici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta e installa impianti elettrici civili e industriali, cabine di bassa e media tensione, automazione e domotica, e fa manutenzione",
+   "url": "https://www.elettroimpiantiferrario.it/",
+   "quote": "Progettiamo e installiamo impianti elettrici civili e industriali, cabine di bassa e media tensione, impianti bordo macchina, automazione, manutenzione, antenne, domotica, condizionamento, allarme e videosorveglianza."
+  },
+  {
+   "claim": "progetta e installa impianti elettrici civili e industriali, cabine di bassa e media tensione, automazione e domotica, e fa manutenzione",
+   "url": "https://www.elettroimpiantiferrario.it/",
+   "quote": "Sede Legale: Via Dante, 16 - Milano Sede operativa: Via A. Grandi, 1- Origgio (VA)"
+  },
+  {
+   "claim": "progetta e installa impianti elettrici civili e industriali, cabine di bassa e media tensione, automazione e domotica, e fa manutenzione",
+   "url": "https://www.elettroimpiantiferrario.it/",
+   "quote": "Progettiamo e poniamo in opera qualsiasi soluzione impiantistica civile e industriale."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

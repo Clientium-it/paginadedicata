@@ -1,0 +1,25 @@
+{
+ "slug": "siditek",
+ "company": "Siditek",
+ "first": "Bledi",
+ "fact": "Siditek realizza e installa impianti solari",
+ "idea": "Immagino che il margine di ogni impianto solare si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza e installa impianti solari",
+   "url": "https://www.siditek.com/company-profile",
+   "quote": "SIDITEK deals with the installation of solar power plants since 2011. In ten years, we have installed photovoltaic systems for a total power of more than 600 MW."
+  },
+  {
+   "claim": "realizza e installa impianti solari",
+   "url": "https://www.siditek.com/company-profile",
+   "quote": "of a secondary office in Romania. That has permitted the realization of numerous other projects, with the hiring and the preparation of new workers to better take on the workload. As Siditek In 2016 we thought we could use the experience we gained in Europe and we opened new offices in Albania."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 9.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

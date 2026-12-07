@@ -1,0 +1,25 @@
+{
+ "slug": "giessedue-tc6",
+ "company": "Giessedue",
+ "first": "Gabriele",
+ "fact": "Giessedue offre assistenza e manutenzione di impianti idraulici, elettrici, termici e di climatizzazione",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di impianti termici e di climatizzazione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "offre assistenza e manutenzione di impianti idraulici, elettrici, termici e di climatizzazione",
+   "url": "https://www.giessedue.it/",
+   "quote": "Con Giessedue i tuoi impianti idraulici, elettrici, termici e di climatizzazione sono da sempre in buone mani Scegli l’assistenza e la manutenzione di un’azienda specializzata e certificata"
+  },
+  {
+   "claim": "offre assistenza e manutenzione di impianti idraulici, elettrici, termici e di climatizzazione",
+   "url": "https://www.giessedue.it/",
+   "quote": "Via I Maggio,19 21048 Solbiate Arno (Varese)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "electron-italia",
+ "company": "Electron Italia",
+ "first": "Stefania",
+ "fact": "Electron Italia offre progettazione, installazione e manutenzione di sistemi di sicurezza, controllo accessi, videosorveglianza e reti per grandi ambienti",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di videosorveglianza e controllo accessi vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "offre progettazione, installazione e manutenzione di sistemi di sicurezza, controllo accessi, videosorveglianza e reti per grandi ambienti",
+   "url": "https://www.electronitalia.it/",
+   "quote": "Offriamo progettazione, installazione e manutenzione di sistemi di sicurezza, controllo accessi, videosorveglianza e reti Wi-Fi per grandi ambienti."
+  },
+  {
+   "claim": "offre progettazione, installazione e manutenzione di sistemi di sicurezza, controllo accessi, videosorveglianza e reti per grandi ambienti",
+   "url": "https://www.electronitalia.it/",
+   "quote": "Dal 1977, Electron Italia S.R.L. unisce creatività e competenza tecnica per sviluppare sistemi di sicurezza e automazione affidabili, proteggendo infrastrutture critiche in Italia e all’estero."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

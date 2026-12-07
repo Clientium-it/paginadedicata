@@ -1,0 +1,30 @@
+{
+ "slug": "scg",
+ "company": "SCG",
+ "first": "Salvatore",
+ "fact": "SCG realizza opere edili e impiantistiche, ristrutturazioni e restauri per proprietari di case e operatori commerciali",
+ "idea": "Immagino che il margine di ogni ristrutturazione o restauro si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza opere edili e impiantistiche, ristrutturazioni e restauri per proprietari di case e operatori commerciali",
+   "url": "https://www.scgimpianti.it/",
+   "quote": "Analizziamo il mercato e troviamo il giusto prezzo per la realizzazione delle opere edili & impiantistiche"
+  },
+  {
+   "claim": "realizza opere edili e impiantistiche, ristrutturazioni e restauri per proprietari di case e operatori commerciali",
+   "url": "https://www.scgimpianti.it/",
+   "quote": "SCG IMPIANTI & COSTRUZIONI SPA è un azienda presente nel Comune di Acerra con sede legale in VIA DELLE INDUSTRIE 112"
+  },
+  {
+   "claim": "realizza opere edili e impiantistiche, ristrutturazioni e restauri per proprietari di case e operatori commerciali",
+   "url": "https://www.scgimpianti.it/",
+   "quote": "La nostra gamma completa di servizi professionali si rivolge a una clientela eterogenea, che va dai proprietari di case agli operatori commerciali. Ristrutturazione e restauro"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 5.2,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

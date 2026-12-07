@@ -1,0 +1,30 @@
+{
+ "slug": "elettroimpianti-delta",
+ "company": "Elettroimpianti Delta",
+ "first": "Nicola",
+ "fact": "Elettroimpianti Delta realizza impianti elettrici per complessi industriali, strutture ospedaliere, banche, uffici e residenziali",
+ "idea": "Immagino che il margine di ogni impianto elettrico per ospedali o complessi industriali si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici per complessi industriali, strutture ospedaliere, banche, uffici e residenziali",
+   "url": "https://www.elettroimpiantidelta.it/",
+   "quote": "Con la nostra giovane e motivata forza lavoro, che conta 35 dipendenti ed altrettanti collaboratori, siamo in grado di realizzare in proprio e/o in collaborazione con il progettista , ogni tipologia di impianto elettrico;"
+  },
+  {
+   "claim": "realizza impianti elettrici per complessi industriali, strutture ospedaliere, banche, uffici e residenziali",
+   "url": "https://www.elettroimpiantidelta.it/",
+   "quote": "Via Cà Pellegrino, 51A, 24030 Bedulita BG"
+  },
+  {
+   "claim": "realizza impianti elettrici per complessi industriali, strutture ospedaliere, banche, uffici e residenziali",
+   "url": "https://www.elettroimpiantidelta.it/",
+   "quote": "al servizio di complessi industriali di ogni genere, strutture ospedaliere, edifici adibiti al “terziario”, banche, uffici e residenziali."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 8.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "g-b-connect",
+ "company": "G&B Connect",
+ "first": "Eugenio",
+ "fact": "G&B Connect fornisce sistemi di rete e trasmissione dati, videosorveglianza, anti intrusione, spegnimento incendi e impiantistica elettrica",
+ "idea": "Immagino che il margine di ogni sistema di videosorveglianza o spegnimento incendi si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "fornisce sistemi di rete e trasmissione dati, videosorveglianza, anti intrusione, spegnimento incendi e impiantistica elettrica",
+   "url": "https://gbgroup.srl/",
+   "quote": "G&B Connect si propone come riferimento per le aziende nei Sistemi di Rete e trasmissione Dati, Sistemi di Videosorveglianza tradizionale o IP, Sistemi di Anti-Intrusione, Rilevazione e Spegnimento incendi nonché l’Impiantistica Elettrica, Speciale e Sicurezza."
+  },
+  {
+   "claim": "fornisce sistemi di rete e trasmissione dati, videosorveglianza, anti intrusione, spegnimento incendi e impiantistica elettrica",
+   "url": "https://gbgroup.srl/",
+   "quote": "Siamo un gruppo appassionato di professionisti che da oltre 30 anni lavora a fianco delle imprese per fornire risposte efficaci in ambito ICT e Impianti Elettrici e Speciali."
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 4.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

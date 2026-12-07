@@ -1,0 +1,25 @@
+{
+ "slug": "aquaeletra-tc6",
+ "company": "Aquaeletra",
+ "first": "Stefano",
+ "fact": "Aquaeletra progetta e realizza impianti fotovoltaici e antintrusione per realtà commerciali e ospedaliere, con assistenza e manutenzione",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di impianti fotovoltaici e antintrusione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza impianti fotovoltaici e antintrusione per realtà commerciali e ospedaliere, con assistenza e manutenzione",
+   "url": "https://www.aquaeletra.it/",
+   "quote": "Percorrendo le varie fasi della commessa – progettazione – realizzazione – assistenza – manutenzione abbiamo sviluppato competenze complementari su tutto ciò che riguarda l’impiantistica (certificazione e analisi della qualità della rete, fotovoltaico, impianti antintrusione, TVCC"
+  },
+  {
+   "claim": "progetta e realizza impianti fotovoltaici e antintrusione per realtà commerciali e ospedaliere, con assistenza e manutenzione",
+   "url": "https://www.aquaeletra.it/",
+   "quote": "Impianti dedicati alle realtà commerciali, GDO e Ospedaliere."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

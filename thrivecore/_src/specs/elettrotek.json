@@ -1,0 +1,25 @@
+{
+ "slug": "elettrotek",
+ "company": "Elettrotek",
+ "first": "Andrea",
+ "fact": "Elettrotek opera nell'impiantistica elettrica civile, industriale e automazione, dalla progettazione all'esecuzione delle opere",
+ "idea": "Immagino che il margine di ogni opera di impiantistica elettrica si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "opera nell'impiantistica elettrica civile, industriale e automazione, dalla progettazione all'esecuzione delle opere",
+   "url": "https://www.elettrotek.srl/azienda/",
+   "quote": "opera nel settore dell’impiantistica elettrica civile, industriale e automazione, offrendo un servizio completo che va dalla consulenza alla progettazione fino all’esecuzione delle opere."
+  },
+  {
+   "claim": "opera nell'impiantistica elettrica civile, industriale e automazione, dalla progettazione all'esecuzione delle opere",
+   "url": "https://www.elettrotek.srl/azienda/",
+   "quote": "Zona Industriale Papa Benedetto XVI - comp.5 88046 Lamezia Terme CZ"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

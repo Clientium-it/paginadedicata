@@ -1,0 +1,30 @@
+{
+ "slug": "almatek",
+ "company": "Almatek",
+ "first": "Emanuele",
+ "fact": "Almatek progetta e realizza impianti elettrici, installa pannelli fotovoltaici e sistemi di sicurezza, con assistenza e manutenzione",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di impianti elettrici e sistemi di sicurezza vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza impianti elettrici, installa pannelli fotovoltaici e sistemi di sicurezza, con assistenza e manutenzione",
+   "url": "https://almatek.eu/azienda/",
+   "quote": "Da più di vent’anni progettiamo e realizziamo impianti elettrici, installiamo pannelli fotovoltaici e sistemi di sicurezza, offriamo assistenza e manutenzione."
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici, installa pannelli fotovoltaici e sistemi di sicurezza, con assistenza e manutenzione",
+   "url": "https://almatek.eu/azienda/",
+   "quote": "Ampliamo il nostro mercato di riferimento, coprendo l’intero territorio nazionale fino a spingerci all'estero."
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici, installa pannelli fotovoltaici e sistemi di sicurezza, con assistenza e manutenzione",
+   "url": "https://almatek.eu/azienda/",
+   "quote": "Ci occupiamo di impianti al servizio di attività commerciali, grazie alla collaborazione continuativa con diversi brand del settore tessile e moda."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 6.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

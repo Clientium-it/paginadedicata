@@ -1,0 +1,30 @@
+{
+ "slug": "elettroservice",
+ "company": "Elettroservice",
+ "first": "Alessandro",
+ "fact": "Elettroservice realizza opere elettriche civili e industriali e fornisce assistenza e manutenzione",
+ "idea": "Immagino che i rapportini dei tecnici sull'assistenza e la manutenzione delle opere elettriche vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "realizza opere elettriche civili e industriali e fornisce assistenza e manutenzione",
+   "url": "https://elettroservice.eu/",
+   "quote": "La ditta E.S Elettroservice S.r.l. di Remedello Sopra realizza opere elettriche sia di tipo civile, sia di tipo industriale. L'azienda nasce nel 2000, oggi con una sede di 1500 mq che comprende uffici ed un laboratorio"
+  },
+  {
+   "claim": "realizza opere elettriche civili e industriali e fornisce assistenza e manutenzione",
+   "url": "https://elettroservice.eu/",
+   "quote": "ottenendo appalti in tutta Italia: Molise, Puglia, Sicilia, Toscana, ed Emilia Romagna sono tra le regioni nelle quali abbiamo fornito assistenza e manutenzione"
+  },
+  {
+   "claim": "realizza opere elettriche civili e industriali e fornisce assistenza e manutenzione",
+   "url": "https://elettroservice.eu/",
+   "quote": "Sappiamo inoltre guidare il cliente verso una scelta consapevole dei corpi illuminanti per le diverse applicazioni: industriale, civile, logistica e zootecnica."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 7.7,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

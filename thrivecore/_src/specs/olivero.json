@@ -1,0 +1,25 @@
+{
+ "slug": "olivero",
+ "company": "Olivero",
+ "first": "Manuel",
+ "fact": "Olivero progetta, costruisce e monta impianti con automazione, robotica, piping e manutenzione",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni di piping e automazione vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, costruisce e monta impianti con automazione, robotica, piping e manutenzione",
+   "url": "https://oliveroimpianti.it/azienda/chi-siamo/",
+   "quote": "sviluppando al nostro interno un’expertise a 360° in tutti gli ambiti strategici per le moderne aziende di produzione: progettazione elettrica e meccanica, costruzione, montaggio e manutenzione, automazione e robotica, piping di impianti, logistica integrata e intralogistica"
+  },
+  {
+   "claim": "progetta, costruisce e monta impianti con automazione, robotica, piping e manutenzione",
+   "url": "https://oliveroimpianti.it/azienda/chi-siamo/",
+   "quote": "Presenti sul mercato dal 1987, Olivero ha oggi oltre 200 dipendenti ed è presente in 4 paesi: Italia, Stati Uniti, Regno Unito e Senegal."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 20.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

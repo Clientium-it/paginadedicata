@@ -1,0 +1,25 @@
+{
+ "slug": "rtcb-impianti",
+ "company": "RTCB Impianti",
+ "first": "Nicola",
+ "fact": "RTCB Impianti progetta, integra e mantiene infrastrutture, sistemi e impianti tecnologici stradali",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti tecnologici stradali vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta, integra e mantiene infrastrutture, sistemi e impianti tecnologici stradali",
+   "url": "https://rtcbimpianti.it/",
+   "quote": "RTCB Impianti Srl si propone come System Integrator, in grado di offrire servizi di consulenza, progettazione, integrazione, manutenzione e gestione di infrastrutture, sistemi ed impianti tecnologici stradali."
+  },
+  {
+   "claim": "progetta, integra e mantiene infrastrutture, sistemi e impianti tecnologici stradali",
+   "url": "https://rtcbimpianti.it/",
+   "quote": "RTCB IMPIANTI SRL Via Stella 10 33056 Palazzolo dello Stella (UD)"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 2.6,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

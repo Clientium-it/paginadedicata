@@ -1,0 +1,20 @@
+{
+ "slug": "r-m-impianti",
+ "company": "R.M. Impianti",
+ "first": "Salvatore",
+ "fact": "R.M. Impianti realizza impianti elettrici civili e installa impianti elettrici industriali",
+ "idea": "Immagino che il margine di ogni impianto elettrico civile o industriale si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici civili e installa impianti elettrici industriali",
+   "url": "https://rm-impianti.it/",
+   "quote": "Realizzazione impianti elettrici civili | Installazione impianti elettrici industriali"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 1.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

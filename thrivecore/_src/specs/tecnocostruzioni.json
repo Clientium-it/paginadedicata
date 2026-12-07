@@ -1,0 +1,25 @@
+{
+ "slug": "tecnocostruzioni",
+ "company": "Tecnocostruzioni",
+ "first": "Nicola",
+ "fact": "Tecnocostruzioni realizza impianti elettrici a uso civile e del terziario e progetta e installa soluzioni domotiche",
+ "idea": "Immagino che il margine di ogni impianto elettrico o soluzione domotica si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici a uso civile e del terziario e progetta e installa soluzioni domotiche",
+   "url": "https://www.tcimpianti.com/",
+   "quote": "Tecnocostruzioni nasce a Lucca più di vent’anni fa come una giovane e dinamica realtà, preparata nell’utilizzo delle nuove tecnologie di installazione e realizzazione di impianti elettrici, sia ad uso civile che del terziario."
+  },
+  {
+   "claim": "realizza impianti elettrici a uso civile e del terziario e progetta e installa soluzioni domotiche",
+   "url": "https://www.tcimpianti.com/",
+   "quote": "abbiamo maturato la decisione di investire risorse umane ed economiche per specializzarci nella progettazione e installazione di soluzioni domotiche all’avanguardia"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 5.1,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

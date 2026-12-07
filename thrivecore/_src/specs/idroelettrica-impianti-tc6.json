@@ -1,0 +1,30 @@
+{
+ "slug": "idroelettrica-impianti-tc6",
+ "company": "Idroelettrica Impianti",
+ "first": "Giuseppe",
+ "fact": "Idroelettrica Impianti installa, collauda e mantiene impianti elettrici, idraulici, antincendio, antifurto, domotica, climatizzazione e videosorveglianza",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni antincendio e antifurto vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "installa, collauda e mantiene impianti elettrici, idraulici, antincendio, antifurto, domotica, climatizzazione e videosorveglianza",
+   "url": "https://www.idroelettricaimpianti.it/",
+   "quote": "Idroelettrica impianti è specializzata nell’installazione, collaudo, manutenzione e riparazione di impianti elettrici, idraulici, antincendio, domotica, climatizzazione, antifurto, videosorveglianza e automazioni high-technology."
+  },
+  {
+   "claim": "installa, collauda e mantiene impianti elettrici, idraulici, antincendio, antifurto, domotica, climatizzazione e videosorveglianza",
+   "url": "https://www.idroelettricaimpianti.it/",
+   "quote": "Le aree attualmente coperte sono la Campania ed alcune regioni limitrofe, quali Lazio, Puglia, e Basilicata"
+  },
+  {
+   "claim": "installa, collauda e mantiene impianti elettrici, idraulici, antincendio, antifurto, domotica, climatizzazione e videosorveglianza",
+   "url": "https://www.idroelettricaimpianti.it/",
+   "quote": "al fine di proporre un ventaglio di soluzioni tempestive e avanzate nel settore civile, industriale, commerciale, medico-ospedaliero e scolastico."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "bp-elettrica",
+ "company": "BP Elettrica",
+ "first": "Vito",
+ "fact": "BP Elettrica progetta impianti elettrici civili e industriali ed impianti elettronici, con esecuzione e manutenzione",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni degli impianti elettrici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta impianti elettrici civili e industriali ed impianti elettronici, con esecuzione e manutenzione",
+   "url": "https://www.bpelettrica.com/",
+   "quote": "L’azienda si occupa della progettazione, esecuzione e manutenzione di impianti elettrici civili ed industriali, impianti elettronici ed impianti mirati al risparmio di energia ed al rispetto dell’ambiente."
+  },
+  {
+   "claim": "progetta impianti elettrici civili e industriali ed impianti elettronici, con esecuzione e manutenzione",
+   "url": "https://www.bpelettrica.com/",
+   "quote": "Viale L. Einaudi, 53/55, 70011 Alberobello - Bari +39 080.4322878 Via Monte Grappa 15, 70011 Alberobello - Bari"
+  },
+  {
+   "claim": "progetta impianti elettrici civili e industriali ed impianti elettronici, con esecuzione e manutenzione",
+   "url": "https://www.bpelettrica.com/",
+   "quote": "ha collaborato alla realizzazione di diverse strutture per tipologia e settore: civile, commerciale, industriale ed alberghiero."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 1.4,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

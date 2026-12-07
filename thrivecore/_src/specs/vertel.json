@@ -1,0 +1,20 @@
+{
+ "slug": "vertel",
+ "company": "Vertel",
+ "first": "Carla",
+ "fact": "Vertel progetta impianti elettrici civili e industriali di media e bassa tensione, con cablaggi, automazione e manutenzioni integrate",
+ "idea": "Immagino che i rapportini dei tecnici sulle manutenzioni integrate vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta impianti elettrici civili e industriali di media e bassa tensione, con cablaggi, automazione e manutenzioni integrate",
+   "url": "http://gruppovertel.it/servizi_gruppo_vertel.php?lang=it",
+   "quote": "Progettazione ed esecuzione impianti elettrici di media e bassa tensione, distribuzione impianti civili e industriali, progetti e certificazioni. - Cablaggi - Automazione con software ed hardware - Manutenzioni integrate."
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 3.3,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

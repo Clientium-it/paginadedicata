@@ -1,0 +1,30 @@
+{
+ "slug": "ad-electric",
+ "company": "AD Electric",
+ "first": "Alessio",
+ "fact": "AD Electric progetta e realizza impianti elettrici e antincendio per case ed edifici",
+ "idea": "Immagino che i rapportini dei tecnici sugli impianti antincendio di case ed edifici vengano ancora ricopiati a mano in ufficio.",
+ "evidence": [
+  {
+   "claim": "progetta e realizza impianti elettrici e antincendio per case ed edifici",
+   "url": "https://www.adelectric.it",
+   "quote": "Dall'elettrico all'antincendio: progettiamo e realizziamo gli impianti di case ed edifici."
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici e antincendio per case ed edifici",
+   "url": "https://www.adelectric.it",
+   "quote": "Dalla sede di Empoli a interventi in tutta Italia"
+  },
+  {
+   "claim": "progetta e realizza impianti elettrici e antincendio per case ed edifici",
+   "url": "https://www.adelectric.it",
+   "quote": "In oltre vent'anni di attività siamo cresciuti affiancando aziende e famiglie in tutta Italia"
+  }
+ ],
+ "archetipo": "rapportini",
+ "revenue_m": 4.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "manifattura",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}

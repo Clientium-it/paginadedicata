@@ -1,0 +1,30 @@
+{
+ "slug": "cova-group",
+ "company": "Cova Group",
+ "first": "Gabriele",
+ "fact": "Cova Group realizza impianti elettrici e tecnologici integrati per applicazioni civili, industriali e terziarie",
+ "idea": "Immagino che il margine di ogni impianto elettrico o tecnologico si veda davvero solo a consuntivo.",
+ "evidence": [
+  {
+   "claim": "realizza impianti elettrici e tecnologici integrati per applicazioni civili, industriali e terziarie",
+   "url": "https://covagroup.it/",
+   "quote": "realizzando sia impianti elettrici che tecnologici integrati per applicazioni in ambito civile, industriale e terziario"
+  },
+  {
+   "claim": "realizza impianti elettrici e tecnologici integrati per applicazioni civili, industriali e terziarie",
+   "url": "https://covagroup.it/",
+   "quote": "nel campo degli impianti elettrici il 17/01/1968 con regolare iscrizione alla Camera di Commercio di Varese"
+  },
+  {
+   "claim": "realizza impianti elettrici e tecnologici integrati per applicazioni civili, industriali e terziarie",
+   "url": "https://covagroup.it/",
+   "quote": "per applicazioni in ambito civile, industriale e terziario"
+  }
+ ],
+ "archetipo": "edile_impianti_margine",
+ "revenue_m": 2.5,
+ "revenue_src": "Datium",
+ "layout": "v2",
+ "sector": "edilizia",
+ "checked": "2026-12-03 VPS playwright verbatim check (tc_pages_request_lorenzo_DW4.json)"
+}
