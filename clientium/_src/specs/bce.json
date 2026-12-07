@@ -1,0 +1,28 @@
+{
+ "slug": "bce",
+ "company": "BCE",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BCE produce schede e sistemi elettronici ed elettromeccanici per automazione, sicurezza, automotive, settore bancario e domotica. Qui trova come lavoriamo e cosa potremmo fare per BCE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BCE.",
+ "evidence": [
+  {
+   "claim": "BCE produce schede e sistemi elettronici ed elettromeccanici per automazione, sicurezza, automotive, settore bancario e domotica.",
+   "url": "https://bce-srl.org/",
+   "quote": "dal 1981 BCE è il tuo partner affidabile e flessibile per ogni esigenza nell’elettronica ed elettromeccanica: da schede a sistemi complessi || Suddivisi in 3 plant produttivi, che si trovano nella stessa area industriale (plant 1 dimensione 1200 mq, plant 2 500 mq e plant 3 500 mq) || AUTOMATION VEDI DETTAGLI SECURITY VEDI DETTAGLI AUTOMOTIVE VEDI DETTAGLI BANCARIO VEDI DETTAGLI LIGHTING VEDI DETTAGLI DOMOTICS VEDI DETTAGLI"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "edif-2",
+ "company": "Edif",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Edif progetta e produce analizzatori automatici di piccola e media taglia per chimica clinica e analisi turbidimetrica. Qui trova come lavoriamo e cosa potremmo fare per Edif.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Edif.",
+ "evidence": [
+  {
+   "claim": "Edif progetta e produce analizzatori automatici di piccola e media taglia per chimica clinica e analisi turbidimetrica.",
+   "url": "https://edif.business/",
+   "quote": "Edif is specialized in designing and manufacturing small to medium automatic analyzers for clinical chemistry and turbidimetric analysis. || Edif is located in the city of Rome (Italy). All products are proudly designed and manufactured in Italy."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

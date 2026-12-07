@@ -1,0 +1,28 @@
+{
+ "slug": "elsi",
+ "company": "Elsi",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elsi produce termometri a termoresistenza e a termocoppia, su specifica o da catalogo, per navale, chimico farmaceutico ed energia. Qui trova come lavoriamo e cosa potremmo fare per Elsi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elsi.",
+ "evidence": [
+  {
+   "claim": "Elsi produce termometri a termoresistenza e a termocoppia, su specifica o da catalogo, per navale, chimico farmaceutico ed energia.",
+   "url": "https://elsi.it/azienda/",
+   "quote": "Elsi è un’azienda italiana specializzata nella produzione di termometri a termoresistenza e a termocoppia, realizzati sia su specifica del Cliente che da catalogo per la misura della temperatura. || Elsi S.r.l. con socio unico Via Milano, 11 20045 Lainate MI || Navale Sonde omologate RIINA per impieghi su motori endotermici navali. Chimico e Farmaceutico Sonde per impianti di produzione, distribuzione, stoccaggio e per apparecchiature di sterilizzazione ed elettromedicali. Energia Sonde per centrali a carbone, gas, idroelettriche"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

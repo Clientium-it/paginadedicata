@@ -1,0 +1,28 @@
+{
+ "slug": "higeco",
+ "company": "Higeco",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Higeco sviluppa hardware, software e cloud per monitorare e controllare macchine e impianti nei settori HVACR e industria. Qui trova come lavoriamo e cosa potremmo fare per Higeco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Higeco.",
+ "evidence": [
+  {
+   "claim": "Higeco sviluppa hardware, software e cloud per monitorare e controllare macchine e impianti nei settori HVACR e industria.",
+   "url": "https://www.higeco.com/azienda",
+   "quote": "Higeco sviluppa soluzioni per il monitoraggio e il controllo di macchine e impianti nei settori IoT, HVACR e industria. Hardware, software, cloud e intelligenza artificiale si integrano || SEDE LEGALE Viale Europa 71, 32100 - Belluno (BL), Italia SEDE OPERATIVA Via Cal Longa 48, 32030 - San Gregorio nelle Alpi (BL), Italia"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

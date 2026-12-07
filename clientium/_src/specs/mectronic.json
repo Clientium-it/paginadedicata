@@ -1,0 +1,28 @@
+{
+ "slug": "mectronic",
+ "company": "Mectronic",
+ "first_name": "Gian Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mectronic progetta e produce dispositivi medici brevettati per fisioterapia, riabilitazione, terapia del dolore e medicina sportiva. Qui trova come lavoriamo e cosa potremmo fare per Mectronic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mectronic.",
+ "evidence": [
+  {
+   "claim": "Mectronic progetta e produce dispositivi medici brevettati per fisioterapia, riabilitazione, terapia del dolore e medicina sportiva.",
+   "url": "https://www.mecmedix.com/it",
+   "quote": "Da oltre 40 anni progettiamo, produciamo e brevettiamo tecnologie per massimizzare i risultati terapeutici e ridurre rapidamente e senza effetti collaterali il dolore muscolare ed articolare || Con alla base un know-how di oltre 40 anni e più di 10 brevetti depositati, esportiamo i nostri prodotti in oltre 67 paesi nel Mondo. || Dalla riabilitazione alla fisioterapia, dalla gestione del dolore alla medicina sportiva, dalla podologia alla veterinaria, i nostri dispositivi medici brevettati"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

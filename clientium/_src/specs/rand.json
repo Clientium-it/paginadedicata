@@ -1,0 +1,28 @@
+{
+ "slug": "rand",
+ "company": "RanD",
+ "first_name": "Gianni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RanD gestisce tutto il ciclo produttivo di apparecchiature e dispositivi monouso, distribuiti in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per RanD.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RanD.",
+ "evidence": [
+  {
+   "claim": "RanD gestisce tutto il ciclo produttivo di apparecchiature e dispositivi monouso, distribuiti in tutto il mondo.",
+   "url": "https://rand-biotech.com/extra-us/rand-products-bio-medical-field-surgical-oncology/",
+   "quote": "RanD directly handles the whole manufacturing cycles of equipment and disposable devices , thus ensuring highest quality standards for each manufacturing phase. RanD products are currently distributed worldwide directly or through a capillary and steadily expanding distribution network || RanD USA Inc. 1075 Hwy 124 Building 300 / Suite 400 Hoschton, GA 30548 RanD.USA@rand-biotech.com RanD S.p.A. – Headquarter Via Statale 12, 62 41036 Medolla (MO) – Italy"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

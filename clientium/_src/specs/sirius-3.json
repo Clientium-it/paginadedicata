@@ -1,0 +1,28 @@
+{
+ "slug": "sirius-3",
+ "company": "Sirius",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sirius sviluppa software e hardware per l'automazione di macchine e impianti, dalla plastica al tessile all'imballaggio alimentare. Qui trova come lavoriamo e cosa potremmo fare per Sirius.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sirius.",
+ "evidence": [
+  {
+   "claim": "Sirius sviluppa software e hardware per l'automazione di macchine e impianti, dalla plastica al tessile all'imballaggio alimentare.",
+   "url": "https://sirius-es.it/chi-siamo/",
+   "quote": "Negli ultimi anni sono stati migliaia i sistemi di automazione realizzati e installati su macchine e impianti in tutto il mondo . || In quel periodo abbiamo spostato la sede a Gravellona Toce e ci siamo specializzati nello sviluppo di Software e Hardware in campo . || abbiamo iniziato a sviluppare esperienza e know-how all’interno di numerosi settori industriali : lavorazioni plastiche e tessili linee di imballo per alimenti centrali fotovoltaiche"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

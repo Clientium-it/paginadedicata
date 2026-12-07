@@ -1,0 +1,28 @@
+{
+ "slug": "comar-2",
+ "company": "Comar",
+ "first_name": "Guido",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Comar progetta e realizza condensatori e apparecchiature di rifasamento per ridurre gli sprechi di energia. Qui trova come lavoriamo e cosa potremmo fare per Comar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Comar.",
+ "evidence": [
+  {
+   "claim": "Comar progetta e realizza condensatori e apparecchiature di rifasamento per ridurre gli sprechi di energia.",
+   "url": "https://www.comarcond.com/",
+   "quote": "Da oltre cinquant’anni, progettiamo e realizziamo condensatori ed apparecchiature di rifasamento di altissima qualità, per ridurre gli sprechi di energia || Vantiamo una rete di distributori autorizzati in oltre 90 Paesi nel mondo. || Installatori, società di progettazione, utenti finali possono trovare risposte alle loro problematiche riguardanti sia il rifasamento"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}

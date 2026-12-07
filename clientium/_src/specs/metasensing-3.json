@@ -1,0 +1,28 @@
+{
+ "slug": "metasensing-3",
+ "company": "MetaSensing",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MetaSensing sviluppa radar ad apertura sintetica satellitari e aviotrasportati per agenzie spaziali, istituti di ricerca e università. Qui trova come lavoriamo e cosa potremmo fare per MetaSensing.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MetaSensing.",
+ "evidence": [
+  {
+   "claim": "MetaSensing sviluppa radar ad apertura sintetica satellitari e aviotrasportati per agenzie spaziali, istituti di ricerca e università.",
+   "url": "https://metasensing.com/",
+   "quote": "MetaSensing is an Italian company specialized in Synthetic Aperture Radar (SAR) technologies and applications since 2008, with a strong focus on advanced radar hardware for Earth Observation across spaceborne and airborne domains. || Its unique airborne and spaceborne radar solutions are operational worldwide across Europe, Asia, Africa, and the Americas || are used by space agencies, research institutes, universities, and private organizations."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q0_clean.json)"
+}
