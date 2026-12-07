@@ -1,0 +1,28 @@
+{
+ "slug": "spin-2",
+ "company": "Spin",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Spin produce attrezzature per officine meccaniche, gommisti e motofficine, vendute tramite oltre 1200 rivenditori in Italia. Qui trova come lavoriamo e cosa potremmo fare per Spin.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Spin.",
+ "evidence": [
+  {
+   "claim": "Spin produce attrezzature per officine meccaniche, gommisti e motofficine, vendute tramite oltre 1200 rivenditori in Italia.",
+   "url": "https://www.spinsrl.it/la-nostra-storia/",
+   "quote": "Dalla sua fondazione nel 1979 a Rimini, SPIN ha compiuto un lungo e ambizioso viaggio fino ad affermarsi come marchio rinomato nel mercato delle attrezzature per l’automotive || Oggi l’azienda ha una presenza capillare sull’intero territorio italiano (oltre 1200 rivenditori) e si è affermata con successo sui mercati esteri, esportando i suoi prodotti, attraverso rivenditori e filiali, in oltre 90 paesi nel mondo. || Attrezzature per motofficine Attrezzature per officine meccaniche Attrezzature per gommisti"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

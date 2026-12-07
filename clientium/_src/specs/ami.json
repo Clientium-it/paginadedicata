@@ -1,0 +1,28 @@
+{
+ "slug": "ami",
+ "company": "AMI",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AMI costruisce sistemi automatici speciali per la lavorazione del tubo. Qui trova come lavoriamo e cosa potremmo fare per AMI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AMI.",
+ "evidence": [
+  {
+   "claim": "AMI costruisce sistemi automatici speciali per la lavorazione del tubo.",
+   "url": "https://amitransfer.com/company/",
+   "quote": "AMI Automazione Meccanica Industriale was established in 1978 as a company specialized in the production of special automatic systems. In the following years the company specialized more and more in tube processing || 320 sqm Office area 8500 sqm Production Area || Construction Fences and gates Home equipment Heat exchangers Ladders Automotive"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

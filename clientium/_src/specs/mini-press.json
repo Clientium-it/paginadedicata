@@ -1,0 +1,28 @@
+{
+ "slug": "mini-press",
+ "company": "Mini Press",
+ "first_name": "Roberta",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mini Press produce componenti miniaturizzati per controllare rapidamente le pressioni negli impianti oleodinamici. Qui trova come lavoriamo e cosa potremmo fare per Mini Press.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mini Press.",
+ "evidence": [
+  {
+   "claim": "Mini Press produce componenti miniaturizzati per controllare rapidamente le pressioni negli impianti oleodinamici.",
+   "url": "https://www.minipress.it/",
+   "quote": "Il sistema diagnostico prodotto e commercializzato da Mini Press consiste in una gamma completa di componenti miniaturizzati per un rapido controllo delle pressioni in impianti oleodinamici || 100% Produzione Italiana 2000 Articoli disponibili a magazzino 60 Paesi in cui esportiamo"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

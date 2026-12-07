@@ -1,0 +1,28 @@
+{
+ "slug": "elcat",
+ "company": "Elcat",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elcat progetta e costruisce sistemi di carico automatico su misura per linee di confezionamento alimentare. Qui trova come lavoriamo e cosa potremmo fare per Elcat.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elcat.",
+ "evidence": [
+  {
+   "claim": "Elcat progetta e costruisce sistemi di carico automatico su misura per linee di confezionamento alimentare.",
+   "url": "https://www.elcat.it/",
+   "quote": "Founded in 1996, ELCAT designs and manufactures automated loading systems for food packaging lines. With over 30 years of experience, we specialize in tailor-made solutions for complex production environments. || Our technical team supports customers worldwide with installation, commissioning, remote diagnostics and preventive maintenance programs."
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "g3",
+ "company": "G3",
+ "first_name": "Pierpaolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "G3 progetta e produce macchine e impianti per l'industria della gomma e della plastica. Qui trova come lavoriamo e cosa potremmo fare per G3.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per G3.",
+ "evidence": [
+  {
+   "claim": "G3 progetta e produce macchine e impianti per l'industria della gomma e della plastica.",
+   "url": "https://g3machinery.com/chi-siamo/",
+   "quote": "progettare e produrre macchine ed impianti destinati all’industria della gomma e della plastica grazie all’azienda fondata nel 1953 || Più di 300 macchinari consegnati in più di 20 paesi nel mondo || progettare e produrre macchine ed impianti destinati all’industria della gomma e della plastica"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "tms",
+ "company": "TMS",
+ "first_name": "Giordano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TMS realizza per conto terzi lavorazioni meccaniche di precisione, prototipi e assemblaggio di macchine complete. Qui trova come lavoriamo e cosa potremmo fare per TMS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TMS.",
+ "evidence": [
+  {
+   "claim": "TMS realizza per conto terzi lavorazioni meccaniche di precisione, prototipi e assemblaggio di macchine complete.",
+   "url": "https://www.tms-srl.it/it/",
+   "quote": "operante dai primi anni '90 nel settore delle forniture conto terzi di lavorazioni meccaniche di precisione di componenti speciali , attrezzature, esecuzioni di prototipi e campionature, nonché nell’ assemblaggio di gruppi meccanici e macchine complete || L’azienda si estende su una superficie di 3000 mq , nella quale si concentrano tutte le fasi di ricerca, sviluppo e produzione, impiegando oltre 40 dipendenti || T.M.S. collabora con numerose società leader nel settore del packaging industriale , dell’ automotive , dell’ industria pesante e abbigliamento"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}

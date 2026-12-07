@@ -1,0 +1,28 @@
+{
+ "slug": "velomat",
+ "company": "Velomat",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Velomat progetta e costruisce sistemi chiavi in mano per l'assemblaggio automatico ad alta velocità. Qui trova come lavoriamo e cosa potremmo fare per Velomat.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Velomat.",
+ "evidence": [
+  {
+   "claim": "Velomat progetta e costruisce sistemi chiavi in mano per l'assemblaggio automatico ad alta velocità.",
+   "url": "https://www.velomat.com/",
+   "quote": "Velomat progetta e costruisce con i più elevati standard qualitativi e tecnologici sistemi “chiavi in mano” per l’assemblaggio automatico ad alta velocità"
+  }
+ ],
+ "checked": "2026-12-03 VPS playwright verbatim check (sn5_dwcl3_q3_clean.json)"
+}
