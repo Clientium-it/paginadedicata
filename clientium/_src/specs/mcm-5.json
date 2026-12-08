@@ -1,0 +1,28 @@
+{
+ "slug": "mcm-5",
+ "company": "MCM",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MCM mette a disposizione competenze di carpenteria metallica leggera maturate giorno dopo giorno. Qui trova come lavoriamo e cosa potremmo fare per MCM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MCM.",
+ "evidence": [
+  {
+   "claim": "MCM mette a disposizione competenze di carpenteria metallica leggera maturate giorno dopo giorno.",
+   "url": "https://www.mcm-srl.it/chi-siamo/",
+   "quote": "siamo pronti a mettere a disposizione le nostre competenze di carpenteria metallica leggera, frutto di un’esperienza maturata giorno dopo giorno dal 1993."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4arw.json)"
+}

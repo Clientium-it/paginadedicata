@@ -1,0 +1,28 @@
+{
+ "slug": "dall-era",
+ "company": "Dall'Era",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dall'Era produce particolari complessi e prodotti finiti per diverse applicazioni. Qui trova come lavoriamo e cosa potremmo fare per Dall'Era.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dall'Era.",
+ "evidence": [
+  {
+   "claim": "Dall'Era produce particolari complessi e prodotti finiti per diverse applicazioni.",
+   "url": "https://www.dalleravalerio.com/about-us",
+   "quote": "Founded in 1966 as a specialist in the production of nuts, we now manufacture complex parts and finished products for a variety of applications."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4arw.json)"
+}

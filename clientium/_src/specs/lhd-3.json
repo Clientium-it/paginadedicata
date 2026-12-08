@@ -1,0 +1,28 @@
+{
+ "slug": "lhd-3",
+ "company": "LHD",
+ "first_name": "Yan",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LHD Group opera a livello mondiale ed è specializzata in forche telescopiche e altri dispositivi o sistemi di movimentazione carichi. Qui trova come lavoriamo e cosa potremmo fare per LHD.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LHD.",
+ "evidence": [
+  {
+   "claim": "LHD Group opera a livello mondiale ed è specializzata in forche telescopiche e altri dispositivi o sistemi di movimentazione carichi.",
+   "url": "https://lhdforks.com/",
+   "quote": "LHD Group is a worldwide operating company specialized in Telescopic Forks and other Load Handling Devices or systems."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4arw.json)"
+}
