@@ -1,0 +1,28 @@
+{
+ "slug": "alfa-meccanica-3",
+ "company": "Alfa Meccanica",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alfa Meccanica dal 1975 lavora con alta precisione componenti e assiemi complessi per aeronautica e spazio a Sommariva del Bosco. Qui trova come lavoriamo e cosa potremmo fare per Alfa Meccanica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alfa Meccanica.",
+ "evidence": [
+  {
+   "claim": "Alfa Meccanica dal 1975 lavora con alta precisione componenti e assiemi complessi per aeronautica e spazio a Sommariva del Bosco.",
+   "url": "https://alfameccanicasrl.it/aerospace-company-italy/",
+   "quote": "founded in 1975 by Mr. Pietro Alasia, is a company with a rich tradition spanning five decades in the aerospace industry. Since its inception, it has been at the forefront of high-precision machining for the aerospace sector || Operational Site: Via G. Agnelli, 3 12048 Sommariva del Bosco (CN) ITALY || Alfa Meccanica provides high-value solutions for complex components and assemblies across aeronautical and space applications."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q0_clean.json)"
+}
