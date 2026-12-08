@@ -1,0 +1,28 @@
+{
+ "slug": "fralex",
+ "company": "Fralex",
+ "first_name": "Caroline",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fralex produce nastri adesivi per la distribuzione organizzata su una superficie di 18.000 mq di cui 9.500 coperti. Qui trova come lavoriamo e cosa potremmo fare per Fralex.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fralex.",
+ "evidence": [
+  {
+   "claim": "Fralex produce nastri adesivi per la distribuzione organizzata su una superficie di 18.000 mq di cui 9.500 coperti.",
+   "url": "https://www.fralex.it/chi-siamo/",
+   "quote": "Fralex è divenuta una delle principali aziende produttrici di nastri adesivi per la distribuzione organizzata. || portando l’estensione totale dell’azienda ad una superficie di 18.000 mq totali, di cui 9.500mq coperti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}

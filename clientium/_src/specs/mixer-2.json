@@ -1,0 +1,28 @@
+{
+ "slug": "mixer-2",
+ "company": "Mixer",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mixer produce dal 1996 compound per cavi e vende in oltre 30 paesi con una capacità produttiva di 25.000 tonnellate. Qui trova come lavoriamo e cosa potremmo fare per Mixer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mixer.",
+ "evidence": [
+  {
+   "claim": "Mixer produce dal 1996 compound per cavi e vende in oltre 30 paesi con una capacità produttiva di 25.000 tonnellate.",
+   "url": "https://www.mixercompounds.com/company/",
+   "quote": "today we are a structured company that sells to over 30 countries worldwide, with a production capacity of 25,000 MTons || In 1996 we started producing cable compounds re-designing equipment and formulations according to the raw materials available in a very variable market."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}

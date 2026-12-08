@@ -1,0 +1,28 @@
+{
+ "slug": "ocsa",
+ "company": "OCSA",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OCSA produce ruote dentate, connettori costampati e grandi volumi di imballaggi come le capsule del caffè per automotive e packaging alimentare. Qui trova come lavoriamo e cosa potremmo fare per OCSA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OCSA.",
+ "evidence": [
+  {
+   "claim": "OCSA produce ruote dentate, connettori costampati e grandi volumi di imballaggi come le capsule del caffè per automotive e packaging alimentare.",
+   "url": "https://ocsatec.com/",
+   "quote": "Con la nostra tecnologia e l’automazione dei processi complessi, siamo in grado di offrire componenti di alta precisione e qualità come ruote dentate e connettori costampati. || ci consente di fornire altissimi volumi di imballaggi come, per esempio, le capsule del caffè, rispettando gli standard qualitativi più elevati || Produrre enormi quantità di pezzi in settori come l'Automotive ed il packaging alimentare, impone alla nostra azienda un sistema Qualità rigoroso"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}

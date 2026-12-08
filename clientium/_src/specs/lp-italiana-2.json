@@ -1,0 +1,28 @@
+{
+ "slug": "lp-italiana-2",
+ "company": "LP Italiana",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LP Italiana produce dal 1974 nel suo stabilimento di Milano consumabili per laboratori di microbiologia, chimica clinica e istologia e bottiglie per analisi delle acque. Qui trova come lavoriamo e cosa potremmo fare per LP Italiana.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LP Italiana.",
+ "evidence": [
+  {
+   "claim": "LP Italiana produce dal 1974 nel suo stabilimento di Milano consumabili per laboratori di microbiologia, chimica clinica e istologia e bottiglie per analisi delle acque.",
+   "url": "https://www.lpitaliana.com/",
+   "quote": "Dal 1974 produciamo a Milano consumabili per la diagnostica e bottiglie per le analisi delle acque. || tutti realizzati nel nostro stabilimento di Milano. || Produciamo consumabili e contenitori utilizzati quotidianamente nei laboratori di microbiologia, chimica clinica, istologia e analisi ambientali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}

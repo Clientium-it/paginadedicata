@@ -1,0 +1,28 @@
+{
+ "slug": "cier",
+ "company": "CIER",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CIER ricicla imballaggi post consumo e produce granuli, macinati e film rigido per termoformatura in due stabilimenti a Castelnuovo Vomano. Qui trova come lavoriamo e cosa potremmo fare per CIER.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CIER.",
+ "evidence": [
+  {
+   "claim": "CIER ricicla imballaggi post consumo e produce granuli, macinati e film rigido per termoformatura in due stabilimenti a Castelnuovo Vomano.",
+   "url": "https://www.vomano.com/cier/",
+   "quote": "destinati alle diverse attività di riciclo degli imballaggi post consumo , produzione di Granuli e Macinati e di film rigido destinato alla termoformatura. || CIER conta a Castelnuovo Vomano due stabilimenti situati ad un chilometro di distanza uno dall’altro"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}

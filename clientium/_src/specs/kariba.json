@@ -1,0 +1,28 @@
+{
+ "slug": "kariba",
+ "company": "Kariba",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Kariba progetta e realizza dal 1960 cassette di risciacquo per WC, placche di comando e accessori ed è presente in oltre 30 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Kariba.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Kariba.",
+ "evidence": [
+  {
+   "claim": "Kariba progetta e realizza dal 1960 cassette di risciacquo per WC, placche di comando e accessori ed è presente in oltre 30 Paesi.",
+   "url": "https://www.kariba.it/chi-siamo/",
+   "quote": "Dal 1960 Kariba® progetta e realizza cassette di risciacquo per WC, placche di comando e accessori che hanno contribuito a far conoscere il nostro marchio || Oggi Kariba è presente in oltre 30 Paesi , portando nel mondo la qualità e i valori del vero Made in Italy. || Crediamo nel dialogo continuo e nel rapporto diretto con installatori, progettisti, rivenditori e partner"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}

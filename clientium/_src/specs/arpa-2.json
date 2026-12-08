@@ -1,0 +1,28 @@
+{
+ "slug": "arpa-2",
+ "company": "Arpa",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arpa produce dal 1954 superfici in HPL per interni e design di prodotto, usate in cucine, bagni, hotel, negozi, uffici e trasporti. Qui trova come lavoriamo e cosa potremmo fare per Arpa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Arpa.",
+ "evidence": [
+  {
+   "claim": "Arpa produce dal 1954 superfici in HPL per interni e design di prodotto, usate in cucine, bagni, hotel, negozi, uffici e trasporti.",
+   "url": "https://arpaforinteriors.com/de-DE",
+   "quote": "Seit 1954 stellt Arpa hochwertige HPL-Oberflächen für die Innenraum- und Produktgestaltung her. || Arpa Industriale S.p.A. is a private company under the laws of Italy, whose registered office is at Via Piumati 91, 12042 Bra (CN) || Lassen Sie sich von unserer Auswahl an Fallstudien inspirieren Küche Badezimmer Hotel Ladenbau Büro Messebauprojekte Transport"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}

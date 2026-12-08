@@ -1,0 +1,28 @@
+{
+ "slug": "plastecnic-2",
+ "company": "Plastecnic",
+ "first_name": "Emilia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Plastecnic produce oltre 5.000.000 di vasi all'anno su 30.000 metri quadri a La Valletta Brianza per più di 3.000 clienti nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Plastecnic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Plastecnic.",
+ "evidence": [
+  {
+   "claim": "Plastecnic produce oltre 5.000.000 di vasi all'anno su 30.000 metri quadri a La Valletta Brianza per più di 3.000 clienti nel mondo.",
+   "url": "https://www.plastecnic.com/it/azienda/",
+   "quote": "La sede produttiva di Plastecnic si estende su una superficie di 30.000 metri quadri , vanta una produzione annuale superiore ai 5.000.000 di vasi per più di 3.000 clienti in tutto il mondo . || Sede legale ed operativa: Via Lombardia, 4 - 23888 La Valletta Brianza (LC) - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}

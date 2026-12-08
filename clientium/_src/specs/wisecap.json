@@ -1,0 +1,28 @@
+{
+ "slug": "wisecap",
+ "company": "Wisecap",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Wisecap produce tappi in plastica per bevande in stabilimenti tra Italia, Spagna e Repubblica Ceca, con oltre 12 miliardi di pezzi l'anno. Qui trova come lavoriamo e cosa potremmo fare per Wisecap.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Wisecap.",
+ "evidence": [
+  {
+   "claim": "Wisecap produce tappi in plastica per bevande in stabilimenti tra Italia, Spagna e Repubblica Ceca, con oltre 12 miliardi di pezzi l'anno.",
+   "url": "https://wisecap.eu/history/",
+   "quote": "Wisecap® is a European manufacturer of plastic caps and closures for the beverage industry. The group operates four production plants in three different countries (Italy, Spain and the Czech Republic) producing more than 12 billion caps each year. || The group operates four production plants in three different countries (Italy, Spain and the Czech Republic) || The company's offering includes standard sports caps, as well as extra light, 38mm and 48mm caps for water, soft drinks and the dairy sector."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}
