@@ -1,0 +1,28 @@
+{
+ "slug": "imar-3",
+ "company": "IMAR",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMAR lavora il metallo a Urbino dal 1955 con oltre 100 collaboratori e realizza componenti su disegno per costruttori di macchinari e impianti. Qui trova come lavoriamo e cosa potremmo fare per IMAR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMAR.",
+ "evidence": [
+  {
+   "claim": "IMAR lavora il metallo a Urbino dal 1955 con oltre 100 collaboratori e realizza componenti su disegno per costruttori di macchinari e impianti.",
+   "url": "https://imarsrl.com/azienda/",
+   "quote": "Lavoriamo il metallo a Urbino dal 1955. Oggi siamo oltre 100 collaboratori e collaboratrici, con un ufficio tecnico e un ufficio di sviluppo software interni || da novembre 2025 anche Carletti Srl di Fano fa parte di IMAR. A Canavaccio abbiamo 20.000 mq di superficie, 8.800 coperti per la produzione || Costruttori di macchinari e impianti componenti su disegno Arredo per saloni di parrucchieri ed estetica strutture e componenti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q0_clean.json)"
+}

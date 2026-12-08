@@ -1,0 +1,28 @@
+{
+ "slug": "secom-service",
+ "company": "Secom Service",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Secom Service fa montaggio e manutenzione meccanica di impianti petrolchimici e costruisce strutture offshore con due officine per la prefabbricazione del piping. Qui trova come lavoriamo e cosa potremmo fare per Secom Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Secom Service.",
+ "evidence": [
+  {
+   "claim": "Secom Service fa montaggio e manutenzione meccanica di impianti petrolchimici e costruisce strutture offshore con due officine per la prefabbricazione del piping.",
+   "url": "http://secomservicesrl.it/Azienda.html",
+   "quote": "opera principalmente nei settori di montaggio e manutenzione meccaniche di impianti petrol-chimici, nella costruzione di strutture off-shore. || La SECOM SERVICESrl dispone di due officine posizionate all'interno degli stabilimenti, attrezzate per l'esecuzione di opere di prefabbricazione del piping per qualsiasi acciaio speciale (inox, duplex,P91, P22) e carpenterie medio pesanti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q0_clean.json)"
+}

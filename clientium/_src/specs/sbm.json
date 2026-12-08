@@ -1,0 +1,28 @@
+{
+ "slug": "sbm",
+ "company": "SBM",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SBM posa facciate continue dalla sede in Brianza con un organico medio di 180 persone tra Italia, Francia, Lussemburgo e Svizzera. Qui trova come lavoriamo e cosa potremmo fare per SBM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SBM.",
+ "evidence": [
+  {
+   "claim": "SBM posa facciate continue dalla sede in Brianza con un organico medio di 180 persone tra Italia, Francia, Lussemburgo e Svizzera.",
+   "url": "https://www.sbmitaly.it/",
+   "quote": "di posa con sede in Brianza che opera nel settore delle facciate continue || Oggi contiamo un organico medio di 180 persone, distribuite in Italia, Francia, Lussemburgo e Svizzera"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q0_clean.json)"
+}
