@@ -1,0 +1,28 @@
+{
+ "slug": "cmp-2",
+ "company": "CMP",
+ "first_name": "Erjon",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CMP da oltre 40 anni progetta, produce e installa sistemi per serramenti e facciate continue per uso industriale e civile su 5.000 mq a Osimo. Qui trova come lavoriamo e cosa potremmo fare per CMP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CMP.",
+ "evidence": [
+  {
+   "claim": "CMP da oltre 40 anni progetta, produce e installa sistemi per serramenti e facciate continue per uso industriale e civile su 5.000 mq a Osimo.",
+   "url": "https://www.cmp-italy.com/azienda-cmp-infissi-osimo/",
+   "quote": "La nostra azienda, da oltre 40 anni , progetta, produce ed installa sistemi per serramenti e facciate continue trasparenti ad uso industriale e civile. || La nostra sede, collocata nel distretto produttivo del metalmeccanico di Osimo, si sviluppa su una superﬁcie di 5.000 mq"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}

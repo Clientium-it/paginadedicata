@@ -1,0 +1,28 @@
+{
+ "slug": "gima-2",
+ "company": "Gima",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gima fa contract manufacturing meccanico, elettrico ed elettronico con tre stabilimenti tra Bergamo e Cremona per medicale, aerospazio, difesa e automazione. Qui trova come lavoriamo e cosa potremmo fare per Gima.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gima.",
+ "evidence": [
+  {
+   "claim": "Gima fa contract manufacturing meccanico, elettrico ed elettronico con tre stabilimenti tra Bergamo e Cremona per medicale, aerospazio, difesa e automazione.",
+   "url": "https://www.gima-srl.it/",
+   "quote": "GIMA GROUP è una consolidata realtà produttiva costituita da tre Società ubicate tra le province di Bergamo e Cremona. Siamo un vero e proprio Partner di riferimento nel Contract Manufacturing meccanico, elettrico ed elettronico. || Produce tutta la componentistica meccanica nello stabilimento principale di Fara Gera d’Adda e le schede elettroniche nello stabilimento Corel di Rivolta D’Adda, mentre un terzo stabilimento è dedicato ad assemblaggi e magazzino. || Settori Medicale Aereospaziale/Difesa Industriale Automazione"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}

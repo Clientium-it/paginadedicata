@@ -1,0 +1,28 @@
+{
+ "slug": "zinco",
+ "company": "Zinco Group",
+ "first_name": "Paulyves",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Zinco Group produce sistemi camino a parete singola e doppia in un opificio di 40.000 mq, di cui 12.500 coperti. Qui trova come lavoriamo e cosa potremmo fare per Zinco Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Zinco Group.",
+ "evidence": [
+  {
+   "claim": "Zinco Group produce sistemi camino a parete singola e doppia in un opificio di 40.000 mq, di cui 12.500 coperti.",
+   "url": "https://www.zincogroup.com/it/la-nostra-storia",
+   "quote": "specializzata nella produzione di Sistemi Camino a parete singola e doppia. L’Azienda esplica le proprie attività di trasformazione in un opificio industriale, la cui superficie stimata è di 40.000 mq, dei quali 12.500 mq sono completamente coperti. || un opificio industriale, la cui superficie stimata è di 40.000 mq, dei quali 12.500 mq sono completamente coperti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}

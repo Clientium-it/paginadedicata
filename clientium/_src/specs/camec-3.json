@@ -1,0 +1,28 @@
+{
+ "slug": "camec-3",
+ "company": "CAMEC",
+ "first_name": "Loris",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CAMEC dal 1993 progetta impianti chiavi in mano per il riciclaggio dei rifiuti e sistemi di movimentazione industriale, con una sede in Spagna. Qui trova come lavoriamo e cosa potremmo fare per CAMEC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CAMEC.",
+ "evidence": [
+  {
+   "claim": "CAMEC dal 1993 progetta impianti chiavi in mano per il riciclaggio dei rifiuti e sistemi di movimentazione industriale, con una sede in Spagna.",
+   "url": "https://www.camec.net/",
+   "quote": "DAL 1993 PROGETTIAMO. REALIZZIAMO. GARANTIAMO. Impianti chiavi in mano e macchine per il riciclaggio dei rifiuti e la movimentazione industriale. || apertura della sede in Spagna che supporta non solo il territorio locale, ma anche il mercato portoghese e di tutta l’America Latina || CAMEC progetta e realizza sistemi di movimentazione per l’industria chimica, farmaceutica, alimentare e del beverage."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "unimet",
+ "company": "Unimet",
+ "first_name": "Konrad",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Unimet lavora il metallo dal 1975 a Campo Tures con produzione in serie di lamiera e costruzione di cassoni. Qui trova come lavoriamo e cosa potremmo fare per Unimet.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Unimet.",
+ "evidence": [
+  {
+   "claim": "Unimet lavora il metallo dal 1975 a Campo Tures con produzione in serie di lamiera e costruzione di cassoni.",
+   "url": "https://www.unimet.it/",
+   "quote": "fondata nel 1975 sotto il nome \"fabbro Ausserhofer\". Effettiamo qualisiasi tipo di lavorazione del metallo e ci siamo specializzati in particolar modo nella produzione in serie di lavorazione di lamiera e nella costruzione di cassoni. || Unimet SRL Molini Zona Industriale 1 I-39032 Campo Tures"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}

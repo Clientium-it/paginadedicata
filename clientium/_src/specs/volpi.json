@@ -1,0 +1,28 @@
+{
+ "slug": "volpi",
+ "company": "Volpi",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Volpi costruisce pompe irroratrici dal 1879 a Casalromano, con la linea Giulivo per gli hobbisti e Olytech per i professionisti. Qui trova come lavoriamo e cosa potremmo fare per Volpi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Volpi.",
+ "evidence": [
+  {
+   "claim": "Volpi costruisce pompe irroratrici dal 1879 a Casalromano, con la linea Giulivo per gli hobbisti e Olytech per i professionisti.",
+   "url": "https://www.volpioriginale.it/azienda/",
+   "quote": "Fondata nel 1879 per la realizzazione di pompe irroratrici a zaino, la Davide e Luigi Volpi Spa ha ampliato nel corso dei decenni la propria gamma di prodotti || 1879 Inizia la costruzione di pompe irroratrici a Casalromano. || sia essa dei piccoli produttori e degli hobbisti -con la linea Giulivo ; sia essa professionale con la linea Olytech"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}
