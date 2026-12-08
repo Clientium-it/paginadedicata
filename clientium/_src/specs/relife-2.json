@@ -1,0 +1,28 @@
+{
+ "slug": "relife-2",
+ "company": "ReLife",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ReLife si occupa del recupero di rifiuti solidi urbani e speciali non pericolosi. Qui trova come lavoriamo e cosa potremmo fare per ReLife.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ReLife.",
+ "evidence": [
+  {
+   "claim": "ReLife si occupa del recupero di rifiuti solidi urbani e speciali non pericolosi.",
+   "url": "https://relifegroup.com/",
+   "quote": "Le attività del Gruppo ReLife sono diversificate per il recupero di quasi 1.000.000 di tonnellate all’anno di rifiuti solidi urbani e speciali non pericolosi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snpkrw.json)"
+}
