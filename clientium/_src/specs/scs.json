@@ -1,0 +1,28 @@
+{
+ "slug": "scs",
+ "company": "SCS",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SCS produce dal 1981 stampi industriali e lavorazioni di precisione per aziende italiane e internazionali, dal 1998 in una sede di 8000 mq. Qui trova come lavoriamo e cosa potremmo fare per SCS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SCS.",
+ "evidence": [
+  {
+   "claim": "SCS produce dal 1981 stampi industriali e lavorazioni di precisione per aziende italiane e internazionali, dal 1998 in una sede di 8000 mq.",
+   "url": "https://www.scsstampi.eu/about/",
+   "quote": "Dal 1981 SCS Srl opera nella produzione di stampi industriali e nella realizzazione di lavorazioni meccaniche di precisione destinati a aziende italiane e internazionali. || L’azienda continua a crescere e nel 1998 si trasferisce in una nuova sede operativa di 8000 mq dal design innovativo e rivoluzionario."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "tecno3",
+ "company": "Tecno3",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecno3 produce in media 3000 nuovi articoli al mese tra prodotti finiti e componenti, su 4400 mq con più di 60 addetti. Qui trova come lavoriamo e cosa potremmo fare per Tecno3.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecno3.",
+ "evidence": [
+  {
+   "claim": "Tecno3 produce in media 3000 nuovi articoli al mese tra prodotti finiti e componenti, su 4400 mq con più di 60 addetti.",
+   "url": "https://tecno3hc.com/",
+   "quote": "Ogni mese produciamo infatti mediamente 3000 nuovi articoli tra prodotti finiti e componenti. || Nel 2016 la riorganizzazione di produzione e magazzino porta Tecno3 ad una superficie utile di 4400 mq, con più di 60 addetti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}
