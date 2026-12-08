@@ -1,0 +1,28 @@
+{
+ "slug": "edilcass",
+ "company": "Edilcass",
+ "first_name": "Pietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Edilcass porta sul mercato cassonetti a scomparsa dal 1979 e li produce nella sede di Locorotondo. Qui trova come lavoriamo e cosa potremmo fare per Edilcass.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Edilcass.",
+ "evidence": [
+  {
+   "claim": "Edilcass porta sul mercato cassonetti a scomparsa dal 1979 e li produce nella sede di Locorotondo.",
+   "url": "https://www.edilcass.it/",
+   "quote": "La nostra esperienza nei cassonetti a scomparsa inizia nel 1979, anno in cui EDILCASS ha iniziato a portare questi sistemi sul mercato. || Sede produttiva (Produzione) Via Michele Lisi, 5-7 – 70010 Locorotondo (BA) – ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q2_clean.json)"
+}

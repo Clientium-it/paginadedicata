@@ -1,0 +1,28 @@
+{
+ "slug": "ifis",
+ "company": "IFIS",
+ "first_name": "Pasquale",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IFIS produce a Marcianise filati in polipropilene per agricoltura e corde navali dal 1973 e film cast per il packaging alimentare dal 1999. Qui trova come lavoriamo e cosa potremmo fare per IFIS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IFIS.",
+ "evidence": [
+  {
+   "claim": "IFIS produce a Marcianise filati in polipropilene per agricoltura e corde navali dal 1973 e film cast per il packaging alimentare dal 1999.",
+   "url": "https://www.ifisspa.com/chi-siamo/",
+   "quote": "Nel 1973 abbiamo iniziato a produrre filati in polipropilene per l’agricoltura e per le corde navali, mentre nel 1999, per rispondere alle esigenze del mercato, è iniziata la produzione di film cast polipropilene per il packaging alimentare. || 81025 Zona Industriale Marcianise Sud (CE) || SETTORI DI APPLICAZIONE Agricoltura Navale Industria Packaging"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q2_clean.json)"
+}
