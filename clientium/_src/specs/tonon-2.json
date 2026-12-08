@@ -1,0 +1,28 @@
+{
+ "slug": "tonon-2",
+ "company": "Tonon",
+ "first_name": "Eric",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tonon dal 1946 costruisce strutture per l'industria alimentare e ha filiali di vendita in Asia, nei Paesi Bassi e negli Stati Uniti. Qui trova come lavoriamo e cosa potremmo fare per Tonon.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tonon.",
+ "evidence": [
+  {
+   "claim": "Tonon dal 1946 costruisce strutture per l'industria alimentare e ha filiali di vendita in Asia, nei Paesi Bassi e negli Stati Uniti.",
+   "url": "https://www.tonon.com/azienda/",
+   "quote": "Nel 1946 Marino Tonon, Fondatore dell’attuale Tonon Srl, decise di abbandonare il settore della carpenteria generica per specializzarsi in strutture specificatamente rivolte all’alimentare || nel 2012 venne aperta una nuova filiale di vendita in Asia e, dopo solo due anni, nel 2014 una nuova filiale europea nei Paesi Bassi. L’anno successivo, nel 2015, venne aperta una filiale di vendita negli Stati Uniti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

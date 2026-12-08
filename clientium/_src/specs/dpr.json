@@ -1,0 +1,28 @@
+{
+ "slug": "dpr",
+ "company": "DPR",
+ "first_name": "Manuel",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DPR da oltre 20 anni progetta e produce macchine per etichettatura e finitura digitale, con sede a Milano e hub in Florida e a Dubai. Qui trova come lavoriamo e cosa potremmo fare per DPR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DPR.",
+ "evidence": [
+  {
+   "claim": "DPR da oltre 20 anni progetta e produce macchine per etichettatura e finitura digitale, con sede a Milano e hub in Florida e a Dubai.",
+   "url": "https://dpr-srl.it/en/company.html",
+   "quote": "For over 20 years, DPR has been designing and manufacturing premium labeling and digital finishing solutions for customers worldwide. || With headquarters in Milan (Italy) and operational hubs in Florida (USA) and Dubai (UAE), we combine Italian engineering with a global distribution network || to help label converters, printers, manufacturers and OEM partners increase productivity with reliable, intuitive and long-lasting equipment."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "swedlinghaus",
+ "company": "Swedlinghaus",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Swedlinghaus progetta e produce macchine alimentari per ristorazione e GDO e distribuisce i suoi prodotti in più di 50 paesi. Qui trova come lavoriamo e cosa potremmo fare per Swedlinghaus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Swedlinghaus.",
+ "evidence": [
+  {
+   "claim": "Swedlinghaus progetta e produce macchine alimentari per ristorazione e GDO e distribuisce i suoi prodotti in più di 50 paesi.",
+   "url": "https://www.swedlinghaus.com/",
+   "quote": "Swedlinghaus progetta,sviluppa e produce macchine alimentari per la ristorazione e GDO || Swedlinghaus distribuisce i suoi prodotti in piu di 50 paesi || Ristoranti, Gastronomie, Rosticcerie, Alimentari, Supermercati, Catene alimentari."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

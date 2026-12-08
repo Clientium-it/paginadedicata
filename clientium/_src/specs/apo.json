@@ -1,0 +1,28 @@
+{
+ "slug": "apo",
+ "company": "APO",
+ "first_name": "Gabriele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "APO distribuisce componenti oleodinamici e pneumatici e progetta centrali oleodinamiche e sistemi di trasporto, con sedi a Casalecchio di Reno e Parma. Qui trova come lavoriamo e cosa potremmo fare per APO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per APO.",
+ "evidence": [
+  {
+   "claim": "APO distribuisce componenti oleodinamici e pneumatici e progetta centrali oleodinamiche e sistemi di trasporto, con sedi a Casalecchio di Reno e Parma.",
+   "url": "https://apo.it/it/about-us",
+   "quote": "Siamo distributori di componenti oleodinamici, pneumatici, azionamenti e controlli elettrici, sistemi trasporto lineare e profilato d’alluminio. Progettiamo e costruiamo centrali oleodinamiche, sistemi pneumatici e sistemi di trasporto || Sedi operative Via Guido Rossa 94 40033 Casalecchio di Reno(BO) Tel. 051 590772 Fax 051 593837 e-Mail: apo@apo.it Via Franklin, 31 – Blocco A/11 43100 Parma"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

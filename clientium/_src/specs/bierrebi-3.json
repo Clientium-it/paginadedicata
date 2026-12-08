@@ -1,0 +1,28 @@
+{
+ "slug": "bierrebi-3",
+ "company": "Bierrebi",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bierrebi costruisce dal 1963 macchine per il taglio dei tessuti, con oltre 4000 macchine installate in 42 Paesi e una sede a Greenville. Qui trova come lavoriamo e cosa potremmo fare per Bierrebi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bierrebi.",
+ "evidence": [
+  {
+   "claim": "Bierrebi costruisce dal 1963 macchine per il taglio dei tessuti, con oltre 4000 macchine installate in 42 Paesi e una sede a Greenville.",
+   "url": "https://www.bierrebi.com/it/",
+   "quote": "Ci occupiamo di realizzare macchinari per il taglio di tessuti da diversi anni e operiamo in questo settore dal 1963 . 62 Anni di esperienza 42 Paesi Presenza nel mondo + 4000 Macchine installate || 1997 Rileva il distributore americano e crea bierrebi International con sede a Greenville, nel South Carolina."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

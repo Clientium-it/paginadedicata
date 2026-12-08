@@ -1,0 +1,28 @@
+{
+ "slug": "gsr",
+ "company": "GSR",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GSR costruisce dal 1992 macchinari, accessori e ricambi per la pressatura del cacao a Calolziocorte, in provincia di Lecco. Qui trova come lavoriamo e cosa potremmo fare per GSR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GSR.",
+ "evidence": [
+  {
+   "claim": "GSR costruisce dal 1992 macchinari, accessori e ricambi per la pressatura del cacao a Calolziocorte, in provincia di Lecco.",
+   "url": "https://www.gsr.it/butter-press-machine/",
+   "quote": "Since 1992 GSR has established itself in the market as manufacturer of machineries, accessories and spare parts for cocoa pressing processes.Our company is located in the province of Lecco || Corso Europa 93 - 23801 Calolziocorte (LC) - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

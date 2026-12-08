@@ -1,0 +1,28 @@
+{
+ "slug": "negri-2",
+ "company": "Negri",
+ "first_name": "Evelina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Negri produce a Campitello di Marcaria arieggiatori, biotrituratori e aspiratori di foglie per la cura del verde. Qui trova come lavoriamo e cosa potremmo fare per Negri.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Negri.",
+ "evidence": [
+  {
+   "claim": "Negri produce a Campitello di Marcaria arieggiatori, biotrituratori e aspiratori di foglie per la cura del verde.",
+   "url": "https://negri-bio.com/de",
+   "quote": "Vertikutierer Sie beseitigen das Moos am Rasen, indem sie die Graswurzeln lichten. Biohäcksler - Holzhäcksler Sie zerkleinern den Baumschnitt von Grünflächen. Laubsauger Sie saugen Blätter und leichte Abfälle vom Boden auf. || Negri S.R.L. Via Motella, 33 - Eingang: Strada Provinciale 56 46010 Campitello di Marcaria - Mantova, Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

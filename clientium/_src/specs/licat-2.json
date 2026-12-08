@@ -1,0 +1,28 @@
+{
+ "slug": "licat-2",
+ "company": "Licat",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Licat produce dal 1961 ingranaggi, cremagliere e riduttori a gioco zero a Orbassano con due unità produttive per i settori industriale, militare, ferroviario ed energetico. Qui trova come lavoriamo e cosa potremmo fare per Licat.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Licat.",
+ "evidence": [
+  {
+   "claim": "Licat produce dal 1961 ingranaggi, cremagliere e riduttori a gioco zero a Orbassano con due unità produttive per i settori industriale, militare, ferroviario ed energetico.",
+   "url": "https://www.licat-ingranaggi.it/chi-siamo/",
+   "quote": "Licat produce ingranaggi, ingranaggi elicoidali, cremagliere e pignoni a denti dritti ed elicoidali, calibri di assemblaggio, riduttori a gioco zero, powerbox. || ubicato nel Comune di Orbassano e composto di due unità produttive comunicanti, l’una appositamente dedicata alla produzione di sistemi standard di trasmissione lineare di alta precisione, l’altra dedicata specificatamente alle lavorazioni speciali a disegno. || LICAT, dal 1961 azienda rinomata nel settore della trasmissione di potenza per i settori industriale, militare, ferroviario, energetico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ram",
+ "company": "RAM",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RAM costruisce a Schio macchinari e attrezzature professionali per panifici, pasticcerie e pizzerie con uno staff dalla competenza più che trentennale. Qui trova come lavoriamo e cosa potremmo fare per RAM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RAM.",
+ "evidence": [
+  {
+   "claim": "RAM costruisce a Schio macchinari e attrezzature professionali per panifici, pasticcerie e pizzerie con uno staff dalla competenza più che trentennale.",
+   "url": "https://www.ramsrl.eu/azienda/",
+   "quote": "La ditta RAM può contare su uno staff che vanta una competenza più che trentennale nel campo della fabbricazione di macchinari per la panificazione , pasticceria e pizzeria . || Via Piemonte, 9 - 36015 Schio (Vicenza) - Italia || ATTREZZATURE PROFESSIONALI per panifici, pasticcerie e pizzerie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "picchi",
+ "company": "Picchi",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Picchi costruisce dal 1958 macchine transfer e centri di lavoro CNC e ha una quota di export di circa il 70%. Qui trova come lavoriamo e cosa potremmo fare per Picchi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Picchi.",
+ "evidence": [
+  {
+   "claim": "Picchi costruisce dal 1958 macchine transfer e centri di lavoro CNC e ha una quota di export di circa il 70%.",
+   "url": "https://www.picchimachines.com/",
+   "quote": "Picchi Company was founded in 1958 , and it is one of the most traditional Italian companies in the manufacturing of Transfer Machines and CNC Machining Centers. || the commercial network, which is present in the most developed markets, has consolidated an export share of about 70%. || Applications Our products offer productivity and operational flexibility Automotive Appliance Electrotechnic Railway Thermotechnic Locks Fittings and Valves"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}
