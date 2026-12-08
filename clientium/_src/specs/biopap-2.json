@@ -1,0 +1,28 @@
+{
+ "slug": "biopap-2",
+ "company": "Biopap",
+ "first_name": "Michelangelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Biopap produce contenitori per ristorazione collettiva, industria alimentare, delivery e catering aereo e ferroviario con 3 siti e capacità per 100 milioni l'anno. Qui trova come lavoriamo e cosa potremmo fare per Biopap.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Biopap.",
+ "evidence": [
+  {
+   "claim": "Biopap produce contenitori per ristorazione collettiva, industria alimentare, delivery e catering aereo e ferroviario con 3 siti e capacità per 100 milioni l'anno.",
+   "url": "https://www.biopap.com/chi-siamo/",
+   "quote": "Con questa ulteriore espansione abbiamo raggiunto i 100 milioni di contenitori anno di capacità produttiva con la possibilità di una ulteriore crescita a 175 Milioni di contenitori anno. || BIOPAP S.r.l. Società Benefit oggi è composta da 3 Siti completamente indipendenti ma vicini || Operiamo dalla ristorazione collettiva, all’industria alimentare, dalla delivery al banco gastronomia della GdO, nel catering aereo e ferroviario."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}

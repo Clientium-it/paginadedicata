@@ -1,0 +1,28 @@
+{
+ "slug": "niederwieser-5",
+ "company": "Niederwieser",
+ "first_name": "Manfred",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Niederwieser produce oltre 300 milioni di buste sottovuoto all'anno dai suoi siti produttivi in Italia e Germania. Qui trova come lavoriamo e cosa potremmo fare per Niederwieser.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Niederwieser.",
+ "evidence": [
+  {
+   "claim": "Niederwieser produce oltre 300 milioni di buste sottovuoto all'anno dai suoi siti produttivi in Italia e Germania.",
+   "url": "https://www.niederwiesergroup.com/about",
+   "quote": "With over 300 million vacuum pouches produced each year, we handle large volumes smoothly so you can focus on growing your business. || From our production sites in Italy and Germany, we deliver packaging that’s consistent, reliable and built to meet your real-world needs"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}

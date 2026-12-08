@@ -1,0 +1,28 @@
+{
+ "slug": "offmar-2",
+ "company": "Offmar",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Offmar nasce nel 1973 in un garage ad Arignano e dal 1976 produce macchine per buste imbottite. Qui trova come lavoriamo e cosa potremmo fare per Offmar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Offmar.",
+ "evidence": [
+  {
+   "claim": "Offmar nasce nel 1973 in un garage ad Arignano e dal 1976 produce macchine per buste imbottite.",
+   "url": "https://www.offmar.it/azienda/",
+   "quote": "1973 In un garage ad Arignano nasce la Offmar S.r.l. 1976 Dal garage si passa ad un capannone. Viene lanciato il primo modello di macchina per buste imbottite. || Offmar srl Borgo Valentino, 1 10020 Arignano (TO) - Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}

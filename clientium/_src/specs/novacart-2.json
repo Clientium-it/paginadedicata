@@ -1,0 +1,28 @@
+{
+ "slug": "novacart-2",
+ "company": "Novacart",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Novacart fabbrica prodotti in carta e cartoncino per la cottura in forno per industria alimentare e grande distribuzione in oltre ottanta paesi. Qui trova come lavoriamo e cosa potremmo fare per Novacart.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Novacart.",
+ "evidence": [
+  {
+   "claim": "Novacart fabbrica prodotti in carta e cartoncino per la cottura in forno per industria alimentare e grande distribuzione in oltre ottanta paesi.",
+   "url": "https://www.novacart.com/it/soluzioni-servizi",
+   "quote": "Novacart è leader mondiale nella fabbricazione di prodotti in carta e cartoncino per la cottura in forno degli alimenti e dispone di intere linee di articoli dedicati alla presentazione. || Ci troviamo in oltre ottanta paesi del mondo con rappresentanti locali e un’efficiente rete di distribuzione capillare. || offrendo soluzioni e servizi mirati per l’industria alimentare, per i professionisti del settore e per la grande distribuzione."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}

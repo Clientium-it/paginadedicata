@@ -1,0 +1,28 @@
+{
+ "slug": "abar-2",
+ "company": "ABAR",
+ "first_name": "Renato",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ABAR supporta l'industria farmaceutica con stabilimenti di 24.000 metri quadri a San Giuliano Milanese e controlli su ogni fase della produzione. Qui trova come lavoriamo e cosa potremmo fare per ABAR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ABAR.",
+ "evidence": [
+  {
+   "claim": "ABAR supporta l'industria farmaceutica con stabilimenti di 24.000 metri quadri a San Giuliano Milanese e controlli su ogni fase della produzione.",
+   "url": "https://www.abarspa.com/",
+   "quote": "Supportiamo l'industria farmaceutica attraverso processi strutturati, standard rigorosi e un sistema di controlli che accompagna ogni fase della produzione. || I nostri stabilimenti, che si estendono su un'area complessiva di 24.000 m² a San Giuliano Milanese (Milano), si trovano in una posizione strategica rispetto ai principali collegamenti logistici nazionali ed europei."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}

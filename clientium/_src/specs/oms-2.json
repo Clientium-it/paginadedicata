@@ -1,0 +1,28 @@
+{
+ "slug": "oms-2",
+ "company": "OMS",
+ "first_name": "Gian Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OMS produce macchine e soluzioni di fine linea per laterizi, ceramica, legno, pannelli isolanti e cartongesso, con oltre 350 persone in 12 sedi nel mondo. Qui trova come lavoriamo e cosa potremmo fare per OMS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OMS.",
+ "evidence": [
+  {
+   "claim": "OMS produce macchine e soluzioni di fine linea per laterizi, ceramica, legno, pannelli isolanti e cartongesso, con oltre 350 persone in 12 sedi nel mondo.",
+   "url": "https://oms-group.com/",
+   "quote": "Thanks to the commitment of over 350 employees, in 12 branches around the world, we are global leaders in the production of end-of-line packaging solutions and machines. || in 12 branches around the world || Bricks & Roof tiles Clay, concrete Construction Insulating panels, plasterboard, rock wool Ceramic Tiles, slabs, sanitaryware Wood Timber, panels"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}

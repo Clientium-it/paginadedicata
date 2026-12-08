@@ -1,0 +1,28 @@
+{
+ "slug": "siapi",
+ "company": "SIAPI",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIAPI dal 1992 produce a San Vendemiano soffiatrici lineari per contenitori in PET, con oltre 900 macchine installate nei cinque continenti. Qui trova come lavoriamo e cosa potremmo fare per SIAPI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIAPI.",
+ "evidence": [
+  {
+   "claim": "SIAPI dal 1992 produce a San Vendemiano soffiatrici lineari per contenitori in PET, con oltre 900 macchine installate nei cinque continenti.",
+   "url": "https://www.siapi.it/informazioni-sullazienda/",
+   "quote": "Fondata nel 1992, SIAPI progetta, produce e commercializza in tutto il mondo macchine per il soffiaggio lineare a due stadi per contenitori in PET. Tutte le macchine e gli stampi sono prodotti a San Vendemiano, in Italia || La presenza capillare di SIAPI in tutti i cinque continenti è testimoniata da una base installata di oltre 900 macchine. || SIAPI è diventata partner dei principali attori nei settori food & beverage e chimico."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "masterpack-3",
+ "company": "Masterpack",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Masterpack è un'azienda familiare fondata nel 1988 che produce imballaggi flessibili in due stabilimenti italiani, con ricerca e sviluppo interni. Qui trova come lavoriamo e cosa potremmo fare per Masterpack.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Masterpack.",
+ "evidence": [
+  {
+   "claim": "Masterpack è un'azienda familiare fondata nel 1988 che produce imballaggi flessibili in due stabilimenti italiani, con ricerca e sviluppo interni.",
+   "url": "https://www.masterpack.it/",
+   "quote": "Masterpack, fondata nel 1988 da Claudio Binda, è un’azienda a conduzione familiare specializzata nella produzione di imballaggi flessibili. || I nostri prodotti sono orgogliosamente fatti in Italia, con tutta la produzione, ricerca e sviluppo effettuati internamente. Queste attività sono interamente svolte nei nostri due stabilimenti italiani dedicati."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}
