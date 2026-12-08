@@ -1,0 +1,28 @@
+{
+ "slug": "olmas",
+ "company": "Olmas",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Olmas progetta e costruisce dal 1960 impianti su misura per tubi corrugati in plastica, con oltre 2500 corrugatori consegnati in 5 continenti. Qui trova come lavoriamo e cosa potremmo fare per Olmas.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Olmas.",
+ "evidence": [
+  {
+   "claim": "Olmas progetta e costruisce dal 1960 impianti su misura per tubi corrugati in plastica, con oltre 2500 corrugatori consegnati in 5 continenti.",
+   "url": "https://www.olmas.com/about/",
+   "quote": "Since 1960, OLMAS design and manufactures customized plants to produce corrugated and flexible plastic pipes. || To date, OLMAS has produced over 2500 corrugators and more than 200.000 molds, delivering equipment to 5 continents"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}
