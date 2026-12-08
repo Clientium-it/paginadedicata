@@ -1,0 +1,28 @@
+{
+ "slug": "stm-7",
+ "company": "STM",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "STM progetta e fornisce nastri trasportatori per la movimentazione di materiali sfusi e produce componenti automotive, con sede operativa a Tito Scalo. Qui trova come lavoriamo e cosa potremmo fare per STM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per STM.",
+ "evidence": [
+  {
+   "claim": "STM progetta e fornisce nastri trasportatori per la movimentazione di materiali sfusi e produce componenti automotive, con sede operativa a Tito Scalo.",
+   "url": "https://www.stm.group/en/",
+   "quote": "STM specializes in the engineering and supply of belt conveyor systems for bulk materials handling facilities. || Sede legale: Via Posillipo, 9 - Napoli (NA) Sede Operativa: Area Industriale snc 85050, Tito Scalo (Potenza), Italy || belt conveyor systems for bulk materials handling facilities. It provides worldwide innovative integrated solutions in order to increase efficiency, reliability and cost savings for its customers’ production processes. 02. Components STM Components is a company division of designs, engineering and manufacturing of components for the automotive sector."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}

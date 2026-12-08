@@ -1,0 +1,28 @@
+{
+ "slug": "dfm",
+ "company": "DFM",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DFM dal 1979 produce a Monterotondo le reti plissettate che ha brevettato, lavorandole con macchine plissettatrici. Qui trova come lavoriamo e cosa potremmo fare per DFM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DFM.",
+ "evidence": [
+  {
+   "claim": "DFM dal 1979 produce a Monterotondo le reti plissettate che ha brevettato, lavorandole con macchine plissettatrici.",
+   "url": "https://sharknet.it/azienda/",
+   "quote": "Fondata nel 1979, oltre ad aver brevettato le reti plissettate, frutto di un’idea innovativa, l’azienda ha incrementato la propria produttività, grazie all’idea di elaborare i propri prodotti tramite l’utilizzo di macchine plissettatrici || DFM srl - Via Leonardo da Vinci, 60 00015 Monterotondo Scalo (RM) Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}

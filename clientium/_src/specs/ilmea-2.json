@@ -1,0 +1,28 @@
+{
+ "slug": "ilmea-2",
+ "company": "Ilmea",
+ "first_name": "Nico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ilmea progetta e costruisce a Nardò attrezzature per la pesca per cantieri navali in Italia e all'estero, armatori e cooperative. Qui trova come lavoriamo e cosa potremmo fare per Ilmea.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ilmea.",
+ "evidence": [
+  {
+   "claim": "Ilmea progetta e costruisce a Nardò attrezzature per la pesca per cantieri navali in Italia e all'estero, armatori e cooperative.",
+   "url": "https://www.ilmea.it/",
+   "quote": "ILMEA progetta e costruisce attrezzature per il settore della pesca, che fornisce a cantieri navali in italia e all’estero, ad armatori e cooperative. || Via Q. A. Pisanò, 2 - 73048 Boncore – Nardò (Le) || che fornisce a cantieri navali in italia e all’estero, ad armatori e cooperative."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}

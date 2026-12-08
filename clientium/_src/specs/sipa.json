@@ -1,0 +1,28 @@
+{
+ "slug": "sipa",
+ "company": "SIPA",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIPA progetta e produce minuteria metallica, plastica e rondelle a catalogo e su disegno a San Pietro di Rosà per ferramenta, costruzioni in legno ed edilizia. Qui trova come lavoriamo e cosa potremmo fare per SIPA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIPA.",
+ "evidence": [
+  {
+   "claim": "SIPA progetta e produce minuteria metallica, plastica e rondelle a catalogo e su disegno a San Pietro di Rosà per ferramenta, costruzioni in legno ed edilizia.",
+   "url": "https://www.sipaitalia.it/",
+   "quote": "SIPA progetta e produce internamente minuteria metallica, minuteria plastica e rondelle, a catalogo e su disegno, in provincia di Vicenza. || SIPA S.R.L. Via dell’Artigianato, 16/18/20 – 36027 San Pietro di Rosà (VI) || Ferramenta Minuteria e rondelle per ferramenta e grossisti. Costruzioni in legno Componenti metallici e rondelle per strutture in legno resistenti e sicure. Edilizia Articoli per fissaggio, distanziatori e accessori per cantieri e imprese edili."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q2_clean.json)"
+}
