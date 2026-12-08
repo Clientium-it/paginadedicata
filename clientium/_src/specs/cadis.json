@@ -1,0 +1,28 @@
+{
+ "slug": "cadis",
+ "company": "Cadis",
+ "first_name": "Aldo Nereo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cadis dal 1975 produce rotoli e contenitori in alluminio, carta forno e pellicole per alimenti con quattro brand presenti in sei mercati europei. Qui trova come lavoriamo e cosa potremmo fare per Cadis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cadis.",
+ "evidence": [
+  {
+   "claim": "Cadis dal 1975 produce rotoli e contenitori in alluminio, carta forno e pellicole per alimenti con quattro brand presenti in sei mercati europei.",
+   "url": "https://www.cadis.it/it/company",
+   "quote": "Dal 1975 l’azienda Cadis è presente sul mercato del packaging con specializzazione nella produzione di rotoli e contenitori di alluminio, carta forno, pellicole per la conservazione e la preparazione degli alimenti, sacchetti freezer e ghiaccio || Quattro brand, quasi cinquant’anni di esperienza, presenza in sei mercati europei, milioni di pezzi prodotti ogni anno"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q1_clean.json)"
+}
