@@ -1,0 +1,18 @@
+{
+ "slug": "segi-s-r-l",
+ "company": "SEGI",
+ "first": "Severino",
+ "fact": "SEGI realizza sistemi di automazione e soluzioni per la gestione dello stoccaggio di prodotti petroliferi",
+ "idea": "Immagino che quando un cliente chiede di aggiungere un nuovo serbatoio alla rete di stoccaggio, adattare il software passi da uno o due specialisti, e che nel frattempo il nuovo serbatoio non sia monitorato.",
+ "evidence": [
+  {
+   "url": "https://segi-italia.com/azienda/",
+   "quote": "Situata a Chieve in provincia di Cremona, negli anni si è specializzata nell’offerta di soluzioni per la gestione dello stoccaggio di prodotti petroliferi e nella realizzazione e manutenzione di sistemi di automazione."
+  },
+  {
+   "url": "https://segi-italia.com/servizi-2/",
+   "quote": "I dati vengono raccolti sul cloud attraverso il nostro sistema SCADA o dal PLC installato nell’impianto."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (ms_pages_request_smsna1)"
+}

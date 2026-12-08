@@ -1,0 +1,18 @@
+{
+ "slug": "campetella-robotic-center",
+ "company": "Campetella Robotic Center",
+ "first": "Marco",
+ "fact": "Campetella Robotic Center progetta e produce robot cartesiani e manipolatori",
+ "idea": "Immagino che quando un cliente chiede di adattare un manipolatore cartesiano a uno stampo nuovo, la modifica al software passi da uno o due specialisti, e che nel frattempo la pressa lavori più lenta.",
+ "evidence": [
+  {
+   "url": "https://www.campetella.com/en/company/",
+   "quote": "We are an Italian company specialized in the design and production of Cartesian robots and manipulators. We boast a centuries-old history that crosses the Industrial Revolution and involves five generations of the Campetella family."
+  },
+  {
+   "url": "https://www.campetella.com/en/",
+   "quote": "That is why we are committed to taking care of the robot design phases in detail, from mechanics to software, and many of the production processes are operated and managed internally with the utmost attention."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (ms_pages_request_smsna1)"
+}

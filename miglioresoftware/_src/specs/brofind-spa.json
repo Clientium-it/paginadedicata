@@ -1,0 +1,18 @@
+{
+ "slug": "brofind-spa",
+ "company": "Brofind",
+ "first": "Danilo",
+ "fact": "Brofind fornisce impianti chiavi in mano per l'abbattimento di inquinanti atmosferici, composti organici volatili e fumi acidi",
+ "idea": "Immagino che quando un cliente chiede di adattare un impianto di abbattimento a un nuovo inquinante o a portate diverse, adattare il software passi da uno o due specialisti, e che nel frattempo rischi di sforare i limiti di emissione.",
+ "evidence": [
+  {
+   "url": "https://www.brofind.com/about-us",
+   "quote": "has been supplying complete turnkey plants for the abatement of pollutants in the atmosphere for more than 30 years, with specific expertise in the treatment of Volatile Organic Compounds, acid fumes and inorganic pollutants."
+  },
+  {
+   "url": "https://www.brofind.com/services",
+   "quote": "Mechanical, electrical, instrumentation, software and automation engineering We carry out the basic activities of mechanical and electrical product engineering with dedicated in-house staff."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (ms_pages_request_smsna1)"
+}
