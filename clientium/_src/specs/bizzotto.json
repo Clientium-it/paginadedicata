@@ -1,0 +1,28 @@
+{
+ "slug": "bizzotto",
+ "company": "Bizzotto",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bizzotto dal 1957 progetta e costruisce su misura macchine e linee automatizzate per giardinaggio, pulizia e igiene personale a San Giorgio in Bosco. Qui trova come lavoriamo e cosa potremmo fare per Bizzotto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bizzotto.",
+ "evidence": [
+  {
+   "claim": "Bizzotto dal 1957 progetta e costruisce su misura macchine e linee automatizzate per giardinaggio, pulizia e igiene personale a San Giorgio in Bosco.",
+   "url": "https://bizzottoautomation.com/",
+   "quote": "Tecnologia su misura dal 1957 Bizzotto Giovanni Automation S.R.L. Progetta e costruisce su misura attrezzature, macchine e linee completamente automatizzate, || BIZZOTTO GIOVANNI AUTOMATION Srl Via M. Buonarroti 67 - 35010 - San Giorgio in Bosco (Padova) Italy || per varie industrie tra cui il giardinaggio, la pulizia della casa e industriale, l’igiene personale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}

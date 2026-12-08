@@ -1,0 +1,28 @@
+{
+ "slug": "panizzolo-2",
+ "company": "Panizzolo",
+ "first_name": "Pietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Panizzolo progetta e realizza tecnologie per ogni fase del trattamento, dalla triturazione alla raffinazione, con 3 sedi e oltre 40 paesi raggiunti. Qui trova come lavoriamo e cosa potremmo fare per Panizzolo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Panizzolo.",
+ "evidence": [
+  {
+   "claim": "Panizzolo progetta e realizza tecnologie per ogni fase del trattamento, dalla triturazione alla raffinazione, con 3 sedi e oltre 40 paesi raggiunti.",
+   "url": "https://www.panizzolo.com/",
+   "quote": "oggi ci permette di progettare e realizzare tecnologie per ogni fase del trattamento, dalla triturazione alla raffinazione. || 40+ paesi raggiunti nel mondo 3 sedi aziendali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q3_clean.json)"
+}
