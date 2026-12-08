@@ -1,0 +1,28 @@
+{
+ "slug": "korec",
+ "company": "Korec",
+ "first_name": "Laura",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Korec ha messo a punto un processo termochimico brevettato a livello mondiale che recupera fibra di vetro e resina per produrre nuovi oggetti. Qui trova come lavoriamo e cosa potremmo fare per Korec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Korec.",
+ "evidence": [
+  {
+   "claim": "Korec ha messo a punto un processo termochimico brevettato a livello mondiale che recupera fibra di vetro e resina per produrre nuovi oggetti.",
+   "url": "https://www.ko-rec.com/",
+   "quote": "Korec ha messo a punto di un processo termochimico innovativo, brevettato a livello mondiale, in grado di recuperare non solo la fibra di vetro, ma anche la parte organica (resina), che può essere riutilizzata per la produzione di nuovi oggetti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q1_clean.json)"
+}
