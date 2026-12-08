@@ -1,0 +1,18 @@
+{
+ "slug": "pipein",
+ "company": "PipeIn",
+ "first": "Antonio",
+ "fact": "PipeIn sviluppa una piattaforma robotica a sensori che verifica lo stato delle condotte energetiche",
+ "idea": "Immagino che quando un cliente chiede di ispezionare una condotta di diametro o materiale diverso, adattare il software passi da uno o due specialisti, e che nel frattempo l'ispezione slitti.",
+ "evidence": [
+  {
+   "url": "https://www.pipein.it/about/",
+   "quote": "has developed an advanced robotic and sensor-based diagnostic platform for verifying the health status of energy pipelines. The ultimate goal is to enable predictive maintenance of networks"
+  },
+  {
+   "url": "https://www.pipein.it/",
+   "quote": "software Seahorse Diagnostic Platform Seahorse processes the data collected by our robotic suite to create a highly accurate Digital Twin of your infrastructure."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (ms_pages_request_smsnb2)"
+}

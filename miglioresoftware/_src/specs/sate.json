@@ -1,0 +1,18 @@
+{
+ "slug": "sate",
+ "company": "SATE",
+ "first": "Diego",
+ "fact": "SATE progetta macchine per scatole rigide rivestite e celle robotizzate per inserire prodotti nelle confezioni",
+ "idea": "Immagino che quando un cliente chiede di inserire un prodotto nuovo in una cella robotizzata già installata, la modifica al software passi da uno o due specialisti, e che se sono su un'altra commessa il cliente aspetti.",
+ "evidence": [
+  {
+   "url": "https://www.sate.eu/it",
+   "quote": "Progettiamo macchine per scatole rigide rivestite e celle robotizzate per prelevare, orientare e inserire prodotti o componenti nelle confezioni."
+  },
+  {
+   "url": "https://www.sate.eu/it",
+   "quote": "Sviluppiamo meccanica e software di controllo per moduli autonomi e impianti su commessa."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (ms_pages_request_smsnb2)"
+}
