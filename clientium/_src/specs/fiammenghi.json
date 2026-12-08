@@ -1,0 +1,28 @@
+{
+ "slug": "fiammenghi",
+ "company": "Fiammenghi",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fiammenghi è nata nel 1951 a Milano e oggi stampa materiale autoadesivo con tecniche tipografiche nelle sue unità produttive di Assago. Qui trova come lavoriamo e cosa potremmo fare per Fiammenghi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fiammenghi.",
+ "evidence": [
+  {
+   "claim": "Fiammenghi è nata nel 1951 a Milano e oggi stampa materiale autoadesivo con tecniche tipografiche nelle sue unità produttive di Assago.",
+   "url": "http://www.fiammenghi.com/",
+   "quote": "Fiammenghi Srl nasce ufficialmente nel 1951 con la sua iscrizione alla Camera di Commercio di Milano. La produzione La specializzazione attuale della Fiammenghi Srl è la stampa di materiale autoadesivo con tecniche tipografiche, || Gli uffici e le unità produttive della Fiammenghi Srl sono ubicati in Via Concordia 21/23 Assago (Milano)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}

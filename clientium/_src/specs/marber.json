@@ -1,0 +1,28 @@
+{
+ "slug": "marber",
+ "company": "Marber",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Marber produce da oltre 50 anni a Verolanuova scatole e imballaggi in carta e cartone in uno stabilimento di 5000 metri quadri. Qui trova come lavoriamo e cosa potremmo fare per Marber.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Marber.",
+ "evidence": [
+  {
+   "claim": "Marber produce da oltre 50 anni a Verolanuova scatole e imballaggi in carta e cartone in uno stabilimento di 5000 metri quadri.",
+   "url": "https://www.marber.net/company",
+   "quote": "In the 5000 square meters of our factory in Verolanuova (BS), we manufacture paper and cardboard packagings, containers and recipients as well as cases and paper technology products in any form and size. || These driving forces behind our success for over 50 years have put us in a position to constantly meet ever-new market demands on covered boxes. || This type of boxes is ideal for any type of product including toys, books, DVDs, cosmetics, wine bottles, footwear, shirts, leather goods, sweets, eyewear, diaries, labels etc."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}

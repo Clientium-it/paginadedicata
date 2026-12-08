@@ -1,0 +1,28 @@
+{
+ "slug": "ico-3",
+ "company": "ICO",
+ "first_name": "Manlio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ICO produce dal 1952 imballaggi in cartone ondulato da 3 siti nel centro sud e serve più di 1600 clienti tra farmaceutico, home care, vitivinicolo e food. Qui trova come lavoriamo e cosa potremmo fare per ICO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ICO.",
+ "evidence": [
+  {
+   "claim": "ICO produce dal 1952 imballaggi in cartone ondulato da 3 siti nel centro sud e serve più di 1600 clienti tra farmaceutico, home care, vitivinicolo e food.",
+   "url": "https://www.ico.it/chi-siamo",
+   "quote": "Siamo un’azienda famigliare nata in Abruzzo nel 1952 divenuta oggi una realtà di riferimento per la produzione di imballaggi e scatole in cartone ondulato in Italia. || Siti produttivi nel centro sud Italia 3 || più di 1600 clienti, distribuiti in tutta Italia e provenienti da settori di business quali farmaceutico, home care, vitivinicolo, food & beverage"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q0_clean.json)"
+}
