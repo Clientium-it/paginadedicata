@@ -1,0 +1,28 @@
+{
+ "slug": "ecarb",
+ "company": "Ecarb",
+ "first_name": "Suneet",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ecarb costruisce in grafite unità di processo come scambiatori, colonne e quencher. Qui trova come lavoriamo e cosa potremmo fare per Ecarb.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ecarb.",
+ "evidence": [
+  {
+   "claim": "Ecarb costruisce in grafite unità di processo come scambiatori, colonne e quencher.",
+   "url": "https://www.ecarb.it/",
+   "quote": "Ecarb manufactures process units in graphite, such as exchangers, columns, quenchers, etc"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4arw2.json)"
+}

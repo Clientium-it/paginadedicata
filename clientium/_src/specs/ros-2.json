@@ -1,0 +1,28 @@
+{
+ "slug": "ros-2",
+ "company": "ROS",
+ "first_name": "Denny",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ROS produce piccoli lotti o grandi serie di prodotti finiti, assemblati, semilavorati e componenti in acciaio, alluminio e lamiera per qualsiasi settore. Qui trova come lavoriamo e cosa potremmo fare per ROS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ROS.",
+ "evidence": [
+  {
+   "claim": "ROS produce piccoli lotti o grandi serie di prodotti finiti, assemblati, semilavorati e componenti in acciaio, alluminio e lamiera per qualsiasi settore.",
+   "url": "https://www.rosrg.com/stabilimento",
+   "quote": "Abbiamo costruito un’azienda in grado di produrre piccoli lotti o grandi serie di prodotti finiti, assemblati, semilavorati e componenti in acciaio, alluminio e lamiera per qualsiasi settore di utilizzo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4arw2.json)"
+}

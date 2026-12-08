@@ -1,0 +1,28 @@
+{
+ "slug": "sanovo",
+ "company": "Sanovo",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sanovo offre come attività principale soluzioni complete per l'industria della lavorazione delle uova. Qui trova come lavoriamo e cosa potremmo fare per Sanovo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sanovo.",
+ "evidence": [
+  {
+   "claim": "Sanovo offre come attività principale soluzioni complete per l'industria della lavorazione delle uova.",
+   "url": "https://www.sanovogroup.com/en/about-us/",
+   "quote": "A complete solution for the egg processing industry has been our main activity for more than 60 years, and it still is."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4arw2.json)"
+}
