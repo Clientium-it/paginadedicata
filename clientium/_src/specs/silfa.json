@@ -1,0 +1,28 @@
+{
+ "slug": "silfa",
+ "company": "Silfa",
+ "first_name": "Walter",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Silfa produce da oltre 60 anni imballi metallici dal barattolo da 50 grammi al fusto da 220 litri e opera in 28 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Silfa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Silfa.",
+ "evidence": [
+  {
+   "claim": "Silfa produce da oltre 60 anni imballi metallici dal barattolo da 50 grammi al fusto da 220 litri e opera in 28 Paesi.",
+   "url": "https://www.silfa.it/azienda/",
+   "quote": "in oltre 60 anni di attività SILFA ha costruito un know-how che la pone fra i leader del settore, ed oggi opera in 28 Paesi distribuiti in tutto il mondo || Dal barattolo da 50 grammi al fusto da 220 litri, ogni imballo metallico SILFA assicura un livello di eccellenza"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q1_clean.json)"
+}

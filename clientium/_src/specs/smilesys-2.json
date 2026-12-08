@@ -1,0 +1,28 @@
+{
+ "slug": "smilesys-2",
+ "company": "Smilesys",
+ "first_name": "Ernesto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Smilesys ha sede a Piazzola sul Brenta, sviluppa e produce sistemi di apertura e richiusura per imballaggi flessibili e ha nell'alimentare il mercato principale. Qui trova come lavoriamo e cosa potremmo fare per Smilesys.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Smilesys.",
+ "evidence": [
+  {
+   "claim": "Smilesys ha sede a Piazzola sul Brenta, sviluppa e produce sistemi di apertura e richiusura per imballaggi flessibili e ha nell'alimentare il mercato principale.",
+   "url": "https://smilesys.it/",
+   "quote": "Smilesys develops and manufactures opening and reclosure systems for flexible packaging || Smilesys S.p.A. Via Guido Rossa, 17 - 35016 - Piazzola sul Brenta (PD), Italy || The food industry is our main market with a wide expertise in several application like dairy products, pasta, dried fruit, baked food, confectionery, frozen food"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q1_clean.json)"
+}

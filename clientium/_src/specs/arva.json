@@ -1,0 +1,28 @@
+{
+ "slug": "arva",
+ "company": "ARVA",
+ "first_name": "Amleto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ARVA confeziona conto terzi prodotti cosmetici con 8 sedi operative, tra cui la sede principale di Filago e diverse unità a Crema. Qui trova come lavoriamo e cosa potremmo fare per ARVA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ARVA.",
+ "evidence": [
+  {
+   "claim": "ARVA confeziona conto terzi prodotti cosmetici con 8 sedi operative, tra cui la sede principale di Filago e diverse unità a Crema.",
+   "url": "https://www.arvasrl.com/",
+   "quote": "ARVA Srl è specializzata nel Confezionamento e Packaging conto terzi di prodotti cosmetici. || ARVA dispone di ben 8 sedi operative distribuite strategicamente, tra cui la sede principale di Filago e diverse unità a Crema."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q1_clean.json)"
+}

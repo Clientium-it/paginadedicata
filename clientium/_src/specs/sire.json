@@ -1,0 +1,28 @@
+{
+ "slug": "sire",
+ "company": "SIRE",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIRE stampa dal 1973 particolari in gomma e gomma metallo a Vezzano Ligure per motoveicoli, elettrodomestici e settore difesa. Qui trova come lavoriamo e cosa potremmo fare per SIRE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIRE.",
+ "evidence": [
+  {
+   "claim": "SIRE stampa dal 1973 particolari in gomma e gomma metallo a Vezzano Ligure per motoveicoli, elettrodomestici e settore difesa.",
+   "url": "https://sireonline.it/sire.html",
+   "quote": "La S.i.r.e. S.r.l., costituita nel 1973, è un’azienda specializzata nello stampaggio di particolari in gomma e gomma metallo, con vaste possibilità di impiego e applicazioni. || Sede Legale: Via Lagoscuro n°105, 19020 Vezzano Ligure La Spezia. || Mercati e prodotti Motoveicoli Elettrodomestici Settore Difesa Altri impieghi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q1_clean.json)"
+}

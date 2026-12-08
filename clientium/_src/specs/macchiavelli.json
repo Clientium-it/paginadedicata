@@ -1,0 +1,28 @@
+{
+ "slug": "macchiavelli",
+ "company": "Macchiavelli",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Macchiavelli lavora le materie plastiche dal 1972 e dal 2006 sviluppa capsule per il mercato del caffè. Qui trova come lavoriamo e cosa potremmo fare per Macchiavelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Macchiavelli.",
+ "evidence": [
+  {
+   "claim": "Macchiavelli lavora le materie plastiche dal 1972 e dal 2006 sviluppa capsule per il mercato del caffè.",
+   "url": "https://www.macchiavellicup.com/azienda/",
+   "quote": "La Macchiavelli S.r.l. è una azienda italiana attiva fin dal 1972 nel settore delle materie plastiche. || scelta strategica intrapresa nel 2006 di sviluppare nuovi prodotti nel mercato del caffè, LE CAPSULE."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q1_clean.json)"
+}
