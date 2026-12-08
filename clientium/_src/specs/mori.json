@@ -1,0 +1,28 @@
+{
+ "slug": "mori",
+ "company": "Mori",
+ "first_name": "Alvise",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mori produce in acciaio contenitori per alimenti, vasche e accessori per gastronomia, gelaterie e ristorazione. Qui trova come lavoriamo e cosa potremmo fare per Mori.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mori.",
+ "evidence": [
+  {
+   "claim": "Mori produce in acciaio contenitori per alimenti, vasche e accessori per gastronomia, gelaterie e ristorazione.",
+   "url": "https://www.mori2a.com/chi-siamo/",
+   "quote": "Con oltre 1.800.000 di pezzi prodotti all’anno, la sede di Nuvolento copre in totale autonomia la produzione in acciaio di contenitori per alimenti, vasche e accessori per gastronomia, gelaterie e ristorazione."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snpkrw.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "moel-2",
+ "company": "Moel",
+ "first_name": "René",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Moel produce film estensibili e termoretraibili in PVC e in poliolefina per l'imballaggio di prodotti alimentari e tecnici. Qui trova come lavoriamo e cosa potremmo fare per Moel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Moel.",
+ "evidence": [
+  {
+   "claim": "Moel produce film estensibili e termoretraibili in PVC e in poliolefina per l'imballaggio di prodotti alimentari e tecnici.",
+   "url": "https://www.moelsrl.it/it/pellicole-per-alimenti.php",
+   "quote": "MOEL® srl è un’azienda produttrice di film estensibili e termoretraibili in PVC e in Poliolefina idonei sia all’imballaggio di prodotti alimentari che tecnici."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snpkrw.json)"
+}

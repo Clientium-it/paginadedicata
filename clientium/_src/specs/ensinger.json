@@ -1,0 +1,28 @@
+{
+ "slug": "ensinger",
+ "company": "Ensinger",
+ "first_name": "Daniele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ensinger sviluppa, produce e vende compound, semilavorati, compositi, parti tecniche e profili in tecnopolimeri e plastiche ad alte prestazioni. Qui trova come lavoriamo e cosa potremmo fare per Ensinger.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ensinger.",
+ "evidence": [
+  {
+   "claim": "Ensinger sviluppa, produce e vende compound, semilavorati, compositi, parti tecniche e profili in tecnopolimeri e plastiche ad alte prestazioni.",
+   "url": "https://www.ensingerplastics.com/en/about-us",
+   "quote": "The Ensinger Group is engaged in the development, manufacture and sale of compounds, semi-finished materials, composites, technical parts and profiles made of engineering and high performance plastics."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snpkrw.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "imilani-3",
+ "company": "iMilani",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMilani produce in serie cassette e contenitori ad ampio utilizzo e contenitori specializzati da abbinare ai sistemi automatici. Qui trova come lavoriamo e cosa potremmo fare per iMilani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per iMilani.",
+ "evidence": [
+  {
+   "claim": "IMilani produce in serie cassette e contenitori ad ampio utilizzo e contenitori specializzati da abbinare ai sistemi automatici.",
+   "url": "https://www.imilani.com/it/content/chi-siamo/",
+   "quote": "la linea “ iMiCUBE ”, per la produzione di serie di cassette e contenitori ad ampio spettro di utilizzo ed la linea “ iMiLOG ”, per la produzione specializzata di contenitori destinati all’esclusivo abbinamento con i sistemi automatici"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snpkrw.json)"
+}

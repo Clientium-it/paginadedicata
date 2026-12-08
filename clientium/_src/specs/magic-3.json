@@ -1,0 +1,28 @@
+{
+ "slug": "magic-3",
+ "company": "Magic",
+ "first_name": "Mara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Magic realizza prodotti assorbenti per i settori dell'imballaggio alimentare, medicale e della cura della persona. Qui trova come lavoriamo e cosa potremmo fare per Magic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Magic.",
+ "evidence": [
+  {
+   "claim": "Magic realizza prodotti assorbenti per i settori dell'imballaggio alimentare, medicale e della cura della persona.",
+   "url": "https://magic-spa.com/azienda/",
+   "quote": "Realizziamo prodotti assorbenti che trovano applicazione principale nei settori dell’imballaggio alimentare, medicale e della cura della persona."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snpkrw.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "sacchificio-veneto",
+ "company": "Sacchificio Veneto",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sacchificio Veneto produce sacchi in carta per usi agricoli e industriali. Qui trova come lavoriamo e cosa potremmo fare per Sacchificio Veneto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sacchificio Veneto.",
+ "evidence": [
+  {
+   "claim": "Sacchificio Veneto produce sacchi in carta per usi agricoli e industriali.",
+   "url": "https://www.sacchificioveneto.com/azienda-e-mission/",
+   "quote": "Oggi Sacchificio Veneto, guidato dal nipote Marco Bragantini, è leader nella produzione di sacchi in carta per usi agricoli e industriali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snpkrw.json)"
+}

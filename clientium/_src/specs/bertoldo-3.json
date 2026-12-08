@@ -1,0 +1,28 @@
+{
+ "slug": "bertoldo-3",
+ "company": "Bertoldo",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bertoldo modella, trasforma e lavora materiale plastico. Qui trova come lavoriamo e cosa potremmo fare per Bertoldo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bertoldo.",
+ "evidence": [
+  {
+   "claim": "Bertoldo modella, trasforma e lavora materiale plastico.",
+   "url": "https://bertoldolavorazioniplastiche.it/it/azienda",
+   "quote": "Dal 1936, la Famiglia Bertoldo modella, trasforma e lavora materiale plastico."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snpkrw.json)"
+}

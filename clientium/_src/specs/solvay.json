@@ -1,0 +1,28 @@
+{
+ "slug": "solvay",
+ "company": "Solvay",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Solvay produce sostanze chimiche essenziali che sono ingredienti chiave di prodotti quotidiani come vetro, batterie, alimenti, elettronica ed energia pulita. Qui trova come lavoriamo e cosa potremmo fare per Solvay.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Solvay.",
+ "evidence": [
+  {
+   "claim": "Solvay produce sostanze chimiche essenziali che sono ingredienti chiave di prodotti quotidiani come vetro, batterie, alimenti, elettronica ed energia pulita.",
+   "url": "https://www.solvay.com/en/our-company",
+   "quote": "We produce essential chemicals that are key ingredients in everyday products. These products include glass, batteries, healthcare, food, electronics, and clean energy solutions."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snpkrw.json)"
+}
