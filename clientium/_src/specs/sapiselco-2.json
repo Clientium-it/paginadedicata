@@ -1,0 +1,28 @@
+{
+ "slug": "sapiselco-2",
+ "company": "SapiSelco",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SapiSelco progetta e realizza fascette di cablaggio dal 1950 e produce nei suoi stabilimenti 18 milioni di pezzi al giorno per oltre 65 mercati. Qui trova come lavoriamo e cosa potremmo fare per SapiSelco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SapiSelco.",
+ "evidence": [
+  {
+   "claim": "SapiSelco progetta e realizza fascette di cablaggio dal 1950 e produce nei suoi stabilimenti 18 milioni di pezzi al giorno per oltre 65 mercati.",
+   "url": "https://www.sapiselco.com/",
+   "quote": "Un’azienda tutta italiana che dal 1950 è specializzata nello studio, progettazione e realizzazione di fascette di cablaggio || L’intera filiera produttiva è controllata all’interno degli stabilimenti SapiSelco che ogni giorno producono 18 milioni di pezzi destinati ad oltre 65 mercati, ovunque nel mondo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q2_clean.json)"
+}

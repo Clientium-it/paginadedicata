@@ -1,0 +1,28 @@
+{
+ "slug": "eurostandard",
+ "company": "Eurostandard",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurostandard realizza raccordi in PE100 RC per tubi a pressione per acqua, gas e fluidi industriali con stabilimento a Lago di Tesero. Qui trova come lavoriamo e cosa potremmo fare per Eurostandard.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurostandard.",
+ "evidence": [
+  {
+   "claim": "Eurostandard realizza raccordi in PE100 RC per tubi a pressione per acqua, gas e fluidi industriali con stabilimento a Lago di Tesero.",
+   "url": "https://www.eurostandard.it/",
+   "quote": "Siamo specializzati nella lavorazione delle materie plastiche e nella realizzazione di raccordi in PE100-RC per tubi a pressione per la distribuzione di acqua, gas e fluidi industriali. || Il nostro stabilimento produttivo principale si trova a Lago di Tesero, a 8 km è situato il centro logistico di Molina di Fiemme"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q2_clean.json)"
+}

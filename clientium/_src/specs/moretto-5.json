@@ -1,0 +1,28 @@
+{
+ "slug": "moretto-5",
+ "company": "Moretto",
+ "first_name": "Renato",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Moretto dal 1980 produce sistemi automatizzati per la trasformazione delle materie plastiche, con 10 filiali e presenza diretta in oltre 70 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Moretto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Moretto.",
+ "evidence": [
+  {
+   "claim": "Moretto dal 1980 produce sistemi automatizzati per la trasformazione delle materie plastiche, con 10 filiali e presenza diretta in oltre 70 Paesi.",
+   "url": "https://www.moretto.com/it/chi-siamo",
+   "quote": "Dalla sua fondazione nel 1980, Moretto S.p.A . ha saputo conquistare la leadership nella produzione di sistemi automatizzati per l’industria di trasformazione delle materie plastiche. || Il gruppo è presente direttamente in oltre 70 Paesi e conta su 10 filiali, offrendo una gamma di soluzioni estremamente personalizzate per un mercato in continua evoluzione. || degli impianti della nostra clientela, operante nei settori dello stampaggio a iniezione, dell’estrusione e del PET."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q2_clean.json)"
+}
