@@ -1,0 +1,28 @@
+{
+ "slug": "alfa-consulting",
+ "company": "Alfa Consulting",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alfa Consulting ha reparti di ingegneria meccanica e piping, elettrica e strumentazione, progettazione civile e ambientale, studi geotecnici e topografici. Qui trova come lavoriamo e cosa potremmo fare per Alfa Consulting.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alfa Consulting.",
+ "evidence": [
+  {
+   "claim": "Alfa Consulting ha reparti di ingegneria meccanica e piping, elettrica e strumentazione, progettazione civile e ambientale, studi geotecnici e topografici.",
+   "url": "http://www.alfaconsulting.it/",
+   "quote": "departments PED Electric Instruments Mechanical Engineering & Piping Civil/Environmental design Environmental studies and works Topographical studies and works Geotechnical/geological studies and works"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "gsp",
+ "company": "GSP",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GSP lavora la lamiera dal 1985 a Pordenone per i settori agricolo, navale, meccanotessile e riscaldamento domestico in tutta Italia e all'estero. Qui trova come lavoriamo e cosa potremmo fare per GSP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GSP.",
+ "evidence": [
+  {
+   "claim": "GSP lavora la lamiera dal 1985 a Pordenone per i settori agricolo, navale, meccanotessile e riscaldamento domestico in tutta Italia e all'estero.",
+   "url": "https://www.officine-gsp.it/it/",
+   "quote": "Dal 1985 Officine G.S.P. offre una gamma di servizi specifici per la lavorazione dei metalli ad alta tecnologia nel settore metalmeccanico. || Officine G.S.P. è un’azienda di lavorazione metalli con sede a Pordenone che offre i suoi servizi di lavorazione lamiera in tutta Italia e all’estero. || I SETTORI IN CUI OPERIAMO Agricolo e movimentazione Navale Meccano-tessile Riscaldamento domestico Arredamento professionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q1_clean.json)"
+}
