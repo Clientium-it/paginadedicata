@@ -1,0 +1,28 @@
+{
+ "slug": "sangoi",
+ "company": "Sangoi",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sangoi produce nastri, lamiere e bandelle in acciaio per la carpenteria leggera con taglio longitudinale e spianatura di coils nello stabilimento di Tarcento. Qui trova come lavoriamo e cosa potremmo fare per Sangoi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sangoi.",
+ "evidence": [
+  {
+   "claim": "Sangoi produce nastri, lamiere e bandelle in acciaio per la carpenteria leggera con taglio longitudinale e spianatura di coils nello stabilimento di Tarcento.",
+   "url": "https://www.sangoi.com/",
+   "quote": "Il taglio longitudinale e la spianatura di coils sono le lavorazioni che hanno reso SANGOI un riferimento nel settore della produzione di nastri, lamiere e bandelle in acciaio in un’ampia gamma di formati e qualità destinati alla carpenteria leggera. || può contare sulla posizione strategica dello stabilimento produttivo di Tarcento, perfettamente inserito all’interno dei più importanti crocevia commerciali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q0_clean.json)"
+}
