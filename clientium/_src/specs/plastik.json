@@ -1,0 +1,28 @@
+{
+ "slug": "plastik",
+ "company": "Plastik",
+ "first_name": "Laura",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Plastik produce film e sacchetti per l'igienico sanitario e film tecnici, e dal 1988 ha una divisione agricoltura a Modugno con teli brevettati. Qui trova come lavoriamo e cosa potremmo fare per Plastik.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Plastik.",
+ "evidence": [
+  {
+   "claim": "Plastik produce film e sacchetti per l'igienico sanitario e film tecnici, e dal 1988 ha una divisione agricoltura a Modugno con teli brevettati.",
+   "url": "https://www.plastik.it/it/azienda/company-profile",
+   "quote": "Il Gruppo PLASTIK è un’importante realtà manifatturiera che opera a livello internazionale nella produzione di film e sacchetti per il settore igienico sanitario e film tecnici per settori specifici || Nel 1988 viene fondata la Divisione Agricoltura , con sede a Modugno (Bari), per la produzione di teli speciali brevettati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snpk_q3_clean.json)"
+}
