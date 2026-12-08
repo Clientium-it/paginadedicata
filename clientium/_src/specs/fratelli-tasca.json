@@ -1,0 +1,28 @@
+{
+ "slug": "fratelli-tasca",
+ "company": "Fratelli Tasca",
+ "first_name": "Erwan",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fratelli Tasca progetta e produce lavelli e vasche in acciaio inox per cucine domestiche nello stabilimento di 7.000 mq a Possagno. Qui trova come lavoriamo e cosa potremmo fare per Fratelli Tasca.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fratelli Tasca.",
+ "evidence": [
+  {
+   "claim": "Fratelli Tasca progetta e produce lavelli e vasche in acciaio inox per cucine domestiche nello stabilimento di 7.000 mq a Possagno.",
+   "url": "https://fratellitasca.it/azienda",
+   "quote": "Oggi Fratelli TASCA è un moderno stabilimento produttivo con sede a Possagno (Treviso), che si estende su un'area coperta di 7.000 mq, dedicata esclusivamente alla progettazione, sviluppo e produzione di lavelli e vasche per cucine domestiche. || l’azienda si specializza nella produzione di lavelli e vasche in acciaio inox per cucine domestiche"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "cam-4",
+ "company": "CAM",
+ "first_name": "Pasquale",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CAM dal 1967 costruisce mulini per ossido di piombo e camere di stagionatura per batterie con impianti in 20 paesi e 4 continenti. Qui trova come lavoriamo e cosa potremmo fare per CAM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CAM.",
+ "evidence": [
+  {
+   "claim": "CAM dal 1967 costruisce mulini per ossido di piombo e camere di stagionatura per batterie con impianti in 20 paesi e 4 continenti.",
+   "url": "https://www.cam-srl.com/cam/",
+   "quote": "CAM srl is a company that manufactures industrial equipment for the lead acid battery industry, in particular lead oxide ball mills and curing chambers for battery plates. The company was founded in 1967 || We installed equipment and systems in 4 continents and 20 countries in the world."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4a_q1_clean.json)"
+}
