@@ -1,0 +1,28 @@
+{
+ "slug": "rpn",
+ "company": "RPN",
+ "first_name": "Anita",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RPN segue aziende farmaceutiche, biotech e medtech negli affari regolatori e nel market access lungo tutto il ciclo di vita del prodotto. Qui trova come lavoriamo e cosa potremmo fare per RPN.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RPN.",
+ "evidence": [
+  {
+   "claim": "RPN segue aziende farmaceutiche, biotech e medtech negli affari regolatori e nel market access lungo tutto il ciclo di vita del prodotto.",
+   "url": "https://rpngroup.com/",
+   "quote": "We provide pharmaceutical and life science companies with the strategic, in-market, and executional expertise needed to deliver successful Regulatory Affairs and Market Access outcomes throughout the entire product life cycle and across international markets. || Pharmaceutical & BioTech Medtech EU roadmap for non-EU Companies"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}

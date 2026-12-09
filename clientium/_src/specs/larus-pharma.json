@@ -1,0 +1,28 @@
+{
+ "slug": "larus-pharma",
+ "company": "Larus Pharma",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Larus Pharma dal 1994 produce e distribuisce prodotti per salute e benessere, anche per conto di aziende clienti, e all'estero lavora con distributori esclusivi. Qui trova come lavoriamo e cosa potremmo fare per Larus Pharma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Larus Pharma.",
+ "evidence": [
+  {
+   "claim": "Larus Pharma dal 1994 produce e distribuisce prodotti per salute e benessere, anche per conto di aziende clienti, e all'estero lavora con distributori esclusivi.",
+   "url": "https://www.laruspharma.com/larus-pharma/",
+   "quote": "Nasciamo nel 1994 e siamo oggi una realtà italiana consolidata nel settore della produzione e distribuzione di prodotti per la salute e il benessere. || all’estero ci affidiamo a selezionati distributori esclusivi || I prodotti che sviluppiamo per conto delle aziende nostre clienti, partendo dal nostro expertise e seguendo passo a passo ogni processo produttivo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}

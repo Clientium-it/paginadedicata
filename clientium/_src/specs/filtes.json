@@ -1,0 +1,28 @@
+{
+ "slug": "filtes",
+ "company": "Filtes",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Filtes produce filati per la sicurezza da oltre 30 anni, dalla protezione al taglio a quella al fuoco, con un sito produttivo a Flero. Qui trova come lavoriamo e cosa potremmo fare per Filtes.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Filtes.",
+ "evidence": [
+  {
+   "claim": "Filtes produce filati per la sicurezza da oltre 30 anni, dalla protezione al taglio a quella al fuoco, con un sito produttivo a Flero.",
+   "url": "https://www.filtes.it/en/about/company",
+   "quote": "spinning safety solutions for over 30 years to meet the most demanding applications: from cut protection to fire protection || Years of expansion with a new manufacturing site in Flero and acquisition of competitors."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "selip-3",
+ "company": "SELIP",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SELIP costruisce serbatoi, silos, filtri, scrubber e camini per termovalorizzatori, servendo Italia, Nord Europa e Medio Oriente da più impianti produttivi. Qui trova come lavoriamo e cosa potremmo fare per SELIP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SELIP.",
+ "evidence": [
+  {
+   "claim": "SELIP costruisce serbatoi, silos, filtri, scrubber e camini per termovalorizzatori, servendo Italia, Nord Europa e Medio Oriente da più impianti produttivi.",
+   "url": "https://www.selip.biz/it/profilo-aziendale-selip-spa",
+   "quote": "nella costruzione e produzione di: serbatoi, serbatoi interrati, cisterne, silos, filtri a pressione, filtri a sabbia, filtri a carboni attivi, filtri a cartuccia, filtri autopulenti, filtri orizzontali, colonne di lavaggio, deodorizzatori, venturi, scrubbers, camini || La razionale dislocazione degli impianti di produzione consente una distribuzione ottimale dei prodotti sull'intero territorio nazionale, Nord Europa e Medio oriente. || camini per inceneritori e termovalorizzatori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}
