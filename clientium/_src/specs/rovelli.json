@@ -1,0 +1,28 @@
+{
+ "slug": "rovelli",
+ "company": "Rovelli",
+ "first_name": "Roberta",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rovelli produce dolci in uno stabilimento automatizzato con addetti specializzati, è certificata BRCGS e IFS e vende in Italia e all'estero. Qui trova come lavoriamo e cosa potremmo fare per Rovelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rovelli.",
+ "evidence": [
+  {
+   "claim": "Rovelli produce dolci in uno stabilimento automatizzato con addetti specializzati, è certificata BRCGS e IFS e vende in Italia e all'estero.",
+   "url": "https://www.rovellidolciaria.com/azienda/",
+   "quote": "all’attuale stabilimento industriale, ove a macchinari altamente automatizzati si affianca il fondamentale lavoro di addetti specializzati, per una produzione che si afferma progressivamente sul mercato dolciario italiano ed estero || Azienda Certificata secondo lo Standard BRCGS Download certificato BRCGS Azienda certificata secondo lo Standard IFS Download Certificato IFS"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

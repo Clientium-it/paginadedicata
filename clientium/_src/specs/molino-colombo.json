@@ -1,0 +1,28 @@
+{
+ "slug": "molino-colombo",
+ "company": "Molino Colombo",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Molino Colombo porta avanti un molino nato nel 1882 come primo azionato da forza elettrica, guidato dalla famiglia Colombo dai primi del Novecento. Qui trova come lavoriamo e cosa potremmo fare per Molino Colombo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Molino Colombo.",
+ "evidence": [
+  {
+   "claim": "Molino Colombo porta avanti un molino nato nel 1882 come primo azionato da forza elettrica, guidato dalla famiglia Colombo dai primi del Novecento.",
+   "url": "https://www.molinocolombo.it/molino-colombo/una-storia-di-qualita-e-territorio/",
+   "quote": "nel 1882, viene costruito il primo molino azionato da forza motrice elettrica. Al fondatore Federico Wyttenbach nei primi del ‘900 subentra la famiglia Colombo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "fumaiolo-2",
+ "company": "Fumaiolo",
+ "first_name": "Tiziano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fumaiolo produce piadina, pasta fresca, sughi e sottoli nello stabilimento di Alfero e dal 2019 ha una sede commerciale a Cesena. Qui trova come lavoriamo e cosa potremmo fare per Fumaiolo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fumaiolo.",
+ "evidence": [
+  {
+   "claim": "Fumaiolo produce piadina, pasta fresca, sughi e sottoli nello stabilimento di Alfero e dal 2019 ha una sede commerciale a Cesena.",
+   "url": "https://fumaiolo.com/azienda/",
+   "quote": "Fumaiolo, azienda alimentare romagnola, produce piadina, pasta fresca, sughi e sottoli. || Oltre allo stabilimento principale di Alfero che comprende reparto produttivo, stoccaggio, magazzini di materie prime e uffici, e al negozio monomarca a Bagno di Romagna, dal 2019 Fumaiolo ha aperto un distaccamento commerciale a Cesena. La superficie complessiva raggiunge i 4.000 mq || Fumaiolo ha collocato la Grande Distribuzione Organizzata al centro dei propri progetti di espansione."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

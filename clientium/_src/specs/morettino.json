@@ -1,0 +1,28 @@
+{
+ "slug": "morettino",
+ "company": "Morettino",
+ "first_name": "Angelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Morettino tosta caffè a Palermo dal 1920 e da quattro generazioni tramanda l'antica arte della tostatura. Qui trova come lavoriamo e cosa potremmo fare per Morettino.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Morettino.",
+ "evidence": [
+  {
+   "claim": "Morettino tosta caffè a Palermo dal 1920 e da quattro generazioni tramanda l'antica arte della tostatura.",
+   "url": "https://morettino.com/chi-siamo/",
+   "quote": "Morettino è una storia autentica di amore per il caffè nata nel 1920 a Palermo, nel cuore del Mediterraneo. Da quattro generazioni tramandiamo l’antica arte della tostatura"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

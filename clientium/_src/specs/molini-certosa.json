@@ -1,0 +1,28 @@
+{
+ "slug": "molini-certosa",
+ "company": "Molini Certosa",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Molini Certosa produce semole e farine nello stabilimento di Certosa di Pavia con una capacità produttiva di circa 600 tonnellate di grano al giorno. Qui trova come lavoriamo e cosa potremmo fare per Molini Certosa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Molini Certosa.",
+ "evidence": [
+  {
+   "claim": "Molini Certosa produce semole e farine nello stabilimento di Certosa di Pavia con una capacità produttiva di circa 600 tonnellate di grano al giorno.",
+   "url": "https://molinicertosa.it/it",
+   "quote": "Molini Certosa produce semole di grano duro e farine di grano tenero nello stabilimento di Certosa di Pavia con una capacità produttiva di circa 600 tonnellate di grano macinato/giorno || ed una capienza di stoccaggio del prodotto finito pari a 2.900 tonnellate"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

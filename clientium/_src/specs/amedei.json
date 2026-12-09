@@ -1,0 +1,28 @@
+{
+ "slug": "amedei",
+ "company": "Amedei",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Amedei nasce nel 1990 a Pontedera in provincia di Pisa e propone il suo cioccolato anche come regalo per clienti, fornitori e dipendenti. Qui trova come lavoriamo e cosa potremmo fare per Amedei.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Amedei.",
+ "evidence": [
+  {
+   "claim": "Amedei nasce nel 1990 a Pontedera in provincia di Pisa e propone il suo cioccolato anche come regalo per clienti, fornitori e dipendenti.",
+   "url": "https://amedei.it/pages/storia",
+   "quote": "Amedei nasce nel 1990 in Toscana, a Pontedera in provincia di Pisa, territorio considerato il cuore pulsante della Chocolate Valley. || 40 Paesi in cui è riconosciuta la qualità Amedei || Sorprendi clienti, fornitori e dipendenti con la qualità e il gusto unico del cioccolato Amedei."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

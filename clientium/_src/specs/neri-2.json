@@ -1,0 +1,28 @@
+{
+ "slug": "neri-2",
+ "company": "Neri",
+ "first_name": "Alessio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Neri produce sottoli, sottaceti e specialità alimentari per negozi, ristoranti e pizzerie in un nuovo stabilimento di 15.000 metri quadrati. Qui trova come lavoriamo e cosa potremmo fare per Neri.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Neri.",
+ "evidence": [
+  {
+   "claim": "Neri produce sottoli, sottaceti e specialità alimentari per negozi, ristoranti e pizzerie in un nuovo stabilimento di 15.000 metri quadrati.",
+   "url": "https://www.nerisottoli.com/",
+   "quote": "Neri è un’azienda leader nella produzione di sottoli, sottaceti e specialità alimentari di alta qualità, progettati per rispondere alle esigenze di ogni tipo di attività. || L’inaugurazione del nuovo stabilimento segna un importante passo per l’azienda, con una superficie totale di 15.000 metri quadrati, di cui 6.700 coperti. || Negozi Prodotti pensati per la vendita al pubblico, pratici e riconoscibili. Ristoranti Formati professionali pensati per le cucine dei ristoranti. Pizzerie Ingredienti pratici e gustosi per ogni tipo di pizza."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

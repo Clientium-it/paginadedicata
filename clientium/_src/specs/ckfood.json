@@ -1,0 +1,28 @@
+{
+ "slug": "ckfood",
+ "company": "CKfood",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CKfood produce dal 2006 a Porto Sant'Elpidio alimenti nutraceutici, in particolare prodotti da forno ad alto contenuto proteico e pochi carboidrati. Qui trova come lavoriamo e cosa potremmo fare per CKfood.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CKfood.",
+ "evidence": [
+  {
+   "claim": "CKfood produce dal 2006 a Porto Sant'Elpidio alimenti nutraceutici, in particolare prodotti da forno ad alto contenuto proteico e pochi carboidrati.",
+   "url": "https://ckfood.it/chi-siamo/",
+   "quote": "Fondata nel 2006, grazie alla collaborazione di due amici e imprenditori, CKfood opera nella produzione di alimenti nutraceutici e in particolare prodotti da forno ad alto contenuto proteico con un minimo apporto di carboidrati. || Via Mar Baltico, 92 63821 Porto Sant’Elpidio (FM) – ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

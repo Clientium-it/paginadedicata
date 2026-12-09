@@ -1,0 +1,28 @@
+{
+ "slug": "foodness-3",
+ "company": "FoodNess",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FoodNess propone da Curtatone prodotti di tendenza per l'Horeca ed è già scelta da oltre 22.000 hotel, bar e ristoranti in Italia. Qui trova come lavoriamo e cosa potremmo fare per FoodNess.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FoodNess.",
+ "evidence": [
+  {
+   "claim": "FoodNess propone da Curtatone prodotti di tendenza per l'Horeca ed è già scelta da oltre 22.000 hotel, bar e ristoranti in Italia.",
+   "url": "https://foodness.it/prodotto/snack/",
+   "quote": "FoodNess è innovazione per il canale Ho.Re.Ca, con prodotti di tendenza ideali per ogni tipologia di consumatore, nessuno escluso. || Foodness SPA – Via Dell’Agricoltura, 8/10 – 46010 Curtatone (MN) Italy || In Italia già in molti avete scelto FoodNess: oltre 22.000 esercizi, tra hotel, bar e ristoranti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

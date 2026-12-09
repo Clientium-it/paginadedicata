@@ -1,0 +1,28 @@
+{
+ "slug": "incap",
+ "company": "Incap",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Incap produce caramelle dal 1940, è alla terza generazione della famiglia Carraro e fa tutte le lavorazioni nel sito di Padova. Qui trova come lavoriamo e cosa potremmo fare per Incap.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Incap.",
+ "evidence": [
+  {
+   "claim": "Incap produce caramelle dal 1940, è alla terza generazione della famiglia Carraro e fa tutte le lavorazioni nel sito di Padova.",
+   "url": "https://www.incap.it/",
+   "quote": "L'Azienda INCAP nasce nel lontano 1940 ad opera di Cesare Carraro, nonno degli attuali proprietari. Specializzata nella produzione di caramelle e affini || Tutte le lavorazioni sono fatte nel sito produttivo dell'Azienda a Padova."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}
