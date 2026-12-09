@@ -1,0 +1,28 @@
+{
+ "slug": "seid-2",
+ "company": "SEID",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SEID progetta, costruisce e collauda sistemi di controllo e sicurezza di impianti di processo critici per contrattisti EPC e utenti finali. Qui trova come lavoriamo e cosa potremmo fare per SEID.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SEID.",
+ "evidence": [
+  {
+   "claim": "SEID progetta, costruisce e collauda sistemi di controllo e sicurezza di impianti di processo critici per contrattisti EPC e utenti finali.",
+   "url": "https://www.seid.it/about/",
+   "quote": "From Parre, in the Seriana Valley near Bergamo, we design, build, test and commission the control and safety systems of critical process plants || We work for packaged equipment vendors, EPC and PMC contractors and end users, from the first specification to commissioning and support over the whole life of the plant."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4brw.json)"
+}
