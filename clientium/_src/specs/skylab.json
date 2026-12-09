@@ -1,0 +1,28 @@
+{
+ "slug": "skylab",
+ "company": "Skylab",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Skylab analizza da Novara aria, acque, suoli, rifiuti, materie prime e prodotti finiti per aziende, enti e professionisti. Qui trova come lavoriamo e cosa potremmo fare per Skylab.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Skylab.",
+ "evidence": [
+  {
+   "claim": "Skylab analizza da Novara aria, acque, suoli, rifiuti, materie prime e prodotti finiti per aziende, enti e professionisti.",
+   "url": "https://www.skylaboratori.it/",
+   "quote": "SKYLAB analizza molteplici matrici: aria, acque, suoli, rifiuti, materie prime e prodotti finiti. Un unico laboratorio in grado di supportare aziende, enti e professionisti in più ambiti || Sede legale : via Gibellini 14 – 28100 Novara || Un unico laboratorio in grado di supportare aziende, enti e professionisti in più ambiti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

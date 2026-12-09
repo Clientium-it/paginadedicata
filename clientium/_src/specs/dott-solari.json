@@ -1,0 +1,28 @@
+{
+ "slug": "dott-solari",
+ "company": "Dott. Solari",
+ "first_name": "Pietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dott. Solari dal 1985 produce prodotti professionali per parrucchieri e li distribuisce in Italia con una rete di distributori e all'estero tramite importatori. Qui trova come lavoriamo e cosa potremmo fare per Dott. Solari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dott. Solari.",
+ "evidence": [
+  {
+   "claim": "Dott. Solari dal 1985 produce prodotti professionali per parrucchieri e li distribuisce in Italia con una rete di distributori e all'estero tramite importatori.",
+   "url": "https://dottsolari.com/chi-siamo/",
+   "quote": "Siamo un’azienda fondata nel 1985 : da quarant’anni ci prendiamo cura dei capelli producendo e distribuendo in tutta Italia e nel mondo prodotti professionali per parrucchieri . || Ci occupiamo della vendita di prodotti per parrucchieri sia in Italia, tramite la nostra rete di distributori, che all’estero dove siamo presenti in molti paesi tramite i nostri importatori."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

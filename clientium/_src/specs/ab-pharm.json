@@ -1,0 +1,28 @@
+{
+ "slug": "ab-pharm",
+ "company": "AB Pharm",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AB Pharm sviluppa e commercializza prodotti farmaceutici e nutraceutici con sede a Catania e deposito a Valverde e aggiorna il personale medico sui principi attivi. Qui trova come lavoriamo e cosa potremmo fare per AB Pharm.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AB Pharm.",
+ "evidence": [
+  {
+   "claim": "AB Pharm sviluppa e commercializza prodotti farmaceutici e nutraceutici con sede a Catania e deposito a Valverde e aggiorna il personale medico sui principi attivi.",
+   "url": "https://abpharm.net/pages/chi-siamo",
+   "quote": "Impegnata nello sviluppo e nella commercializzazione di prodotti farmaceutici, nutraceutici, nell’informazione, nell’aggiornamento continuo del personale medico sull’impiego appropriato e scientificamente corretto dei principi attivi || Sede legale: Via Messina 684 – 95126 – Catania Deposito e Logistica: Via Mario Tosto, 3 – 95128 – Valverde (CT). || nell’informazione, nell’aggiornamento continuo del personale medico sull’impiego appropriato e scientificamente corretto dei principi attivi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}
