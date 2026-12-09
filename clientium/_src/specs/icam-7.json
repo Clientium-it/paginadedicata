@@ -1,0 +1,28 @@
+{
+ "slug": "icam-7",
+ "company": "Icam",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Icam produce cioccolato biologico e risponde alle esigenze di chi ama il cioccolato, di chi lo interpreta per lavoro e di chi sceglie di produrlo. Qui trova come lavoriamo e cosa potremmo fare per Icam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Icam.",
+ "evidence": [
+  {
+   "claim": "Icam produce cioccolato biologico e risponde alle esigenze di chi ama il cioccolato, di chi lo interpreta per lavoro e di chi sceglie di produrlo.",
+   "url": "https://www.icamcioccolato.com/it/chi-siamo/economics/",
+   "quote": "Icam è il maggiore produttore di cioccolato biologico al mondo 60% Prodotto esportato 83 Paesi in cui esportiamo 432 Milioni di € Fatturati nel 2025||Rispondiamo alle esigenze di tre principali destinatari: chi ama il cioccolato, chi lo interpreta per lavoro e chi sceglie di produrlo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4crw.json)"
+}

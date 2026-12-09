@@ -1,0 +1,28 @@
+{
+ "slug": "la-sanfermese",
+ "company": "La Sanfermese",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Sanfermese produce ingredienti per i mercati meat analogue e dairy alternative e offre alle industrie alimentari granelle selezionate, superfood e semilavorati. Qui trova come lavoriamo e cosa potremmo fare per La Sanfermese.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Sanfermese.",
+ "evidence": [
+  {
+   "claim": "La Sanfermese produce ingredienti per i mercati meat analogue e dairy alternative e offre alle industrie alimentari granelle selezionate, superfood e semilavorati.",
+   "url": "https://lasanfermese.com/azienda/",
+   "quote": "La Sanfermese spa produce ingredienti destinati ai mercati meat-analogue e dairy alternative. || Offriamo alle industrie alimentari una vasta gamma di prodotti come granelle selezionate, superfoods e semilavorati adatti alla produzione di farine, multigrains, zuppe, corn flakes, meat analogue e dairy alternatives."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4crw.json)"
+}

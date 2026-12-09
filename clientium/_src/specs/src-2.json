@@ -1,0 +1,28 @@
+{
+ "slug": "src-2",
+ "company": "SRC",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SRC produce conto terzi per il settore cosmetico e collabora con brand attivi nei segmenti skincare, body care e hair care. Qui trova come lavoriamo e cosa potremmo fare per SRC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SRC.",
+ "evidence": [
+  {
+   "claim": "SRC produce conto terzi per il settore cosmetico e collabora con brand attivi nei segmenti skincare, body care e hair care.",
+   "url": "https://www.srcitaly.it/chi-siamo/",
+   "quote": "SRC è un’azienda italiana specializzata nella produzione conto terzi per il settore cosmetico. Grazie a un servizio full service , copriamo l’intero ciclo produttivo: dalla ricerca e sviluppo alla formulazione, fino al confezionamento primario e secondario. || Collaboriamo con brand attivi nei segmenti skincare, body care e hair care"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4crw.json)"
+}
