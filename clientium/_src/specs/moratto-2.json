@@ -1,0 +1,28 @@
+{
+ "slug": "moratto-2",
+ "company": "Moratto",
+ "first_name": "Eligio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Moratto produce dal 1993 motori elettrici asincroni mono e trifase con il marchio ELMOR per tutta l'Europa, soprattutto nei Paesi di lingua tedesca. Qui trova come lavoriamo e cosa potremmo fare per Moratto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Moratto.",
+ "evidence": [
+  {
+   "claim": "Moratto produce dal 1993 motori elettrici asincroni mono e trifase con il marchio ELMOR per tutta l'Europa, soprattutto nei Paesi di lingua tedesca.",
+   "url": "https://www.moratto.it/azienda/",
+   "quote": "Nel 1993, grazie alle esperienze acquisite durante la collaborazione con alcuni dei principali produttori europei, viene avviata la produzione di motori elettrici asincroni mono e trifasi con il marchio ELMOR. || Con il marchio ELMOR, la MORATTO Srl ha esteso il proprio mercato all’intera Europa, con particolare attenzione ai Paesi di lingua tedesca"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q1_clean.json)"
+}

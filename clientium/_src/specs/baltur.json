@@ -1,0 +1,28 @@
+{
+ "slug": "baltur",
+ "company": "Baltur",
+ "first_name": "Maurizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Baltur produce bruciatori dal 1950, partita da una piccola officina a Cento, e oggi li progetta per applicazioni industriali e residenziali sui mercati internazionali. Qui trova come lavoriamo e cosa potremmo fare per Baltur.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Baltur.",
+ "evidence": [
+  {
+   "claim": "Baltur produce bruciatori dal 1950, partita da una piccola officina a Cento, e oggi li progetta per applicazioni industriali e residenziali sui mercati internazionali.",
+   "url": "https://www.baltur.com/it/chi-siamo/",
+   "quote": "Baltur inizia la produzione di bruciatori domestici nel 1950, in una piccola officina a Cento, in provincia di Ferrara || Baltur opera sui mercati internazionali con una presenza commerciale e un approccio flessibile, attento alle differenti esigenze dei clienti. || si traducono nella progettazione di bruciatori per applicazioni industriali e residenziali, con soluzioni studiate in funzione delle esigenze dei clienti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q1_clean.json)"
+}
