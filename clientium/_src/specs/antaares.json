@@ -1,0 +1,28 @@
+{
+ "slug": "antaares",
+ "company": "Antaares",
+ "first_name": "Lucia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Antaares studia e produce alimenti pronti da servire a base di ingredienti liofilizzati e ha creato molti prodotti per la grande distribuzione. Qui trova come lavoriamo e cosa potremmo fare per Antaares.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Antaares.",
+ "evidence": [
+  {
+   "claim": "Antaares studia e produce alimenti pronti da servire a base di ingredienti liofilizzati e ha creato molti prodotti per la grande distribuzione.",
+   "url": "https://www.antaares.it/",
+   "quote": "We are specialized in the study and the production of ready to serve foodstuffs based on the best freeze-dried ingredients and the Italian know-how || Antaar&s S.r.l. Via Aldo Moro 3, Cava Manara 27051 Pavia, Italy || We have created many successful products for the main Mass Market Retailers"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q1_clean.json)"
+}

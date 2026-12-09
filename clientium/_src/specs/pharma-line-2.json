@@ -1,0 +1,28 @@
+{
+ "slug": "pharma-line-2",
+ "company": "Pharma Line",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pharma Line sviluppa dal 1987 a Milano prodotti per il mercato nutraceutico pensati per medici, farmacisti e pazienti. Qui trova come lavoriamo e cosa potremmo fare per Pharma Line.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pharma Line.",
+ "evidence": [
+  {
+   "claim": "Pharma Line sviluppa dal 1987 a Milano prodotti per il mercato nutraceutico pensati per medici, farmacisti e pazienti.",
+   "url": "https://pharma-line.it/it/chi-siamo/",
+   "quote": "Dal 1987 Pharma Line sviluppa prodotti innovativi e altamente qualificati per il mercato nutraceutico, e ambisce a porsi come garante di eccellenza in prima linea verso tutti i suoi interlocutori || Pharma Line S.r.l. Via Agostino Bertani, 2 – 20154 Milano – Italia || sviluppare prodotti che rispondano alle esigenze reali di medici, farmacisti e pazienti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q1_clean.json)"
+}
