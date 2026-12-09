@@ -1,0 +1,28 @@
+{
+ "slug": "polieco-2",
+ "company": "Polieco",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Polieco produce tubazioni corrugate, pozzetti in polietilene e il chiusino KIO con 6 stabilimenti in Italia, Francia, Grecia e Slovacchia e quasi 400 dipendenti. Qui trova come lavoriamo e cosa potremmo fare per Polieco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Polieco.",
+ "evidence": [
+  {
+   "claim": "Polieco produce tubazioni corrugate, pozzetti in polietilene e il chiusino KIO con 6 stabilimenti in Italia, Francia, Grecia e Slovacchia e quasi 400 dipendenti.",
+   "url": "https://polieco.com/",
+   "quote": "Polieco Group produce sistemi di tubazioni corrugate, pezzi speciali, pozzetti in polietilene e KIO, un chiusino in materiale composito. || Oggi Polieco Group, presente in 4 nazioni differenti (Italia, Francia, Grecia e Slovacchia) con 6 stabilimenti produttivi ed una forza lavoro di quasi 400 dipendenti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q4_clean.json)"
+}
