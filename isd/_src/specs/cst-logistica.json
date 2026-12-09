@@ -1,0 +1,22 @@
+{
+ "slug": "cst-logistica",
+ "company": "CST Logistica",
+ "full_name": "",
+ "first": "",
+ "cover_note": "CST Logistica ha avviato un polo a Martellago e aperto quello di Scorzè con un deposito di 40.000 mq.",
+ "evidence": [
+  {
+   "claim": "CST Logistica ha avviato un polo a Martellago e aperto quello di Scorzè con un deposito di 40.000 mq.",
+   "url": "https://csttrasporti.it/chi-siamo-storia-valori/",
+   "quote": "Avviato nuovo polo logistico a Martellago."
+  },
+  {
+   "claim": "CST Logistica ha avviato un polo a Martellago e aperto quello di Scorzè con un deposito di 40.000 mq.",
+   "url": "https://csttrasporti.it/chi-siamo-storia-valori/",
+   "quote": "Nuova apertura polo logistico di Scorzè: un piazzale di 160.000 mq e deposito di 40.000 mq."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/cst-logistica/logo.jpg"
+}

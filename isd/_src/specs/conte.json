@@ -1,0 +1,22 @@
+{
+ "slug": "conte",
+ "company": "Conte'",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Conte' seleziona calzature per donna, uomo e bambino dal 1978 e ha un negozio al centro commerciale Adamello a Darfo Boario Terme.",
+ "evidence": [
+  {
+   "claim": "Conte' seleziona calzature per donna, uomo e bambino dal 1978 e ha un negozio al centro commerciale Adamello a Darfo Boario Terme.",
+   "url": "https://www.contescarpemoda.it/pages/i-nostri-negozi",
+   "quote": "Conte' - Adamello C.Comm. Adamello, Via Cassiano Serventi 2 25047 - Darfo Boario Terme (BS) 0364 529631"
+  },
+  {
+   "claim": "Conte' seleziona calzature per donna, uomo e bambino dal 1978 e ha un negozio al centro commerciale Adamello a Darfo Boario Terme.",
+   "url": "https://www.contescarpemoda.it/",
+   "quote": "Dal 1978 selezioniamo calzature e accessori dei migliori brand per donna, uomo e bambino."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/conte/logo.svg"
+}

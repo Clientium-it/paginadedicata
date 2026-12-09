@@ -1,0 +1,22 @@
+{
+ "slug": "lutech",
+ "company": "Lutech",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Lutech conta oltre 6.000 professionisti in 5 paesi e porta l'intelligenza artificiale nei processi reali delle organizzazioni.",
+ "evidence": [
+  {
+   "claim": "Lutech conta oltre 6.000 professionisti in 5 paesi e porta l'intelligenza artificiale nei processi reali delle organizzazioni.",
+   "url": "https://lutech.group/it/about/chi-siamo",
+   "quote": "Vision 5 Paesi nel mondo Vogliamo essere leader in Europa"
+  },
+  {
+   "claim": "Lutech conta oltre 6.000 professionisti in 5 paesi e porta l'intelligenza artificiale nei processi reali delle organizzazioni.",
+   "url": "https://lutech.group/it/about/chi-siamo",
+   "quote": "Oggi siamo oltre 6.000 professionisti e portiamo l’Intelligenza Artificiale all’interno dei processi reali delle organizzazioni, integrandola con dati, applicazioni, infrastrutture e modelli di governance."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/lutech/logo.svg"
+}

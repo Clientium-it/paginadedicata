@@ -1,0 +1,22 @@
+{
+ "slug": "giustacchini",
+ "company": "Giustacchini",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Giustacchini presidia il nord Italia con sedi a Brescia, Milano, Settimo Torinese, Verona e Alba e serve oltre 26.000 clienti professionisti.",
+ "evidence": [
+  {
+   "claim": "Giustacchini presidia il nord Italia con sedi a Brescia, Milano, Settimo Torinese, Verona e Alba e serve oltre 26.000 clienti professionisti.",
+   "url": "https://www.giustacchini.it/",
+   "quote": "Giustacchini presidia il nord Italia con sedi a Brescia, Milano, Settimo Torninese, Verona e Alba."
+  },
+  {
+   "claim": "Giustacchini presidia il nord Italia con sedi a Brescia, Milano, Settimo Torinese, Verona e Alba e serve oltre 26.000 clienti professionisti.",
+   "url": "https://www.giustacchini.it/chi-siamo/",
+   "quote": "Ogni anno ci affidano la propria fiducia più di 26.000 clienti professionisti , serviti attraverso un portafoglio prodotti di oltre 61.000 referenze"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/giustacchini/logo.svg"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "celli",
+ "company": "Celli",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Celli ha 9 stabilimenti tra Italia, Regno Unito, Francia e Spagna e presidi commerciali anche in Germania, Singapore e Stati Uniti.",
+ "evidence": [
+  {
+   "claim": "Celli ha 9 stabilimenti tra Italia, Regno Unito, Francia e Spagna e presidi commerciali anche in Germania, Singapore e Stati Uniti.",
+   "url": "https://www.celligroup.com/chi-siamo/heritage",
+   "quote": "Con una rete produttiva che si estende su 9 stabilimenti tra Italia, Regno Unito, Francia e Spagna, e presidi commerciali strategici in Italia, Regno Unito, Francia, Spagna, Germania, Singapore e Stati Uniti"
+  },
+  {
+   "claim": "Celli ha 9 stabilimenti tra Italia, Regno Unito, Francia e Spagna e presidi commerciali anche in Germania, Singapore e Stati Uniti.",
+   "url": "https://www.celligroup.com/chi-siamo/heritage",
+   "quote": "un brand riconosciuto a livello internazionale nella progettazione e installazione di soluzioni innovative per la spillatura di birra e l’erogazione di bevande come acqua, soft drink e frozen drink"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/celli/logo.svg"
+}

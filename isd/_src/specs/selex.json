@@ -1,0 +1,22 @@
+{
+ "slug": "selex",
+ "company": "Selex",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Selex ha una rete di 3.254 punti vendita su tutto il territorio con insegne come Famila, A&O e Animali che Passione.",
+ "evidence": [
+  {
+   "claim": "Selex ha una rete di 3.254 punti vendita su tutto il territorio con insegne come Famila, A&O e Animali che Passione.",
+   "url": "https://www.selexgc.it/",
+   "quote": "3.254 punti vendita totale rete di vendita oltre 44.000 addetti"
+  },
+  {
+   "claim": "Selex ha una rete di 3.254 punti vendita su tutto il territorio con insegne come Famila, A&O e Animali che Passione.",
+   "url": "https://www.selexgc.it/",
+   "quote": "Selex opera sull’intero territorio attraverso insegne nazionali (Famila per supermercati, superstore e miniiper, A&O per supermercati di prossimità, C+C per cash&carry, Animali che Passione per petshop)"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/selex/logo.svg"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "flover",
+ "company": "Flover",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Flover ha i Garden di Bussolengo, Verona e Affi e un Villaggio di Natale al coperto su oltre 7.000 mq.",
+ "evidence": [
+  {
+   "claim": "Flover ha i Garden di Bussolengo, Verona e Affi e un Villaggio di Natale al coperto su oltre 7.000 mq.",
+   "url": "https://www.flover.it/it/sedi-e-orari/",
+   "quote": "Flover Garden Bussolengo Bussolengo VR Lun-Dom 09:00-19:30 Flover Garden Verona Verona Lun-Dom 09:00-19:30 Flover Garden Affi Affi VR"
+  },
+  {
+   "claim": "Flover ha i Garden di Bussolengo, Verona e Affi e un Villaggio di Natale al coperto su oltre 7.000 mq.",
+   "url": "https://www.flover.it/it/storia/",
+   "quote": "Ambientato in un borgo medievale che ricorda Rothenburg e sviluppato su oltre 7.000 mq di superficie, il Villaggio è tuttora il primo e più importante mercatino di Natale d’Italia al coperto."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/flover/logo.png"
+}

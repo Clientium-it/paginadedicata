@@ -1,0 +1,22 @@
+{
+ "slug": "percassi",
+ "company": "Percassi",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Percassi ha oltre 3500 dipendenti nel mondo, sedi a Bergamo e Milano e opera tra retail, real estate e Atalanta.",
+ "evidence": [
+  {
+   "claim": "Percassi ha oltre 3500 dipendenti nel mondo, sedi a Bergamo e Milano e opera tra retail, real estate e Atalanta.",
+   "url": "https://www.percassi.com/contatti/",
+   "quote": "Bergamo Via Paleocapa, 9 – 24122 Bergamo Via Paglia, 1/D - 24122 Bergamo Tel. 035 280312 Vieni a trovarci Milano Via Sant’Andrea, 19 – 20121 Milano"
+  },
+  {
+   "claim": "Percassi ha oltre 3500 dipendenti nel mondo, sedi a Bergamo e Milano e opera tra retail, real estate e Atalanta.",
+   "url": "https://www.percassi.com/chi-siamo/",
+   "quote": "Il Gruppo Percassi è una realtà imprenditoriale solida e dinamica che, con oltre 3500 dipendenti in tutto il mondo, opera su tre principali aree di business, anticipando da oltre 40 anni i trend di mercato: Retail , articolata in Own Brands, Franchising Brands e Partnership Brands , Real Estate e Atalanta ."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/percassi/logo.png"
+}

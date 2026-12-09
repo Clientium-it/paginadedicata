@@ -1,0 +1,22 @@
+{
+ "slug": "passionebeauty",
+ "company": "PassioneBeauty",
+ "full_name": "",
+ "first": "",
+ "cover_note": "PassioneBeauty ha la sede legale, operativa e amministrativa in Viale Crispi a Vicenza e un catalogo di oltre 1.500 prodotti.",
+ "evidence": [
+  {
+   "claim": "PassioneBeauty ha la sede legale, operativa e amministrativa in Viale Crispi a Vicenza e un catalogo di oltre 1.500 prodotti.",
+   "url": "https://www.passionebeauty.com/it_it/chi-siamo",
+   "quote": "Sede legale, operativa e amministrativa: Viale Crispi 89/93 – 36100 Vicenza (VI)"
+  },
+  {
+   "claim": "PassioneBeauty ha la sede legale, operativa e amministrativa in Viale Crispi a Vicenza e un catalogo di oltre 1.500 prodotti.",
+   "url": "https://www.passionebeauty.com/it_it/chi-siamo",
+   "quote": "Vasto catalogo con oltre 1.500 prodotti disponibili tra colori, costruttori, basi e finish"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/passionebeauty/logo.svg"
+}

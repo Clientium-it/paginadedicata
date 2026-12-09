@@ -1,0 +1,22 @@
+{
+ "slug": "puglia-termica",
+ "company": "Puglia Termica",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Puglia Termica ha 199 dipendenti, oltre 36.000 articoli in pronta consegna, 28.000 mq coperti e dal 2014 una filiale a Modugno.",
+ "evidence": [
+  {
+   "claim": "Puglia Termica ha 199 dipendenti, oltre 36.000 articoli in pronta consegna, 28.000 mq coperti e dal 2014 una filiale a Modugno.",
+   "url": "https://www.pugliatermica.it/azienda/",
+   "quote": "Nel 2014 nasce la filiale a Modugno."
+  },
+  {
+   "claim": "Puglia Termica ha 199 dipendenti, oltre 36.000 articoli in pronta consegna, 28.000 mq coperti e dal 2014 una filiale a Modugno.",
+   "url": "https://www.pugliatermica.it/azienda/",
+   "quote": "Oggi in Puglia Termica parlano i numeri: 199 dipendenti, più di 36.000 articoli in pronta consegna, 28.000 mq di superficie coperta e un fatturato di 140.000.000 €."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/puglia-termica/logo.png"
+}

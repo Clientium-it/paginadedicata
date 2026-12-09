@@ -1,0 +1,22 @@
+{
+ "slug": "remazel",
+ "company": "Remazel",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Remazel ha gli stabilimenti a Chiuduno in provincia di Bergamo, con un'area digitalizzata e oltre 30 anni di esperienza nell'offshore.",
+ "evidence": [
+  {
+   "claim": "Remazel ha gli stabilimenti a Chiuduno in provincia di Bergamo, con un'area digitalizzata e oltre 30 anni di esperienza nell'offshore.",
+   "url": "https://remazel.com/company/",
+   "quote": "As Remazel Engineering Facilities in Chiuduno (BG), this area has been “digitalized”"
+  },
+  {
+   "claim": "Remazel ha gli stabilimenti a Chiuduno in provincia di Bergamo, con un'area digitalizzata e oltre 30 anni di esperienza nell'offshore.",
+   "url": "https://remazel.com/company/",
+   "quote": "We are the result of more than 30 years of experience in the offshore environment"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/remazel/logo.png"
+}

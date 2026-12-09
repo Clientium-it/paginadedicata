@@ -1,0 +1,21 @@
+{
+ "slug": "iper",
+ "company": "Iper",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Iper ha aperto il primo ipermercato italiano nel 1974 a Montebello della Battaglia e nel 2016 ha inaugurato il 27esimo ad Arese.",
+ "evidence": [
+  {
+   "claim": "Iper ha aperto il primo ipermercato italiano nel 1974 a Montebello della Battaglia e nel 2016 ha inaugurato il 27esimo ad Arese.",
+   "url": "https://www.iper.it/chi-siamo/",
+   "quote": "nel 2016 è stato inaugurato il 27esimo ipermercato a insegna Iper, aperto a Arese"
+  },
+  {
+   "claim": "Iper ha aperto il primo ipermercato italiano nel 1974 a Montebello della Battaglia e nel 2016 ha inaugurato il 27esimo ad Arese.",
+   "url": "https://www.iper.it/chi-siamo/",
+   "quote": "Nel 1974, l'intuizione di Marco Brunelli si trasforma in realtà con l'inaugurazione del primo ipermercato italiano a Montebello della Battaglia, in provincia di Pavia."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B"
+}

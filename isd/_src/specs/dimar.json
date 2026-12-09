@@ -1,0 +1,22 @@
+{
+ "slug": "dimar",
+ "company": "Dimar",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Dimar è nella Grande Distribuzione Organizzata dal 1975 con una rete capillare in Piemonte e Liguria e sede a Cherasco.",
+ "evidence": [
+  {
+   "claim": "Dimar è nella Grande Distribuzione Organizzata dal 1975 con una rete capillare in Piemonte e Liguria e sede a Cherasco.",
+   "url": "https://www.dimar.it/dove-siamo",
+   "quote": "Dimar S.p.A Via Cuneo 34, frazione Roreto, 12062 Cherasco (CN)"
+  },
+  {
+   "claim": "Dimar è nella Grande Distribuzione Organizzata dal 1975 con una rete capillare in Piemonte e Liguria e sede a Cherasco.",
+   "url": "https://www.dimar.it/",
+   "quote": "Dimar è la realtà della Grande Distribuzione Organizzata che dal 1975 cresce insieme al territorio. Con una rete capillare in Piemonte e Liguria"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/dimar/logo.png"
+}

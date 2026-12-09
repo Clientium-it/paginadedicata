@@ -1,0 +1,22 @@
+{
+ "slug": "gottardo",
+ "company": "Gottardo",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Gottardo ha 5 centri distributivi in Italia su 165 mila metri quadri e movimenta 6 milioni di colli al mese.",
+ "evidence": [
+  {
+   "claim": "Gottardo ha 5 centri distributivi in Italia su 165 mila metri quadri e movimenta 6 milioni di colli al mese.",
+   "url": "https://www.gottardospa.it/chi-siamo/",
+   "quote": "5 centri distributivi in Italia 165 mila metri quadri di superficie 6 milioni colli al mese"
+  },
+  {
+   "claim": "Gottardo ha 5 centri distributivi in Italia su 165 mila metri quadri e movimenta 6 milioni di colli al mese.",
+   "url": "https://www.gottardospa.it/chi-siamo/",
+   "quote": "Gottardo S.p.A. è azienda leader in Italia nella vendita di prodotti per la bellezza e il benessere della persona e per la pulizia e la cura della casa."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/gottardo/logo.png"
+}

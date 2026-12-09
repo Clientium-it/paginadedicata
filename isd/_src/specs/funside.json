@@ -1,0 +1,22 @@
+{
+ "slug": "funside",
+ "company": "Funside",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Funside ha più di 50 negozi di cultura pop in tutta Italia e oltre 50mila prodotti.",
+ "evidence": [
+  {
+   "claim": "Funside ha più di 50 negozi di cultura pop in tutta Italia e oltre 50mila prodotti.",
+   "url": "https://funside.it/pages/chi-siamo",
+   "quote": "Più di 50 negozi di cultura pop in tutta Italia!"
+  },
+  {
+   "claim": "Funside ha più di 50 negozi di cultura pop in tutta Italia e oltre 50mila prodotti.",
+   "url": "https://funside.it/pages/chi-siamo",
+   "quote": "Oltre 50 negozi Community Esperienza Affidabilità Più di 50mila prodotti"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/funside/logo.png"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "damiani",
+ "company": "Damiani",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Damiani ha 63 boutique a gestione diretta nel mondo, tra cui Milano, Roma, Parigi, Dubai e Tokyo, con sede a Valenza.",
+ "evidence": [
+  {
+   "claim": "Damiani ha 63 boutique a gestione diretta nel mondo, tra cui Milano, Roma, Parigi, Dubai e Tokyo, con sede a Valenza.",
+   "url": "https://www.damianigroup.com/il-gruppo/storia/",
+   "quote": "il network di boutique a gestione diretta del Gruppo è arrivato a 63 punti vendita nel mondo, tra cui Milano, Roma, Parigi, Pechino, Dubai, Tokyo, Hong Kong, Mosca, Singapore e Città del Messico"
+  },
+  {
+   "claim": "Damiani ha 63 boutique a gestione diretta nel mondo, tra cui Milano, Roma, Parigi, Dubai e Tokyo, con sede a Valenza.",
+   "url": "https://www.damianigroup.com/il-gruppo/storia/",
+   "quote": "Damiani Group è una società italiana di beni di lusso con sede a Valenza, in Italia, che progetta, produce e distribuisce gioielli, orologi e articoli di lusso."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/damiani/logo.svg"
+}

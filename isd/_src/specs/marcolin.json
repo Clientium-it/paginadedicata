@@ -1,0 +1,22 @@
+{
+ "slug": "marcolin",
+ "company": "Marcolin",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Marcolin disegna e produce occhiali da sole e da vista e ha una rete globale di 15 filiali nel mondo.",
+ "evidence": [
+  {
+   "claim": "Marcolin disegna e produce occhiali da sole e da vista e ha una rete globale di 15 filiali nel mondo.",
+   "url": "https://www.marcolin.com/it/gruppo/chi-siamo/",
+   "quote": "dispone di una rete globale costituita da 15 filiali in tutto il mondo"
+  },
+  {
+   "claim": "Marcolin disegna e produce occhiali da sole e da vista e ha una rete globale di 15 filiali nel mondo.",
+   "url": "https://www.marcolin.com/it/gruppo/chi-siamo/",
+   "quote": "Marcolin disegna e produce occhiali da sole e da vista per alcuni tra i marchi più prestigiosi del settore"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/marcolin/logo.jpg"
+}

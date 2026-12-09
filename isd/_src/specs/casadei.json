@@ -1,0 +1,22 @@
+{
+ "slug": "casadei",
+ "company": "Casadei",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Casadei è nata nel 1958 in un piccolo laboratorio a San Mauro Pascoli ed esporta in Germania, Stati Uniti e Giappone.",
+ "evidence": [
+  {
+   "claim": "Casadei è nata nel 1958 in un piccolo laboratorio a San Mauro Pascoli ed esporta in Germania, Stati Uniti e Giappone.",
+   "url": "https://www.casadei.com/en-de/heritage/",
+   "quote": "In just ten years, the workshop was transformed into a small, highly specialized footwear business which exported its products to Germany and the USA, later in Japan."
+  },
+  {
+   "claim": "Casadei è nata nel 1958 in un piccolo laboratorio a San Mauro Pascoli ed esporta in Germania, Stati Uniti e Giappone.",
+   "url": "https://www.casadei.com/en-de/heritage/",
+   "quote": "Casadei was founded in 1958, in a small workshop in San Mauro Pascoli, where Quinto and Flora Casadei created the first collection of sandals designed for tourists holidaying on the Italian Riviera."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/casadei/logo.svg"
+}

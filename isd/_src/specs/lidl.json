@@ -1,0 +1,21 @@
+{
+ "slug": "lidl",
+ "company": "Lidl",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Lidl dal 10.12 apre 2 nuovi punti vendita con alimentari, fai da te, giochi per bambini e abbigliamento.",
+ "evidence": [
+  {
+   "claim": "Lidl dal 10.12 apre 2 nuovi punti vendita con alimentari, fai da te, giochi per bambini e abbigliamento.",
+   "url": "https://www.lidl.it/",
+   "quote": "Dal 10.12 apriamo 2 nuovi punti vendita."
+  },
+  {
+   "claim": "Lidl dal 10.12 apre 2 nuovi punti vendita con alimentari, fai da te, giochi per bambini e abbigliamento.",
+   "url": "https://www.lidl.it/c/volantino-lidl/s10018048",
+   "quote": "oltre ai prodotti alimentari, potrai trovare differenti articoli per il tuo fai da te, giochi per bambini, abbigliamento e molto altro"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B"
+}

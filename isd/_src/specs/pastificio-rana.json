@@ -1,0 +1,21 @@
+{
+ "slug": "pastificio-rana",
+ "company": "Pastificio Rana",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Pastificio Rana ha aperto il primo stabilimento industriale a San Giovanni Lupatoto vicino a Verona e porta la pasta fresca ripiena in 66 paesi.",
+ "evidence": [
+  {
+   "claim": "Pastificio Rana ha aperto il primo stabilimento industriale a San Giovanni Lupatoto vicino a Verona e porta la pasta fresca ripiena in 66 paesi.",
+   "url": "https://www.giovanniranausa.com/about-us/giovanni-rana.html",
+   "quote": "established the first industrial production factory in San Giovanni Lupatoto, a little town close to Verona"
+  },
+  {
+   "claim": "Pastificio Rana ha aperto il primo stabilimento industriale a San Giovanni Lupatoto vicino a Verona e porta la pasta fresca ripiena in 66 paesi.",
+   "url": "https://www.giovanniranausa.com/about-us/gian-luca-rana.html",
+   "quote": "bring an artisanal tradition, local and jagged like the Italian filled fresh pasta to 66 countries around the world"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B"
+}

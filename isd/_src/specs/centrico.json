@@ -1,0 +1,17 @@
+{
+ "slug": "centrico",
+ "company": "Centrico",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Centrico conta 1300 persone tra India, Italia e Romania e offre open banking alle istituzioni finanziarie.",
+ "evidence": [
+  {
+   "claim": "Centrico conta 1300 persone tra India, Italia e Romania e offre open banking alle istituzioni finanziarie.",
+   "url": "https://centrico.tech/",
+   "quote": "We are 1300 people that from India, Italy and Romania offer open banking to financial institutions looking to innovate and offer new services and products to its clients."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/centrico/logo.png"
+}

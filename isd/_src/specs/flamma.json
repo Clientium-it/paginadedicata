@@ -1,0 +1,22 @@
+{
+ "slug": "flamma",
+ "company": "Flamma",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Flamma ha 7 sedi tra Italia, Cina, Francia e Stati Uniti ed è un CDMO familiare attivo dal 1950.",
+ "evidence": [
+  {
+   "claim": "Flamma ha 7 sedi tra Italia, Cina, Francia e Stati Uniti ed è un CDMO familiare attivo dal 1950.",
+   "url": "https://www.flammagroup.com/",
+   "quote": "Discover our 7 locations from Italy to China, from France to the USA."
+  },
+  {
+   "claim": "Flamma ha 7 sedi tra Italia, Cina, Francia e Stati Uniti ed è un CDMO familiare attivo dal 1950.",
+   "url": "https://www.flammagroup.com/",
+   "quote": "Flamma is a privately held, family run and owned CDMO with experience from 1950."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/flamma/logo.svg"
+}

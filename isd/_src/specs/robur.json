@@ -1,0 +1,22 @@
+{
+ "slug": "robur",
+ "company": "Robur",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Robur progetta e produce in Italia soluzioni di riscaldamento e raffrescamento dal 1956 e serve edifici in oltre 80 paesi.",
+ "evidence": [
+  {
+   "claim": "Robur progetta e produce in Italia soluzioni di riscaldamento e raffrescamento dal 1956 e serve edifici in oltre 80 paesi.",
+   "url": "https://www.robur.com/company/about-us/company-values",
+   "quote": "serving industrial, commercial and residential buildings, as well as public-sector applications, in more than 80 countries."
+  },
+  {
+   "claim": "Robur progetta e produce in Italia soluzioni di riscaldamento e raffrescamento dal 1956 e serve edifici in oltre 80 paesi.",
+   "url": "https://www.robur.com/company/about-us/company-values",
+   "quote": "Founded by Benito Guerra in 1956, Robur designs and manufactures heating and cooling solutions entirely in Italy."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/robur/logo.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "lecont",
+ "company": "LeCont",
+ "first_name": "Valter",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LeCont produce oltre 500.000 pneumatici all'anno ed è presente in Europa, Australia e altre regioni. Qui trova come lavoriamo e cosa potremmo fare per LeCont.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LeCont.",
+ "evidence": [
+  {
+   "claim": "LeCont produce oltre 500.000 pneumatici all'anno ed è presente in Europa, Australia e altre regioni.",
+   "url": "https://www.lecont.com/storia/",
+   "quote": "Ad oggi, LeCont produce oltre 500.000 pneumatici all’anno, puntando a raggiungere quota 700.000 con nuove linee dedicate alle competizioni automobilistiche. || Con una presenza consolidata in Europa, Australia e altre regioni strategiche, LeCont è oggi riconosciuta come uno dei principali protagonisti del settore"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

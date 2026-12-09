@@ -1,0 +1,28 @@
+{
+ "slug": "masibo",
+ "company": "Masibo",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Masibo produce dal 1961 a Zola Predosa pitture e vernici per edilizia e industria destinate al mercato professionale e alla rivendita. Qui trova come lavoriamo e cosa potremmo fare per Masibo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Masibo.",
+ "evidence": [
+  {
+   "claim": "Masibo produce dal 1961 a Zola Predosa pitture e vernici per edilizia e industria destinate al mercato professionale e alla rivendita.",
+   "url": "https://www.masibo.it/",
+   "quote": "Dal 1961 MASIBO produce pitture e vernici per l’edilizia e l’industria, destinate al mercato professionale e alla rivendita. || MA.SI.BO. SRL Vicolo del Lavoro, 3 40069 Zola Predosa (BO) || destinate al mercato professionale e alla rivendita"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "donati",
+ "company": "Donati",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Donati ha la sede centrale a Settala con un magazzino di oltre 8.000 mq e centri di vendita al banco a Torino, Firenze e due a Roma.",
+ "evidence": [
+  {
+   "claim": "Donati ha la sede centrale a Settala con un magazzino di oltre 8.000 mq e centri di vendita al banco a Torino, Firenze e due a Roma.",
+   "url": "https://www.donati.it/it/chi-siamo",
+   "quote": "In Italia siamo presenti a Settala (Milano) con la sede centrale ed un magazzino modernamente organizzato di oltre 8.000 mq. Abbiamo centri di distribuzione diretti con vendita al banco a Roma (con due sedi), Torino e Firenze."
+  },
+  {
+   "claim": "Donati ha la sede centrale a Settala con un magazzino di oltre 8.000 mq e centri di vendita al banco a Torino, Firenze e due a Roma.",
+   "url": "https://www.donati.it/it/chi-siamo",
+   "quote": "Fondata nel 1963, Donati si è progressivamente consolidata affermando la propria esperienza nella commercializzazione di componenti per ascensori e scale mobili con un portafoglio di oltre 20.500 articoli in continua crescita."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/donati/logo.svg"
+}

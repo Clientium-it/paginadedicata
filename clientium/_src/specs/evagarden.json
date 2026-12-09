@@ -1,0 +1,28 @@
+{
+ "slug": "evagarden",
+ "company": "Evagarden",
+ "first_name": "Tiziana",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Evagarden crea make up ad alte prestazioni con un'anima skincare e dal 1997 esporta all'estero partendo dall'Arabia Saudita. Qui trova come lavoriamo e cosa potremmo fare per Evagarden.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Evagarden.",
+ "evidence": [
+  {
+   "claim": "Evagarden crea make up ad alte prestazioni con un'anima skincare e dal 1997 esporta all'estero partendo dall'Arabia Saudita.",
+   "url": "https://www.evagarden.com/pages/chi-siamo",
+   "quote": "Creiamo prodotti make-up ad alte prestazioni con un'anima skincare, unendo i migliori principi attivi alla maestria artigianale italiana. || 1997 EVAGARDEN diventa internazionale esportando per la prima volta in Arabia Saudita."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

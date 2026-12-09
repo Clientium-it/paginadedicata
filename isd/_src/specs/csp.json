@@ -1,0 +1,22 @@
+{
+ "slug": "csp",
+ "company": "CSP",
+ "full_name": "",
+ "first": "",
+ "cover_note": "CSP conta 538 dipendenti tra Italia e Francia e distribuisce calze, collant e underwear in circa 60 paesi.",
+ "evidence": [
+  {
+   "claim": "CSP conta 538 dipendenti tra Italia e Francia e distribuisce calze, collant e underwear in circa 60 paesi.",
+   "url": "https://cspinternational.it/storia/",
+   "quote": "conta 538 dipendenti, in Italia e in Francia, e distribuisce i propri prodotti in circa 60 paesi nel mondo"
+  },
+  {
+   "claim": "CSP conta 538 dipendenti tra Italia e Francia e distribuisce calze, collant e underwear in circa 60 paesi.",
+   "url": "https://cspinternational.it/storia/",
+   "quote": "CSP International opera nella produzione e distribuzione di calze, collant, corsetteria, underwear, fashion e beachwear. Il Gruppo ha realizzato nel 2025 un fatturato consolidato di 86,6 milioni di euro, conta 538 dipendenti, in Italia e in Francia, e distribuisce i propri prodotti in circa 60 paesi nel mondo."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/csp/logo.png"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "lavazza",
+ "company": "Lavazza",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Lavazza ha 9 stabilimenti produttivi in 5 Paesi, è presente in 140 mercati e ha il centro direzionale alla Nuvola di Torino.",
+ "evidence": [
+  {
+   "claim": "Lavazza ha 9 stabilimenti produttivi in 5 Paesi, è presente in 140 mercati e ha il centro direzionale alla Nuvola di Torino.",
+   "url": "https://www.lavazzagroup.com/it/chi-siamo/dove-siamo.html",
+   "quote": "La Nuvola Lavazza è il centro direzionale del Gruppo nel quartiere Aurora di Torino, teatro storico dello sviluppo industriale dell’azienda."
+  },
+  {
+   "claim": "Lavazza ha 9 stabilimenti produttivi in 5 Paesi, è presente in 140 mercati e ha il centro direzionale alla Nuvola di Torino.",
+   "url": "https://www.lavazzagroup.com/it/chi-siamo.html",
+   "quote": "siamo attivi in tutti i segmenti di business e presenti in 140 mercati, con 9 stabilimenti produttivi in 5 Paesi e oltre 5.800 collaboratrici e collaboratori in tutto il mondo"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/lavazza/logo.svg"
+}

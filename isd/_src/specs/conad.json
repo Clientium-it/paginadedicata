@@ -1,0 +1,22 @@
+{
+ "slug": "conad",
+ "company": "Conad",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Conad ha 29 negozi Ottico Conad dentro Ipermercati e Superstore in 13 regioni e una catena di negozi PetStore.",
+ "evidence": [
+  {
+   "claim": "Conad ha 29 negozi Ottico Conad dentro Ipermercati e Superstore in 13 regioni e una catena di negozi PetStore.",
+   "url": "https://www.conad.it/ricerca-negozi/petstore",
+   "quote": "PetStore Conad è la nostra catena di negozi specializzati “a misura di pet”."
+  },
+  {
+   "claim": "Conad ha 29 negozi Ottico Conad dentro Ipermercati e Superstore in 13 regioni e una catena di negozi PetStore.",
+   "url": "https://www.conad.it/ricerca-negozi/ottico",
+   "quote": "29 negozi Ottico Conad all’interno di Ipermercati e Superstore di 13 regioni per offrirti la comodità di prenderti cura dei tuoi occhi all’interno del tuo Conad di fiducia."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/conad/logo.svg"
+}

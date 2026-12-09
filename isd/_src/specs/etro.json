@@ -1,0 +1,22 @@
+{
+ "slug": "etro",
+ "company": "Etro",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Etro è nata nel 1968 come creatrice di stoffe pregiate e custodisce un archivio tessile di oltre mezzo secolo.",
+ "evidence": [
+  {
+   "claim": "Etro è nata nel 1968 come creatrice di stoffe pregiate e custodisce un archivio tessile di oltre mezzo secolo.",
+   "url": "https://www.etro.com/de-de/about-us.html",
+   "quote": "Etro begann als Schöpfer exquisiter Stoffe, inspiriert von der unvergleichlichen Sammlung antiker Schals seiner Gründer."
+  },
+  {
+   "claim": "Etro è nata nel 1968 come creatrice di stoffe pregiate e custodisce un archivio tessile di oltre mezzo secolo.",
+   "url": "https://www.etro.com/de-de/about-us.html",
+   "quote": "Etro wurde 1968 von einer Familie leidenschaftlicher Sammler gegründet und verfügt über ein reichhaltiges Stoffarchiv - ein Zeugnis von mehr als einem halben Jahrhundert unermüdlichen Sammelns"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/etro/logo.svg"
+}

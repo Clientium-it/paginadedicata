@@ -1,0 +1,22 @@
+{
+ "slug": "gruppo-florence",
+ "company": "Gruppo Florence",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Gruppo Florence conta 35 laboratori con oltre 4.500 dipendenti in 9 regioni italiane e collabora con più di 70 brand.",
+ "evidence": [
+  {
+   "claim": "Gruppo Florence conta 35 laboratori con oltre 4.500 dipendenti in 9 regioni italiane e collabora con più di 70 brand.",
+   "url": "https://www.gruppoflorence.it/chi-siamo/",
+   "quote": "Il Gruppo collabora con oltre 70 brand internazionali e si è specializzato in 4 principali segmenti del lusso : ready to wear, footwear, leather goods e lavorazioni intermedie."
+  },
+  {
+   "claim": "Gruppo Florence conta 35 laboratori con oltre 4.500 dipendenti in 9 regioni italiane e collabora con più di 70 brand.",
+   "url": "https://www.gruppoflorence.it/chi-siamo/",
+   "quote": "Gruppo Florence conta 35 laboratori , con oltre 4.500 dipendenti distribuiti in 9 regioni italiane e produce oltre 7 milioni di prodotti finiti all’anno."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/gruppo-florence/logo.png"
+}

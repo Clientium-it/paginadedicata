@@ -1,0 +1,21 @@
+{
+ "slug": "gruppo-pam",
+ "company": "Gruppo PAM",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Gruppo PAM ha 1040 punti vendita in 12 regioni tra Panorama, Pam e Pam local, oltre a più di 550 discount In's.",
+ "evidence": [
+  {
+   "claim": "Gruppo PAM ha 1040 punti vendita in 12 regioni tra Panorama, Pam e Pam local, oltre a più di 550 discount In's.",
+   "url": "https://www.gruppopam.it/",
+   "quote": "Nella penisola sono inoltre presenti i discount In's, con oltre 550 negozi."
+  },
+  {
+   "claim": "Gruppo PAM ha 1040 punti vendita in 12 regioni tra Panorama, Pam e Pam local, oltre a più di 550 discount In's.",
+   "url": "https://www.gruppopam.it/",
+   "quote": "presente in Italia con 1040 punti vendita distribuiti in 12 regioni, suddivisi in Ipermercati Panorama, Supermercati e Superstore Pam, Convenience Store Pam local e Pam city"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B"
+}

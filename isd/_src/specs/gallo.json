@@ -1,0 +1,22 @@
+{
+ "slug": "gallo",
+ "company": "Gallo",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Gallo è nata a Milano nel 1927 e ha ancora oggi lo storico stabilimento a Desenzano del Garda.",
+ "evidence": [
+  {
+   "claim": "Gallo è nata a Milano nel 1927 e ha ancora oggi lo storico stabilimento a Desenzano del Garda.",
+   "url": "https://www.gallo1927.com/pages/chi-siamo",
+   "quote": "che muove i primi passi a Milano nel 1927, per poi spostarsi alla fine degli anni '30 a Desenzano del Garda , dove ancora oggi ha sede lo storico stabilimento Gallo."
+  },
+  {
+   "claim": "Gallo è nata a Milano nel 1927 e ha ancora oggi lo storico stabilimento a Desenzano del Garda.",
+   "url": "https://www.gallo1927.com/pages/chi-siamo",
+   "quote": "Un'esplosione di righe multicolor in proporzioni variabili, contrasti cromatici e geometrie audaci compaiono su calze, maglieria, giacche e accessori per uomo, donna e bambino."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/gallo/logo.svg"
+}

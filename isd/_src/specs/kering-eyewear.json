@@ -1,0 +1,21 @@
+{
+ "slug": "kering-eyewear",
+ "company": "Kering Eyewear",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Kering Eyewear ha aperto il Logistics Center di Vescovana in Veneto e distribuisce un portafoglio di 15 marchi tra cui LINDBERG.",
+ "evidence": [
+  {
+   "claim": "Kering Eyewear ha aperto il Logistics Center di Vescovana in Veneto e distribuisce un portafoglio di 15 marchi tra cui LINDBERG.",
+   "url": "https://www.keringeyewear.com/about/ourjourney",
+   "quote": "Kering Eyewear strengthened its industrial assets with the official opening of the Logistics Center in Vescovana, in the Veneto Region"
+  },
+  {
+   "claim": "Kering Eyewear ha aperto il Logistics Center di Vescovana in Veneto e distribuisce un portafoglio di 15 marchi tra cui LINDBERG.",
+   "url": "https://www.keringeyewear.com/",
+   "quote": "The Company designs, develops and distributes eyewear for a complete and well-balanced portfolio of 15 brands, which includes the proprietary brands LINDBERG"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B"
+}

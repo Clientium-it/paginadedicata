@@ -1,0 +1,22 @@
+{
+ "slug": "exa",
+ "company": "EXA",
+ "full_name": "",
+ "first": "",
+ "cover_note": "EXA opera in oltre 40 paesi tra general contracting, impianti e fit out di interni.",
+ "evidence": [
+  {
+   "claim": "EXA opera in oltre 40 paesi tra general contracting, impianti e fit out di interni.",
+   "url": "https://exagroup.net/chi-siamo/",
+   "quote": "crescita come struttura internazionale che opera in oltre 40 paesi"
+  },
+  {
+   "claim": "EXA opera in oltre 40 paesi tra general contracting, impianti e fit out di interni.",
+   "url": "https://exagroup.net/chi-siamo/",
+   "quote": "Siamo un gruppo con competenze integrate nel General Contracting, negli impianti (MEP) e nel fit-out di interni."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/exa/logo.svg"
+}

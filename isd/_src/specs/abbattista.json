@@ -1,0 +1,22 @@
+{
+ "slug": "abbattista",
+ "company": "Abbattista",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Abbattista ha la sede di Busto Arsizio e 39 filiali tra Lombardia e Piemonte, diciannove delle quali con sala mostra.",
+ "evidence": [
+  {
+   "claim": "Abbattista ha la sede di Busto Arsizio e 39 filiali tra Lombardia e Piemonte, diciannove delle quali con sala mostra.",
+   "url": "https://abbattista.it/chi-siamo/storia",
+   "quote": "Diciannove di queste filiali sono dotate di sala mostra (show-room) dove l'installatore può indirizzare i propri clienti per una scelta guidata da professionisti, per la totale ristrutturazione dei propri ambienti: bagni, pavimenti, rivestimenti"
+  },
+  {
+   "claim": "Abbattista ha la sede di Busto Arsizio e 39 filiali tra Lombardia e Piemonte, diciannove delle quali con sala mostra.",
+   "url": "https://abbattista.it/chi-siamo/storia",
+   "quote": "ha un organico di più di 400 collaboratori tra cui una rete commerciale composta da circa 100 venditori selezionati e costantemente formati professionalmente. È composta dalla sede di Busto Arsizio (VA) e da 39 filiali dislocate in Lombardia e Piemonte"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/abbattista/logo.png"
+}

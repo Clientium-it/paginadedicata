@@ -1,0 +1,22 @@
+{
+ "slug": "dm-drogerie-markt-italia",
+ "company": "dm drogerie markt Italia",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Dm ha la sede italiana a San Giovanni Lupatoto e nel gruppo conta circa 4.000 negozi in 14 paesi europei.",
+ "evidence": [
+  {
+   "claim": "Dm ha la sede italiana a San Giovanni Lupatoto e nel gruppo conta circa 4.000 negozi in 14 paesi europei.",
+   "url": "https://www.dm-jobs.it/",
+   "quote": "La sede centrale di dm Italia è situata a San Giovanni Lupatoto (VR)"
+  },
+  {
+   "claim": "Dm ha la sede italiana a San Giovanni Lupatoto e nel gruppo conta circa 4.000 negozi in 14 paesi europei.",
+   "url": "https://www.dm-jobs.it/offerte-di-lavoro/punti-vendita/",
+   "quote": "dm drogerie markt è un'azienda multinazionale tedesca attiva in 14 paesi europei, con circa 4.000 negozi e oltre 93.000 collaboratori."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/dm-drogerie-markt-italia/logo.svg"
+}

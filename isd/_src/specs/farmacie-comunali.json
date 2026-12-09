@@ -1,0 +1,22 @@
+{
+ "slug": "farmacie-comunali",
+ "company": "Farmacie Comunali",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Farmacie Comunali ha 20 farmacie, 10 a Trento e le altre tra Lavis, Pergine Valsugana, Riva del Garda, Arco e altri comuni.",
+ "evidence": [
+  {
+   "claim": "Farmacie Comunali ha 20 farmacie, 10 a Trento e le altre tra Lavis, Pergine Valsugana, Riva del Garda, Arco e altri comuni.",
+   "url": "https://www.farcomtrento.com/chi-siamo/",
+   "quote": "20 farmacie di cui 10 nel Comune di Trento e le altre 10 nei Comuni di Lavis, Pergine Valsugana, Riva del Garda, Arco, Dro, Tenno, Volano, Pomarolo, Besenello, Rabbi e 1 dispensario farmaceutico a Nogaredo"
+  },
+  {
+   "claim": "Farmacie Comunali ha 20 farmacie, 10 a Trento e le altre tra Lavis, Pergine Valsugana, Riva del Garda, Arco e altri comuni.",
+   "url": "https://www.farcomtrento.com/chi-siamo/",
+   "quote": "è una società intercomunale a totale capitale pubblico i cui soci sono i Comuni di Trento, Lavis, Pergine Valsugana, Riva del Garda, Arco, Dro, Tenno, Volano, Pomarolo, Besenello, Rabbi"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/farmacie-comunali/logo.png"
+}

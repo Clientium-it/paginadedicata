@@ -1,0 +1,22 @@
+{
+ "slug": "dao",
+ "company": "DAO",
+ "full_name": "",
+ "first": "",
+ "cover_note": "DAO ha oltre 280 punti vendita in Trentino Alto Adige e nelle province di Verona, Vicenza, Belluno, Bergamo e Brescia con 130 soci esercenti.",
+ "evidence": [
+  {
+   "claim": "DAO ha oltre 280 punti vendita in Trentino Alto Adige e nelle province di Verona, Vicenza, Belluno, Bergamo e Brescia con 130 soci esercenti.",
+   "url": "https://www.dao.it/chi-siamo/",
+   "quote": "Ai 130 soci esercenti offriamo supporto strategico, commerciale e logistico"
+  },
+  {
+   "claim": "DAO ha oltre 280 punti vendita in Trentino Alto Adige e nelle province di Verona, Vicenza, Belluno, Bergamo e Brescia con 130 soci esercenti.",
+   "url": "https://www.dao.it/chi-siamo/",
+   "quote": "DAO è la cooperativa trentina con oltre 280 punti vendita in tutto il Trentino Alto-Adige e nelle province di Verona, Vicenza, Belluno, Bergamo e Brescia."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/dao/logo.svg"
+}

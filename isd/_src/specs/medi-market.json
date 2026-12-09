@@ -1,0 +1,21 @@
+{
+ "slug": "medi-market",
+ "company": "Medi Market",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Medi Market dal 2019 ha in Italia più di 50 parafarmacie tra Lombardia, Piemonte, Emilia Romagna, Veneto, Friuli Venezia Giulia, Liguria, Lazio e Toscana.",
+ "evidence": [
+  {
+   "claim": "Medi Market dal 2019 ha in Italia più di 50 parafarmacie tra Lombardia, Piemonte, Emilia Romagna, Veneto, Friuli Venezia Giulia, Liguria, Lazio e Toscana.",
+   "url": "https://medi-market.it/chi-siamo-e-contatti/",
+   "quote": "Il gruppo conta più di 180 punti vendita in Belgio, Lussemburgo, Italia, Spagna, Paesi Bassi e due webshops."
+  },
+  {
+   "claim": "Medi Market dal 2019 ha in Italia più di 50 parafarmacie tra Lombardia, Piemonte, Emilia Romagna, Veneto, Friuli Venezia Giulia, Liguria, Lazio e Toscana.",
+   "url": "https://medi-market.it/chi-siamo-e-contatti/",
+   "quote": "Dal 2019 Medi-Market è presente sul territorio italiano con più di 50 parafarmacie dislocate tra Lombardia, Piemonte, Emilia Romagna, Veneto, Friuli Venezia Giulia, Liguria, Lazio e Toscana."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B"
+}

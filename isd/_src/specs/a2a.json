@@ -1,0 +1,22 @@
+{
+ "slug": "a2a",
+ "company": "A2A",
+ "full_name": "",
+ "first": "",
+ "cover_note": "A2A mette a disposizione più di 850 punti di ricarica per auto elettrica e vende luce e gas a famiglie, condomini, PMI e grandi clienti.",
+ "evidence": [
+  {
+   "claim": "A2A mette a disposizione più di 850 punti di ricarica per auto elettrica e vende luce e gas a famiglie, condomini, PMI e grandi clienti.",
+   "url": "https://www.a2a.it/chi-siamo",
+   "quote": "mettiamo a disposizione più di 850 punti di ricarica per auto elettrica e numerosi servizi a supporto dell'e-mobility"
+  },
+  {
+   "claim": "A2A mette a disposizione più di 850 punti di ricarica per auto elettrica e vende luce e gas a famiglie, condomini, PMI e grandi clienti.",
+   "url": "https://www.a2a.it/chi-siamo",
+   "quote": "A2A Energia è la società commerciale del Gruppo A2A focalizzata nella vendita di luce, gas e servizi per clienti domestici, condomini, PMI e grandi clienti industriali."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/a2a/logo.svg"
+}

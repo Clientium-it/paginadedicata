@@ -1,0 +1,22 @@
+{
+ "slug": "galileo",
+ "company": "Galileo",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Galileo ha a Colleferro un centro logistico di 35.000 mq con 55.000 posti pallet e 25 bocche di carico e scarico.",
+ "evidence": [
+  {
+   "claim": "Galileo ha a Colleferro un centro logistico di 35.000 mq con 55.000 posti pallet e 25 bocche di carico e scarico.",
+   "url": "https://galileospa.com/chi-siamo/",
+   "quote": "Il magazzino, situato a Colleferro, vanta 35.000 mq di centro logistico, 55.000 posti pallet, 25 bocche di carico e scarico"
+  },
+  {
+   "claim": "Galileo ha a Colleferro un centro logistico di 35.000 mq con 55.000 posti pallet e 25 bocche di carico e scarico.",
+   "url": "https://galileospa.com/chi-siamo/",
+   "quote": "accessori per la tavola e la cucina, piccoli elettrodomestici, articoli da regalo, oggettistica e complementi"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/galileo/logo.jpg"
+}

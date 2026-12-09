@@ -1,0 +1,21 @@
+{
+ "slug": "penny-market",
+ "company": "Penny Market",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Penny Market ha una convenzione dedicata agli esercenti con Partita IVA e accetta fino a 8 buoni pasto per transazione.",
+ "evidence": [
+  {
+   "claim": "Penny Market ha una convenzione dedicata agli esercenti con Partita IVA e accetta fino a 8 buoni pasto per transazione.",
+   "url": "https://www.penny.it/servizi-utili",
+   "quote": "La convenzione PENNY per il business offre vantaggi esclusivi dedicati agli esercenti titolari di Partita IVA"
+  },
+  {
+   "claim": "Penny Market ha una convenzione dedicata agli esercenti con Partita IVA e accetta fino a 8 buoni pasto per transazione.",
+   "url": "https://www.penny.it/servizi-utili",
+   "quote": "È possibile utilizzare fino a 8 buoni pasto per singola transazione, esclusivamente per beni alimentari destinati al consumo"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B"
+}

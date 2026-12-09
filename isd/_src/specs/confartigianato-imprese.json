@@ -1,0 +1,22 @@
+{
+ "slug": "confartigianato-imprese",
+ "company": "Confartigianato Imprese",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Confartigianato Imprese ha 20 sedi territoriali, oltre 170 dipendenti e rappresenta più di 8.000 imprese.",
+ "evidence": [
+  {
+   "claim": "Confartigianato Imprese ha 20 sedi territoriali, oltre 170 dipendenti e rappresenta più di 8.000 imprese.",
+   "url": "https://www.confartigianatoimprese.org/chi-siamo/",
+   "quote": "attraverso le sue 20 sedi territoriali e oltre 170 dipendenti"
+  },
+  {
+   "claim": "Confartigianato Imprese ha 20 sedi territoriali, oltre 170 dipendenti e rappresenta più di 8.000 imprese.",
+   "url": "https://www.confartigianatoimprese.org/chi-siamo/",
+   "quote": "Sono infatti più di 8.000 le imprese rappresentate e 11.000 i soci pensionati aderenti all’Anap . Un nuovo soggetto sociale che, attraverso le sue 20 sedi territoriali e oltre 170 dipendenti"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/confartigianato-imprese/logo.png"
+}

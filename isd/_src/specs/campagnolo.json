@@ -1,0 +1,22 @@
+{
+ "slug": "campagnolo",
+ "company": "Campagnolo",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Campagnolo ha 31 installazioni a Bassano del Grappa e 3 a Trebaseleghe e produce oltre 15 milioni di capi l'anno con cinque brand.",
+ "evidence": [
+  {
+   "claim": "Campagnolo ha 31 installazioni a Bassano del Grappa e 3 a Trebaseleghe e produce oltre 15 milioni di capi l'anno con cinque brand.",
+   "url": "https://www.campagnolo.it/storia/",
+   "quote": "31 installazioni a Bassano del Grappa 3 installazioni a Trebaseleghe"
+  },
+  {
+   "claim": "Campagnolo ha 31 installazioni a Bassano del Grappa e 3 a Trebaseleghe e produce oltre 15 milioni di capi l'anno con cinque brand.",
+   "url": "https://www.campagnolo.it/storia/",
+   "quote": "oltre 15 milioni di capi prodotti annualmente e la proprietà di cinque distinti brand"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/campagnolo/logo.svg"
+}

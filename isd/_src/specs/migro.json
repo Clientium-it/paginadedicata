@@ -1,0 +1,22 @@
+{
+ "slug": "migro",
+ "company": "Migro",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Migro conta 12 Cash & Carry tra Puglia, Abruzzo, Lazio, Toscana e Piemonte e 6 piattaforme logistiche in Sicilia, Puglia e Campania.",
+ "evidence": [
+  {
+   "claim": "Migro conta 12 Cash & Carry tra Puglia, Abruzzo, Lazio, Toscana e Piemonte e 6 piattaforme logistiche in Sicilia, Puglia e Campania.",
+   "url": "https://www.migrogroup.it/lanostrastoria",
+   "quote": "6 piattaforme logistiche completamente automatizzate in Sicilia, Puglia e Campania ed un Centro Direzionale a Molfetta (Ba)"
+  },
+  {
+   "claim": "Migro conta 12 Cash & Carry tra Puglia, Abruzzo, Lazio, Toscana e Piemonte e 6 piattaforme logistiche in Sicilia, Puglia e Campania.",
+   "url": "https://www.migrogroup.it/lanostrastoria",
+   "quote": "una rete che oggi conta 12 Cash & Carry a insegna Migro presenti in Puglia, Abruzzo, Lazio, Toscana e Piemonte, 2 ipermercati al dettaglio: Emporio Amato in Puglia"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/migro/logo.png"
+}

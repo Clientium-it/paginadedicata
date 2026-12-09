@@ -1,0 +1,22 @@
+{
+ "slug": "nova-coop",
+ "company": "Nova Coop",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Nova Coop è la Coop del Piemonte e dei comuni di Luino, Castano e Tradate con 44 presidi Soci sul territorio.",
+ "evidence": [
+  {
+   "claim": "Nova Coop è la Coop del Piemonte e dei comuni di Luino, Castano e Tradate con 44 presidi Soci sul territorio.",
+   "url": "https://www.novacoop.it/contatti",
+   "quote": "la Coop della regione Piemonte e dei comuni di Luino, Castano e Tradate"
+  },
+  {
+   "claim": "Nova Coop è la Coop del Piemonte e dei comuni di Luino, Castano e Tradate con 44 presidi Soci sul territorio.",
+   "url": "https://www.novacoop.it/",
+   "quote": "Con i suoi 44 presidi Soci, Nova Coop si impegna costantemente a produrre e condividere valore nei territori in cui è presente"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/nova-coop/logo.png"
+}

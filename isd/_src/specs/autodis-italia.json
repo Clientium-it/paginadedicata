@@ -1,0 +1,22 @@
+{
+ "slug": "autodis-italia",
+ "company": "Autodis Italia",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Autodis Italia ha 26 siti distributivi, di cui 19 di proprietà, con 588 collaboratori e oltre 2000 officine a network.",
+ "evidence": [
+  {
+   "claim": "Autodis Italia ha 26 siti distributivi, di cui 19 di proprietà, con 588 collaboratori e oltre 2000 officine a network.",
+   "url": "https://autodisitalia.it/",
+   "quote": "26 siti distributivi, di cui 19 di proprietà"
+  },
+  {
+   "claim": "Autodis Italia ha 26 siti distributivi, di cui 19 di proprietà, con 588 collaboratori e oltre 2000 officine a network.",
+   "url": "https://autodisitalia.it/",
+   "quote": "26 siti distributivi, di cui 19 di proprietà, 284 marchi trattati, oltre 2000 officine a network, 588 collaboratori Autodis e 122 persone operative presso i distributori affiliati"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/autodis-italia/logo.png"
+}

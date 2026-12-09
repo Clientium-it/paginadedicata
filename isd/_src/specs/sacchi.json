@@ -1,0 +1,22 @@
+{
+ "slug": "sacchi",
+ "company": "Sacchi",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Sacchi ha 84 punti vendita, 1.000 venditori e 100 tecnici su un'unica piattaforma omnichannel.",
+ "evidence": [
+  {
+   "claim": "Sacchi ha 84 punti vendita, 1.000 venditori e 100 tecnici su un'unica piattaforma omnichannel.",
+   "url": "https://www.sacchi.it/it-it",
+   "quote": "84 punti vendita, 1.000 venditori, 100 tecnici, 1 piattaforma omnichannel.."
+  },
+  {
+   "claim": "Sacchi ha 84 punti vendita, 1.000 venditori e 100 tecnici su un'unica piattaforma omnichannel.",
+   "url": "https://www.sacchi.it/it-it",
+   "quote": "1.000 specialisti, 84 punti vendita, per offrirti le soluzioni più innovative dei migliori brand per la distribuzione elettrica, la building automation, la bassa e media tensione, il lighting, la sicurezza e il datacom."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/sacchi/logo.svg"
+}

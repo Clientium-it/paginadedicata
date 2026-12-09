@@ -1,0 +1,22 @@
+{
+ "slug": "fiorini",
+ "company": "Fiorini",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Fiorini distribuisce i suoi brand attraverso una rete di distributori e installatori in 52 paesi, in Italia e all'estero.",
+ "evidence": [
+  {
+   "claim": "Fiorini distribuisce i suoi brand attraverso una rete di distributori e installatori in 52 paesi, in Italia e all'estero.",
+   "url": "https://www.fiorini-industries.com/",
+   "quote": "Fiorini, attiva sia in Italia che all'estero, distribuisce i propri brand attraverso una rete di distributori e installatori in 52 paesi."
+  },
+  {
+   "claim": "Fiorini distribuisce i suoi brand attraverso una rete di distributori e installatori in 52 paesi, in Italia e all'estero.",
+   "url": "https://www.fiorini-industries.com/",
+   "quote": "Fiorini Industries progetta e costruisce prodotti e componenti idronici per impianti di riscaldamento e condizionamento, per la produzione di acqua calda sanitaria e per lo scambio termico ad alta efficienza."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/fiorini/logo.svg"
+}
