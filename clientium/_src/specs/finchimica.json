@@ -1,0 +1,28 @@
+{
+ "slug": "finchimica",
+ "company": "Finchimica",
+ "first_name": "Maura",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Finchimica offre un catalogo di principi attivi e intermedi chimici per la difesa delle più importanti colture agricole. Qui trova come lavoriamo e cosa potremmo fare per Finchimica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Finchimica.",
+ "evidence": [
+  {
+   "claim": "Finchimica offre un catalogo di principi attivi e intermedi chimici per la difesa delle più importanti colture agricole.",
+   "url": "https://finchimica.it/prodotti-tecnici/",
+   "quote": "Offriamo un ricco catalogo di principi attivi, e intermedi chimici per la difesa delle più importanti colture agricole."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}

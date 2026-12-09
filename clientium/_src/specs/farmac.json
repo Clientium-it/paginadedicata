@@ -1,0 +1,28 @@
+{
+ "slug": "farmac",
+ "company": "Farmac",
+ "first_name": "Valerio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Farmac Zabban, nata a Bologna nel 1895, offre dispositivi medici a ospedali, case di cura, farmacie e grossisti con clienti in oltre 40 paesi. Qui trova come lavoriamo e cosa potremmo fare per Farmac.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Farmac.",
+ "evidence": [
+  {
+   "claim": "Farmac Zabban, nata a Bologna nel 1895, offre dispositivi medici a ospedali, case di cura, farmacie e grossisti con clienti in oltre 40 paesi.",
+   "url": "https://www.farmaczabban.it/chi-siamo/",
+   "quote": "Fondata nel 1895 a Bologna, Farmac Zabban S.p.A. è oggi azienda leader nel settore dei dispositivi medici con un ampio portafoglio di prodotti || Farmac Zabban promuove ed esporta i suoi prodotti sul mercato internazionale, con clienti in oltre 40 paesi in tutto il mondo. || ospedali, case di cura e di riposo, farmacie, cooperative farmaceutiche e grossisti, sanitarie e laboratori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}

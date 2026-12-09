@@ -1,0 +1,28 @@
+{
+ "slug": "sifra",
+ "company": "Sifra",
+ "first_name": "Cristiano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sifra distribuisce da oltre 20 anni dispositivi medici, nutraceutici e cosmetici in aree come osteoarticolare, neurologia, oftalmologia e urologia. Qui trova come lavoriamo e cosa potremmo fare per Sifra.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sifra.",
+ "evidence": [
+  {
+   "claim": "Sifra distribuisce da oltre 20 anni dispositivi medici, nutraceutici e cosmetici in aree come osteoarticolare, neurologia, oftalmologia e urologia.",
+   "url": "https://sifra-srl.it/",
+   "quote": "Da oltre 20 anni la nostra azienda a conduzione familiare, si occupa della distribuzione di dispositivi medici, nutraceutici e cosmetici. || Aree terapeutiche in cui siamo impegnati Osteoarticolare Neurologia Oftalmologia Vascolare Urologia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}

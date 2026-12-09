@@ -1,0 +1,28 @@
+{
+ "slug": "oc-3",
+ "company": "OC",
+ "first_name": "Giulio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OC Group progetta Clean Room e macchine di processo su misura per il life science, con produzione e logistica a Pontinia. Qui trova come lavoriamo e cosa potremmo fare per OC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OC.",
+ "evidence": [
+  {
+   "claim": "OC Group progetta Clean Room e macchine di processo su misura per il life science, con produzione e logistica a Pontinia.",
+   "url": "https://www.cleanroomoc.com/chi-siamo/",
+   "quote": "OC Group affonda le radici in una solida tradizione artigianale e oggi è un’eccellenza italiana nella progettazione di Clean Room e Macchine di Processo, offrendo soluzioni su misura per i settori life science || Manufacturing & Logistics Center Via Circondario 1533, La Cotarda - 04014 Pontinia (LT) Engineering, Sales & Service Hub Strada Provinciale San Carlo, 763 04014 Pontinia (LT)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}

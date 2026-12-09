@@ -1,0 +1,28 @@
+{
+ "slug": "iglom",
+ "company": "Iglom",
+ "first_name": "Fulvio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Iglom miscela, confeziona e stocca per conto terzi prodotti per autotrazione, industria e marina con due siti produttivi e 12.780 metri cubi di stoccaggio sfuso. Qui trova come lavoriamo e cosa potremmo fare per Iglom.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Iglom.",
+ "evidence": [
+  {
+   "claim": "Iglom miscela, confeziona e stocca per conto terzi prodotti per autotrazione, industria e marina con due siti produttivi e 12.780 metri cubi di stoccaggio sfuso.",
+   "url": "https://www.iglom.it/company/profilo/",
+   "quote": "occupandosi di miscelazione , confezionamento , stoccaggio e servizi logistici per conto terzi nel campo dell’autotrazioni dell’industria e della marina. || Con due siti produttivi per 88 .000 m² totali di superficie – di cui 41.000 m² coperti – vantiamo una capacità di stoccaggio di prodotti sfusi pari a 12.780 m³"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}

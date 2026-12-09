@@ -1,0 +1,28 @@
+{
+ "slug": "sivam-2",
+ "company": "SIVAM",
+ "first_name": "Odoardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIVAM lavora dal 1949 su smalti industriali e vernici, ha sede in uno stabilimento di 20.000 m² a Bareggio e conta 10 magazzini in Italia. Qui trova come lavoriamo e cosa potremmo fare per SIVAM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIVAM.",
+ "evidence": [
+  {
+   "claim": "SIVAM lavora dal 1949 su smalti industriali e vernici, ha sede in uno stabilimento di 20.000 m² a Bareggio e conta 10 magazzini in Italia.",
+   "url": "https://www.sivam.it/azienda/",
+   "quote": "Fondata nel 1949, SIVAM Coatings S.r.l. (Smalti Industriali Vernici Affini Milano) vanta la propria sede all’interno dell’ampio stabilimento di 20.000 m² di Bareggio || Grazie al Magazzino Centrale di Bareggio e ai 10 magazzini dislocati sul territorio italiano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}

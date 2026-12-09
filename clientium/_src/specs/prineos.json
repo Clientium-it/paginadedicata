@@ -1,0 +1,28 @@
+{
+ "slug": "prineos",
+ "company": "Prineos",
+ "first_name": "Aldo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Prineos a Monza è una CRO e offre consulenza strategica nelle Life Sciences ad aziende farmaceutiche, di dispositivi medici e di integratori. Qui trova come lavoriamo e cosa potremmo fare per Prineos.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Prineos.",
+ "evidence": [
+  {
+   "claim": "Prineos a Monza è una CRO e offre consulenza strategica nelle Life Sciences ad aziende farmaceutiche, di dispositivi medici e di integratori.",
+   "url": "https://prineos.com/en/about-us/",
+   "quote": "PRINEOS is both a Contract Research Organisation (CRO) and a company that offers strategic consulting services in the Life Sciences field to organisations, active in the pharmaceutical, medical devices, and food supplements. || PRINEOS S.r.l. Via Italia 39, 20900 Monza (MB) || organisations, active in the pharmaceutical, medical devices, and food supplements."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q2_clean.json)"
+}
