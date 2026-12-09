@@ -1,0 +1,28 @@
+{
+ "slug": "eureka-4",
+ "company": "Eureka",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eureka realizza a Chiaravalle kit pronti all'uso in HPLC, GC e LC/MS/MS per semplificare e standardizzare le analisi dei laboratori clinici. Qui trova come lavoriamo e cosa potremmo fare per Eureka.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eureka.",
+ "evidence": [
+  {
+   "claim": "Eureka realizza a Chiaravalle kit pronti all'uso in HPLC, GC e LC/MS/MS per semplificare e standardizzare le analisi dei laboratori clinici.",
+   "url": "https://www.eurekakit.com/",
+   "quote": "SIMPLIFY, IMPROVE, STANDARDIZE existing analytical procedures in clinical laboratories, thanks to the realization of KITS READY TO USE using HPLC, GC, GC / MS, LC / MS / MS Analytical Chromatographic Techniques || Via M. D’Antona 28 60033 Chiaravalle (AN) – Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q5_clean.json)"
+}

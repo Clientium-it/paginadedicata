@@ -1,0 +1,28 @@
+{
+ "slug": "unicol",
+ "company": "Unicol",
+ "first_name": "Ruggero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Unicol produce collanti industriali dal 1977 per legno, pannelli, tessile e tissue e dal 2012 è presente anche a Varsavia. Qui trova come lavoriamo e cosa potremmo fare per Unicol.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Unicol.",
+ "evidence": [
+  {
+   "claim": "Unicol produce collanti industriali dal 1977 per legno, pannelli, tessile e tissue e dal 2012 è presente anche a Varsavia.",
+   "url": "https://www.unicol.it/azienda/",
+   "quote": "Dal 1977 produciamo collanti industriali in Italia. La nostra esperienza pluriennale ci ha permesso di offrire una vasta gamma di prodotti, per soddisfare le esigenze di settori industriali diversificati come la lavorazione del legno, i pannelli, il tessile e il tissue. || Nel 2012, abbiamo esteso la nostra presenza aprendo Unicol Polska a Varsavia. || settori industriali diversificati come la lavorazione del legno, i pannelli, il tessile e il tissue"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q5_clean.json)"
+}
