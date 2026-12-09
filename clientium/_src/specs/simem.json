@@ -1,0 +1,28 @@
+{
+ "slug": "simem",
+ "company": "SIMEM",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIMEM progetta, produce e fornisce mescolatori, impianti di betonaggio e attrezzature per il mercato delle costruzioni in calcestruzzo. Qui trova come lavoriamo e cosa potremmo fare per SIMEM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIMEM.",
+ "evidence": [
+  {
+   "claim": "SIMEM progetta, produce e fornisce mescolatori, impianti di betonaggio e attrezzature per il mercato delle costruzioni in calcestruzzo.",
+   "url": "https://simem.com/",
+   "quote": "Since 1963, SIMEM continues a storied history of designing, manufacturing, and supplying high-quality mixers, batch plants, and equipment solutions for the global concrete construction marketplace."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4brw.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "amer-3",
+ "company": "Amer",
+ "first_name": "Cristina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Amer progetta e produce motori AC e DC, motoriduttori, sistemi sterzanti e di trazione per veicoli e applicazioni alimentati a batteria. Qui trova come lavoriamo e cosa potremmo fare per Amer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Amer.",
+ "evidence": [
+  {
+   "claim": "Amer progetta e produce motori AC e DC, motoriduttori, sistemi sterzanti e di trazione per veicoli e applicazioni alimentati a batteria.",
+   "url": "https://www.amer.it/",
+   "quote": "Siamo specializzati nella progettazione e produzione di motori AC e DC, motoriduttori, sistemi sterzanti, sistemi completi di trazione per veicoli e applicazioni alimentati a batteria."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4brw.json)"
+}
