@@ -1,0 +1,28 @@
+{
+ "slug": "solbian",
+ "company": "Solbian",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Solbian produce ad Avigliana pannelli solari leggeri e flessibili scelti da velisti e operatori professionali del mare. Qui trova come lavoriamo e cosa potremmo fare per Solbian.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Solbian.",
+ "evidence": [
+  {
+   "claim": "Solbian produce ad Avigliana pannelli solari leggeri e flessibili scelti da velisti e operatori professionali del mare.",
+   "url": "https://solbian.eu/",
+   "quote": "Lightweight, flexible, resilient, and efficient, our solar panels are manufactured in Italy, using advanced solar cells with high energy conversion (up to 25.9%) || Headquarter: Viale Gandhi 21b, 10051 Avigliana (TO) ITALY || Trusted by world-class sailors and professional marine operators, Solbian’s panels are built to meet the demands of life at sea."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "sar-electronics-2",
+ "company": "Sar Electronics",
+ "first_name": "Angela",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sar Electronics produce, collauda e assembla schede elettroniche su circa 1500 mq con oltre 20 collaboratori e gestisce tutto il processo internamente. Qui trova come lavoriamo e cosa potremmo fare per Sar Electronics.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sar Electronics.",
+ "evidence": [
+  {
+   "claim": "Sar Electronics produce, collauda e assembla schede elettroniche su circa 1500 mq con oltre 20 collaboratori e gestisce tutto il processo internamente.",
+   "url": "https://sar-electronics.it/chi-siamo/",
+   "quote": "Sar Electronics ha evoluto processi e tecnologie per garantire qualità e affidabilità nella produzione, nel collaudo e nell’assemblaggio di schede elettroniche. || La nostra azienda si sviluppa su un'area produttiva di circa 1500mq e un magazzino dalla capienza di 135 pallet. L'intero processo di produzione viene gestito internamente grazie alle competenze di oltre 20 collaboratori."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q1_clean.json)"
+}

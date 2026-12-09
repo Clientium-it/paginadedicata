@@ -1,0 +1,28 @@
+{
+ "slug": "slim-3",
+ "company": "SLIM",
+ "first_name": "Pietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SLIM progetta e produce dal 1973 soluzioni modulari e personalizzate per elettrodomestici, caldaie, pannelli di controllo HVAC e strumentazione HORECA. Qui trova come lavoriamo e cosa potremmo fare per SLIM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SLIM.",
+ "evidence": [
+  {
+   "claim": "SLIM progetta e produce dal 1973 soluzioni modulari e personalizzate per elettrodomestici, caldaie, pannelli di controllo HVAC e strumentazione HORECA.",
+   "url": "https://www.slim.it/",
+   "quote": "Dal 1973, progettiamo e produciamo soluzioni modulari e personalizzate per elettrodomestici, caldaie, pannelli di controllo HVAC, strumentazione HORECA ed altri settori produttivi. || progettiamo e produciamo soluzioni modulari e personalizzate per elettrodomestici, caldaie, pannelli di controllo HVAC, strumentazione HORECA"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q1_clean.json)"
+}

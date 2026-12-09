@@ -1,0 +1,28 @@
+{
+ "slug": "colosio-2",
+ "company": "Colosio",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Colosio produce portalampada, cavi e componenti per apparecchi di illuminazione e sviluppa insieme ai clienti prodotti personalizzati. Qui trova come lavoriamo e cosa potremmo fare per Colosio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Colosio.",
+ "evidence": [
+  {
+   "claim": "Colosio produce portalampada, cavi e componenti per apparecchi di illuminazione e sviluppa insieme ai clienti prodotti personalizzati.",
+   "url": "https://www.colosio.com/it/content/6-azienda",
+   "quote": "E.M.C. COLOSIO produce portalampada, cavi ed un'ampia gamma di componenti per apparecchi di illuminazione. || E.M.C. Colosio ha ampliato la sua offerta con servizi di collaborazione con i clienti nello sviluppo di prodotti personalizzati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q1_clean.json)"
+}
