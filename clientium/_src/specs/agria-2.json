@@ -1,0 +1,28 @@
+{
+ "slug": "agria-2",
+ "company": "Agria",
+ "first_name": "Agnese",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Agria ha una nuova area produttiva di 16.000 mq coperti su 40.000 mq con macchinari per selezionare e confezionare legumi e cereali. Qui trova come lavoriamo e cosa potremmo fare per Agria.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Agria.",
+ "evidence": [
+  {
+   "claim": "Agria ha una nuova area produttiva di 16.000 mq coperti su 40.000 mq con macchinari per selezionare e confezionare legumi e cereali.",
+   "url": "https://www.legumiselect.it/it/chi-siamo/",
+   "quote": "Select inaugura il primo stabilimento produttivo del settore a San Giuseppe Vesuviano (Na), un punto strategico per la vicinanza con i porti di Napoli e Salerno. || si aggiunge una nuova area produttiva con una superficie di 16.000 mq coperti su un totale di 40.000 mq, dotata di moderni macchinari per la selezione e il confezionamento di legumi e cereali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}

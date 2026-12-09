@@ -1,0 +1,28 @@
+{
+ "slug": "doper",
+ "company": "Doper",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Doper produce circa 25.000 kg di pane surgelato a settimana nel panificio di Molveno, con tre linee automatizzate, per famiglie, supermercati, bar e ristoranti. Qui trova come lavoriamo e cosa potremmo fare per Doper.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Doper.",
+ "evidence": [
+  {
+   "claim": "Doper produce circa 25.000 kg di pane surgelato a settimana nel panificio di Molveno, con tre linee automatizzate, per famiglie, supermercati, bar e ristoranti.",
+   "url": "https://www.pandoper.com/chi-siamo",
+   "quote": "tre linee di produzione automatizzate, un magazzino di 300 mq per lo stoccaggio del surgelato e una linea di confezionamento robotizzata . Questo ci consente di produrre circa 25.000 kg di pane surgelato ogni settimana || nel 2016 abbiamo deciso di investire ulteriormente, costruendo un nuovo stabilimento a Molveno . Il nostro panificio, attivo dal 2019 || servendo non solo le famiglie, ma anche supermercati, bar e ristoranti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}

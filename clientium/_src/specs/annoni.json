@@ -1,0 +1,28 @@
+{
+ "slug": "annoni",
+ "company": "Annoni",
+ "first_name": "Tito",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Annoni stagiona prosciutti in tre stabilimenti in provincia di Parma, tra Collecchio e Sala Baganza, con una capacità di 600.000 pezzi l'anno. Qui trova come lavoriamo e cosa potremmo fare per Annoni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Annoni.",
+ "evidence": [
+  {
+   "claim": "Annoni stagiona prosciutti in tre stabilimenti in provincia di Parma, tra Collecchio e Sala Baganza, con una capacità di 600.000 pezzi l'anno.",
+   "url": "https://annonigroup.com/",
+   "quote": "Gli stabilimenti dedicati alla stagionatura sono tre, in provincia di Parma: Collecchio, Sala Baganza, Castellaro di Sala Baganza || Con il terzo e ultimo stabilimento dedicato alla stagionatura dei prosciutti la capacità produttiva sale a 600.000 pezzi/anno."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}

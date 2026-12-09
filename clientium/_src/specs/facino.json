@@ -1,0 +1,28 @@
+{
+ "slug": "facino",
+ "company": "Facino",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Facino produce antipasti di mare, ortaggi, olive, salse e sughi pronti ed esporta in Europa, Nord America, Asia Orientale e Australia. Qui trova come lavoriamo e cosa potremmo fare per Facino.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Facino.",
+ "evidence": [
+  {
+   "claim": "Facino produce antipasti di mare, ortaggi, olive, salse e sughi pronti ed esporta in Europa, Nord America, Asia Orientale e Australia.",
+   "url": "https://www.facino.it/azienda/",
+   "quote": "Linea Mare , antipasti in olio, grigliati e al naturale; Linea Terra , ortaggi grigliati, in olio, al naturale e farciti; Linea Olive , in olio e al naturale; Linea Salse e Patè ; Linea sughi pronti , di mare e di terra; Linea verdure cotte . || esportare le nostre specialità in quasi tutti i paesi Europei, in Nord America, in Asia Orientale ed in Australia, nei diversi canali: Grossisti , Ho.Re.Ca e GDO || nei diversi canali: Grossisti , Ho.Re.Ca e GDO"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}

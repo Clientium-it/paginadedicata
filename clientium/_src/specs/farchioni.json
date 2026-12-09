@@ -1,0 +1,28 @@
+{
+ "slug": "farchioni",
+ "company": "Farchioni",
+ "first_name": "Giampaolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Farchioni traccia ogni lotto della sua linea di oli extravergine lungo l'intera filiera, dalle olive alla bottiglia. Qui trova come lavoriamo e cosa potremmo fare per Farchioni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Farchioni.",
+ "evidence": [
+  {
+   "claim": "Farchioni traccia ogni lotto della sua linea di oli extravergine lungo l'intera filiera, dalle olive alla bottiglia.",
+   "url": "https://oliofarchioni.com/it/",
+   "quote": "Ogni lotto della linea di oli extra vergine Farchioni è tracciato lungo l’intera filiera, dalle olive alla bottiglia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}

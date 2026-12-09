@@ -1,0 +1,28 @@
+{
+ "slug": "bedani",
+ "company": "Bedani",
+ "first_name": "Arturo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bedani svolge disosso, affettamento e confezionamento nella storica sede di San Carlo e stagiona prosciutti crudi a Bazzano in provincia di Parma. Qui trova come lavoriamo e cosa potremmo fare per Bedani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bedani.",
+ "evidence": [
+  {
+   "claim": "Bedani svolge disosso, affettamento e confezionamento nella storica sede di San Carlo e stagiona prosciutti crudi a Bazzano in provincia di Parma.",
+   "url": "https://www.bedani.com//index.php?action=about",
+   "quote": "Nella storica sede di San Carlo sono svolte e concentrate la maggior parte delle lavorazioni: disosso, affettamento, confezionamento e commercializzazione mentre nella sede di Bazzano (PR) è svolta la principale lavorazione di stagionatura di prosciutti crudi. || Nella storica sede di San Carlo sono svolte e concentrate la maggior parte delle lavorazioni"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}

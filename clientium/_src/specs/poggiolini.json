@@ -1,0 +1,28 @@
+{
+ "slug": "poggiolini",
+ "company": "Poggiolini",
+ "first_name": "Mariano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Poggiolini produce pasta fresca dal 1972, nata come bottega artigianale ad Arezzo e oggi con un laboratorio a San Zeno. Qui trova come lavoriamo e cosa potremmo fare per Poggiolini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Poggiolini.",
+ "evidence": [
+  {
+   "claim": "Poggiolini produce pasta fresca dal 1972, nata come bottega artigianale ad Arezzo e oggi con un laboratorio a San Zeno.",
+   "url": "https://www.poggiolini.it/storia/",
+   "quote": "Nel 1972 proprio nel cuore di Arezzo, Remo Poggiolini e i figli fondano \"Poggiolini\": una piccola bottega artigianale dedita alla produzione di pasta fresca || Il laboratorio si trasferisce a San Zeno, alle porte di Arezzo, e si evolve in una realtà più organizzata."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}
