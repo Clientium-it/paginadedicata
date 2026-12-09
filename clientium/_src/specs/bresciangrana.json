@@ -1,0 +1,28 @@
+{
+ "slug": "bresciangrana",
+ "company": "Bresciangrana",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bresciangrana produce Grana Padano DOP a Cignano di Offlaga e ha 5 linee per grattugiato, scaglie, cubetti e porzionato sottovuoto. Qui trova come lavoriamo e cosa potremmo fare per Bresciangrana.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bresciangrana.",
+ "evidence": [
+  {
+   "claim": "Bresciangrana produce Grana Padano DOP a Cignano di Offlaga e ha 5 linee per grattugiato, scaglie, cubetti e porzionato sottovuoto.",
+   "url": "https://bresciangrana.it/chi-siamo/",
+   "quote": "è un’azienda casearia produttrice di Grana Padano DOP, con sede a Cignano di Offlaga, in provincia di Brescia. || sono state messe in esercizio 5 nuove linee di confezionamento, in un reparto appositamente creato, per grattugiato, scaglie, cubetti, porzionato sottovuoto ed in vaschetta, con una potenzialità complessiva di 250.000 forme/anno"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q4_clean.json)"
+}

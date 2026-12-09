@@ -1,0 +1,28 @@
+{
+ "slug": "centrale",
+ "company": "Centrale",
+ "first_name": "Raffaele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Centrale del Latte è stata la prima in Italia con un impianto UHT e la prima con un semilavorato per gelati allo yogurt. Qui trova come lavoriamo e cosa potremmo fare per Centrale.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Centrale.",
+ "evidence": [
+  {
+   "claim": "Centrale del Latte è stata la prima in Italia con un impianto UHT e la prima con un semilavorato per gelati allo yogurt.",
+   "url": "https://www.centralelatte-brescia.it/storia",
+   "quote": "Centrale del Latte di Brescia è stata la prima in Italia a dotarsi di un impianto UHT per la produzione del latte a lunga conservazione e la prima a produrre e commercializzare un semilavorato per gelati a base di yogurt. || Il nostro buon latte, ma con un gusto più intenso, per una schiuma davvero regale! Chiedilo al tuo barista!"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q4_clean.json)"
+}

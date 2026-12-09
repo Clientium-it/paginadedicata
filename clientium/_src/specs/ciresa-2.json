@@ -1,0 +1,28 @@
+{
+ "slug": "ciresa-2",
+ "company": "Ciresa",
+ "first_name": "Peppino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ciresa produce e stagiona Gorgonzola DOP nello stabilimento di Cameri, con depositi a Sondrio, Lecco e Bergamo. Qui trova come lavoriamo e cosa potremmo fare per Ciresa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ciresa.",
+ "evidence": [
+  {
+   "claim": "Ciresa produce e stagiona Gorgonzola DOP nello stabilimento di Cameri, con depositi a Sondrio, Lecco e Bergamo.",
+   "url": "https://www.ciresa.it/it/ciresa/la-nostra-storia/",
+   "quote": "Sulla base dell’esperienza maturata negli storici magazzini di Novara, viene portato a termine il nuovo insediamento di Cameri, area fulcro della produzione e stagionatura del Gorgonzola DOP || Stabilimento produttivo di Cameri Via Per Novara, 81/87 - 28062 Cameri (NO) Deposito di Sondrio Via dello Stadio, 122 - 23100 Sondrio Deposito di Lecco Via Macon - 23900 Lecco Deposito di Bergamo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q4_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "4-madonne",
+ "company": "4 Madonne",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "4 Madonne produce Parmigiano Reggiano in sette stabilimenti nelle province di Modena, Bologna e Reggio Emilia con circa 80 dipendenti. Qui trova come lavoriamo e cosa potremmo fare per 4 Madonne.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per 4 Madonne.",
+ "evidence": [
+  {
+   "claim": "4 Madonne produce Parmigiano Reggiano in sette stabilimenti nelle province di Modena, Bologna e Reggio Emilia con circa 80 dipendenti.",
+   "url": "https://www.caseificio4madonne.it/chi-siamo",
+   "quote": "il 4 Madonne Caseificio dell’Emilia è l'unico a produrre Parmigiano Reggiano in sette stabilimenti , situati nelle province di Modena, Bologna e Reggio Emilia , con circa 80 dipendenti || in sette stabilimenti , situati nelle province di Modena, Bologna e Reggio Emilia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q4_clean.json)"
+}

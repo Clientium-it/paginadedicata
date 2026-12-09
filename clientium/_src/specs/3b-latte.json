@@ -1,0 +1,28 @@
+{
+ "slug": "3b-latte",
+ "company": "3B Latte",
+ "first_name": "Abramo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "3B Latte produce a Brignano Gera d'Adda anche formaggi di latte di capra, di bufala, senza lattosio e biologici. Qui trova come lavoriamo e cosa potremmo fare per 3B Latte.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per 3B Latte.",
+ "evidence": [
+  {
+   "claim": "3B Latte produce a Brignano Gera d'Adda anche formaggi di latte di capra, di bufala, senza lattosio e biologici.",
+   "url": "https://www.3b-latte.it/chi-siamo",
+   "quote": "Oggi produciamo anche formaggi di latte di capra, di bufala, senza lattosio e biologici. || Benvenuti a Brignano Gera D’Adda. Un luogo con una storia antica, trasformato in uno stabilimento moderno."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q4_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "boschetti-2",
+ "company": "Boschetti",
+ "first_name": "Martin",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Boschetti produce mostarde e salse senapate italiane a Ronco all'Adige, dopo essere partita da Montecchio Maggiore. Qui trova come lavoriamo e cosa potremmo fare per Boschetti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Boschetti.",
+ "evidence": [
+  {
+   "claim": "Boschetti produce mostarde e salse senapate italiane a Ronco all'Adige, dopo essere partita da Montecchio Maggiore.",
+   "url": "https://www.fratelliboschetti.it/fratelli-boschetti/",
+   "quote": "Produciamo mostarde e salse senapate, prodotti rigorosamente italiani, e li portiamo sulle vostre tavole. || da Montecchio Maggiore (VI) approdiamo a Ronco All’Adige (VR), da sempre il cuore pulsante di una zona storicamente e tradizionalmente legata alla produzione ortofrutticola."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q4_clean.json)"
+}

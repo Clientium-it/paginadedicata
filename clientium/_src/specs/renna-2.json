@@ -1,0 +1,28 @@
+{
+ "slug": "renna-2",
+ "company": "Renna",
+ "first_name": "Saverio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Renna lavora prodotti ittici e ortaggi in uno stabilimento di 6.000 mq a Fasano e serve gastronomie, hotel e ristoranti in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Renna.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Renna.",
+ "evidence": [
+  {
+   "claim": "Renna lavora prodotti ittici e ortaggi in uno stabilimento di 6.000 mq a Fasano e serve gastronomie, hotel e ristoranti in tutto il mondo.",
+   "url": "https://www.rennasrl.com/azienda/storia/",
+   "quote": "L’azienda Renna s.r.l. dispone di uno stabilimento di 6,000 mq coperti per la lavorazione di prodotti ittici e ortaggi ed è attrezzato con le più avanzate tecnologie. || RENNA S.r.l. via S. Oronzo, 139 – 72015 Fasano (Br) || Serviamo gastronomie, hotel, catene alberghiere, strutture ricettive e ristoranti in tutto il mondo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q4_clean.json)"
+}
