@@ -1,0 +1,28 @@
+{
+ "slug": "olitalia-3",
+ "company": "Olitalia",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Olitalia è specializzata in oli e aceti per la grande distribuzione e la ristorazione ed è presente in 100 paesi tramite importatori locali. Qui trova come lavoriamo e cosa potremmo fare per Olitalia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Olitalia.",
+ "evidence": [
+  {
+   "claim": "Olitalia è specializzata in oli e aceti per la grande distribuzione e la ristorazione ed è presente in 100 paesi tramite importatori locali.",
+   "url": "https://www.olitalia.com/ww-en/company/azienda",
+   "quote": "Olitalia, an Italian company specialized in oils and vinegars, offers a wide range of products both through the retail distribution channel and in the catering sector, where it is the market leader in Italy. || Olitalia is present in 100 countries around the world today. || Its business model is based on creating strategic partnerships with local importers."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

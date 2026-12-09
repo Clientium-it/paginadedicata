@@ -1,0 +1,28 @@
+{
+ "slug": "rummo-5",
+ "company": "Rummo",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rummo macina grano e produce pasta a Benevento dal 1846, da quando Antonio Rummo ha avviato l'attività di famiglia. Qui trova come lavoriamo e cosa potremmo fare per Rummo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rummo.",
+ "evidence": [
+  {
+   "claim": "Rummo macina grano e produce pasta a Benevento dal 1846, da quando Antonio Rummo ha avviato l'attività di famiglia.",
+   "url": "https://www.pastarummo.it/storia/",
+   "quote": "1846 Antonio Rummo avvia l’attività di famiglia, specializzata nella macinatura del grano e nella manifattura di pasta lì dove il grano è buono e le acque sono pure: Benevento. || Rummo S.p.A. a socio unico Via dei Grandi Maestri Pastai, 1 82100, Benevento, Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

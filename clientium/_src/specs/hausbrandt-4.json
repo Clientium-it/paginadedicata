@@ -1,0 +1,28 @@
+{
+ "slug": "hausbrandt-4",
+ "company": "Hausbrandt",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Hausbrandt seleziona e tosta il caffè nei suoi stabilimenti di Nervesa della Battaglia in provincia di Treviso con un metodo a tostatura lenta. Qui trova come lavoriamo e cosa potremmo fare per Hausbrandt.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Hausbrandt.",
+ "evidence": [
+  {
+   "claim": "Hausbrandt seleziona e tosta il caffè nei suoi stabilimenti di Nervesa della Battaglia in provincia di Treviso con un metodo a tostatura lenta.",
+   "url": "https://www.hausbrandt.it/cultura/storia-del-caffe/",
+   "quote": "il caffè Hausbrandt arriva nei nostri stabilimenti di Nervesa della Battaglia, in provincia di Treviso per le successive fasi di selezione e tostatura dei chicchi di caffè || Hausbrandt utilizza un metodo definito a “tostatura lenta”, durante il quale si raggiunge una temperatura di 210° C. In questa fase che dura da 15 a 16 minuti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}
