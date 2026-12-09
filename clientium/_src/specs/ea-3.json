@@ -1,0 +1,28 @@
+{
+ "slug": "ea-3",
+ "company": "EA",
+ "first_name": "Cesare",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "EA realizza cabine primarie, sottostazioni fino a 380 kV, centrali idroelettriche e piattaforme offshore, ed è presente in oltre 15 paesi esteri. Qui trova come lavoriamo e cosa potremmo fare per EA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EA.",
+ "evidence": [
+  {
+   "claim": "EA realizza cabine primarie, sottostazioni fino a 380 kV, centrali idroelettriche e piattaforme offshore, ed è presente in oltre 15 paesi esteri.",
+   "url": "https://www.easrlitaly.com/index.php/azienda/storia?index.php/azienda/storia",
+   "quote": "Parallelamente è stata sviluppata una notevole esperienza nella realizzazione di impianti quali Cabine Primarie, Sottostazioni sino a 380 kV, Centrali Idroelettriche, Piattaforme Off-Shore, ecc. || Tale prodotto ha consentito alla EA s.r.l. di iniziare un processo di internazionalizzazione che negli ultimi 10 anni ci ha visti presenti in oltre 15 paesi esteri."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q0_clean.json)"
+}
