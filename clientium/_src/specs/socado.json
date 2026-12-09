@@ -1,0 +1,28 @@
+{
+ "slug": "socado",
+ "company": "Socado",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Socado produce a Villafranca praline, tavolette, creme spalmabili e semilavorati di cioccolato per l'industria dolciaria in diversi siti produttivi. Qui trova come lavoriamo e cosa potremmo fare per Socado.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Socado.",
+ "evidence": [
+  {
+   "claim": "Socado produce a Villafranca praline, tavolette, creme spalmabili e semilavorati di cioccolato per l'industria dolciaria in diversi siti produttivi.",
+   "url": "https://www.socado.com/chi-siamo/",
+   "quote": "praline in buste e confezioni regalo, tavolette di cioccolato, creme spalmabili, semilavorati e prodotti a base di cioccolato per l’industria dolciaria || La sede principale è a Villafranca (VR), dove, oltre ad una moderna struttura di uffici, dispone di diversi siti produttivi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

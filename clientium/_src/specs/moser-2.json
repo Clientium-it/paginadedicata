@@ -1,0 +1,28 @@
+{
+ "slug": "moser-2",
+ "company": "Moser",
+ "first_name": "Manuel",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Moser produce speck dell'Alto Adige a Naturno in Val Venosta ed è guidata da Peter Moser con i figli Joachim e Matthias. Qui trova come lavoriamo e cosa potremmo fare per Moser.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Moser.",
+ "evidence": [
+  {
+   "claim": "Moser produce speck dell'Alto Adige a Naturno in Val Venosta ed è guidata da Peter Moser con i figli Joachim e Matthias.",
+   "url": "https://www.moser.it/it/azienda/chi-siamo",
+   "quote": "L'azienda con sede a Naturno in Val Venosta, guidata da Peter Moser e dai suoi figli Joachim e Matthias, è oggi uno dei più famosi produttori di speck dell'Alto Adige"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

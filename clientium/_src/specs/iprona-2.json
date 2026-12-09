@@ -1,0 +1,28 @@
+{
+ "slug": "iprona-2",
+ "company": "Iprona",
+ "first_name": "Andreas",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Iprona produce succhi, purè e concentrati per l'industria alimentare e delle bevande. Qui trova come lavoriamo e cosa potremmo fare per Iprona.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Iprona.",
+ "evidence": [
+  {
+   "claim": "Iprona produce succhi, purè e concentrati per l'industria alimentare e delle bevande.",
+   "url": "https://www.iprona.com/it/dal-1923",
+   "quote": "La nostra missione è quella di produrre succhi, purè e concentrati di alta qualità per l'industria alimentare e delle bevande. || produrre succhi, purè e concentrati di alta qualità per l'industria alimentare e delle bevande"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

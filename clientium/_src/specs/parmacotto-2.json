@@ -1,0 +1,28 @@
+{
+ "slug": "parmacotto-2",
+ "company": "Parmacotto",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Parmacotto ha sede a Parma e produce oggi tutte le categorie di salumi con un'offerta completa. Qui trova come lavoriamo e cosa potremmo fare per Parmacotto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Parmacotto.",
+ "evidence": [
+  {
+   "claim": "Parmacotto ha sede a Parma e produce oggi tutte le categorie di salumi con un'offerta completa.",
+   "url": "https://parmacotto.com/chi-siamo/",
+   "quote": "Parmacotto produce oggi tutte le categorie di salumi con un’offerta completa, sicura ed equilibrata || Via Felice da Mareto Padre Molga, 2A 43123 Parma"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

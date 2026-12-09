@@ -1,0 +1,28 @@
+{
+ "slug": "valdigrano",
+ "company": "Valdigrano",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Valdigrano produce pasta di semola, all'uovo, integrale e biologica a marchio proprio e a marchio privato per catene GDO italiane ed europee. Qui trova come lavoriamo e cosa potremmo fare per Valdigrano.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Valdigrano.",
+ "evidence": [
+  {
+   "claim": "Valdigrano produce pasta di semola, all'uovo, integrale e biologica a marchio proprio e a marchio privato per catene GDO italiane ed europee.",
+   "url": "https://valdigrano.com/prodotti/valdigrano/",
+   "quote": "La gamma di prodotti Valdigrano comprende pasta di semola di grano duro , pasta all’uovo , pasta integrale e pasta biologica , commercializzati sia a marchio proprio che a marchio privato/distributore. || VIA BORSELLINO, 35/37 25038 ROVATO (BS) ITALIA || Valdigrano produce anche a marchio privato per importanti catene GDO/DO italiane ed europee. Nel settore Catering & Food Service Valdigrano è presente sia con prodotti a marchio proprio che a marchio privato."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

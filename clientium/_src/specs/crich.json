@@ -1,0 +1,28 @@
+{
+ "slug": "crich",
+ "company": "Crich",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Crich produce e commercializza un'ampia gamma di prodotti da forno, dai biscotti secchi e frollini a crackers, wafers e salatini. Qui trova come lavoriamo e cosa potremmo fare per Crich.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Crich.",
+ "evidence": [
+  {
+   "claim": "Crich produce e commercializza un'ampia gamma di prodotti da forno, dai biscotti secchi e frollini a crackers, wafers e salatini.",
+   "url": "https://crich.it/index.php?area=4&menu=38&page=779&lingua=4",
+   "quote": "specializzata nella produzione e commercializzazione di un'ampia gamma di prodotti da forno, quali biscotti secchi e frollini, crackers, wafers e salatini"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

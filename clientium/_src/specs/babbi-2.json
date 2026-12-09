@@ -1,0 +1,28 @@
+{
+ "slug": "babbi-2",
+ "company": "Babbi",
+ "first_name": "Pierpaolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Babbi produce dal 1952 coni, cialde e preparati per maestri gelatieri e ha filiali a Barcellona, in Germania e a Dubai. Qui trova come lavoriamo e cosa potremmo fare per Babbi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Babbi.",
+ "evidence": [
+  {
+   "claim": "Babbi produce dal 1952 coni, cialde e preparati per maestri gelatieri e ha filiali a Barcellona, in Germania e a Dubai.",
+   "url": "https://babbi.com/it/storia",
+   "quote": "1991 Babbi si trasferisce a Bertinoro: oggi ha 20.000 mq coperti su un’area di 40.000 mq || L’apertura ai mercati esteri ha portato alla nascita della filiale di Barcellona nel 2006 , seguita da quella in Germania nel 2019 e, nel 2025 , dalla Babbi Middle East a Dubai . || Nel 1952 fondò l’ Azienda Dolciaria Babbi , dedicata alla produzione di coni, cialde e preparati per maestri gelatieri ."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

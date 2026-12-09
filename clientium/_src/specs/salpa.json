@@ -1,0 +1,28 @@
+{
+ "slug": "salpa",
+ "company": "Salpa",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Salpa offre all'industria dolciaria centinaia di referenze di biscotti standard e personalizzati, con stabilimenti a San Giustino e Montone. Qui trova come lavoriamo e cosa potremmo fare per Salpa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Salpa.",
+ "evidence": [
+  {
+   "claim": "Salpa offre all'industria dolciaria centinaia di referenze di biscotti standard e personalizzati, con stabilimenti a San Giustino e Montone.",
+   "url": "https://www.salpa.it/",
+   "quote": "Siamo in grado di offrire all’industria dolciaria centinaia di referenze come standard disponibili e tantissime personalizzazioni dei biscotti su richiesta del cliente || PRODUCTION FACILITY STAB. “B” Via Toscana, 55/57 – 06016 San Giustino (PG) – Italy PRODUCTION FACILITY STAB. “C” Zona Industriale Santa Maria di Sette 06014 – Montone (PG) – Italy || il gruppo Salpa conquistasse la fiducia di importanti realtà dell’agroalimentare italiano e internazionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ferraro",
+ "company": "Ferraro",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ferraro produce pasta secca, ripiena, fresca e primi pronti per brand, catene e catering con 2 stabilimenti, 250 collaboratori e oltre 30 paesi serviti. Qui trova come lavoriamo e cosa potremmo fare per Ferraro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ferraro.",
+ "evidence": [
+  {
+   "claim": "Ferraro produce pasta secca, ripiena, fresca e primi pronti per brand, catene e catering con 2 stabilimenti, 250 collaboratori e oltre 30 paesi serviti.",
+   "url": "https://industriaferraro.com/",
+   "quote": "13 linee produttive, 250 collaboratori, 2 stabilimenti e un qualificato team di R&D contribuiscono alla creazione di un prodotto perfetto. || 30+ Paesi serviti in tutti i continenti || offrire a brand, catene di distribuzione e catering, pasta secca, pasta ripiena, pasta fresca e primi piatti pronti destinati al mercato italiano e internazionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q0_clean.json)"
+}
