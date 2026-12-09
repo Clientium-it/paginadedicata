@@ -1,0 +1,22 @@
+{
+ "slug": "tavola",
+ "company": "Tavola",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Tavola è un'azienda italiana multi specializzata con prodotti per la cura della persona, della casa e dell'auto e la sua storia inizia nel 1947.",
+ "evidence": [
+  {
+   "claim": "Tavola è un'azienda italiana multi specializzata con prodotti per la cura della persona, della casa e dell'auto e la sua storia inizia nel 1947.",
+   "url": "https://tavolaspa.com/",
+   "quote": "La nostra è una storia che inizia nel 1947"
+  },
+  {
+   "claim": "Tavola è un'azienda italiana multi specializzata con prodotti per la cura della persona, della casa e dell'auto e la sua storia inizia nel 1947.",
+   "url": "https://tavolaspa.com/",
+   "quote": "Tavola S.p.A. è un’azienda italiana multi specializzata, con un ampio portafoglio di prodotti per la cura della persona, la cura della casa e la cura dell’auto."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/tavola/logo.png"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "unicoop-firenze",
+ "company": "Unicoop Firenze",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Unicoop Firenze gestisce direttamente 110 punti vendita in sette province della Toscana e conta oltre un milione di soci.",
+ "evidence": [
+  {
+   "claim": "Unicoop Firenze gestisce direttamente 110 punti vendita in sette province della Toscana e conta oltre un milione di soci.",
+   "url": "https://www.coopfirenze.it/lavora-con-noi/chi-siamo",
+   "quote": "gestisce direttamente 110 punti vendita e si estende in sette province della Toscana: Arezzo, Firenze, Lucca, Pisa, Pistoia, Prato, Siena."
+  },
+  {
+   "claim": "Unicoop Firenze gestisce direttamente 110 punti vendita in sette province della Toscana e conta oltre un milione di soci.",
+   "url": "https://www.coopfirenze.it/lavora-con-noi/chi-siamo",
+   "quote": "Unicoop Firenze è una cooperativa di consumatori con oltre un milione di soci."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/unicoop-firenze/logo.svg"
+}

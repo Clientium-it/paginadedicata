@@ -1,0 +1,21 @@
+{
+ "slug": "telebit",
+ "company": "Telebit",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Telebit ha 30 sedi operative e logistiche in tutta Italia e lavora tra telecomunicazioni, ICT, impiantistica ed energia.",
+ "evidence": [
+  {
+   "claim": "Telebit ha 30 sedi operative e logistiche in tutta Italia e lavora tra telecomunicazioni, ICT, impiantistica ed energia.",
+   "url": "https://www.telebit.it/",
+   "quote": "30 Sedi operative e logistiche Siamo presenti in tutta Italia"
+  },
+  {
+   "claim": "Telebit ha 30 sedi operative e logistiche in tutta Italia e lavora tra telecomunicazioni, ICT, impiantistica ed energia.",
+   "url": "https://www.telebit.it/",
+   "quote": "Siamo un System Integrator e Solution Provider che opera nei settori Telecomunicazioni, ICT, Impiantistica Tecnologica ed Energia."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "tecnica-group",
+ "company": "Tecnica Group",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Tecnica Group ha 4000 dipendenti in 12 paesi tra Europa, Nord America e Asia, con la sede a Giavera del Montello.",
+ "evidence": [
+  {
+   "claim": "Tecnica Group ha 4000 dipendenti in 12 paesi tra Europa, Nord America e Asia, con la sede a Giavera del Montello.",
+   "url": "https://www.tecnicagroup.com/",
+   "quote": "ITALY GIAVERA DEL MONTELLO The brain of the Sportsystem: Tecnica Group HQ, the home of our brands development, R&D and logistics"
+  },
+  {
+   "claim": "Tecnica Group ha 4000 dipendenti in 12 paesi tra Europa, Nord America e Asia, con la sede a Giavera del Montello.",
+   "url": "https://www.tecnicagroup.com/",
+   "quote": "We are a team of 4000 employees working in 12 countries across Europe, North America, and Asia."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/tecnica-group/logo.svg"
+}

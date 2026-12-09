@@ -1,0 +1,22 @@
+{
+ "slug": "thelios",
+ "company": "Thélios",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Thélios ha una squadra di oltre 1.800 persone da Miami a Shanghai e una manifattura di 40.000 m² ai piedi delle Dolomiti.",
+ "evidence": [
+  {
+   "claim": "Thélios ha una squadra di oltre 1.800 persone da Miami a Shanghai e una manifattura di 40.000 m² ai piedi delle Dolomiti.",
+   "url": "https://www.thelios.com/it-it/chi-siamo",
+   "quote": "Una squadra globale di oltre 1.800 amanti degli occhiali. Non ci lasciamo fermare da limiti o confini. Da Miami a Shanghai, una missione ci unisce: creare una nuova esperienza del lusso."
+  },
+  {
+   "claim": "Thélios ha una squadra di oltre 1.800 persone da Miami a Shanghai e una manifattura di 40.000 m² ai piedi delle Dolomiti.",
+   "url": "https://www.thelios.com/it-it/chi-siamo",
+   "quote": "Uno stabilimento produttivo di 40.000 m². La nostra Manifattura si trova ai piedi delle straordinarie Dolomiti, suggestivo patrimonio UNESCO e santuario del settore dell’occhiale italiano."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/thelios/logo.png"
+}

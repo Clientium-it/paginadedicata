@@ -1,0 +1,22 @@
+{
+ "slug": "tosano",
+ "company": "Tosano",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Tosano ha 24 punti vendita in 5 regioni e 11 province, un Dark Store e un polo logistico di oltre 200.000 mq.",
+ "evidence": [
+  {
+   "claim": "Tosano ha 24 punti vendita in 5 regioni e 11 province, un Dark Store e un polo logistico di oltre 200.000 mq.",
+   "url": "https://www.supertosano.com/it/l-azienda-tosano",
+   "quote": "Il 5 dicembre 1970 Anerio Tosano apre la sua prima attività commerciale a Cerea, in provincia di Verona."
+  },
+  {
+   "claim": "Tosano ha 24 punti vendita in 5 regioni e 11 province, un Dark Store e un polo logistico di oltre 200.000 mq.",
+   "url": "https://www.supertosano.com/it/la-nostra-rete-vendita",
+   "quote": "Supermercati Tosano conta oggi 24 punti vendita distribuiti in 5 regioni e 11 province, un Dark Store e oltre 200.000 mq di polo logistico."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/tosano/logo.svg"
+}

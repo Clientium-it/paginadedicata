@@ -1,0 +1,22 @@
+{
+ "slug": "sonepar",
+ "company": "Sonepar",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Sonepar ha oltre 160 punti vendita in 17 regioni, 5 centri distributivi e più di 2.000 dipendenti.",
+ "evidence": [
+  {
+   "claim": "Sonepar ha oltre 160 punti vendita in 17 regioni, 5 centri distributivi e più di 2.000 dipendenti.",
+   "url": "https://www.sonepar.it/it-it/static/sonepar-italia",
+   "quote": "Oltre 160 Punti Vendita in 17 regioni Consegniamo entro le 24 ore con la massima efficienza di servizio"
+  },
+  {
+   "claim": "Sonepar ha oltre 160 punti vendita in 17 regioni, 5 centri distributivi e più di 2.000 dipendenti.",
+   "url": "https://www.sonepar.it/it-it/static/sonepar-italia",
+   "quote": "è presente sul territorio nazionale con una rete capillare più di 160 punti vendita in 17 regioni, 5 centri distributivi e oltre 2.000 dipendenti, con un fatturato 2025 di 1,49 miliardi di euro"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/sonepar/logo.svg"
+}

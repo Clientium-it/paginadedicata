@@ -1,0 +1,22 @@
+{
+ "slug": "slowear",
+ "company": "Slowear",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Slowear ha circa 20 negozi tra Milano, Londra, Parigi, New York, Tokyo e Seoul oltre ai grandi department store internazionali.",
+ "evidence": [
+  {
+   "claim": "Slowear ha circa 20 negozi tra Milano, Londra, Parigi, New York, Tokyo e Seoul oltre ai grandi department store internazionali.",
+   "url": "https://www.slowear.com/en-de/pages/about-us",
+   "quote": "With about 20 stores in the world's major shopping capitals – including Milan, London, Paris, New York, Tokyo and Seoul – and in leading international department stores"
+  },
+  {
+   "claim": "Slowear ha circa 20 negozi tra Milano, Londra, Parigi, New York, Tokyo e Seoul oltre ai grandi department store internazionali.",
+   "url": "https://www.slowear.com/en-de/pages/about-us",
+   "quote": "In 2003, Slowear was born: a brand capable of including the four corporate brands under its umbrella and of expressing, already in the name, a philosophy applicable to both life and purchasing."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/slowear/logo.svg"
+}

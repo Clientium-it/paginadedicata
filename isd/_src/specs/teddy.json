@@ -1,0 +1,22 @@
+{
+ "slug": "teddy",
+ "company": "Teddy",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Teddy ha oltre 900 negozi in 39 paesi con una rete di franchisee e una presenza online in 31 mercati.",
+ "evidence": [
+  {
+   "claim": "Teddy ha oltre 900 negozi in 39 paesi con una rete di franchisee e una presenza online in 31 mercati.",
+   "url": "https://www.teddy.it/it-it/chi-siamo",
+   "quote": "oltre 900 negozi in 39 paesi, significativa presenza online in 31 mercati"
+  },
+  {
+   "claim": "Teddy ha oltre 900 negozi in 39 paesi con una rete di franchisee e una presenza online in 31 mercati.",
+   "url": "https://www.teddy.it/it-it/chi-siamo",
+   "quote": "Operiamo nel retail con una rete internazionale di franchisee imprenditori e distribuiamo i nostri brand nel mondo tramite una distribuzione wholesale solida e strutturata"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/teddy/logo.svg"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "wycon",
+ "company": "Wycon",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Wycon, fondata nel 2009, ha negozi nei centri storici, nei centri commerciali e nelle vie dello shopping in Italia e all'estero.",
+ "evidence": [
+  {
+   "claim": "Wycon, fondata nel 2009, ha negozi nei centri storici, nei centri commerciali e nelle vie dello shopping in Italia e all'estero.",
+   "url": "https://www.wyconcosmetics.com/de-de/pages/apri-il-tuo-negozio",
+   "quote": "in historischen Stadtzentren, Einkaufszentren, an Hauptgeschäftsstraßen und in stark frequentierten Fußgängerzonen in Italien und im Ausland"
+  },
+  {
+   "claim": "Wycon, fondata nel 2009, ha negozi nei centri storici, nei centri commerciali e nelle vie dello shopping in Italia e all'estero.",
+   "url": "https://www.wyconcosmetics.com/de-de/pages/apri-il-tuo-negozio",
+   "quote": "WYCON wurde im 2009 mit dem Ziel gegründet, make-up zu einem Mittel persönlicher Ausdruckskraft zu machen, das zugänglich, zeitgemäß und ständig im Wandel ist"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/wycon/logo.png"
+}

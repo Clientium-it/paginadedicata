@@ -1,0 +1,22 @@
+{
+ "slug": "sogegross",
+ "company": "Sogegross",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Sogegross ha più di 254 punti vendita nel centro nord Italia e centri distributivi a Calcio, Serravalle Scrivia e Tortona.",
+ "evidence": [
+  {
+   "claim": "Sogegross ha più di 254 punti vendita nel centro nord Italia e centri distributivi a Calcio, Serravalle Scrivia e Tortona.",
+   "url": "https://www.sogegross.it/",
+   "quote": "Nei Centri Distributivi di Calcio, Serravalle Scrivia e Tortona, e nella sede centrale di Genova Bolzaneto e a Genova Struppa sono attive piattaforme dedicate a specifiche tipologie di prodotto"
+  },
+  {
+   "claim": "Sogegross ha più di 254 punti vendita nel centro nord Italia e centri distributivi a Calcio, Serravalle Scrivia e Tortona.",
+   "url": "https://www.sogegross.it/i-nostri-numeri/",
+   "quote": "il cui centro direzionale si trova a Genova , è attivo nel settore della Distribuzione moderna nella maggior parte delle regioni del centro-nord Italia , con oltre 3.300 addetti, 4 canali, più di 254 punti vendita"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/sogegross/logo.png"
+}

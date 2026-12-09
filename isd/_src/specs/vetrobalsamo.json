@@ -1,0 +1,22 @@
+{
+ "slug": "vetrobalsamo",
+ "company": "Vetrobalsamo",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Vetrobalsamo produce 800.000 bottiglie al giorno su circa 300.000 metri quadrati a Sesto San Giovanni con circa 300 addetti.",
+ "evidence": [
+  {
+   "claim": "Vetrobalsamo produce 800.000 bottiglie al giorno su circa 300.000 metri quadrati a Sesto San Giovanni con circa 300 addetti.",
+   "url": "https://www.vetrobalsamo.com/it/content/5-azienda",
+   "quote": "Via Granelli, 115 20099 Sesto San Giovanni (MI)"
+  },
+  {
+   "claim": "Vetrobalsamo produce 800.000 bottiglie al giorno su circa 300.000 metri quadrati a Sesto San Giovanni con circa 300 addetti.",
+   "url": "https://www.vetrobalsamo.com/it/content/5-azienda",
+   "quote": "Ad oggi Vetrobalsamo si estende su di una superficie di circa 300.000 metri quadrati, produce 800.000 bottiglie al giorno che vengono stivate nei suoi ampi magazzini coperti ed occupa c.ca 300 addetti"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req_gated.json)",
+ "case": "B",
+ "logo": "../assets/leads/vetrobalsamo/logo.jpg"
+}
