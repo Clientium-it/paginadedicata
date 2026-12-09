@@ -1,0 +1,15 @@
+{
+ "slug": "paresa",
+ "company": "Paresa",
+ "full_name": "Silvia",
+ "cover_note": "Paresa segue i progetti dalla fabbricazione alla logistica nelle sue officine, dove gli operai realizzano gli studi dei suoi ingegneri.",
+ "idea": "Nelle vostre officine possiamo realizzare riprese che seguono un progetto dalla fabbricazione alla logistica, con interviste agli ingegneri e agli operai.",
+ "evidence": [
+  {
+   "claim": "Paresa segue i progetti dalla fabbricazione alla logistica nelle sue officine, dove gli operai realizzano gli studi dei suoi ingegneri.",
+   "url": "https://paresa.it/services-solutions/",
+   "quote": "At our workshops – occupying a total surface of 63.500 sqm, whereof 13.500 sqm are covered – our trained workers implement our engineers’ studies, following the projects from fabrication to logistics"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 09/12 (dotzero_refill_b4q)"
+}
