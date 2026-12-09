@@ -1,0 +1,20 @@
+{
+ "slug": "erg",
+ "company": "ERG",
+ "full_name": "Maria",
+ "cover_note": "ERG è un operatore indipendente di energia da fonti rinnovabili presente in otto paesi europei e negli Stati Uniti, primo operatore eolico onshore in Italia.",
+ "idea": "Sull'energia rinnovabile e sull'eolico onshore possiamo realizzare riprese dei parchi, anche dall'alto, con interviste e sottotitoli per i paesi europei e gli Stati Uniti.",
+ "evidence": [
+  {
+   "claim": "ERG è un operatore indipendente di energia da fonti rinnovabili presente in otto paesi europei e negli Stati Uniti, primo operatore eolico onshore in Italia.",
+   "url": "https://www.erg.eu/it/chi-siamo",
+   "quote": "Il Gruppo ERG è un primario operatore indipendente di energia pulita da fonti rinnovabili, presente in otto paesi a livello europeo e negli Stati Uniti. Primo operatore eolico onshore in Italia, tra i primi dieci in Europa"
+  },
+  {
+   "claim": "ERG è un operatore indipendente di energia da fonti rinnovabili presente in otto paesi europei e negli Stati Uniti, primo operatore eolico onshore in Italia.",
+   "url": "https://www.erg.eu/it/chi-siamo",
+   "quote": "presente in otto paesi a livello europeo e negli Stati Uniti"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 09/12 (dotzero_refill_b4)"
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "moleskine",
+ "company": "Moleskine",
+ "full_name": "Corina",
+ "cover_note": "Moleskine propone taccuini, journal, borse, valigeria, app, strumenti di scrittura e accessori di lettura e oggi ha 400 dipendenti.",
+ "idea": "Su taccuini, journal, borse e strumenti di scrittura possiamo realizzare video di prodotto girati da vicino, con reel brevi che li mostrano nell'uso di ogni giorno.",
+ "evidence": [
+  {
+   "claim": "Moleskine propone taccuini, journal, borse, valigeria, app, strumenti di scrittura e accessori di lettura e oggi ha 400 dipendenti.",
+   "url": "https://www.moleskine.com/de-de/about-us.html",
+   "quote": "Notizbücher, Journale, Taschen, Gepäck, Apps, Schreibinstrumente und Lesezubehör, die einander in Form und Funktion ergänzen"
+  },
+  {
+   "claim": "Moleskine propone taccuini, journal, borse, valigeria, app, strumenti di scrittura e accessori di lettura e oggi ha 400 dipendenti.",
+   "url": "https://www.moleskine.com/de-de/about-us.html",
+   "quote": "Heute verfügt die Firma Moleskine über 400 Angestellte und ein großes Netzwerk an Partnern."
+  }
+ ],
+ "checked": "VPS playwright verbatim check 09/12 (dotzero_refill_b4)"
+}

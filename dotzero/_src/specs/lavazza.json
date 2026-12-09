@@ -1,0 +1,20 @@
+{
+ "slug": "lavazza",
+ "company": "Lavazza",
+ "full_name": "Marco",
+ "cover_note": "Lavazza propone caffè in grani, macinato, capsule A Modo Mio, capsule compatibili Nespresso, Espresso Point e cialde.",
+ "idea": "Tra grani, macinato, capsule e cialde possiamo realizzare video di prodotto per ogni formato, con reel brevi che mostrano la preparazione del caffè.",
+ "evidence": [
+  {
+   "claim": "Lavazza propone caffè in grani, macinato, capsule A Modo Mio, capsule compatibili Nespresso, Espresso Point e cialde.",
+   "url": "https://www.lavazza.it/it",
+   "quote": "CAFFÈ Tab Grani Macinato Capsule A Modo Mio Capsule Lavazza Compatibili con macchine Nespresso* Original Capsule Espresso Point Cialde"
+  },
+  {
+   "claim": "Lavazza propone caffè in grani, macinato, capsule A Modo Mio, capsule compatibili Nespresso, Espresso Point e cialde.",
+   "url": "https://www.lavazza.it/it",
+   "quote": "Lavazza Caffè Espresso Italiano dal 1895"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 09/12 (dotzero_refill_b4)"
+}

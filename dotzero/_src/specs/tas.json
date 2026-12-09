@@ -1,0 +1,20 @@
+{
+ "slug": "tas",
+ "company": "TAS",
+ "full_name": "Roberta",
+ "cover_note": "TAS è specializzata in software per pagamenti e servizi finanziari, serve banche commerciali e centrali e le sue soluzioni sono adottate dalla Pubblica Amministrazione.",
+ "idea": "Per software di pagamento usati da banche e Pubblica Amministrazione possiamo realizzare motion design che spiega le soluzioni in modo chiaro, con interviste ai vostri esperti.",
+ "evidence": [
+  {
+   "claim": "TAS è specializzata in software per pagamenti e servizi finanziari, serve banche commerciali e centrali e le sue soluzioni sono adottate dalla Pubblica Amministrazione.",
+   "url": "https://www.tasgroup.eu/company/about-us/",
+   "quote": "TAS is a Fintech specialising in innovative software solutions for payments and financial services . For over 40 years we have been designing customised , reliable and scalable solutions"
+  },
+  {
+   "claim": "TAS è specializzata in software per pagamenti e servizi finanziari, serve banche commerciali e centrali e le sue soluzioni sono adottate dalla Pubblica Amministrazione.",
+   "url": "https://www.tasgroup.eu/company/about-us/",
+   "quote": "TAS serves major commercial and central banks , the main European Financial Services centres and several of the main Global Fortune 500 broker dealers . TAS solutions have also been adopted by the Public Administration"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 09/12 (dotzero_refill_b4)"
+}

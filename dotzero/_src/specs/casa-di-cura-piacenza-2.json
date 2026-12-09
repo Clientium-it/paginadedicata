@@ -1,0 +1,20 @@
+{
+ "slug": "casa-di-cura-piacenza-2",
+ "company": "Casa di Cura Piacenza",
+ "full_name": "Adriana",
+ "cover_note": "Casa di Cura Piacenza è una struttura polispecialistica privata accreditata con il Sistema Sanitario Nazionale, con 6 sale operatorie e un reparto di terapia semintensiva.",
+ "idea": "Per una struttura polispecialistica accreditata possiamo realizzare video informativi per i pazienti, interviste ai medici e riprese dei reparti, con sottotitoli.",
+ "evidence": [
+  {
+   "claim": "Casa di Cura Piacenza è una struttura polispecialistica privata accreditata con il Sistema Sanitario Nazionale, con 6 sale operatorie e un reparto di terapia semintensiva.",
+   "url": "https://casadicura.pc.it/chi-siamo/",
+   "quote": "È una struttura polispecialistica privata accreditata con il Sistema Sanitario Nazionale per le attività diagnostiche, ambulatoriali e di ricovero che ospita 6 sale operatorie per le sue specialità ed un avanzato Reparto di Terapia semi-intensiva"
+  },
+  {
+   "claim": "Casa di Cura Piacenza è una struttura polispecialistica privata accreditata con il Sistema Sanitario Nazionale, con 6 sale operatorie e un reparto di terapia semintensiva.",
+   "url": "https://casadicura.pc.it/la-nostra-storia/",
+   "quote": "fondata nel lontano 1962, ha sede in Via Morigi numero 41 a Piacenza"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 09/12 (dotzero_refill_b4)"
+}

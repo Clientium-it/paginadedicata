@@ -1,0 +1,20 @@
+{
+ "slug": "eav",
+ "company": "EAV",
+ "full_name": "Roberto",
+ "cover_note": "EAV ha potenziato l'offerta con 280 corse al giorno e 10 nuovi treni in servizio per collegamenti più frequenti e regolari.",
+ "idea": "Con nuove corse e nuovi treni in servizio possiamo realizzare video informativi per i viaggiatori, con riprese a bordo, motion design e versioni brevi per i social.",
+ "evidence": [
+  {
+   "claim": "EAV ha potenziato l'offerta con 280 corse al giorno e 10 nuovi treni in servizio per collegamenti più frequenti e regolari.",
+   "url": "https://www.eavsrl.it/",
+   "quote": "Con 280 corse al giorno e 10 nuovi treni in servizio, l'offerta è stata potenziata per garantire collegamenti più frequenti e regolari."
+  },
+  {
+   "claim": "EAV ha potenziato l'offerta con 280 corse al giorno e 10 nuovi treni in servizio per collegamenti più frequenti e regolari.",
+   "url": "https://www.eavsrl.it/",
+   "quote": "Tra Napoli e Torre Annunziata c’è un treno ogni 10 minuti"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 09/12 (dotzero_refill_b4)"
+}
