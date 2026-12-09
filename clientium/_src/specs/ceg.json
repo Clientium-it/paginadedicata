@@ -1,0 +1,28 @@
+{
+ "slug": "ceg",
+ "company": "CEG",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CEG produce raddrizzatori, UPS, inverter e quadri elettrici per società EPC e operatori di impianti, con l'80% del fatturato verso l'estero. Qui trova come lavoriamo e cosa potremmo fare per CEG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CEG.",
+ "evidence": [
+  {
+   "claim": "CEG produce raddrizzatori, UPS, inverter e quadri elettrici per società EPC e operatori di impianti, con l'80% del fatturato verso l'estero.",
+   "url": "https://cegelettronica.com/it/azienda/chi-siamo.html",
+   "quote": "Raddrizzatori carica batterie Gruppi statici di continuità UPS Inverter Quadri elettrici di bassa tensione/media tensione Convertitori di frequenza || oggi infatti l’80% del fatturato é direttamente o indirettamente verso società estere. || Società di ingegneria, approvvigionamento e costruzione (EPC) - Operatori e proprietari di impianti nei nostri mercati chiave (End User)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q0_clean.json)"
+}

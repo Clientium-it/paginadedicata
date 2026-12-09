@@ -1,0 +1,28 @@
+{
+ "slug": "dmg-2",
+ "company": "DMG",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DMG progetta e produce componenti per ascensori, dispositivi elettronici e sistemi di controllo sviluppati in Italia, con clienti in oltre 60 paesi. Qui trova come lavoriamo e cosa potremmo fare per DMG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DMG.",
+ "evidence": [
+  {
+   "claim": "DMG progetta e produce componenti per ascensori, dispositivi elettronici e sistemi di controllo sviluppati in Italia, con clienti in oltre 60 paesi.",
+   "url": "https://www.dmg.it/company-2/",
+   "quote": "Today, we design and produce advanced lift fixtures, electronic devices, control systems and smart solutions entirely developed by our teams in Italy. || With production across three continents and customers in more than 60 countries || simplify the experience of users, installers and maintenance professionals"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q0_clean.json)"
+}
