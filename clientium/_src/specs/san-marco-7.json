@@ -1,0 +1,28 @@
+{
+ "slug": "san-marco-7",
+ "company": "San Marco",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "San Marco produce e distribuisce pitture e vernici da oltre 80 anni con una rete di rivenditori specializzati in Italia e all'estero. Qui trova come lavoriamo e cosa potremmo fare per San Marco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per San Marco.",
+ "evidence": [
+  {
+   "claim": "San Marco produce e distribuisce pitture e vernici da oltre 80 anni con una rete di rivenditori specializzati in Italia e all'estero.",
+   "url": "https://san-marco.com/",
+   "quote": "San Marco è parte di San Marco Group, azienda leader in Italia nella produzione e distribuzione di pitture e vernici || San Marco vanta oltre 80 anni di storia ed è presente in tutto il territorio nazionale e internazionale con un network di rivenditori specializzati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q4_clean.json)"
+}
