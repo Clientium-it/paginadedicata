@@ -1,0 +1,28 @@
+{
+ "slug": "fida-2",
+ "company": "Fida",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fida produce dal 1973 a Castagnole delle Lanze morbide gelatine ai gusti di frutta con un metodo di lavorazione artigianale. Qui trova come lavoriamo e cosa potremmo fare per Fida.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fida.",
+ "evidence": [
+  {
+   "claim": "Fida produce dal 1973 a Castagnole delle Lanze morbide gelatine ai gusti di frutta con un metodo di lavorazione artigianale.",
+   "url": "https://www.fidacandies.it/la-nostra-storia/",
+   "quote": "Fida, un’azienda 100% italiana, situata nel cuore del Piemonte a Castagnole delle Lanze, viene fondata nel 1973 dall’intuizione di realizzare morbide gelatine ai gusti di frutta con un metodo di lavorazione artigianale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}

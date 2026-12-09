@@ -1,0 +1,28 @@
+{
+ "slug": "srb",
+ "company": "SRB",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SRB dal 2010 produce circa 180.000 tonnellate di zucchero l'anno a ridosso del porto di Brindisi, con la linea Notadolce per industria e professionisti. Qui trova come lavoriamo e cosa potremmo fare per SRB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SRB.",
+ "evidence": [
+  {
+   "claim": "SRB dal 2010 produce circa 180.000 tonnellate di zucchero l'anno a ridosso del porto di Brindisi, con la linea Notadolce per industria e professionisti.",
+   "url": "https://eurosrb.com/chi-siamo/",
+   "quote": "Siamo qui dal 2010 e produciamo circa 180.000 tonnellate di zucchero in un anno: un numero che tende a crescere. || La nostra sede è ridosso del porto di Brindisi: questo ci permette lo scarico dello zucchero grezzo di canna direttamente dalle navi al sito produttivo. || I prodotti Notadolce di SRB dedicati all’industria e ai professionisti del settore."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}

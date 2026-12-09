@@ -1,0 +1,28 @@
+{
+ "slug": "latte-alberti",
+ "company": "Latte Alberti",
+ "first_name": "Rinaldo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Latte Alberti distribuisce ogni anno 9 milioni di litri di latte e derivati in Liguria e Piemonte a negozi, bar e gelaterie. Qui trova come lavoriamo e cosa potremmo fare per Latte Alberti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Latte Alberti.",
+ "evidence": [
+  {
+   "claim": "Latte Alberti distribuisce ogni anno 9 milioni di litri di latte e derivati in Liguria e Piemonte a negozi, bar e gelaterie.",
+   "url": "https://www.lattealberti.it/chi-siamo/",
+   "quote": "Ogni anno la Latte Alberti distribuisce in Liguria e Piemonte 9 milioni di litri di latte e molti prodotti derivati, compreso il Grana Padano DOP || nello stabilimento di Pontedassio || negozi e centri commerciali , bar , gelaterie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}

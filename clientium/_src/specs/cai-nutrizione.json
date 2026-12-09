@@ -1,0 +1,28 @@
+{
+ "slug": "cai-nutrizione",
+ "company": "Cai Nutrizione",
+ "first_name": "Alessandra",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cai Nutrizione produce poco meno di 4 milioni di quintali di mangime per gli allevatori italiani con stabilimenti a Parma, Mantova, Verona e Cortona. Qui trova come lavoriamo e cosa potremmo fare per Cai Nutrizione.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cai Nutrizione.",
+ "evidence": [
+  {
+   "claim": "Cai Nutrizione produce poco meno di 4 milioni di quintali di mangime per gli allevatori italiani con stabilimenti a Parma, Mantova, Verona e Cortona.",
+   "url": "https://www.cainutrizione.it/chi-siamo/",
+   "quote": "che producono un fatturato annuo superiore ai 150 milioni di euro e un volume di mangime prodotto di poco inferiore ai 4 milioni di quintali || Emilcap (Parma), CALV Alimenta (unità di Valdaro, Mantova e San Pietro in Morubio, Verona) e lo stabilimento di Siena (Cortona) || un punto di riferimento per gli allevatori presenti sul territorio italiano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q3_clean.json)"
+}
