@@ -1,0 +1,18 @@
+{
+ "slug": "seid-s-r-l",
+ "company": "SEID",
+ "first": "Marco",
+ "fact": "SEID progetta, costruisce, collauda e avvia sistemi di controllo e sicurezza per impianti di processo critici",
+ "idea": "Immagino che quando un cliente chiede di modificare una logica di sicurezza dopo un cambio di processo, la modifica al software passi da uno o due specialisti, e che nel frattempo l'impianto non possa ripartire.",
+ "evidence": [
+  {
+   "url": "https://www.seid.it/about/",
+   "quote": "From Parre, in the Seriana Valley near Bergamo, we design, build, test and commission the control and safety systems of critical process plants"
+  },
+  {
+   "url": "https://www.seid.it/",
+   "quote": "We design, develop and stand behind the control and safety systems that keep process plants running."
+  }
+ ],
+ "checked": "2026-12-09 VPS playwright verbatim check (ms_pages_request_dwms4); misses rechecked on raw HTML / VPS5 page cache 2026-12-09"
+}
