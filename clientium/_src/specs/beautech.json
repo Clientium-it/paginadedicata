@@ -1,0 +1,28 @@
+{
+ "slug": "beautech",
+ "company": "Beautech",
+ "first_name": "Mirco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Beautech fa ricerca e sviluppo e produce cosmetici professionali, arredamenti sartoriali e tecnologie per centri estetici, centri benessere e SPA. Qui trova come lavoriamo e cosa potremmo fare per Beautech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Beautech.",
+ "evidence": [
+  {
+   "claim": "Beautech fa ricerca e sviluppo e produce cosmetici professionali, arredamenti sartoriali e tecnologie per centri estetici, centri benessere e SPA.",
+   "url": "https://www.beautech.it/chi-siamo/",
+   "quote": "Beautech è un laboratorio di ricerca e sviluppo per la produzione di Cosmetici professionali, Arredamenti sartoriali e Tecnologie innovative puramente made in italy. || Beautech nasce per soddisfare tutti i professionisti di centri estetici, centri benessere e SPA che vogliono fare la differenza."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

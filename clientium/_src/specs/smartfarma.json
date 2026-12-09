@@ -1,0 +1,28 @@
+{
+ "slug": "smartfarma",
+ "company": "Smartfarma",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Smartfarma realizza in Italia integratori per neonati e bambini, alimenti a fini medici speciali e dermocosmesi con formule calibrate da pediatri e ricercatori. Qui trova come lavoriamo e cosa potremmo fare per Smartfarma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Smartfarma.",
+ "evidence": [
+  {
+   "claim": "Smartfarma realizza in Italia integratori per neonati e bambini, alimenti a fini medici speciali e dermocosmesi con formule calibrate da pediatri e ricercatori.",
+   "url": "https://www.smartfarma.it/catalogo/",
+   "quote": "Integratori per la fascia neonatale e pediatrica, alimenti a fini medici speciali e dermocosmesi: formule calibrate da pediatri e ricercatori. || Il 100% dei nostri prodotti viene realizzato in Italia, con produzione esclusiva e rigorosi controlli, per garantire la massima sicurezza e qualità."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

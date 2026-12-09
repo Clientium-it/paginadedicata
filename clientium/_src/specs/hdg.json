@@ -1,0 +1,28 @@
+{
+ "slug": "hdg",
+ "company": "HDG",
+ "first_name": "Irene",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "HDG progetta a Sissa Trecasali prodotti per la cura dei materiali per industrie, professionisti e fai da te con un ufficio commerciale in Germania dal 2021. Qui trova come lavoriamo e cosa potremmo fare per HDG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per HDG.",
+ "evidence": [
+  {
+   "claim": "HDG progetta a Sissa Trecasali prodotti per la cura dei materiali per industrie, professionisti e fai da te con un ufficio commerciale in Germania dal 2021.",
+   "url": "https://www.hdg.it/it/chi-siamo",
+   "quote": "Siamo un’ azienda chimica situata a Sissa Trecasali, un piccolo comune in provincia di Parma. || nel 2021 abbiamo aperto un ufficio commerciale in Germania! || progettando e realizzando per industrie, operatori professionali e amanti del fai da te prodotti innovativi per la cura dei materiali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

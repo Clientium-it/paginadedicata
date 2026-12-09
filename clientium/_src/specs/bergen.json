@@ -1,0 +1,28 @@
+{
+ "slug": "bergen",
+ "company": "Bergen",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bergen produce aerosol dal 1964 per cosmetica, chimica casa e presidi medico chirurgici in uno stabilimento di circa 5.000 metri quadri a Castel d'Azzano. Qui trova come lavoriamo e cosa potremmo fare per Bergen.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bergen.",
+ "evidence": [
+  {
+   "claim": "Bergen produce aerosol dal 1964 per cosmetica, chimica casa e presidi medico chirurgici in uno stabilimento di circa 5.000 metri quadri a Castel d'Azzano.",
+   "url": "https://www.bergen.it/chi-siamo/",
+   "quote": "Produttori di aerosol da oltre 50 anni Bergen Srl è una storica attività imprenditoriale nata nel 1964. || Lo stabilimento, situato in Castel D’Azzano nei pressi di Verona a pochi minuti dal nodo autostradale tra autostrada del Brennero (Modena – Brennero) e autostrada Serenissima (Milano – Venezia), vanta una superficie coperta di circa 5.000 m² su un’area di oltre 30.000 m². || Le classi merceologiche per cui Bergen è attrezzata sono: SETTORE COSMETICO, CHIMICO CASA, PRESIDI MEDICO CHIRURGICI."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

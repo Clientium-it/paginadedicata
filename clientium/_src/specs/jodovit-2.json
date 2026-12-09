@@ -1,0 +1,28 @@
+{
+ "slug": "jodovit-2",
+ "company": "Jodovit",
+ "first_name": "Mirko",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Jodovit progetta e produce prodotti chimici per fonderie e acciaierie, con sede a Lonate Pozzolo e una filiale a Bedizzole. Qui trova come lavoriamo e cosa potremmo fare per Jodovit.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Jodovit.",
+ "evidence": [
+  {
+   "claim": "Jodovit progetta e produce prodotti chimici per fonderie e acciaierie, con sede a Lonate Pozzolo e una filiale a Bedizzole.",
+   "url": "https://jodovit.com/index.php/it/politica-aziendale",
+   "quote": "azienda specializzata nella progettazione, produzione e commercializzazione di prodotti chimici per fonderie e di materiali per il trattamento di finitura e prodotti per formatura || SEDE AMMINISTRATIVA / HEAD OFFICE: Via Lombardia, 9 21015 Lonate Pozzolo (VA) - ITALIA FILIALE / BRANCH OFFICE: Via Cidneo, 10 25081 Bedizzole (BS) - ITALIA SEDE LEGALE / LEGAL OFFICE: Via Giordano Bruno, 5 20154 Milano (MI) - ITALIA || LE NOSTRE SOLUZIONI TECNICHE PER ACCIAIERIE E INDUSTRIE DI FONDERIA ACCIAIERIE FONDERIE FERROSO FONDERIE NON FERROSO"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

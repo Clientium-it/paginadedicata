@@ -1,0 +1,28 @@
+{
+ "slug": "essedue",
+ "company": "Essedue",
+ "first_name": "Salvatore",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Essedue progetta e produce reti dal 1960 ad Arosio, con reti a doghe su misura, testate, giroletti e piedi da combinare. Qui trova come lavoriamo e cosa potremmo fare per Essedue.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Essedue.",
+ "evidence": [
+  {
+   "claim": "Essedue progetta e produce reti dal 1960 ad Arosio, con reti a doghe su misura, testate, giroletti e piedi da combinare.",
+   "url": "https://www.essedue.it/",
+   "quote": "Dal 1960 progettiamo e produciamo reti. Oggi attorno alla rete si compone il letto: testate, giroletti e piedi da combinare liberamente. || Oggi Essedue continua a lavorare come azienda di reti a doghe su misura , ad Arosio , affiancando alla gamma standard soluzioni per esigenze dimensionali specifiche."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

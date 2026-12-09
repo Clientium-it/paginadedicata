@@ -1,0 +1,28 @@
+{
+ "slug": "colorprint-2",
+ "company": "Colorprint",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Colorprint produce dal 1981 inchiostri e vernici per la stampa professionale nella sede di Coseano in provincia di Udine su 22.000 mq. Qui trova come lavoriamo e cosa potremmo fare per Colorprint.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Colorprint.",
+ "evidence": [
+  {
+   "claim": "Colorprint produce dal 1981 inchiostri e vernici per la stampa professionale nella sede di Coseano in provincia di Udine su 22.000 mq.",
+   "url": "https://www.colorprint.it/it/chi-siamo",
+   "quote": "Dal 1981 produciamo inchiostri e vernici per la stampa professionale || la nostra sede centrale di Coseano (in provincia di Udine) si estende su di una superficie di 22.000 mq di cui circa 8500 mq coperti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

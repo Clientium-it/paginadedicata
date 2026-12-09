@@ -1,0 +1,28 @@
+{
+ "slug": "la-mediterranea-3",
+ "company": "La Mediterranea",
+ "first_name": "Cristina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Mediterranea nasce nel 1990 a Mezzolara di Budrio vicino a Bologna e produce fertilizzanti in conto terzi. Qui trova come lavoriamo e cosa potremmo fare per La Mediterranea.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Mediterranea.",
+ "evidence": [
+  {
+   "claim": "La Mediterranea nasce nel 1990 a Mezzolara di Budrio vicino a Bologna e produce fertilizzanti in conto terzi.",
+   "url": "https://lamediterraneasrl.it/it/l-azienda/storia",
+   "quote": "La Mediterranea S.r.l. nasce a Mezzolara di Budrio a pochi chilometri da Bologna nel gennaio del 1990 con una linea di fertilizzanti a proprio marchio. || Giacomo Abrignani decide di trasformare l’azienda in una delle più importanti aziende di produzione in conto terzi di fertilizzanti in Italia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

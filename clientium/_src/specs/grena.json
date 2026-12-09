@@ -1,0 +1,28 @@
+{
+ "slug": "grena",
+ "company": "Grena",
+ "first_name": "Laura",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Grena applica l'economia circolare dal 1956 recuperando sottoprodotti di origine animale e vegetale e trasformandoli con idrolisi termica in concimi e biostimolanti. Qui trova come lavoriamo e cosa potremmo fare per Grena.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Grena.",
+ "evidence": [
+  {
+   "claim": "Grena applica l'economia circolare dal 1956 recuperando sottoprodotti di origine animale e vegetale e trasformandoli con idrolisi termica in concimi e biostimolanti.",
+   "url": "https://www.grena.com/",
+   "quote": "Economia Circolare dal 1956 Grena applica l'economia circolare recuperando i sottoprodotti di origine animale e vegetale trasformandoli, tramite idrolisi termica, in concimi e biostimolanti di alta qualità || Sede Agenti e Punti Vendita: Via Offia 5/b S.P. 38 Porcilana 37047 - San Bonifacio (VR)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

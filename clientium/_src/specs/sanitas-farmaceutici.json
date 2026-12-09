@@ -1,0 +1,28 @@
+{
+ "slug": "sanitas-farmaceutici",
+ "company": "Sanitas Farmaceutici",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sanitas Farmaceutici dal 1931 sviluppa a Tortona prodotti per la salute e il benessere, presenti nelle farmacie di tutta Italia e all'estero. Qui trova come lavoriamo e cosa potremmo fare per Sanitas Farmaceutici.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sanitas Farmaceutici.",
+ "evidence": [
+  {
+   "claim": "Sanitas Farmaceutici dal 1931 sviluppa a Tortona prodotti per la salute e il benessere, presenti nelle farmacie di tutta Italia e all'estero.",
+   "url": "https://www.sanitasfarmaceutici.it/chi-siamo/",
+   "quote": "Sanitas Farmaceutici è un’azienda farmaceutica fondata nel 1931 con sede a Tortona, in provincia di Alessandria: si occupa dello sviluppo, della formulazione e della realizzazione di prodotti e soluzioni terapeutiche per la salute e il benessere || I prodotti Sanitas sono presenti nelle farmacie di tutto il territorio nazionale e sono commercializzati anche all’estero. || visitando medici di medicina generale, specialisti e medici ospedalieri"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}

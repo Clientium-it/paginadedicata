@@ -1,0 +1,28 @@
+{
+ "slug": "normachem",
+ "company": "Normachem",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Normachem dal 2007 aiuta le aziende nella gestione delle sostanze chimiche con focus su REACH e CLP e conta oltre 600 clienti tra Italia, Europa e mondo. Qui trova come lavoriamo e cosa potremmo fare per Normachem.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Normachem.",
+ "evidence": [
+  {
+   "claim": "Normachem dal 2007 aiuta le aziende nella gestione delle sostanze chimiche con focus su REACH e CLP e conta oltre 600 clienti tra Italia, Europa e mondo.",
+   "url": "https://www.normachem.com/it/chi-siamo",
+   "quote": "Dal 2007 supportiamo le aziende nella gestione sicura delle sostanze chimiche, con un focus su REACH e CLP || Con oltre 600 clienti in Italia, Europa e nel mondo, Normachem vanta una comprovata esperienza || tra cui chimico, automotive, farmaceutico, oil & gas e alimentare"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q1_clean.json)"
+}
