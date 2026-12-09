@@ -1,0 +1,28 @@
+{
+ "slug": "eurocook",
+ "company": "Eurocook",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurocook produce nello stabilimento di Imperia torte salate ripiene, frittate, flan, gratinati, terrine e quiche. Qui trova come lavoriamo e cosa potremmo fare per Eurocook.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurocook.",
+ "evidence": [
+  {
+   "claim": "Eurocook produce nello stabilimento di Imperia torte salate ripiene, frittate, flan, gratinati, terrine e quiche.",
+   "url": "https://www.eurocooksrl.it/",
+   "quote": "La gamma di prodotti comprende torte salate ripiene, frittate, flan, gratinati, terrine e quiche. || STABILIMENTO PRODUZIONE : VIA ARGINE SINISTRO, 160- IMPERIA"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

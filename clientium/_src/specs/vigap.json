@@ -1,0 +1,28 @@
+{
+ "slug": "vigap",
+ "company": "Vigap",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vigap produce e distribuisce prodotti da forno e surgelati in Sicilia e nel Sud Italia con 45 persone e 3.500 mq di stabilimento. Qui trova come lavoriamo e cosa potremmo fare per Vigap.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vigap.",
+ "evidence": [
+  {
+   "claim": "Vigap produce e distribuisce prodotti da forno e surgelati in Sicilia e nel Sud Italia con 45 persone e 3.500 mq di stabilimento.",
+   "url": "https://vigap.it/chi-siamo/?lang=it",
+   "quote": "Da allora quel laboratorio è diventato un'azienda innovativa, che produce e distribuisce prodotti da forno e surgelati in Sicilia e nel Sud Italia. || 3.500 mq di stabilimento produttivo 45 persone che ogni giorno fanno Vigap || Bar e caffetterie Cornetti e sfoglie pronti da infornare"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

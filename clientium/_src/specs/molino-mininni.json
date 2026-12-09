@@ -1,0 +1,28 @@
+{
+ "slug": "molino-mininni",
+ "company": "Molino Mininni",
+ "first_name": "Gennaro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Molino Mininni lavora 500 tonnellate di grano ogni giorno. Qui trova come lavoriamo e cosa potremmo fare per Molino Mininni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Molino Mininni.",
+ "evidence": [
+  {
+   "claim": "Molino Mininni lavora 500 tonnellate di grano ogni giorno.",
+   "url": "https://www.molinomininni.com/",
+   "quote": "Oggi lavoriamo 500 tonnellate di grano ogni giorno, ma sempre con la stessa cura artigianale di sempre"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}

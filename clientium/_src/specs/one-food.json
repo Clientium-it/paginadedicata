@@ -1,0 +1,28 @@
+{
+ "slug": "one-food",
+ "company": "One Food",
+ "first_name": "Ilio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "One Food produce gnocchi per il food service e la marca privata a San Martino in Rio. Qui trova come lavoriamo e cosa potremmo fare per One Food.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per One Food.",
+ "evidence": [
+  {
+   "claim": "One Food produce gnocchi per il food service e la marca privata a San Martino in Rio.",
+   "url": "https://onefood.eu/",
+   "quote": "Gli specialisti nella produzione di gnocchi per il food service e la marca privata. || ONE FOOD s.r.l. Via dell’Artigianato, 9/11 42018 San Martino in Rio (RE) ITALIA"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q2_clean.json)"
+}
