@@ -1,0 +1,28 @@
+{
+ "slug": "boffetti-3",
+ "company": "Boffetti",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Boffetti sviluppa e realizza quadri elettrici e soluzioni conteinerizzate ed è attiva negli impianti elettrici di alta, media e bassa tensione. Qui trova come lavoriamo e cosa potremmo fare per Boffetti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Boffetti.",
+ "evidence": [
+  {
+   "claim": "Boffetti sviluppa e realizza quadri elettrici e soluzioni conteinerizzate ed è attiva negli impianti elettrici di alta, media e bassa tensione.",
+   "url": "https://www.boffetti.com/",
+   "quote": "Sviluppa e realizza prodotti a proprio marchio (quadri elettrici, apparecchiature, soluzioni conteinerizzate). || Siamo attivi nei settori degli impianti elettrici di alta, media, bassa tensione e nello sviluppo delle reti per utility, industrie e infrastrutture."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4brw3.json)"
+}

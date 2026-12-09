@@ -1,0 +1,28 @@
+{
+ "slug": "atria-2",
+ "company": "Atria",
+ "first_name": "Enzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Atria offre prodotti per l'industria e l'edilizia con una rete di distributori in Italia e all'estero. Qui trova come lavoriamo e cosa potremmo fare per Atria.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Atria.",
+ "evidence": [
+  {
+   "claim": "Atria offre prodotti per l'industria e l'edilizia con una rete di distributori in Italia e all'estero.",
+   "url": "https://www.atria.it/azienda",
+   "quote": "Il nostro catalogo offre prodotti di qualità per l'industria e l'edilizia || Ad oggi l'azienda possiede una fitta rete di distributori sia in Italia che all'estero."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4brw3.json)"
+}

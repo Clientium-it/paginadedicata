@@ -1,0 +1,28 @@
+{
+ "slug": "imaf-2",
+ "company": "IMAF",
+ "first_name": "Bruno",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMAF prepara prodotti chimici per l'industria grafica. Qui trova come lavoriamo e cosa potremmo fare per IMAF.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMAF.",
+ "evidence": [
+  {
+   "claim": "IMAF prepara prodotti chimici per l'industria grafica.",
+   "url": "https://www.imaf.it/blog/9/azienda",
+   "quote": "PRODOTTI CHIMICI, LASTRE ED ATTREZZATURE PER LA STAMPA OFFSET E FLEXO Siamo nati nel 1961 ed oggi esportando i nostri prodotti in oltre 60 paesi nl mondo. Siamo l'azienda leader italiana nella preparazione di prodotti chimici, per l'industria grafica."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4brw3.json)"
+}
