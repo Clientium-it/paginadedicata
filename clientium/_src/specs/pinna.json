@@ -1,0 +1,28 @@
+{
+ "slug": "pinna",
+ "company": "Pinna",
+ "first_name": "Giommaria",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pinna lavora oltre 40 milioni di litri di latte all'anno in uno stabilimento di circa 30 mila metri quadrati con certificazioni BRC e IFS. Qui trova come lavoriamo e cosa potremmo fare per Pinna.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pinna.",
+ "evidence": [
+  {
+   "claim": "Pinna lavora oltre 40 milioni di litri di latte all'anno in uno stabilimento di circa 30 mila metri quadrati con certificazioni BRC e IFS.",
+   "url": "https://www.pinnaformaggi.it/it/azienda/storia/",
+   "quote": "con oltre 40 milioni di litri di latte lavorati all’anno, quasi diecimila tonnellate di prodotti venduti nei dodici mesi e un fatturato superiore ai 60 milioni di euro. || Il nostro stabilimento si sviluppa su circa 30 mila metri quadrati, con tecnologia moderna e le più importanti certificazioni di qualità come ISO 9001, BRC e IFS."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q1_clean.json)"
+}

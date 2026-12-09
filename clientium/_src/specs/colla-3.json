@@ -1,0 +1,28 @@
+{
+ "slug": "colla-3",
+ "company": "Colla",
+ "first_name": "Marisa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Colla stagiona Grana Padano e Parmigiano Reggiano in un sito da 520.000 forme ed esporta in 46 Paesi nei 5 continenti. Qui trova come lavoriamo e cosa potremmo fare per Colla.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Colla.",
+ "evidence": [
+  {
+   "claim": "Colla stagiona Grana Padano e Parmigiano Reggiano in un sito da 520.000 forme ed esporta in 46 Paesi nei 5 continenti.",
+   "url": "https://collaspa.it/stabilimenti/",
+   "quote": "Rappresenta il più grande sito di stagionatura per il Grana Padano e il Parmigiano Reggiano della società Colla con una capienza di 520.000 forme. || esportare i propri prodotti in 46 Paesi nei 5 continenti || dove nella maggior parte si sono instaurate partnership storiche con importatori e distributori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q1_clean.json)"
+}

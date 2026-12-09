@@ -1,0 +1,28 @@
+{
+ "slug": "zuccato",
+ "company": "Zuccato",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Zuccato trasforma ogni anno oltre 10.000 tonnellate di verdura fresca in più di 500 referenze, con due stabilimenti che servono tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Zuccato.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Zuccato.",
+ "evidence": [
+  {
+   "claim": "Zuccato trasforma ogni anno oltre 10.000 tonnellate di verdura fresca in più di 500 referenze, con due stabilimenti che servono tutto il mondo.",
+   "url": "https://zuccato.it/",
+   "quote": "Qui trasformiamo ogni anno oltre 10.000 tonnellate di verdura fresca, dando vita a più di 500 referenze che raggiungono le tavole di tutto il mondo. || con due stabilimenti in grado di produrre milioni di prodotti all'anno"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q1_clean.json)"
+}

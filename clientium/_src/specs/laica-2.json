@@ -1,0 +1,28 @@
+{
+ "slug": "laica-2",
+ "company": "Laica",
+ "first_name": "Lino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Laica produce e vende praline e altri prodotti di cioccolato a un prezzo accessibile. Qui trova come lavoriamo e cosa potremmo fare per Laica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Laica.",
+ "evidence": [
+  {
+   "claim": "Laica produce e vende praline e altri prodotti di cioccolato a un prezzo accessibile.",
+   "url": "https://www.laica.eu/azienda/",
+   "quote": "Laica è un’azienda che vuole raggiungere e mantenere la leadership nella produzione e vendita di praline e altri prodotti di cioccolato ad un prezzo accessibile. || Laica S.P.A. Via Vittorio Veneto 102, 28041 Arona (NO)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q1_clean.json)"
+}
