@@ -1,0 +1,28 @@
+{
+ "slug": "b-chem",
+ "company": "B Chem",
+ "first_name": "Beniamino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "B Chem esporta il 98% della produzione in più di 52 paesi e produce 60 tonnellate al giorno in tre stabilimenti per calzaturiero e imbottiti. Qui trova come lavoriamo e cosa potremmo fare per B Chem.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per B Chem.",
+ "evidence": [
+  {
+   "claim": "B Chem esporta il 98% della produzione in più di 52 paesi e produce 60 tonnellate al giorno in tre stabilimenti per calzaturiero e imbottiti.",
+   "url": "https://www.b-chem.net/b-chem/",
+   "quote": "ATTUALMENTE LA B-CHEM ESPORTA IL 98% DELLA PROPRIA PRODUZIONE IN PIÙ DI 52 PAESI AL MONDO. || La B-Chem produce nei tre stabilimenti un totale di 60 tonnellate al giorno || prodotti destinati al settore del general purpose, degli imbottiti ed in particolare dell’ industria calzaturiera"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q0_clean.json)"
+}

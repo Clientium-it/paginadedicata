@@ -1,0 +1,28 @@
+{
+ "slug": "trime",
+ "company": "Trime",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Trime progetta e produce torri faro, generatori e torri di sicurezza mobili per cantieri e noleggiatori in uno stabilimento di 33000 mq. Qui trova come lavoriamo e cosa potremmo fare per Trime.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trime.",
+ "evidence": [
+  {
+   "claim": "Trime progetta e produce torri faro, generatori e torri di sicurezza mobili per cantieri e noleggiatori in uno stabilimento di 33000 mq.",
+   "url": "https://trime.it/en",
+   "quote": "TRIME designs and manufactures professional machines for construction sites and rental companies worldwide. Our portfolio includes lighting towers, power generators and mobile security towers || Our 33000 sqm factory is equipped with state-of-the-art equipment || Our LED light towers are used in a variety of applications, including construction sites, road works, special events, oil & gas, mining operations, civil protection, and military use"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q0_clean.json)"
+}

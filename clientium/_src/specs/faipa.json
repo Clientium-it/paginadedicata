@@ -1,0 +1,28 @@
+{
+ "slug": "faipa",
+ "company": "Faipa",
+ "first_name": "Flavio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Faipa produce a Pomezia cosmetici private label a marchio del distributore. Qui trova come lavoriamo e cosa potremmo fare per Faipa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Faipa.",
+ "evidence": [
+  {
+   "claim": "Faipa produce a Pomezia cosmetici private label a marchio del distributore.",
+   "url": "https://www.faipacosmetics.it/home/company",
+   "quote": "Faipa Cosmetics produce cosmetici a marchio del distributore acquistabili in Private Label || Faipa Cosmetics srl Via vaccareccia, 11 - 00071 POMEZIA - ROMA - ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q0_clean.json)"
+}

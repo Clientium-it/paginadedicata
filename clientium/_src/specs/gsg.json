@@ -1,0 +1,28 @@
+{
+ "slug": "gsg",
+ "company": "GSG",
+ "first_name": "Gianbattista",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GSG produce dal 1964 detergenti per casa, ambienti professionali e ristorazione e li distribuisce in tutta Italia tra GDO, discount e ingrosso. Qui trova come lavoriamo e cosa potremmo fare per GSG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GSG.",
+ "evidence": [
+  {
+   "claim": "GSG produce dal 1964 detergenti per casa, ambienti professionali e ristorazione e li distribuisce in tutta Italia tra GDO, discount e ingrosso.",
+   "url": "http://gsgnet.it/azienda/chi-siamo",
+   "quote": "GSG è presente dal 1964 nel settore della detergenza , della produzione e commercializzazione di detergenti per la casa ad uso domestico, per ambienti professionali , catering e ristorazione. || Forte di 50 anni d'esperienza, GSG distribuisce i propri prodotti in tutta Italia || annoverando nomi importanti nel mercato della grande distribuzione GDO , catene discount e distribuzione ingrosso per professionisti ."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q0_clean.json)"
+}
