@@ -1,0 +1,28 @@
+{
+ "slug": "icel-2",
+ "company": "ICEL",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ICEL progetta e costruisce quadri elettrici di potenza su misura, dalla bassa alla media tensione. Qui trova come lavoriamo e cosa potremmo fare per ICEL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ICEL.",
+ "evidence": [
+  {
+   "claim": "ICEL progetta e costruisce quadri elettrici di potenza su misura, dalla bassa alla media tensione.",
+   "url": "https://icel.energy/",
+   "quote": "Progettiamo e costruiamo quadri elettrici di potenza su misura. Dalla bassa alla media tensione, uniamo competenza ingegneristica interna"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl4brw2.json)"
+}
