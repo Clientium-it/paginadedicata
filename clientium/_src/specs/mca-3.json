@@ -1,0 +1,28 @@
+{
+ "slug": "mca-3",
+ "company": "MCA",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MCA produce connettori circolari M8 e M12, cavi RJ45 e cablaggi personalizzati per automazione, trasporti e macchine automatiche, scelti da oltre 500 aziende. Qui trova come lavoriamo e cosa potremmo fare per MCA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MCA.",
+ "evidence": [
+  {
+   "claim": "MCA produce connettori circolari M8 e M12, cavi RJ45 e cablaggi personalizzati per automazione, trasporti e macchine automatiche, scelti da oltre 500 aziende.",
+   "url": "https://www.mcaconnectors.com/",
+   "quote": "Siamo un’azienda italiana attiva a livello globale nella produzione e distribuzione di connettori circolari M8, M12, M23 e 7/8”, cavi RJ45 e cablaggi elettrici personalizzati || Più di 500 aziende in diversi Paesi hanno scelto MCA per le loro esigenze di business. || Le nostre soluzioni trovano applicazione in settori come automazione industriale , telecomunicazioni , trasporti e macchine automatiche"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q1_clean.json)"
+}

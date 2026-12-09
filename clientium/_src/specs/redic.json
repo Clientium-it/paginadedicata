@@ -1,0 +1,28 @@
+{
+ "slug": "redic",
+ "company": "Redic",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Redic produce a Legnano resistenze elettriche corazzate a disegno, sagomate a controllo numerico, per uso industriale e civile. Qui trova come lavoriamo e cosa potremmo fare per Redic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Redic.",
+ "evidence": [
+  {
+   "claim": "Redic produce a Legnano resistenze elettriche corazzate a disegno, sagomate a controllo numerico, per uso industriale e civile.",
+   "url": "https://www.redic.it/prodotti-resistenze-corazzate/",
+   "quote": "La nostra produzione di resistenze elettriche corazzate è totalmente personalizzabile: ai nostri clienti forniamo resistenze di qualsiasi forma e tipo, a disegno, sagomate con macchina a controllo numerico, per uso industriale e civile. || Via Don Lorenzo Milani, 5 20025, Legnano (MI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4b_q1_clean.json)"
+}
