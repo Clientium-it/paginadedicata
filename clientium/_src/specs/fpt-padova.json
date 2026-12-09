@@ -1,0 +1,28 @@
+{
+ "slug": "fpt-padova",
+ "company": "FPT Padova",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FPT Padova produce a Fontaniva fibre usate in geotessili, membrane filtranti, componenti automotive, feltri tecnici e imbottiture. Qui trova come lavoriamo e cosa potremmo fare per FPT Padova.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FPT Padova.",
+ "evidence": [
+  {
+   "claim": "FPT Padova produce a Fontaniva fibre usate in geotessili, membrane filtranti, componenti automotive, feltri tecnici e imbottiture.",
+   "url": "https://fptpadova.com/products/",
+   "quote": "Our fibers are used in the production of geotextiles, filter membranes, automotive components, technical felts and Upholstery. || Address Via XXV Aprile 1 35014 Fontaniva PD."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q5_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "cmed-2",
+ "company": "Cmed",
+ "first_name": "Laura",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cmed da Pisa progetta dispositivi medici brevettati e tecnologie skincare per medicina estetica, dermatologia e chirurgia plastica e opera in oltre 85 paesi. Qui trova come lavoriamo e cosa potremmo fare per Cmed.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cmed.",
+ "evidence": [
+  {
+   "claim": "Cmed da Pisa progetta dispositivi medici brevettati e tecnologie skincare per medicina estetica, dermatologia e chirurgia plastica e opera in oltre 85 paesi.",
+   "url": "https://cmedaesthetics.com/",
+   "quote": "designing and manufacturing patented medical devices and cutting-edge skincare technologies for aesthetic medicine, dermatology, and plastic surgery || Headquartered in Pisa, Italy, the company operates in more than 85 countries worldwide || we proudly support clinicians, dermatologists, and plastic surgeons worldwide"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q5_clean.json)"
+}

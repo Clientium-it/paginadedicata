@@ -1,0 +1,28 @@
+{
+ "slug": "chemgas",
+ "company": "Chemgas",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Chemgas produce gas tecnici nel Polo Industriale chimico di Brindisi per uso industriale, medicinale e alimentare destinati al mercato del sud Italia. Qui trova come lavoriamo e cosa potremmo fare per Chemgas.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Chemgas.",
+ "evidence": [
+  {
+   "claim": "Chemgas produce gas tecnici nel Polo Industriale chimico di Brindisi per uso industriale, medicinale e alimentare destinati al mercato del sud Italia.",
+   "url": "https://www.chemgas.it/azienda/",
+   "quote": "destinati al mercato del sud Italia per uso industriale, medicinale e alimentare. || La Società CHEMGAS Srl, posizionata all’interno del Polo Industriale chimico di Brindisi, è una azienda produttrice di gas tecnici"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q5_clean.json)"
+}

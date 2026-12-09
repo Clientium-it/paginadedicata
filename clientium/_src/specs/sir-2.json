@@ -1,0 +1,28 @@
+{
+ "slug": "sir-2",
+ "company": "SIR",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIR produce dal 1998 compound di plastica riciclata con sette linee di compounding per storage, automotive, arredamento e componentistica industriale. Qui trova come lavoriamo e cosa potremmo fare per SIR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIR.",
+ "evidence": [
+  {
+   "claim": "SIR produce dal 1998 compound di plastica riciclata con sette linee di compounding per storage, automotive, arredamento e componentistica industriale.",
+   "url": "https://www.sir-plastics.com/chi-siamo/",
+   "quote": "Fondata nel 1998 sulle radici di un’esperienza ventennale, SIR è un’azienda specializzata nella produzione di compound di plastica riciclata di alta qualità || L’azienda oggi dispone di sette linee di compounding e due laboratori, uno in entrata e uno in uscita. || rivolta ai settori dello storage, dell’automotive, dell’arredamento per uffici e giardini e alla componentistica industriale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q5_clean.json)"
+}

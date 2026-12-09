@@ -1,0 +1,28 @@
+{
+ "slug": "ilpa",
+ "company": "Ilpa",
+ "first_name": "Amedeo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ilpa nasce nel 1984 a Bari come azienda familiare con prodotti professionali per la lavorazione del marmo ed è presente in oltre 50 paesi. Qui trova come lavoriamo e cosa potremmo fare per Ilpa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ilpa.",
+ "evidence": [
+  {
+   "claim": "Ilpa nasce nel 1984 a Bari come azienda familiare con prodotti professionali per la lavorazione del marmo ed è presente in oltre 50 paesi.",
+   "url": "https://ilpaadesivi.com/storia/",
+   "quote": "ILPA Adesivi S.r.l. nasce nel 1984 nella zona industriale di Bari, come azienda a conduzione familiare, con una linea di prodotti professionali per la lavorazione del marmo, tra cui il famoso mastice. || Con questa filosofia si creò una vera e propria identità aziendale in oltre 50 paesi del mondo associata al Made in Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q5_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "nymco-2",
+ "company": "Nymco",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nymco distribuisce specialità chimiche da oltre 75 anni da Tradate con più di 750 prodotti, 134 fornitori e oltre 975 clienti in Italia. Qui trova come lavoriamo e cosa potremmo fare per Nymco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nymco.",
+ "evidence": [
+  {
+   "claim": "Nymco distribuisce specialità chimiche da oltre 75 anni da Tradate con più di 750 prodotti, 134 fornitori e oltre 975 clienti in Italia.",
+   "url": "https://www.nymco.com/chisiamo/",
+   "quote": "Con una presenza in Italia di oltre 75 anni, Nymco S.p.A. è una società operante nel settore della distribuzione di specialità chimiche con sede a Tradate (VA). || Oltre 750 prodotti , 134 fornitori e più di 975 clienti in Italia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q5_clean.json)"
+}

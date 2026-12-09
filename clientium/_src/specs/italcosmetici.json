@@ -1,0 +1,28 @@
+{
+ "slug": "italcosmetici",
+ "company": "Italcosmetici",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Italcosmetici progetta, sviluppa e produce cosmetici a Cinisello Balsamo lavorando sia con startup sia con brand già affermati. Qui trova come lavoriamo e cosa potremmo fare per Italcosmetici.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Italcosmetici.",
+ "evidence": [
+  {
+   "claim": "Italcosmetici progetta, sviluppa e produce cosmetici a Cinisello Balsamo lavorando sia con startup sia con brand già affermati.",
+   "url": "https://www.italcosmetici.com/about-us/",
+   "quote": "we design, develop and manufacture innovative, high-quality products, meeting strict safety standards with full respect for the environment || Via Viganò De Vizzi, 62 20092 – Cinisello Balsamo (MI) || working with both start-ups and established brands"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl4c_q5_clean.json)"
+}
