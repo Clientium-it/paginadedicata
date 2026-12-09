@@ -1,0 +1,28 @@
+{
+ "slug": "titolchimica",
+ "company": "Titolchimica",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Titolchimica produce e confeziona reagenti e soluzioni da 1 ml a oltre 1000 litri in uno stabilimento di circa 2500 mq coperti. Qui trova come lavoriamo e cosa potremmo fare per Titolchimica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Titolchimica.",
+ "evidence": [
+  {
+   "claim": "Titolchimica produce e confeziona reagenti e soluzioni da 1 ml a oltre 1000 litri in uno stabilimento di circa 2500 mq coperti.",
+   "url": "https://www.titolchimica.it/it/chi-siamo",
+   "quote": "La nostra capacità produttiva e di confezionamento va da 1 ml a oltre 1000 litri di reagenti e soluzioni a concentrazione specifica per varie tecniche analitiche e per processi industriali || Stabilimento di circa 2500 mq coperti (produzione, uffici e magazzini) su area totale di oltre 8000 mq con le necessarie autorizzazioni per le attività condotte."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

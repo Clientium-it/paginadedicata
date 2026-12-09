@@ -1,0 +1,28 @@
+{
+ "slug": "mary-rose",
+ "company": "Mary Rose",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mary Rose produce dal 1980 nei suoi laboratori in Romagna e lavora con centri estetici, parrucchieri e rivenditori. Qui trova come lavoriamo e cosa potremmo fare per Mary Rose.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mary Rose.",
+ "evidence": [
+  {
+   "claim": "Mary Rose produce dal 1980 nei suoi laboratori in Romagna e lavora con centri estetici, parrucchieri e rivenditori.",
+   "url": "https://www.maryrose.it/punti-vendita/",
+   "quote": "Mary Rose nasce in Italia nel 1980 e da allora ogni fase della produzione avviene nei nostri laboratori in Romagna. || © Mary Rose Srl | VIA GALEAZZA 187 - 47039 SAVIGNANO SUL RUBICONE - FC || Area Professionale Centri Estetici Parrucchieri Rivenditori Contatti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

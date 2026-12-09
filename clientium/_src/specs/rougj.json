@@ -1,0 +1,28 @@
+{
+ "slug": "rougj",
+ "company": "Rougj",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rougj è un brand italiano nato nel 1987 da due imprenditori per portare una bellezza accessibile e sicura in farmacia. Qui trova come lavoriamo e cosa potremmo fare per Rougj.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rougj.",
+ "evidence": [
+  {
+   "claim": "Rougj è un brand italiano nato nel 1987 da due imprenditori per portare una bellezza accessibile e sicura in farmacia.",
+   "url": "https://rougj.com/it-eu/pages/chi-siamo",
+   "quote": "Rougj è un brand italiano nato da due imprenditori nel 1987 con un obiettivo chiaro: rivoluzionare il concetto di bellezza in farmacia, rendendolo accessibile, sicuro e desiderabile."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "lepo",
+ "company": "Lepo",
+ "first_name": "Laura",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lepo è un brand Made in Italy che da quasi 40 anni propone make-up e skincare naturali e biologici certificati. Qui trova come lavoriamo e cosa potremmo fare per Lepo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lepo.",
+ "evidence": [
+  {
+   "claim": "Lepo è un brand Made in Italy che da quasi 40 anni propone make-up e skincare naturali e biologici certificati.",
+   "url": "https://www.lepo.it/chi-siamo/",
+   "quote": "il brand Made in Italy che da quasi 40 anni si prende cura della bellezza con prodotti make-up e skincare naturali e biologici certificati || Pedrini Cosmetici Srl Tel. +39 030 872510 Email: [email protected] Via Golgi 10 25064 Gussago (BS) Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ghn",
+ "company": "GHN",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GHN è una rete di esperti di life science con membri senior in oltre 90 paesi e uffici a Basilea, Londra, New York e Hong Kong. Qui trova come lavoriamo e cosa potremmo fare per GHN.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GHN.",
+ "evidence": [
+  {
+   "claim": "GHN è una rete di esperti di life science con membri senior in oltre 90 paesi e uffici a Basilea, Londra, New York e Hong Kong.",
+   "url": "https://ghnpharma.com/",
+   "quote": "The Global Healthcare Network (GHN) is a worldwide network of life science experts that assists you in finding the appropriate competence in the right location. || our senior members are located regionally in over 90 countries, with member offices in Basel, Barcelona, Buenos Aires, Copenhagen, Geneva, Gothenburg, Helsinki, Hong Kong, Istanbul, Kuala Lumpur, London, Melbourne, New York"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

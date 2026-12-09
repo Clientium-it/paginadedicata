@@ -1,0 +1,28 @@
+{
+ "slug": "alit",
+ "company": "Alit",
+ "first_name": "Loris",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alit produce sverniciatori chimici e impianti di sverniciatura industriale, con distributori in ogni continente e filiali in Portogallo e Serbia dal 2023. Qui trova come lavoriamo e cosa potremmo fare per Alit.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alit.",
+ "evidence": [
+  {
+   "claim": "Alit produce sverniciatori chimici e impianti di sverniciatura industriale, con distributori in ogni continente e filiali in Portogallo e Serbia dal 2023.",
+   "url": "https://alit-tech.com/alit/",
+   "quote": "We are manufacturers of chemical paint strippers and industrial paint stripping equipment. || Distributors on every continent, subsidiaries in Portugal and Serbia from 2023 || a long-awaited answer for automotive, metalworking, and painting companies"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

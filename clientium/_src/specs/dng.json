@@ -1,0 +1,28 @@
+{
+ "slug": "dng",
+ "company": "DNG Group",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DNG Group è nata nel 2009 a Vicenza come distributore di prodotti cosmetici, ha sede a Sandrigo e risponde alle richieste degli acconciatori. Qui trova come lavoriamo e cosa potremmo fare per DNG Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DNG Group.",
+ "evidence": [
+  {
+   "claim": "DNG Group è nata nel 2009 a Vicenza come distributore di prodotti cosmetici, ha sede a Sandrigo e risponde alle richieste degli acconciatori.",
+   "url": "https://www.dng-group.it/it",
+   "quote": "DNG-Group Srl nasce nel 2009 a Vicenza come piccola impresa locale di distribuzione prodotti cosmetici. || Via della Repubblica, 15 36066 Sandrigo (VI) Italy || per rispondere con specificità alle richieste dell’acconciatore e della sua clientela"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

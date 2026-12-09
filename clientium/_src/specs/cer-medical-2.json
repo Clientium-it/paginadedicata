@@ -1,0 +1,28 @@
+{
+ "slug": "cer-medical-2",
+ "company": "CER Medical",
+ "first_name": "Cristian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CER Medical fornisce gas medicinali a ospedali e pazienti a domicilio in Emilia Romagna con un impianto di imbombolamento a Calderara di Reno. Qui trova come lavoriamo e cosa potremmo fare per CER Medical.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CER Medical.",
+ "evidence": [
+  {
+   "claim": "CER Medical fornisce gas medicinali a ospedali e pazienti a domicilio in Emilia Romagna con un impianto di imbombolamento a Calderara di Reno.",
+   "url": "https://www.cermedical.com/chi-siamo",
+   "quote": "Siamo tra i maggiori fornitori di gas medicinali in Emilia Romagna, in ambito ospedaliero e domiciliare. || Siamo a Calderara di Reno (BO), in Via Torretta 13, 40012. Qui si trovano i nostri uffici tecnici e amministrativi, oltre ad un avanzato impianto di imbombolamento di gas tecnici, alimentari e medicinali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

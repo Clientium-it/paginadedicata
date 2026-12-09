@@ -1,0 +1,28 @@
+{
+ "slug": "ourvita-2",
+ "company": "Ourvita",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ourvita produce per conto terzi prodotti nutrizionali, cosmetici e per la salute con quasi 3.000 persone nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Ourvita.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ourvita.",
+ "evidence": [
+  {
+   "claim": "Ourvita produce per conto terzi prodotti nutrizionali, cosmetici e per la salute con quasi 3.000 persone nel mondo.",
+   "url": "https://www.ourvita.com/about-us/",
+   "quote": "Ourvita is a global contract manufacturer specialising in nutritional, cosmetic, and healthcare products. With nearly 3,000 dedicated colleagues worldwide and a strong focus on R&D and innovation"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}

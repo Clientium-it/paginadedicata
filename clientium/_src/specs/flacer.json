@@ -1,0 +1,28 @@
+{
+ "slug": "flacer",
+ "company": "Flacer",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Flacer produce oltre 1 miliardo di pastiglie monodose l'anno per la cura della casa vicino a Bologna ed esporta in più di 30 paesi. Qui trova come lavoriamo e cosa potremmo fare per Flacer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Flacer.",
+ "evidence": [
+  {
+   "claim": "Flacer produce oltre 1 miliardo di pastiglie monodose l'anno per la cura della casa vicino a Bologna ed esporta in più di 30 paesi.",
+   "url": "https://www.flacer.com/about-us",
+   "quote": "Flacer has grown into a European benchmark in mono-dose manufacturing for household care, producing over 1 billion tablets annually and exporting to more than 30 countries. || two main production sites near Bologna combine Italian precision, high-capacity automation, and strict quality control to deliver consistent, sustainable results || Each formula and packaging solution can be tailored for private label or brand owners"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snch_q0_clean.json)"
+}
