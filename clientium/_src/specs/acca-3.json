@@ -1,0 +1,28 @@
+{
+ "slug": "acca-3",
+ "company": "ACCA",
+ "first_name": "Daniela",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ACCA lavora per aziende industriali, manutentori, realtà alimentari e HORECA ed è passata da 20 a oltre 70 collaboratori. Qui trova come lavoriamo e cosa potremmo fare per ACCA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ACCA.",
+ "evidence": [
+  {
+   "claim": "ACCA lavora per aziende industriali, manutentori, realtà alimentari e HORECA ed è passata da 20 a oltre 70 collaboratori.",
+   "url": "https://www.acca-spa.com/",
+   "quote": "Questa evoluzione è stata accompagnata dalla crescita dell'organizzazione, passata da 20 a oltre 70 collaboratori interni ed esterni || Per aziende industriali, operatori professionali, manutentori, realtà del settore alimentare e HORECA e professionisti che gestiscono impianti e processi produttivi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

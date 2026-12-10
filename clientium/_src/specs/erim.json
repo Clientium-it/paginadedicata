@@ -1,0 +1,28 @@
+{
+ "slug": "erim",
+ "company": "Erim",
+ "first_name": "Daniele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Erim produce da oltre 50 anni isolatori e portasbarre per bassa tensione, con tutto il ciclo produttivo in Italia dalla materia prima all'imballaggio. Qui trova come lavoriamo e cosa potremmo fare per Erim.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Erim.",
+ "evidence": [
+  {
+   "claim": "Erim produce da oltre 50 anni isolatori e portasbarre per bassa tensione, con tutto il ciclo produttivo in Italia dalla materia prima all'imballaggio.",
+   "url": "https://erim.it/",
+   "quote": "Da oltre 50 anni siamo presenti sul mercato quali produttori qualificati di isolatori e portasbarre per bassa tensione presso le aziende ed enti più importanti del settore. || L’intero ciclo produttivo dei nostri isolatori viene realizzato completamente in Italia con prodotti di sola origine italiana, a partire dalle materie prime fino all’imballaggio finale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

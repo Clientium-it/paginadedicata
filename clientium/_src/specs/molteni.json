@@ -1,0 +1,28 @@
+{
+ "slug": "molteni",
+ "company": "Molteni",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Molteni produce reti tubolari in plastica per imballaggio, contenimento e protezione, usate da salumifici, cosmetica, meccanica e agricoltura. Qui trova come lavoriamo e cosa potremmo fare per Molteni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Molteni.",
+ "evidence": [
+  {
+   "claim": "Molteni produce reti tubolari in plastica per imballaggio, contenimento e protezione, usate da salumifici, cosmetica, meccanica e agricoltura.",
+   "url": "https://www.moltenisrl.net/chi-siamo",
+   "quote": "negli ultimi anni l'azienda ha implementato diverse linee per la produzione di reti in plastica tubolari per l'imballaggio, il contenimento e la protezione. || operanti in diversi ambiti quali la produzione di salumi, la cosmetica, la meccanica, l'agricoltura e la forestazione ecc.."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

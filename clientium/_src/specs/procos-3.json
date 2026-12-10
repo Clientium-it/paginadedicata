@@ -1,0 +1,28 @@
+{
+ "slug": "procos-3",
+ "company": "Procos",
+ "first_name": "Vito",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Procos produce a Cameri in uno stabilimento multipurpose di 155.000 metri quadri approvato da AIFA, FDA e PMDA, con uffici in Giappone, USA e Asia. Qui trova come lavoriamo e cosa potremmo fare per Procos.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Procos.",
+ "evidence": [
+  {
+   "claim": "Procos produce a Cameri in uno stabilimento multipurpose di 155.000 metri quadri approvato da AIFA, FDA e PMDA, con uffici in Giappone, USA e Asia.",
+   "url": "https://www.procos.it/company/",
+   "quote": "The manufacturing site is located in Cameri, Italy. This 155,000 sq. meter, cutting-edge multipurpose plant, fully designed under cGMP compliance, has been successfully audited and approved by the main regulatory authorities including AIFA, FDA and PMDA. || We are a locally rooted company yet part of an international network, with commercial offices in key strategic geographic areas, such as Japan, USA and Asia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

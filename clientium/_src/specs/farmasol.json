@@ -1,0 +1,28 @@
+{
+ "slug": "farmasol",
+ "company": "Farmasol",
+ "first_name": "Enio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Farmasol sviluppa, registra e produce soluzioni concentrate per emodialisi per l'industria farmaceutica con una capacità di 52.500 litri al giorno. Qui trova come lavoriamo e cosa potremmo fare per Farmasol.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Farmasol.",
+ "evidence": [
+  {
+   "claim": "Farmasol sviluppa, registra e produce soluzioni concentrate per emodialisi per l'industria farmaceutica con una capacità di 52.500 litri al giorno.",
+   "url": "https://www.farmasol.it/",
+   "quote": "Farmasol srl , is a full service provider to the Pharmaceutical Industries specialized in development, registration and production of concentrate solutions for haemodialysis || the production reachs a capacity of 52.500 lt per day"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "farmaka",
+ "company": "Farmaka",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Farmaka sviluppa formulazioni per sistema nervoso centrale, respiratorio e dermatologia e ha venduto le sue linee tricologiche in oltre 20 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Farmaka.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Farmaka.",
+ "evidence": [
+  {
+   "claim": "Farmaka sviluppa formulazioni per sistema nervoso centrale, respiratorio e dermatologia e ha venduto le sue linee tricologiche in oltre 20 Paesi.",
+   "url": "http://www.farmaka.com/services",
+   "quote": "Nel corso degli anni abbiamo sviluppato tecnologie ad alto valore aggiunto in diverse aree terapeutiche: sistema nervoso centrale, respiratorio, infettivologia, stomatologia e dermatologia. || Nel corso degli anni le nostre formulazioni tricologiche sono state vendute in oltre 20 Paesi nel mondo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

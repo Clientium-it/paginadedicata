@@ -1,0 +1,28 @@
+{
+ "slug": "soprin-2",
+ "company": "Soprin",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Soprin produce prodotti chimici per la zincatura a caldo destinati alle zincherie, con sede e produzione a Maserada sul Piave. Qui trova come lavoriamo e cosa potremmo fare per Soprin.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Soprin.",
+ "evidence": [
+  {
+   "claim": "Soprin produce prodotti chimici per la zincatura a caldo destinati alle zincherie, con sede e produzione a Maserada sul Piave.",
+   "url": "https://www.soprin.it/azienda/",
+   "quote": "Soprin è specializzata nella produzione di prodotti chimici per la zincatura a caldo. || Production Unit and company HQ: Via dell’Industria, 106 – 31052 Maserada sul Piave (TV) Italy || Soprin è da sempre un punto di riferimento importante per tutte le zincherie che vogliono prodotti affidabili ed un servizio efficiente."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

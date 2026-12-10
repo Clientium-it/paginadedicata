@@ -1,0 +1,28 @@
+{
+ "slug": "satinal",
+ "company": "Satinal",
+ "first_name": "Alfredo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Satinal produce prodotti chimici e macchinari per la satinatura del vetro e, con Strato, interstrati polimerici per la laminazione del vetro. Qui trova come lavoriamo e cosa potremmo fare per Satinal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Satinal.",
+ "evidence": [
+  {
+   "claim": "Satinal produce prodotti chimici e macchinari per la satinatura del vetro e, con Strato, interstrati polimerici per la laminazione del vetro.",
+   "url": "https://www.satinal.it/en/the-company/",
+   "quote": "STRATO ® – Manufacturing polymeric interlayers for glass lamination / encapsulation SATINAL – Producing chemicals and machinery for glass frosting and acid-etching"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}
