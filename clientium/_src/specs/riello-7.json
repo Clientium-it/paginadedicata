@@ -1,0 +1,28 @@
+{
+ "slug": "riello-7",
+ "company": "Riello",
+ "first_name": "Fausto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Riello sviluppa da oltre 100 anni tecnologie per riscaldamento, climatizzazione e gestione dell'energia, anche per scuole, ospedali e piccoli condomini. Qui trova come lavoriamo e cosa potremmo fare per Riello.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Riello.",
+ "evidence": [
+  {
+   "claim": "Riello sviluppa da oltre 100 anni tecnologie per riscaldamento, climatizzazione e gestione dell'energia, anche per scuole, ospedali e piccoli condomini.",
+   "url": "https://www.riello.com/about-us",
+   "quote": "For over 100 years, Riello has been developing technologies and systems for heating, air conditioning and energy management || Markets International CANADA 中国 (CHINA) France (France) Deutschland (Germany) Italia (Italy) Polska (Poland) ROMÂNIA (ROMANIA) ESPAÑA (SPAIN) United Kingdom United States || For heating and hot water generation in the light commercial sector, such as small condominiums, schools and hospitals"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "metatronix",
+ "company": "Metatronix",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Metatronix lavora da oltre 20 anni con costruttori di autobus e aziende di trasporto pubblico locale, con centraline ITS su oltre 80.000 mezzi. Qui trova come lavoriamo e cosa potremmo fare per Metatronix.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Metatronix.",
+ "evidence": [
+  {
+   "claim": "Metatronix lavora da oltre 20 anni con costruttori di autobus e aziende di trasporto pubblico locale, con centraline ITS su oltre 80.000 mezzi.",
+   "url": "https://www.metatronix.it/",
+   "quote": "METATRONIX is a company focused on ITS systems for Local Public Transport with over 20 years of experience in providing solutions, products and services to leading bus manufacturers and transport operators. || More than 80.000 Buses equipped with Metatronix ECUs. || providing solutions, products and services to leading bus manufacturers and transport operators"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

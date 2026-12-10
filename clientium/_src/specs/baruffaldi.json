@@ -1,0 +1,28 @@
+{
+ "slug": "baruffaldi",
+ "company": "Baruffaldi",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Baruffaldi costruisce dal 1953 utensili e linee di estrusione per tubi e profili in plastica, tapparelle e canaline, con un ufficio negli USA dal 2024. Qui trova come lavoriamo e cosa potremmo fare per Baruffaldi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Baruffaldi.",
+ "evidence": [
+  {
+   "claim": "Baruffaldi costruisce dal 1953 utensili e linee di estrusione per tubi e profili in plastica, tapparelle e canaline, con un ufficio negli USA dal 2024.",
+   "url": "https://www.baruffaldi.eu/en_UK/company/",
+   "quote": "Since it was established in 1953 Baruffaldi has created a solid reputation at an international level as a manufacturer of extrusion tools and extrusion lines, automatic in-line and off-line machines for plastic profiles, roller shutters, cable and installation ducts for the electrical industry || In 2024 we opened an office in the USA to give immediate support to our american customers. || Baruffaldi serves manufacturers of PVC / PE / PP / PPR smooth and corrugated pipes, plastic profiles of the most varied sectors, such as roller shutters, doors and windows, cable trunkings and cable ducts"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

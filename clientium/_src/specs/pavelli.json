@@ -1,0 +1,28 @@
+{
+ "slug": "pavelli",
+ "company": "Pavelli",
+ "first_name": "Alex",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pavelli costruisce interamente in Italia allestimenti su misura per trasporto veicoli e soccorso stradale, che arrivano in Europa, Asia e America. Qui trova come lavoriamo e cosa potremmo fare per Pavelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pavelli.",
+ "evidence": [
+  {
+   "claim": "Pavelli costruisce interamente in Italia allestimenti su misura per trasporto veicoli e soccorso stradale, che arrivano in Europa, Asia e America.",
+   "url": "https://www.pavelli.com/about-us/",
+   "quote": "I nostri prodotti vengono costruiti interamente in Italia da manodopera altamente specializzata, e da qui raggiungono tutta Europa, fino ad arrivare in Asia e America grazie ad una rete vendita e assistenza in continua espansione || STV – Trasporto Veicoli Soccorso Stradale Studiati, progettati e realizzati su misura a seconda delle esigenze specifiche del cliente"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

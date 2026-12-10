@@ -1,0 +1,28 @@
+{
+ "slug": "spea-2",
+ "company": "SPEA",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SPEA da 50 anni progetta e produce macchine per il test di schede elettroniche, semiconduttori e batterie per veicoli elettrici, con attività in 38 nazioni. Qui trova come lavoriamo e cosa potremmo fare per SPEA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SPEA.",
+ "evidence": [
+  {
+   "claim": "SPEA da 50 anni progetta e produce macchine per il test di schede elettroniche, semiconduttori e batterie per veicoli elettrici, con attività in 38 nazioni.",
+   "url": "https://www.spea.com/it/chi-siamo/",
+   "quote": "Siamo SPEA , l’azienda italiana che da 50 anni è all’avanguardia nella progettazione e produzione di macchinari automatici per il testing di produzione dei dispositivi elettronici : circuiti integrati, MEMS e sensori, schede elettroniche, moduli di potenza, batterie per veicoli elettrici e dispositivi consumer. || Attività in 38 nazioni . Siamo vicini ai nostri clienti, proprio dove si sviluppa l’elettronica || i nostri macchinari vengono utilizzati dai produttori di elettronica e semiconduttori di tutto il mondo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

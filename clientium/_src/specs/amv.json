@@ -1,0 +1,28 @@
+{
+ "slug": "amv",
+ "company": "AMV",
+ "first_name": "Tommaso",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AMV nasce nel 1992 come costruttore di cerchi per kart e oggi produce conto terzi mozzi, fuselli e impianti frenanti per altri costruttori. Qui trova come lavoriamo e cosa potremmo fare per AMV.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AMV.",
+ "evidence": [
+  {
+   "claim": "AMV nasce nel 1992 come costruttore di cerchi per kart e oggi produce conto terzi mozzi, fuselli e impianti frenanti per altri costruttori.",
+   "url": "https://www.amvkart.com/storia-di-amvkart/",
+   "quote": "Da allora viene ampliata la produzione includendo tutti i componenti fondamentali per il kart come portacorona, fuselli, mozzi e impianti frenanti completi || AMV, con sede nel nord-est d’Italia, è nata nel 1992 come costruttore di cerchi per il kart. || Oggi, la produzione conto terzi di tali prodotti per altri costruttori di kart è l’attività principale dell’azienda."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}
