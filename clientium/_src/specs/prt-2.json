@@ -1,0 +1,28 @@
+{
+ "slug": "prt-2",
+ "company": "PRT Group",
+ "first_name": "Abdolah",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "PRT Group gestisce comunicazioni obbligatorie e pubblicitarie cartacee e digitali, con sedi a Torino, Milano, Roma, Firenze, Padova e Versailles. Qui trova come lavoriamo e cosa potremmo fare per PRT Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per PRT Group.",
+ "evidence": [
+  {
+   "claim": "PRT Group gestisce comunicazioni obbligatorie e pubblicitarie cartacee e digitali, con sedi a Torino, Milano, Roma, Firenze, Padova e Versailles.",
+   "url": "https://prtgroup.eu/it/chi-siamo.html",
+   "quote": "dall’invio e gestione di comunicazioni obbligatorie e pubblicitarie, sia in formato cartaceo che digitale, passando per lo sviluppo di strumenti innovativi e interattivi fino alla stampa digitale di grande formato || Sede di Torino Via Frejus, 5 10092 – Beinasco TO (Italia) Sede di Milano Viale Certosa, 138 20156 - Milano MI (Italia) Sede di Roma Viale Cesco Baseggio, 44 00139 – ROMA RM (Italia) Sede di Firenze L.go Guido Novello, 1/F 50126 – Firenze FI (Italia) Sede di Padova Via Maestri del Lavoro, 20/2 35127 – Padova PD (Italia) PRT France 9 Boulevard du Roi 78000 Versailles (France)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q2_clean.json)"
+}
