@@ -1,0 +1,28 @@
+{
+ "slug": "morandi",
+ "company": "Morandi",
+ "first_name": "Chiara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Morandi dal 1913 organizza ad Ancona il trasporto marittimo di merci e passeggeri come impresa di famiglia. Qui trova come lavoriamo e cosa potremmo fare per Morandi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Morandi.",
+ "evidence": [
+  {
+   "claim": "Morandi dal 1913 organizza ad Ancona il trasporto marittimo di merci e passeggeri come impresa di famiglia.",
+   "url": "https://www.morandigroup.it/",
+   "quote": "Dal 1913 la nostra Famiglia ha fatto del mare la sua casa e con grande passione gestisce ed organizza il trasporto marittimo di merci e passeggeri. || Via XXIX Settembre 4/E, 60122 Ancona"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}

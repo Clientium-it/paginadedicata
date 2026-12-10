@@ -1,0 +1,28 @@
+{
+ "slug": "alpe-adria-3",
+ "company": "Alpe Adria",
+ "first_name": "Angelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alpe Adria organizza trasporto intermodale e combinato delle merci con collegamenti tra il Nord Est Italia e il Centro Est Europa. Qui trova come lavoriamo e cosa potremmo fare per Alpe Adria.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alpe Adria.",
+ "evidence": [
+  {
+   "claim": "Alpe Adria organizza trasporto intermodale e combinato delle merci con collegamenti tra il Nord Est Italia e il Centro Est Europa.",
+   "url": "https://www.alpeadria.com/it/chi-siamo/",
+   "quote": "Organizziamo e gestiamo servizi di trasporto intermodale e combinato delle merci e delle unità di carico, ad alto tasso di competitività. || Operiamo attraverso una rete integrata di collegamenti da e per il Nord-Est Italia e il Centro-Est Europa."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}
