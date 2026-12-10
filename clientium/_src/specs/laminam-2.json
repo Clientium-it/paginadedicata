@@ -1,0 +1,28 @@
+{
+ "slug": "laminam-2",
+ "company": "Laminam",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Laminam produce lastre ceramiche di grande formato e spessore minimo per architettura esterna, interior design e arredo. Qui trova come lavoriamo e cosa potremmo fare per Laminam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Laminam.",
+ "evidence": [
+  {
+   "claim": "Laminam produce lastre ceramiche di grande formato e spessore minimo per architettura esterna, interior design e arredo.",
+   "url": "https://www.laminam.com/en/about-us/",
+   "quote": "Laminam produces ceramic slabs which challenge the traditional uses of this material, creating large sized minimum thickness surfaces, which are used in exterior architecture, interior design and furnishings. || a network which boasts a generous four production plants, a service company in Italy and eleven sales branches; these are backed by warehouses and logistics hubs in all the main geographical areas || We design premium quality natural surfaces to inspire architects, designers, and all those who wish to shape places where we can live well and feel confident."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}

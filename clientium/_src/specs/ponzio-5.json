@@ -1,0 +1,28 @@
+{
+ "slug": "ponzio-5",
+ "company": "Ponzio",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ponzio da 80 anni progetta sistemi in alluminio per finestre e facciate e ha sede a Pineto con oltre 60.000 mq coperti. Qui trova come lavoriamo e cosa potremmo fare per Ponzio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ponzio.",
+ "evidence": [
+  {
+   "claim": "Ponzio da 80 anni progetta sistemi in alluminio per finestre e facciate e ha sede a Pineto con oltre 60.000 mq coperti.",
+   "url": "https://ponzioaluminium.com/it/azienda/",
+   "quote": "In 80 anni e quattro generazioni, l’azienda è cresciuta dalla lavorazione dell’alluminio alla progettazione e produzione di sistemi completi per finestre, facciate continue, accessori e portoncini in alluminio. || Con sede principale a Pineto, Ponzio ha una superficie coperta di oltre 60.000 mq, espandendosi con successo a Roma e uno show-room a Milano. || Ponzio affianca architetti, progettisti, serramentisti e privati nella realizzazione di ambienti luminosi, confortevoli e sicuri"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}
