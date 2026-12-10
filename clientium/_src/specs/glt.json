@@ -1,0 +1,28 @@
+{
+ "slug": "glt",
+ "company": "GLT",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GLT si occupa di building automation e automazione alberghiera dagli anni Novanta e dal 2001 fa parte del gruppo Urmet. Qui trova come lavoriamo e cosa potremmo fare per GLT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GLT.",
+ "evidence": [
+  {
+   "claim": "GLT si occupa di building automation e automazione alberghiera dagli anni Novanta e dal 2001 fa parte del gruppo Urmet.",
+   "url": "https://www.glt-controlloaccessi.it/profilo/",
+   "quote": "Dall’inizio degli anni Novanta GLT ha iniziato ad occuparsi più specificatamente di Building Automation e di Automazione Alberghiera. || Dalla prima metà del 2001, GLT è entrata a far parte del gruppo URMET S.p.A."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

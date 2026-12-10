@@ -1,0 +1,28 @@
+{
+ "slug": "vici-dbs",
+ "company": "VICI DBS",
+ "first_name": "Alessio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "VICI DBS progetta e produce a Padova generatori di idrogeno, azoto e aria zero per strumenti analitici, con clienti in Europa, Asia e Africa. Qui trova come lavoriamo e cosa potremmo fare per VICI DBS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per VICI DBS.",
+ "evidence": [
+  {
+   "claim": "VICI DBS progetta e produce a Padova generatori di idrogeno, azoto e aria zero per strumenti analitici, con clienti in Europa, Asia e Africa.",
+   "url": "https://www.vici-dbs.com/pages/about-vici-dbs",
+   "quote": "a range of hydrogen, nitrogen and zero air generators for analytical instruments such as GC, GC/MS and LC/MS || VICI DBS products are designed and manufactured at the VICI facility in Padova, Italy with administration support for customers in Europe, Asia, and Africa directed from the VICI AG International in Schenkon, Switzerland"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

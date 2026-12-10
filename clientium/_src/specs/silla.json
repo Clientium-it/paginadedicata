@@ -1,0 +1,28 @@
+{
+ "slug": "silla",
+ "company": "Silla",
+ "first_name": "Cristiano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Silla ha lanciato Prism V2G, una wallbox che ricarica l'auto con l'energia del sole e può restituire energia alla rete. Qui trova come lavoriamo e cosa potremmo fare per Silla.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Silla.",
+ "evidence": [
+  {
+   "claim": "Silla ha lanciato Prism V2G, una wallbox che ricarica l'auto con l'energia del sole e può restituire energia alla rete.",
+   "url": "https://silla.industries/",
+   "quote": "Prism V2G è la wallbox V2G di Silla: ricarica l’auto con l’energia del sole, non fa saltare il contatore ed è già pronta, da oggi, a restituire energia alla rete."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

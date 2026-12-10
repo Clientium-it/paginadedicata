@@ -1,0 +1,28 @@
+{
+ "slug": "ce",
+ "company": "CE",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CE dal 1962 progetta e produce elettronica industriale custom. Qui trova come lavoriamo e cosa potremmo fare per CE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CE.",
+ "evidence": [
+  {
+   "claim": "CE dal 1962 progetta e produce elettronica industriale custom.",
+   "url": "https://www.cesrl.it/chi-siamo",
+   "quote": "Dal 1962 progettiamo e produciamo elettronica industriale custom, consapevoli della grande responsabilità di realizzare prodotti fondamentali per il vostro successo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

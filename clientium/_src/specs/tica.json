@@ -1,0 +1,28 @@
+{
+ "slug": "tica",
+ "company": "Tica",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tica produce cavi elettrici speciali dal 1990 a Tirano per migliaia di aziende italiane ed estere. Qui trova come lavoriamo e cosa potremmo fare per Tica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tica.",
+ "evidence": [
+  {
+   "claim": "Tica produce cavi elettrici speciali dal 1990 a Tirano per migliaia di aziende italiane ed estere.",
+   "url": "https://www.tica.it/azienda/",
+   "quote": "TI.CA. SPECIAL CABLES ha sede a Tirano (SO) e produce cavi elettrici speciali dal 1990 per migliaia di aziende italiane e estere. || TI.CA. SPECIAL CABLES ha sede a Tirano (SO)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

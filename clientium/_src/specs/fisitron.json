@@ -1,0 +1,28 @@
+{
+ "slug": "fisitron",
+ "company": "Fisitron",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fisitron progetta e realizza su misura schede elettroniche, sistemi embedded e macchinari personalizzati, tra Scandicci e Firenze. Qui trova come lavoriamo e cosa potremmo fare per Fisitron.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fisitron.",
+ "evidence": [
+  {
+   "claim": "Fisitron progetta e realizza su misura schede elettroniche, sistemi embedded e macchinari personalizzati, tra Scandicci e Firenze.",
+   "url": "https://www.fisitron.com/ingegneria",
+   "quote": "Il nostro reparto di ingegneria è specializzato nella progettazione, programmazione e realizzazione di schede elettroniche, sistemi embedded e macchinari personalizzati, sviluppati su misura in base alle specifiche esigenze del cliente. || S. legale: Via Ilio Barontini 26, 50018, Scandicci (FI) Unità locale: Via Veneto 27, 50145 Firenze (FI), Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

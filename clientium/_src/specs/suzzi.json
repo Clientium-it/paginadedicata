@@ -1,0 +1,28 @@
+{
+ "slug": "suzzi",
+ "company": "Suzzi",
+ "first_name": "Flavio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Suzzi produce dal 1975 avvolgimenti elettrici personalizzati, con oltre 70 addetti e 9.000 mq. Qui trova come lavoriamo e cosa potremmo fare per Suzzi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Suzzi.",
+ "evidence": [
+  {
+   "claim": "Suzzi produce dal 1975 avvolgimenti elettrici personalizzati, con oltre 70 addetti e 9.000 mq.",
+   "url": "https://www.suzzi.com/azienda/",
+   "quote": "L’azienda SUZZI nasce nel 1975 e si specializza nella produzione di avvolgimenti elettrici personalizzati. Ad oggi l’azienda ha realizzato più di 120.000.000 avvolgimenti elettrici || che si avvale complessivamente di oltre 70 addetti e di 9.000 mq"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

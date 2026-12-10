@@ -1,0 +1,28 @@
+{
+ "slug": "sit-6",
+ "company": "SIT",
+ "first_name": "Mara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIT crea soluzioni per il controllo del clima e la misurazione dei consumi, con 8 siti produttivi, un hub logistico e 23 sedi commerciali. Qui trova come lavoriamo e cosa potremmo fare per SIT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIT.",
+ "evidence": [
+  {
+   "claim": "SIT crea soluzioni per il controllo del clima e la misurazione dei consumi, con 8 siti produttivi, un hub logistico e 23 sedi commerciali.",
+   "url": "https://www.sitcorporate.it/azienda/chi-siamo/",
+   "quote": "Il nostro impegno è creare soluzioni intelligenti per il controllo del clima e la misurazione dei consumi per un mondo più sostenibile. || negli 8 siti produttivi, nell’Hub logistico e nelle 23 sedi commerciali in Europa, America, Asia, Africa e Australia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

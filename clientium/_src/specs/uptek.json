@@ -1,0 +1,28 @@
+{
+ "slug": "uptek",
+ "company": "UPtek",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "UPtek distribuisce dal 2008 da Reggio Emilia hardware, software e accessori di oltre 40 brand a rivenditori IT, aziende e professionisti in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per UPtek.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per UPtek.",
+ "evidence": [
+  {
+   "claim": "UPtek distribuisce dal 2008 da Reggio Emilia hardware, software e accessori di oltre 40 brand a rivenditori IT, aziende e professionisti in tutta Italia.",
+   "url": "https://www.uptek.it/azienda/",
+   "quote": "UPtek SpA è un distributore IT B2B fondato nel 2008 a Reggio Emilia. Fornisce hardware, software e accessori di oltre 40 brand a rivenditori IT, aziende e professionisti in tutta Italia. || Sede Via Agnoletti 6/5, 42124 Reggio Emilia || a rivenditori IT, aziende e professionisti in tutta Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "alldata",
+ "company": "ALLdata",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ALLdata dal 1980 offre consulenza ingegneristica e supporto tecnico per difesa, aerospazio, energia, ricerca e automazione industriale, da Cinisello Balsamo. Qui trova come lavoriamo e cosa potremmo fare per ALLdata.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ALLdata.",
+ "evidence": [
+  {
+   "claim": "ALLdata dal 1980 offre consulenza ingegneristica e supporto tecnico per difesa, aerospazio, energia, ricerca e automazione industriale, da Cinisello Balsamo.",
+   "url": "https://www.alldata.it/",
+   "quote": "High-Tech Solutions for Electronics & Engineering since 1980 With over 45 years of international experience, ALLdata is a leader in providing specialized engineering consultancy and high-precision technical support || Via Volontari del Sangue, 11 20092 Cinisello Balsamo (MI) || Defense & Aerospace : High-reliability advanced systems for critical missions. Energy & Research: Technical accuracy to solve the most complex challenges. Industrial Automation: Cutting-edge solutions to drive global industrial growth."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}
