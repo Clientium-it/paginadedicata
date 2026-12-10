@@ -1,0 +1,28 @@
+{
+ "slug": "passalacqua",
+ "company": "Passalacqua",
+ "first_name": "Paola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Passalacqua produce caffè in uno stabilimento di 5.750 mq vicino Napoli e lo distribuisce in Italia e in 35 paesi. Qui trova come lavoriamo e cosa potremmo fare per Passalacqua.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Passalacqua.",
+ "evidence": [
+  {
+   "claim": "Passalacqua produce caffè in uno stabilimento di 5.750 mq vicino Napoli e lo distribuisce in Italia e in 35 paesi.",
+   "url": "https://www.passalacqua.com/pages/storia",
+   "quote": "5.750 mq di stabilimento , a pochi chilometri da Napoli. 3.460 kg/ora di capacità produttiva ma la cura resta artigianale. || Distribuiamo il nostro caffè in Italia e in 35 paesi nel mondo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

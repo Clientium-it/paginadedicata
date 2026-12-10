@@ -1,0 +1,28 @@
+{
+ "slug": "berta",
+ "company": "Berta",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Berta è una storia di famiglia nata nel 1947 e dalle cantine in Monferrato porta i suoi distillati in oltre settanta Paesi. Qui trova come lavoriamo e cosa potremmo fare per Berta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Berta.",
+ "evidence": [
+  {
+   "claim": "Berta è una storia di famiglia nata nel 1947 e dalle cantine in Monferrato porta i suoi distillati in oltre settanta Paesi.",
+   "url": "https://www.distillerieberta.it/",
+   "quote": "Italian Spirit dal 1947 Dalle nostre cantine in Monferrato a oltre settanta Paesi nel mondo, portiamo ovunque l’orgoglio di una storia di famiglia || Sede legale e sede operativa: Via Guasti, 34/36 – Frazione Casalotto 14046 – Mombaruzzo (AT)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

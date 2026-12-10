@@ -1,0 +1,28 @@
+{
+ "slug": "pagnan-2",
+ "company": "Pagnan",
+ "first_name": "Eugenio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pagnan produce funghi, frutta e verdura surgelati, piatti pronti e funghi secchi su tre stabilimenti per retail, food service e industria. Qui trova come lavoriamo e cosa potremmo fare per Pagnan.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pagnan.",
+ "evidence": [
+  {
+   "claim": "Pagnan produce funghi, frutta e verdura surgelati, piatti pronti e funghi secchi su tre stabilimenti per retail, food service e industria.",
+   "url": "https://pagnan.com/come-lavoriamo/",
+   "quote": "Siamo produttori e fornitori di funghi, frutta e verdura surgelati, piatti pronti surgelati e funghi secchi per il retail , il food service e anche per l' industria con soluzioni personalizzate || Abbiamo sviluppato diverse lavorazioni su tre stabilimenti sia storici (Crocetta del Montello), sia di recentissima costruzione (Asolo) || Siamo fornitori di prodotti surgelati e secchi per la G.D.O., grandi negozi di alimentari, discount, ristoranti e catering in tutta Italia e all’estero."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

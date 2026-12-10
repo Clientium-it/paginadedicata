@@ -1,0 +1,28 @@
+{
+ "slug": "becher",
+ "company": "Becher",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Becher produce speck, coppe, pancette, cotti e arrosti in tre stabilimenti tra Treviso e Belluno con 80 dipendenti diretti. Qui trova come lavoriamo e cosa potremmo fare per Becher.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Becher.",
+ "evidence": [
+  {
+   "claim": "Becher produce speck, coppe, pancette, cotti e arrosti in tre stabilimenti tra Treviso e Belluno con 80 dipendenti diretti.",
+   "url": "https://www.becher.it/azienda/",
+   "quote": "Oltre 25mila mq di unità produttive nei tre stabilimenti in provincia di Treviso e di Belluno, 80 dipendenti diretti e 50 collaboratori esterni. || La sede di PONZANO VENETO di Via Povegliano (Tv) è dedicata alla produzione e stagionatura di salumi insaccati e di prodotti ottenuti mediante salagione, tra cui speck, coppe e pancette; in Via Postumia, sempre a PONZANO VENETO, vengono prodotti cotti ed arrosti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

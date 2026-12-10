@@ -1,0 +1,28 @@
+{
+ "slug": "riso-gallo-2",
+ "company": "Riso Gallo",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Riso Gallo lavora riso dal 1856, quando nacque a Genova, e oggi confeziona riso bianco, parboiled e risotti pronti. Qui trova come lavoriamo e cosa potremmo fare per Riso Gallo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Riso Gallo.",
+ "evidence": [
+  {
+   "claim": "Riso Gallo lavora riso dal 1856, quando nacque a Genova, e oggi confeziona riso bianco, parboiled e risotti pronti.",
+   "url": "https://www.risogallo.it/pages/chi-siamo",
+   "quote": "lavorazione e confezionamento di riso bianco e parboiled (SIAMO CERTIFICATI DAL 2010) – produzione e confezionamento risotti pronti (SIAMO CERTIFICATI DAL 2011). || La storia di Riso Gallo inizia a Genova nel lontano 1856 con un primo stabilimento di produzione che lavorava risone importato."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

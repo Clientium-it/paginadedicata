@@ -1,0 +1,28 @@
+{
+ "slug": "gra-2",
+ "company": "Gra",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gra Com è un'azienda familiare che produce burro, anche a marchio Zanasi, e commercia all'ingrosso Parmigiano Reggiano DOP, Grana Padano DOP e altri caseari. Qui trova come lavoriamo e cosa potremmo fare per Gra.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gra.",
+ "evidence": [
+  {
+   "claim": "Gra Com è un'azienda familiare che produce burro, anche a marchio Zanasi, e commercia all'ingrosso Parmigiano Reggiano DOP, Grana Padano DOP e altri caseari.",
+   "url": "https://www.gra-com.co/chi-siamo-1",
+   "quote": "azienda Italiana a conduzione famigliare specializzata nella produzione di burro e commercio all’ingrosso di prodotti caseari, come Parmigiano Reggiano DOP, Grana Padano DOP, e tanti altri. || Burro a marchio Zanasi® , sul mercato Italiano da oltre 40 anni, e gli altri prodotti caseari da noi lavorati e distribuiti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "tanara",
+ "company": "Tanara",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tanara produce più di 130.000 prosciutti l'anno, con un secondo stabilimento a Langhirano dal 2003, per salumerie, supermercati e vendita online. Qui trova come lavoriamo e cosa potremmo fare per Tanara.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tanara.",
+ "evidence": [
+  {
+   "claim": "Tanara produce più di 130.000 prosciutti l'anno, con un secondo stabilimento a Langhirano dal 2003, per salumerie, supermercati e vendita online.",
+   "url": "https://tanaragiancarlo.it/",
+   "quote": "oggi negli stabilimenti Tanara vengono prodotti più di 130.000 prosciutti ogni anno, apprezzati per la loro qualità in tutto il mondo || attraverso l’acquisizione di un secondo stabilimento produttivo a Langhirano nel 2003 || su tutti i canali di distribuzione con risultati eccellenti: dalle salumerie ai supermercati, fino alle piattaforme di vendita online"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "anseme",
+ "company": "Anseme",
+ "first_name": "Anseme",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Anseme produce circa 3000 tonnellate di sementi orticole a stagione con 1500 coltivatori e le esporta in oltre 50 paesi. Qui trova come lavoriamo e cosa potremmo fare per Anseme.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Anseme.",
+ "evidence": [
+  {
+   "claim": "Anseme produce circa 3000 tonnellate di sementi orticole a stagione con 1500 coltivatori e le esporta in oltre 50 paesi.",
+   "url": "https://anseme.com/Company/about-us.htm",
+   "quote": "1500 growers, on a total area of 5.000 hectares of land. Each season production consists in about 3000 tons of hybrid and standard vegetable seeds, which the company exports to more than 50 different Countries. || ANSEME grows its seeds in several Italian regions: Lombardia, Piemonte, Umbria, Abruzzo and Puglia. Most of our production however is concentrated on the wide plains of Emilia-Romagna"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

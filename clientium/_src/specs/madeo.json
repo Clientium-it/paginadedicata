@@ -1,0 +1,28 @@
+{
+ "slug": "madeo",
+ "company": "Madeo",
+ "first_name": "Costantino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Madeo dal 1984 a San Demetrio Corone governa tutta la filiera calabrese, dall'allevamento del Suino Nero di Calabria alla stagionatura dei salumi di Calabria DOP. Qui trova come lavoriamo e cosa potremmo fare per Madeo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Madeo.",
+ "evidence": [
+  {
+   "claim": "Madeo dal 1984 a San Demetrio Corone governa tutta la filiera calabrese, dall'allevamento del Suino Nero di Calabria alla stagionatura dei salumi di Calabria DOP.",
+   "url": "https://www.filieramadeo.it/",
+   "quote": "1984, a San Demetrio Corone (Cosenza), Madeo governa l'intera filiera del gusto calabrese: dall'allevamento delle razze autoctone — a partire dal Suino Nero di Calabria, recuperato dall'estinzione — fino alla stagionatura dei salumi di Calabria DOP e delle specialità di Suino Nero. || Stabilimento Filla Stabilimento Elia Stabilimento Fontana"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

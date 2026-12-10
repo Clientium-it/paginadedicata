@@ -1,0 +1,28 @@
+{
+ "slug": "nordsalse",
+ "company": "Nordsalse",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nordsalse produce pesto, sughi e salse, nata da un pastificio di famiglia, con l'export all'80% del fatturato ed è nelle maggiori catene di supermercati. Qui trova come lavoriamo e cosa potremmo fare per Nordsalse.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nordsalse.",
+ "evidence": [
+  {
+   "claim": "Nordsalse produce pesto, sughi e salse, nata da un pastificio di famiglia, con l'export all'80% del fatturato ed è nelle maggiori catene di supermercati.",
+   "url": "https://nordsalse.com/azienda/",
+   "quote": "decisero di staccarsi dallo storico pastificio di famiglia per fondare la propria azienda di pesto, sughi e salse. || Ad oggi l’export incide per l'80% del fatturato globale. || in tutte le maggiori catene di supermercati e così anche nelle case delle famiglie Italiane."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

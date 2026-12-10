@@ -1,0 +1,28 @@
+{
+ "slug": "arione",
+ "company": "Arione",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arione da quattro generazioni produce e distribuisce vini in Italia e nel mondo, per l'HoReCa e la grande distribuzione, con sede legale a Canelli. Qui trova come lavoriamo e cosa potremmo fare per Arione.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Arione.",
+ "evidence": [
+  {
+   "claim": "Arione da quattro generazioni produce e distribuisce vini in Italia e nel mondo, per l'HoReCa e la grande distribuzione, con sede legale a Canelli.",
+   "url": "https://www.arione.it/",
+   "quote": "Da quattro generazioni la famiglia Arione produce e distribuisce vini in Italia e nel mondo || Sede legale: Via L. Bosca 135 - 14053 Canelli (AT) || Siamo partner commerciali e punto di riferimento del mondo HO.RE.CA. sul mercato italiano ed estero, anche per la grande distribuzione."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}

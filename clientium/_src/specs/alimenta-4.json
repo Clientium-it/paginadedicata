@@ -1,0 +1,28 @@
+{
+ "slug": "alimenta-4",
+ "company": "Alimenta",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alimenta produce siero di latte di pecora demineralizzato in polvere puro al 100% per le aziende che fanno formule per l'infanzia. Qui trova come lavoriamo e cosa potremmo fare per Alimenta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alimenta.",
+ "evidence": [
+  {
+   "claim": "Alimenta produce siero di latte di pecora demineralizzato in polvere puro al 100% per le aziende che fanno formule per l'infanzia.",
+   "url": "https://alimentasrl.com/",
+   "quote": "Our flagship product is a 100% pure sheep’s whey demineralized powder. This high-quality product has been created to meet the needs of companies producing infant formula. || Legal headquarters Via Galassi, 2 – 09131 Cagliari – Italy Operational headquarters Z.I. Tossilo – 08015 Macomer, Nuoro – Italy || Our demineralized whey in powder form is the ideal choice for the Companies producing infant formulas."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}
