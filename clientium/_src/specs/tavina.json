@@ -1,0 +1,28 @@
+{
+ "slug": "tavina",
+ "company": "Tavina",
+ "first_name": "Armando",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tavina ha le sue acque nel parco naturale dell'Alto Garda e ha raddoppiato la capacità produttiva a 400 milioni di bottiglie l'anno. Qui trova come lavoriamo e cosa potremmo fare per Tavina.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tavina.",
+ "evidence": [
+  {
+   "claim": "Tavina ha le sue acque nel parco naturale dell'Alto Garda e ha raddoppiato la capacità produttiva a 400 milioni di bottiglie l'anno.",
+   "url": "https://tavina.it/",
+   "quote": "Dal parco naturale dell’Alto Garda, nascono le nostre acque, microbiologicamente pure che uniscono gusto delicato, leggerezza e benessere. || Con un investimento di 28 milioni di euro l’azienda ha raddoppiato la capacità produttiva: da 200 a 400 milioni di bottiglie all’anno."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "san-martino",
+ "company": "San Martino",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "San Martino produce vino con uve dei propri terreni tra il Piave e le colline di Conegliano e Valdobbiadene e lavora nel canale Horeca. Qui trova come lavoriamo e cosa potremmo fare per San Martino.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per San Martino.",
+ "evidence": [
+  {
+   "claim": "San Martino produce vino con uve dei propri terreni tra il Piave e le colline di Conegliano e Valdobbiadene e lavora nel canale Horeca.",
+   "url": "https://www.sanmartinovini.it/chi-siamo/",
+   "quote": "Per realizzare i nostri vini impieghiamo uve coltivate direttamente su terreni di proprietà tra il fiume Piave e le colline Patrimonio Unesco di Conegliano e Valdobbiadene. || Continuano gli investimenti nei vigneti di proprietà con l’acquisizione di 110 ettari in due tenute nel Veneto orientale. || ponendo le basi del boom che proietta San Martino tra le aziende più importanti nel canale distributivo HO. RE. CA."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

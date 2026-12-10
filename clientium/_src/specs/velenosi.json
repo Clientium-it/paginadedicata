@@ -1,0 +1,28 @@
+{
+ "slug": "velenosi",
+ "company": "Velenosi",
+ "first_name": "Ercole",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Velenosi produce circa 2.500.000 bottiglie ed è presente in tutta Italia con 85 agenzie e all'estero in 52 nazioni. Qui trova come lavoriamo e cosa potremmo fare per Velenosi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Velenosi.",
+ "evidence": [
+  {
+   "claim": "Velenosi produce circa 2.500.000 bottiglie ed è presente in tutta Italia con 85 agenzie e all'estero in 52 nazioni.",
+   "url": "https://velenosivini.com/chi-siamo/",
+   "quote": "La produzione ad oggi è di circa 2.500.000 bottiglie e le aspettative non si fermano certo qui. || è presente su tutto il territorio nazionale con la collaborazione di 85 agenzie e su quello estero dove è presente su 52 nazioni sia in Europa che nel resto del mondo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "varnelli-2",
+ "company": "Varnelli",
+ "first_name": "Orietta",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Varnelli è dal 1868 la più antica casa liquoristica marchigiana ancora attiva, con sede produttiva a Muccia in provincia di Macerata. Qui trova come lavoriamo e cosa potremmo fare per Varnelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Varnelli.",
+ "evidence": [
+  {
+   "claim": "Varnelli è dal 1868 la più antica casa liquoristica marchigiana ancora attiva, con sede produttiva a Muccia in provincia di Macerata.",
+   "url": "https://www.varnelli.it/it/azienda",
+   "quote": "Fondata nel 1868 grazie all'esperienza erboristica di Girolamo Varnelli, la Distilleria Varnelli di Pievebovigliana è la più antica casa liquoristica marchigiana ancora attiva. || La sede produttiva è a Muccia, in provincia di Macerata, in un elegante edificio progettato in armonia col paesaggio circostante."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

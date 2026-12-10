@@ -1,0 +1,28 @@
+{
+ "slug": "ferrari-4",
+ "company": "Ferrari",
+ "first_name": "Manuel",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ferrari produce Trentodoc da uve coltivate nei vigneti d'alta quota del Trentino. Qui trova come lavoriamo e cosa potremmo fare per Ferrari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ferrari.",
+ "evidence": [
+  {
+   "claim": "Ferrari produce Trentodoc da uve coltivate nei vigneti d'alta quota del Trentino.",
+   "url": "https://www.ferraritrento.com/",
+   "quote": "I Ferrari Trentodoc nascono da uve coltivate nei vigneti d’alta quota del Trentino, dove l’alternanza tra giornate calde e notti fresche valorizza i grappoli"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "rocca-3",
+ "company": "Rocca",
+ "first_name": "Giulia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rocca delle Macìe ha 6 tenute in Toscana con oltre 200 ettari di vigneto e 19 di oliveto ed esporta in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Rocca.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rocca.",
+ "evidence": [
+  {
+   "claim": "Rocca delle Macìe ha 6 tenute in Toscana con oltre 200 ettari di vigneto e 19 di oliveto ed esporta in tutto il mondo.",
+   "url": "https://roccadellemacie.com/",
+   "quote": "Rocca delle Macìe si sviluppa complessivamente su 500 ettari, con oltre 200 ha di vigneto e 19 ha di oliveto. Il tutto suddiviso tra le 6 Tenute di proprietà in Toscana. || Esporta il vino in tutto il mondo, cercando di raccontare la storia di un territorio unico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

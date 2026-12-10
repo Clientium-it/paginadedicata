@@ -1,0 +1,28 @@
+{
+ "slug": "montenegro",
+ "company": "Montenegro",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Montenegro racconta l'amaro creato nel 1885 da Stanislao Cobianchi in omaggio alla principessa Elena del Montenegro, con 40 erbe aromatiche. Qui trova come lavoriamo e cosa potremmo fare per Montenegro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Montenegro.",
+ "evidence": [
+  {
+   "claim": "Montenegro racconta l'amaro creato nel 1885 da Stanislao Cobianchi in omaggio alla principessa Elena del Montenegro, con 40 erbe aromatiche.",
+   "url": "https://www.montenegro.it/",
+   "quote": "40 erbe aromatiche che creano un gusto unico: eccone alcune. || Stanislao Cobianchi il genio ribelle che nel 1885 crea Amaro Montenegro in omaggio alla principessa Elena del Montenegro"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

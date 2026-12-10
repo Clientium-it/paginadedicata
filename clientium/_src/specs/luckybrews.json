@@ -1,0 +1,28 @@
+{
+ "slug": "luckybrews",
+ "company": "Luckybrews",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Luckybrews produce birre artigianali a Vicenza con un impianto da 10hl e le porta nei frigo di tutta Italia tra ecommerce e distribuzione. Qui trova come lavoriamo e cosa potremmo fare per Luckybrews.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Luckybrews.",
+ "evidence": [
+  {
+   "claim": "Luckybrews produce birre artigianali a Vicenza con un impianto da 10hl e le porta nei frigo di tutta Italia tra ecommerce e distribuzione.",
+   "url": "https://luckybrews.com/about/",
+   "quote": "Il birrificio prende vita a Vicenza, con un impianto da 10hl, le prime lattine autoprodotte e un’identità che si fa già notare. || le nostre birre artigianali arrivano nei frigo di tutta Italia grazie all’ecommerce, alla distribuzione e a collaborazioni speciali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}
