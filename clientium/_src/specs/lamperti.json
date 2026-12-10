@@ -1,0 +1,28 @@
+{
+ "slug": "lamperti",
+ "company": "Lamperti",
+ "first_name": "Heini",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lamperti produce dal 1861 biancheria per la tavola e la cucina professionale per lavanderie industriali e Ho.Re.Ca. con sede a Osnago e produzione a Çorlu. Qui trova come lavoriamo e cosa potremmo fare per Lamperti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lamperti.",
+ "evidence": [
+  {
+   "claim": "Lamperti produce dal 1861 biancheria per la tavola e la cucina professionale per lavanderie industriali e Ho.Re.Ca. con sede a Osnago e produzione a Çorlu.",
+   "url": "https://carlolamperti.com/",
+   "quote": "Fondata nel 1861 e giunta oggi alla sesta generazione di management Galimberti, T essitura Carlo Lamperti è una realtà storica del tessile italiano specializzata nella produzione di biancheria per la tavola e la cucina professionale. || La nostra sede storica si trova a Osnago , a poca distanza da Lecco , mentre il centro produttivo è attivo dal 2005 a Çorlu , in Turchia || un punto di riferimento per le lavanderie industriali e per i professionisti di Ho.Re.Ca. e ristorazione professionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}

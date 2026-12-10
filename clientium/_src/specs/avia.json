@@ -1,0 +1,28 @@
+{
+ "slug": "avia",
+ "company": "Avia",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Avia produce dal 1975 filati classici e fantasia per aguglieria e tessitura. Qui trova come lavoriamo e cosa potremmo fare per Avia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Avia.",
+ "evidence": [
+  {
+   "claim": "Avia produce dal 1975 filati classici e fantasia per aguglieria e tessitura.",
+   "url": "https://www.avia.it/azienda",
+   "quote": "Dal 1975 Avia è specializzata nella produzione di filati classici e fantasia per aguglieria e tessitura."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}

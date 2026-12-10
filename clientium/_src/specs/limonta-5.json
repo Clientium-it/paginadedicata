@@ -1,0 +1,28 @@
+{
+ "slug": "limonta-5",
+ "company": "Limonta",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Limonta tra gli anni '70 e '90 ha integrato chimico e tessile e si è aperta ad abbigliamento, pelletteria, calzatura e accessori. Qui trova come lavoriamo e cosa potremmo fare per Limonta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Limonta.",
+ "evidence": [
+  {
+   "claim": "Limonta tra gli anni '70 e '90 ha integrato chimico e tessile e si è aperta ad abbigliamento, pelletteria, calzatura e accessori.",
+   "url": "https://www.limonta.com/it/storia",
+   "quote": "Tra gli anni ’70 e ’90, l’espansione produttiva e dimensionale prosegue grazie all’integrazione chimico-tessile. In questi anni Limonta diversifica nei settori dell’abbigliamento, della pelletteria, della calzatura, degli accessori || LIMONTA S.p.A. Via C. Battisti, 15 23845 Costa Masnaga (LC), Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}

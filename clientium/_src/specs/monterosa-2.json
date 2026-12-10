@@ -1,0 +1,28 @@
+{
+ "slug": "monterosa-2",
+ "company": "Monterosa",
+ "first_name": "Elena",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Monterosa progetta e produce stoppini per ogni tipo di candela da più di cinquant'anni, sia per la grande industria sia per la creazione artistica. Qui trova come lavoriamo e cosa potremmo fare per Monterosa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Monterosa.",
+ "evidence": [
+  {
+   "claim": "Monterosa progetta e produce stoppini per ogni tipo di candela da più di cinquant'anni, sia per la grande industria sia per la creazione artistica.",
+   "url": "https://monterosawicks.com/la-storia/",
+   "quote": "Da più di cinquant’anni progettiamo e produciamo stoppini per ogni tipo di candela. || rispecchia, variando continuamente, gli indirizzi di produzione dell’industria ceraria, sia quelli della grande produzione industriale sia quelli della creazione artistica in cera"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}

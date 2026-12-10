@@ -1,0 +1,28 @@
+{
+ "slug": "texcar",
+ "company": "Texcar",
+ "first_name": "Manuel",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Texcar produce in Italia tessuti tecnici di supporto per la pelle sintetica destinata a pelletteria, automotive, arredamento e calzatura, in uno stabilimento verticalmente integrato. Qui trova come lavoriamo e cosa potremmo fare per Texcar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Texcar.",
+ "evidence": [
+  {
+   "claim": "Texcar produce in Italia tessuti tecnici di supporto per la pelle sintetica destinata a pelletteria, automotive, arredamento e calzatura, in uno stabilimento verticalmente integrato.",
+   "url": "https://www.texcar.net/prodotti/",
+   "quote": "tessuti tecnici di supporto ad alte prestazioni progettati per i processi di spalmatura, laminazione , coagulazione in particolare nella produzione di pelle sintetica per i settori della pelletteria, dell’automotive, dell’arredamento, della calzatura || Tutta la produzione viene realizzata in Italia, in uno stabilimento verticalmente integrato che utilizza energia rinnovabile || pelle sintetica per i settori della pelletteria, dell’automotive, dell’arredamento, della calzatura"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "la-trama",
+ "company": "La Trama",
+ "first_name": "Francesca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Trama usa la tecnologia Wholegarment con macchinari giapponesi per produrre capi di maglieria integrali senza cuciture per l'alta moda. Qui trova come lavoriamo e cosa potremmo fare per La Trama.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Trama.",
+ "evidence": [
+  {
+   "claim": "La Trama usa la tecnologia Wholegarment con macchinari giapponesi per produrre capi di maglieria integrali senza cuciture per l'alta moda.",
+   "url": "https://latrama.it/azienda/",
+   "quote": "La Trama Srl è una piccola azienda specializzata nell’uso della tecnologia Wholegarment, una tecnica all’avanguardia che permette di produrre capi di maglieria integrali. Utilizzando avanzati macchinari giapponesi, creiamo abbigliamento di alta moda senza cuciture e di qualità eccezionale. || Sede Legale: via Nevola, 124 60013 Corinaldo (AN) Showroom: via Piani D’Appresso, 5/C 60010 Ostra Vetere (AN)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}
