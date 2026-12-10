@@ -1,0 +1,28 @@
+{
+ "slug": "geass",
+ "company": "GEASS",
+ "first_name": "Guido",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GEASS è centro Accredia LAT per la taratura di bilance industriali e da laboratorio e ha 7 tecnici di assistenza tra clienti e laboratori. Qui trova come lavoriamo e cosa potremmo fare per GEASS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GEASS.",
+ "evidence": [
+  {
+   "claim": "GEASS è centro Accredia LAT per la taratura di bilance industriali e da laboratorio e ha 7 tecnici di assistenza tra clienti e laboratori.",
+   "url": "https://www.geass.com/azienda/",
+   "quote": "Il fiore all’occhiello di GEASS è il reparto di assistenza tecnica composto da 7 tecnici che operano all’esterno presso i clienti oppure nei nostri moderni laboratori. GEASS inoltre è Centro Accredia LAT N. 01470 per la taratura delle bilance industriali e da laboratorio."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q7_clean.json)"
+}

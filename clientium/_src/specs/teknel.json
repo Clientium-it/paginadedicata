@@ -1,0 +1,28 @@
+{
+ "slug": "teknel",
+ "company": "Teknel",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Teknel progetta da oltre 50 anni shelter dispiegabili e centri di comando mobili per difesa e aerospazio, con uno stabilimento di 8.000 m². Qui trova come lavoriamo e cosa potremmo fare per Teknel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Teknel.",
+ "evidence": [
+  {
+   "claim": "Teknel progetta da oltre 50 anni shelter dispiegabili e centri di comando mobili per difesa e aerospazio, con uno stabilimento di 8.000 m².",
+   "url": "https://www.teknel.eu/about-us/",
+   "quote": "For more than 50 years, Teknel has been designing, manufacturing and integrating deployable shelters, mobile command centres and mission-critical systems for defence, aerospace and critical infrastructure applications worldwide. || Operating from an 8,000 m² production facility, we combine engineering expertise, advanced manufacturing and system integration capabilities to support complex defence programs worldwide."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q7_clean.json)"
+}

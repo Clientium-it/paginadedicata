@@ -1,0 +1,28 @@
+{
+ "slug": "clementoni-3",
+ "company": "Clementoni",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Clementoni da Recanati sviluppa giochi su 6 linee di prodotto con tanti nuovi prodotti realizzati ogni anno. Qui trova come lavoriamo e cosa potremmo fare per Clementoni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Clementoni.",
+ "evidence": [
+  {
+   "claim": "Clementoni da Recanati sviluppa giochi su 6 linee di prodotto con tanti nuovi prodotti realizzati ogni anno.",
+   "url": "https://it.clementoni.com/pages/chi-siamo",
+   "quote": "Oggi Clementoni con 6 linee di prodotto e tantissimi nuovi prodotti realizzati ogni anno è alla continua ricerca di nuovi concept di gioco. || Clementoni Spa | P.IVA: 00092380435 | Zona Ind.le Fontenoce SNC - Recanati - 62019 - (MC) – Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q7_clean.json)"
+}
