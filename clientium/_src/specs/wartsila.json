@@ -1,0 +1,28 @@
+{
+ "slug": "wartsila",
+ "company": "Wärtsilä",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Wärtsilä offre tecnologie innovative e soluzioni per l'intero ciclo di vita alle industrie marine e dell'energia. Qui trova come lavoriamo e cosa potremmo fare per Wärtsilä.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Wärtsilä.",
+ "evidence": [
+  {
+   "claim": "Wärtsilä offre tecnologie innovative e soluzioni per l'intero ciclo di vita alle industrie marine e dell'energia.",
+   "url": "https://www.wartsila.com/about",
+   "quote": "Wärtsilä is a global leader in innovative technologies and lifecycle solutions for the marine and energy industries."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snchrw.json)"
+}

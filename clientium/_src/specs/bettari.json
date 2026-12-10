@@ -1,0 +1,28 @@
+{
+ "slug": "bettari",
+ "company": "Bettari",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bettari è specializzata nella produzione di detergenti e disinfettanti per il settore professionale. Qui trova come lavoriamo e cosa potremmo fare per Bettari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bettari.",
+ "evidence": [
+  {
+   "claim": "Bettari è specializzata nella produzione di detergenti e disinfettanti per il settore professionale.",
+   "url": "https://bettaridetergenti.it/azienda/",
+   "quote": "Bettari è una realtà storica specializzata nella produzione di detergenti e disinfettanti per il settore professionale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snchrw.json)"
+}

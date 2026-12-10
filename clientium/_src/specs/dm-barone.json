@@ -1,0 +1,28 @@
+{
+ "slug": "dm-barone",
+ "company": "DM Barone",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DM Barone opera nella distribuzione intermedia del farmaco come anello di congiunzione tra l'industria farmaceutica e la farmacia territoriale. Qui trova come lavoriamo e cosa potremmo fare per DM Barone.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DM Barone.",
+ "evidence": [
+  {
+   "claim": "DM Barone opera nella distribuzione intermedia del farmaco come anello di congiunzione tra l'industria farmaceutica e la farmacia territoriale.",
+   "url": "https://dmbarone.com/chi-siamo/",
+   "quote": "D.M. Barone opera nella distribuzione intermedia del farmaco come anello di congiunzione tra l’industria farmaceutica e la farmacia territoriale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snchrw.json)"
+}

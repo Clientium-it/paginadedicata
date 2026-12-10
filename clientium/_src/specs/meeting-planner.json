@@ -1,0 +1,28 @@
+{
+ "slug": "meeting-planner",
+ "company": "Meeting Planner",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Meeting Planner progetta e organizza convegni e congressi su tutto il territorio nazionale con una gestione chiavi in mano. Qui trova come lavoriamo e cosa potremmo fare per Meeting Planner.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Meeting Planner.",
+ "evidence": [
+  {
+   "claim": "Meeting Planner progetta e organizza convegni e congressi su tutto il territorio nazionale con una gestione chiavi in mano.",
+   "url": "https://meeting-planner.it/",
+   "quote": "Meeting Planner progetta e organizza convegni e congressi su tutto il territorio nazionale con uno staff altamente qualificato con esperienza pluri decennale nella gestione “chiavi in mano”."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snchrw.json)"
+}

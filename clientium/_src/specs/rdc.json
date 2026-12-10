@@ -1,0 +1,28 @@
+{
+ "slug": "rdc",
+ "company": "RDC",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RDC è produttore e distributore flessibile di prodotti e servizi per l'industria della gomma e dei termoplastici. Qui trova come lavoriamo e cosa potremmo fare per RDC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RDC.",
+ "evidence": [
+  {
+   "claim": "RDC è produttore e distributore flessibile di prodotti e servizi per l'industria della gomma e dei termoplastici.",
+   "url": "https://rdcsrl.com/",
+   "quote": "since being founded in 1975, has established a formidable reputation in the market for being a flexible manufacturer and distributor of high quality products and services for the rubber and thermoplastic industries"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snchrw.json)"
+}

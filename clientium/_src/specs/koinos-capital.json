@@ -1,0 +1,28 @@
+{
+ "slug": "koinos-capital",
+ "company": "Koinos Capital",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Koinos Capital è una società di investimento che sostiene imprenditori e fondatori con capitale, tecnologia e mentalità operativa. Qui trova come lavoriamo e cosa potremmo fare per Koinos Capital.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Koinos Capital.",
+ "evidence": [
+  {
+   "claim": "Koinos Capital è una società di investimento che sostiene imprenditori e fondatori con capitale, tecnologia e mentalità operativa.",
+   "url": "https://www.koinoscapital.com/",
+   "quote": "An investment company that backs entrepreneurs and founders with capital, technology and an operating mindset"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_snchrw.json)"
+}
