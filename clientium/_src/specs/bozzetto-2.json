@@ -1,0 +1,28 @@
+{
+ "slug": "bozzetto-2",
+ "company": "Bozzetto",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bozzetto produce ausiliari chimici per tessile, edilizia, trattamento acque, personal care e agrochimica con sedi in 9 paesi tra cui Italia, Germania e Cina. Qui trova come lavoriamo e cosa potremmo fare per Bozzetto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bozzetto.",
+ "evidence": [
+  {
+   "claim": "Bozzetto produce ausiliari chimici per tessile, edilizia, trattamento acque, personal care e agrochimica con sedi in 9 paesi tra cui Italia, Germania e Cina.",
+   "url": "https://www.bozzetto-group.com/about-us/",
+   "quote": "The Bozzetto Group produces chemical auxiliaries for the textile industry, the construction industry, the water treatment segment, the personal care industry, the agrochemical sector, and many others. || be present with head offices in 9 countries worldwide: Italy, Germany, Spain, Poland, Turkey, China, Indonesia, United States, and Bangladesh. || produces chemical auxiliaries for the textile industry, the construction industry, the water treatment segment"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}
