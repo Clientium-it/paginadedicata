@@ -1,0 +1,28 @@
+{
+ "slug": "sagula",
+ "company": "Sagula",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sagula porta merci in tutta Italia da Verdello con un parco di 20 mezzi, 26 persone e un deposito di 3000 m2. Qui trova come lavoriamo e cosa potremmo fare per Sagula.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sagula.",
+ "evidence": [
+  {
+   "claim": "Sagula porta merci in tutta Italia da Verdello con un parco di 20 mezzi, 26 persone e un deposito di 3000 m2.",
+   "url": "https://www.sagulabg.it/",
+   "quote": "Un parco di 20 mezzi , uno staff di 26 professionisti , un deposito di 3000 m2 per arrivare in tutta Italia, in modo preciso e puntuale. || Viale Lombardia, 29/47 - 24049 Verdello (Bergamo)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}

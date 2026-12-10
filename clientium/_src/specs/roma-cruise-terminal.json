@@ -1,0 +1,28 @@
+{
+ "slug": "roma-cruise-terminal",
+ "company": "Roma Cruise Terminal",
+ "first_name": "John",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Roma Cruise Terminal opera nel porto di Civitavecchia con circa 2000 metri di ormeggio e un'area in concessione di circa 130.000 metri quadrati. Qui trova come lavoriamo e cosa potremmo fare per Roma Cruise Terminal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Roma Cruise Terminal.",
+ "evidence": [
+  {
+   "claim": "Roma Cruise Terminal opera nel porto di Civitavecchia con circa 2000 metri di ormeggio e un'area in concessione di circa 130.000 metri quadrati.",
+   "url": "https://www.romacruiseterminal.com/azienda/",
+   "quote": "Complessivamente queste strutture offrono circa 2000 metri di spazio di ormeggio. Attualmente l’area in concessione occupa circa 130.000 m 2 nel porto. || la RCT ha acquisito i diritti operativi per le banchine note come 10, 11, 12 Sud, 12 Nord, 13 Sud e 13 Nord nel porto di Civitavecchia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "d",
+ "company": "d",
+ "first_name": "Maurizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "D-flight, società del Gruppo ENAV, sviluppa ed eroga servizi per gestire il traffico aereo a bassa quota degli aeromobili a pilotaggio remoto. Qui trova come lavoriamo e cosa potremmo fare per d.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per d.",
+ "evidence": [
+  {
+   "claim": "D-flight, società del Gruppo ENAV, sviluppa ed eroga servizi per gestire il traffico aereo a bassa quota degli aeromobili a pilotaggio remoto.",
+   "url": "http://www.d-flight.it/new_portal/",
+   "quote": "società del Gruppo ENAV, la società italiana responsabile della gestione e controllo del traffico aereo civile in Italia. d-flight persegue lo sviluppo e l’erogazione di servizi per la gestione del traffico aereo a bassa quota di aeromobili a pilotaggio remoto"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}

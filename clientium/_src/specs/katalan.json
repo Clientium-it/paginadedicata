@@ -1,0 +1,28 @@
+{
+ "slug": "katalan",
+ "company": "Katalan",
+ "first_name": "Emiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Katalan gestisce l'intera filiera con spedizionieri doganali, trasportatori iscritti all'albo e magazzini di proprietà, e ha un magazzino H24 al Porto Franco Nuovo di Trieste. Qui trova come lavoriamo e cosa potremmo fare per Katalan.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Katalan.",
+ "evidence": [
+  {
+   "claim": "Katalan gestisce l'intera filiera con spedizionieri doganali, trasportatori iscritti all'albo e magazzini di proprietà, e ha un magazzino H24 al Porto Franco Nuovo di Trieste.",
+   "url": "https://www.katalan.eu/chi-siamo",
+   "quote": "Grazie alla gestione diretta di spedizionieri doganali, trasportatori iscritti all'albo dei trasporti e magazzini di proprietà, siamo in grado di gestire interamente l'intera filiera. || Port Warehouse Porto Franco Nuovo, Mag. 70, 34123, Ts - IT (H24)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}

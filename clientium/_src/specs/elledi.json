@@ -1,0 +1,28 @@
+{
+ "slug": "elledi",
+ "company": "Elledi",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elledi dal 1985 fa spedizioni nazionali e internazionali via terra, mare e aereo con agenzia doganale a Grassobbio e a Orio al Serio. Qui trova come lavoriamo e cosa potremmo fare per Elledi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elledi.",
+ "evidence": [
+  {
+   "claim": "Elledi dal 1985 fa spedizioni nazionali e internazionali via terra, mare e aereo con agenzia doganale a Grassobbio e a Orio al Serio.",
+   "url": "https://www.elledispedizioni.it/chi-siamo/",
+   "quote": "Elledi Spa nasce nel 1985 e ha come obiettivo principale la fornitura di spedizioni nazionali ed internazionali, via terra, mare, aereo, espresse porta a porta, servizi doganali e intrastat. || Disponiamo di una rilevante struttura operativa con sedi di Agenzia Doganale sia in Grassobbio (Bg) che presso l’aeroporto “Il Caravaggio” di Orio al Serio (Bergamo)."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ap-logistic",
+ "company": "AP Logistic",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AP Logistic dal 2001 gestisce da Genova traffici di container e groupage per tutto il mondo, con circa 40 impiegati e una filiale a Carpi. Qui trova come lavoriamo e cosa potremmo fare per AP Logistic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AP Logistic.",
+ "evidence": [
+  {
+   "claim": "AP Logistic dal 2001 gestisce da Genova traffici di container e groupage per tutto il mondo, con circa 40 impiegati e una filiale a Carpi.",
+   "url": "https://aplogistic.it/",
+   "quote": "AP LOGISTIC, nata a Genova nel 2001, è una società di trasporti internazionali che gestisce traffici di merci in containers e groupage da e per tutte le destinazioni mondiali. La propria struttura conta un organico di circa 40 impiegati || Sede: Genova Via di Francia 28 - 10° piano - 16149 Tel. 010/64021 | Filiale: Carpi Via A. Volta 6 - 41012 Carpi (MO)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "barbiero",
+ "company": "Barbiero",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Barbiero è partita a Brescia nel 1967 come spedizioniere doganale via mare e oggi raggiunge ogni giorno i principali Paesi europei via terra. Qui trova come lavoriamo e cosa potremmo fare per Barbiero.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Barbiero.",
+ "evidence": [
+  {
+   "claim": "Barbiero è partita a Brescia nel 1967 come spedizioniere doganale via mare e oggi raggiunge ogni giorno i principali Paesi europei via terra.",
+   "url": "https://barbiero.it/it/about",
+   "quote": "Abbiamo iniziato la nostra attività a Brescia nel 1967 come spedizionieri doganali prevalentemente per il traffico via mare. || Una fitta rete di corrispondenti esteri fa sì che tutti i principali Paesi europei siano quotidianamente presenti nelle nostre rotte di traffico terrestre, come accade anche al di fuori dell’Europa per le spedizioni marittime ed aeree."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}

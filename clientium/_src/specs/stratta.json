@@ -1,0 +1,28 @@
+{
+ "slug": "stratta",
+ "company": "Stratta",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Stratta fa trasporto merci nazionale e internazionale e gestione di magazzino con 7.000 mq riscaldati e lotti riservati per ogni ditta. Qui trova come lavoriamo e cosa potremmo fare per Stratta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Stratta.",
+ "evidence": [
+  {
+   "claim": "Stratta fa trasporto merci nazionale e internazionale e gestione di magazzino con 7.000 mq riscaldati e lotti riservati per ogni ditta.",
+   "url": "https://strattatrasporti.com/chi-siamo/",
+   "quote": "dove si occupa di trasporto merci nazionali ed internazionali e di gestione logistica di magazzino || 7.000 mq di magazzino adibiti a deposito merci, con sistemi di riscaldamento e lotti riservati per ogni singola ditta."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "caniggiabus",
+ "company": "Caniggiabus",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Caniggiabus trasporta persone dal 1925 partendo da Alessandria e oggi ha una flotta di autobus Gran Turismo da 9 a 74 posti. Qui trova come lavoriamo e cosa potremmo fare per Caniggiabus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Caniggiabus.",
+ "evidence": [
+  {
+   "claim": "Caniggiabus trasporta persone dal 1925 partendo da Alessandria e oggi ha una flotta di autobus Gran Turismo da 9 a 74 posti.",
+   "url": "http://www.caniggiabus.com/",
+   "quote": "Dal 1925, quando Giuseppe Caniggia ottenne dal comune di Alessandria l'autorizzazione per il primo noleggio da rimessa con conducente con una torpedo 503 a 7 posti, la Caniggiabus opera nell'ambito del trasporto pubblico di persone || una flotta di autobus Gran Turismo, da 9 a 74 posti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q8_clean.json)"
+}
