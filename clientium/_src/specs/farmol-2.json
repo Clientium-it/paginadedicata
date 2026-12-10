@@ -1,0 +1,28 @@
+{
+ "slug": "farmol-2",
+ "company": "Farmol",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Farmol dal 1946 formula e riempie prodotti per conto terzi nei settori personal care, homecare e farmaceutico. Qui trova come lavoriamo e cosa potremmo fare per Farmol.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Farmol.",
+ "evidence": [
+  {
+   "claim": "Farmol dal 1946 formula e riempie prodotti per conto terzi nei settori personal care, homecare e farmaceutico.",
+   "url": "https://farmol.com/",
+   "quote": "We specialize in formulating and filling products for the personal care, homecare, and pharmaceutical sectors. || Since 1946, we have been helping our clients bring their ideas to life by providing exceptional contract manufacturing services || contract manufacturing services in the personal care, homecare, and pharmaceutical sectors"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q4_clean.json)"
+}

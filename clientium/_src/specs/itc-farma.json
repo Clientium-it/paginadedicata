@@ -1,0 +1,28 @@
+{
+ "slug": "itc-farma",
+ "company": "ITC Farma",
+ "first_name": "Angelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ITC Farma produce a Pomezia farmaci per l'area gastro e respiratoria in oltre 12.000 metri quadri con più di 10 milioni di confezioni l'anno. Qui trova come lavoriamo e cosa potremmo fare per ITC Farma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ITC Farma.",
+ "evidence": [
+  {
+   "claim": "ITC Farma produce a Pomezia farmaci per l'area gastro e respiratoria in oltre 12.000 metri quadri con più di 10 milioni di confezioni l'anno.",
+   "url": "https://itcfarma.it/it/lazienda/chi-siamo",
+   "quote": "La sua attività principale è la produzione di farmaci per area gastro e respiratoria. L' Officina Farmaceutica di ITC Farma è situata a Pomezia || Con una superficie coperta di oltre 12.000 metri quadri, è specializzata nella produzione di solidi e liquidi orali, con una capacità produttiva di oltre 10 milioni di confezioni all'anno."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q4_clean.json)"
+}

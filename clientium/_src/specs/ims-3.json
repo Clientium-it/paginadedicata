@@ -1,0 +1,28 @@
+{
+ "slug": "ims-3",
+ "company": "IMS",
+ "first_name": "Salvatore",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMS dal 1973 micronizza a Milano principi attivi ed eccipienti farmaceutici e nutraceutici per clienti europei ed extraeuropei. Qui trova come lavoriamo e cosa potremmo fare per IMS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMS.",
+ "evidence": [
+  {
+   "claim": "IMS dal 1973 micronizza a Milano principi attivi ed eccipienti farmaceutici e nutraceutici per clienti europei ed extraeuropei.",
+   "url": "https://www.imsmicron.it/azienda-micronizzazione/",
+   "quote": "IMS Srl vanta prima di tutto una consolidata e pluriennale esperienza nel campo della micronizzazione di principi attivi ed eccipienti, con un vasto portafoglio clienti europei ed extraeuropei. || Fondata nel 1973 , l’azienda ha sede in Milano e si sviluppa su un’area totale di 2500 m² di cui 450 m² costituiscono l’area di produzione. || Micronizzazione farmaceutica Micronizzazione Nutraceutica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q4_clean.json)"
+}
