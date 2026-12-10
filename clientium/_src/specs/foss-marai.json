@@ -1,0 +1,28 @@
+{
+ "slug": "foss-marai",
+ "company": "Foss Marai",
+ "first_name": "Umberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Foss Marai produce Valdobbiadene Prosecco Superiore DOCG a Guia di Valdobbiadene e apre la cantina alle visite dalla vigna al calice. Qui trova come lavoriamo e cosa potremmo fare per Foss Marai.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Foss Marai.",
+ "evidence": [
+  {
+   "claim": "Foss Marai produce Valdobbiadene Prosecco Superiore DOCG a Guia di Valdobbiadene e apre la cantina alle visite dalla vigna al calice.",
+   "url": "https://www.fossmarai.com/it/",
+   "quote": "Nel cuore di Guia di Valdobbiadene, la nostra cantina ti apre le porte per una visita che racconta il Valdobbiadene Prosecco Superiore DOCG dalla vigna al calice. || Strada di Guia 109, Guia di Valdobbiadene (Treviso) - 31049 ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

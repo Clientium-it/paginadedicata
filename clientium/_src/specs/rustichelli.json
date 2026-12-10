@@ -1,0 +1,28 @@
+{
+ "slug": "rustichelli",
+ "company": "Rustichelli",
+ "first_name": "Josef",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rustichelli ha dal 2003 uno stabilimento a Milano dedicato solo al cibo kosher e serve compagnie aeree, crociere, caterer e ferrovie. Qui trova come lavoriamo e cosa potremmo fare per Rustichelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rustichelli.",
+ "evidence": [
+  {
+   "claim": "Rustichelli ha dal 2003 uno stabilimento a Milano dedicato solo al cibo kosher e serve compagnie aeree, crociere, caterer e ferrovie.",
+   "url": "https://www.rustichellikosher.com/about",
+   "quote": "In 2003 Rustichelli set up a new plant in Milan, first company in Italy entirely dedicated to the production of kosher Food || we have been serving Leading International Airlines, Cruise Companies, Caterers, Railways Companies and Tour operators with a full Kosher Catering service"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

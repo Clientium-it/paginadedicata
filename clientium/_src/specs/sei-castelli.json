@@ -1,0 +1,28 @@
+{
+ "slug": "sei-castelli",
+ "company": "Sei Castelli",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sei Castelli è una cantina sociale di Agliano Terme dove i vignaioli lavorano insieme per valorizzare i vini del territorio. Qui trova come lavoriamo e cosa potremmo fare per Sei Castelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sei Castelli.",
+ "evidence": [
+  {
+   "claim": "Sei Castelli è una cantina sociale di Agliano Terme dove i vignaioli lavorano insieme per valorizzare i vini del territorio.",
+   "url": "https://www.barberaseicastelli.it/",
+   "quote": "Il termine, “sociale”, esprime la passione di Noi vignaioli che operiamo insieme per il bene comune e la valorizzazione dei vini del territorio. || Regione Salere, 6 – 14041 Agliano Terme -AT"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "abafoods",
+ "company": "Abafoods",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Abafoods produce oltre 100 milioni di litri l'anno di bevande vegetali negli stabilimenti di Badia Polesine e Viadana con 4 linee. Qui trova come lavoriamo e cosa potremmo fare per Abafoods.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Abafoods.",
+ "evidence": [
+  {
+   "claim": "Abafoods produce oltre 100 milioni di litri l'anno di bevande vegetali negli stabilimenti di Badia Polesine e Viadana con 4 linee.",
+   "url": "https://www.abafoods.com/about-us/",
+   "quote": "We are among the leading producers of plant-based drinks in Italy and Europe, with factories in Badia Polesine (RO) and Viadana (MN). We produce over 100 million liters of our plant-based drinks per year, and we package these under our 4 different lines. || with factories in Badia Polesine (RO) and Viadana (MN)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

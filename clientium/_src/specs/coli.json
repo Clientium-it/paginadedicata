@@ -1,0 +1,28 @@
+{
+ "slug": "coli",
+ "company": "Coli",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coli lavora in modo tradizionale gran parte dei 300 ettari di vigneti di Chianti, Chianti Classico e Morellino di Scansano e serve ristorazione e GDO. Qui trova come lavoriamo e cosa potremmo fare per Coli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coli.",
+ "evidence": [
+  {
+   "claim": "Coli lavora in modo tradizionale gran parte dei 300 ettari di vigneti di Chianti, Chianti Classico e Morellino di Scansano e serve ristorazione e GDO.",
+   "url": "https://coli.it/",
+   "quote": "La maggior parte dei 300 ettari di vigneti scelti e selezionati di Chianti, Chianti Classico e Morellino di Scansano sono lavorati in modo tradizionale || L’installazione del nuovo impianto di imbottigliamento rende possibile una produzione annua di ca. 7 milioni di bottiglie. || indirizzata sia verso la ristorazione che la grande distribuzione G.D.O in Italia e all’estero, sia verso la produzione di private label"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

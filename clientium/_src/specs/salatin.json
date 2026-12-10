@@ -1,0 +1,28 @@
+{
+ "slug": "salatin",
+ "company": "Salatin",
+ "first_name": "Remo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Salatin coltiva 21 ettari con 6 vitigni autoctoni, di cui 5 ettari di varietà rare come Verdiso e Boschera. Qui trova come lavoriamo e cosa potremmo fare per Salatin.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Salatin.",
+ "evidence": [
+  {
+   "claim": "Salatin coltiva 21 ettari con 6 vitigni autoctoni, di cui 5 ettari di varietà rare come Verdiso e Boschera.",
+   "url": "https://www.salatinvini.com/azienda/",
+   "quote": "Promuoviamo la biodiversità con 21 ettari di 6 diversi vitigni autoctoni di cui 5 ettari rari come Verdiso e Boschera."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}

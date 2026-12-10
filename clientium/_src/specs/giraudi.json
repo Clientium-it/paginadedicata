@@ -1,0 +1,28 @@
+{
+ "slug": "giraudi",
+ "company": "Giraudi",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Giraudi ha dal 2005 un laboratorio a Castellazzo Bormida con sala lezioni, caffetteria e boutique del cioccolato ed è presente in numerosi locali in Italia. Qui trova come lavoriamo e cosa potremmo fare per Giraudi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Giraudi.",
+ "evidence": [
+  {
+   "claim": "Giraudi ha dal 2005 un laboratorio a Castellazzo Bormida con sala lezioni, caffetteria e boutique del cioccolato ed è presente in numerosi locali in Italia.",
+   "url": "https://www.giraudi.it/azienda/",
+   "quote": "Nel Settembre del 2005 Giraudi inaugura l’attuale laboratorio, in una zona defilata dal centro di Castellazzo Bormida, dotato di un ampio spazio di lavoro a vista, una sala per lezioni ed un’elegante caffetteria e boutique del cioccolato || Giraudi è presente in numerosi locali in Italia: qui trovi una selezione di negozi dove acquistare le nostre eccellenze di cioccolato."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q0_clean.json)"
+}
