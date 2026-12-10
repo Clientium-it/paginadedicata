@@ -1,0 +1,28 @@
+{
+ "slug": "logista-2",
+ "company": "Logista",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Logista distribuisce prodotti da fumo a 60.000 rivendite in Italia con 3 hub a Tortona, Anagni e Catania e circa 90 transit point. Qui trova come lavoriamo e cosa potremmo fare per Logista.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Logista.",
+ "evidence": [
+  {
+   "claim": "Logista distribuisce prodotti da fumo a 60.000 rivendite in Italia con 3 hub a Tortona, Anagni e Catania e circa 90 transit point.",
+   "url": "https://www.logista.it/it/home/chi-siamo/overview.html",
+   "quote": "occupandosi della distribuzione dei prodotti da fumo e da inalazione a 60.000 rivendite sul territorio nazionale grazie ad una rete distributiva composta da 3 Hub (Tortona, Anagni e Catania) e circa 90 Transit Point || una rete distributiva composta da 3 Hub (Tortona, Anagni e Catania) e circa 90 Transit Point , piattaforme di servizio locali || nel settore Pharma e Healthcare per ospedali, farmacie, grossisti, e-commerce e altri attori della filiera della salute"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q7_clean.json)"
+}

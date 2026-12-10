@@ -1,0 +1,28 @@
+{
+ "slug": "marr-5",
+ "company": "MARR",
+ "first_name": "Marino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MARR distribuisce oltre 30.000 prodotti alimentari e non food alla ristorazione extra domestica con più di 40 centri distributivi in Italia. Qui trova come lavoriamo e cosa potremmo fare per MARR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MARR.",
+ "evidence": [
+  {
+   "claim": "MARR distribuisce oltre 30.000 prodotti alimentari e non food alla ristorazione extra domestica con più di 40 centri distributivi in Italia.",
+   "url": "https://www.marr.it/home",
+   "quote": "MARR è leader in Italia nella distribuzione specializzata alla ristorazione extra domestica di prodotti alimentari e non food. dove c’è ristorazione L'assortimento di MARR, con oltre 30.000 prodotti || Oltre 40 centri distributivi sul territorio nazionale, scopri quello più vicino a te. || per la fornitura e distribuzione di prodotti alimentari a ristoranti ed alberghi della riviera romagnola."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q7_clean.json)"
+}

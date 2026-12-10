@@ -1,0 +1,28 @@
+{
+ "slug": "biembi-2",
+ "company": "Biembi",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Biembi da Rho rifornisce cartolerie, gift shop e negozi specializzati con migliaia di referenze da un magazzino di oltre 3.000 mq. Qui trova come lavoriamo e cosa potremmo fare per Biembi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Biembi.",
+ "evidence": [
+  {
+   "claim": "Biembi da Rho rifornisce cartolerie, gift shop e negozi specializzati con migliaia di referenze da un magazzino di oltre 3.000 mq.",
+   "url": "https://biembi.it/chi-siamo/",
+   "quote": "Il magazzino di oltre 3.000 mq consente la gestione di migliaia di referenze e spedizioni quotidiane, assicurando continuità e affidabilità nella fornitura. || Biembi S.r.l. Via Risorgimento, 26 20017 Rho (MI) || Questo permette a Biembi di costruire relazioni dirette e durature con cartolerie, gift shop e negozi specializzati."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q7_clean.json)"
+}
