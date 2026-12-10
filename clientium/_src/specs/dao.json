@@ -1,0 +1,28 @@
+{
+ "slug": "dao",
+ "company": "DAO",
+ "first_name": "Sabino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DAO è la cooperativa trentina con oltre 280 punti vendita e 130 soci esercenti tra Trentino Alto Adige, Verona, Vicenza, Belluno, Bergamo e Brescia. Qui trova come lavoriamo e cosa potremmo fare per DAO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DAO.",
+ "evidence": [
+  {
+   "claim": "DAO è la cooperativa trentina con oltre 280 punti vendita e 130 soci esercenti tra Trentino Alto Adige, Verona, Vicenza, Belluno, Bergamo e Brescia.",
+   "url": "https://www.dao.it/chi-siamo/",
+   "quote": "DAO è la cooperativa trentina con oltre 280 punti vendita in tutto il Trentino Alto-Adige e nelle province di Verona, Vicenza, Belluno, Bergamo e Brescia. || Ai 130 soci esercenti offriamo supporto strategico, commerciale e logistico || Ipermercati , supermercati e negozi di prossimità : grazie alle diverse insegne Conad e non solo, possiamo contare su canali distributivi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q1_clean.json)"
+}

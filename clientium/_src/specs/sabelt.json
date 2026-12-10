@@ -1,0 +1,28 @@
+{
+ "slug": "sabelt",
+ "company": "Sabelt",
+ "first_name": "Giulio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sabelt progetta e produce sedili e sistemi di sicurezza per Motorsport, automotive OEM e Aerospace con oltre 400 persone in 5 stabilimenti. Qui trova come lavoriamo e cosa potremmo fare per Sabelt.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sabelt.",
+ "evidence": [
+  {
+   "claim": "Sabelt progetta e produce sedili e sistemi di sicurezza per Motorsport, automotive OEM e Aerospace con oltre 400 persone in 5 stabilimenti.",
+   "url": "https://www.sabelt.com/company",
+   "quote": "From race to space, we design and manufacture high-performance seating and safety systems for the world’s most demanding environments. || The Company has undergone a significant period of expansion, now employing over 400 people across 5 factories || Sabelt delivers tailor-made seating solutions for Motorsport, OEM automotive and Aerospace programs"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q1_clean.json)"
+}

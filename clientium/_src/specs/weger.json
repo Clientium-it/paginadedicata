@@ -1,0 +1,28 @@
+{
+ "slug": "weger",
+ "company": "Weger",
+ "first_name": "Walter",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Weger produce dispositivi di ventilazione e climatizzazione personalizzati per farmaceutico, sanità, marina e offshore, infrastrutture e industria alimentare. Qui trova come lavoriamo e cosa potremmo fare per Weger.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Weger.",
+ "evidence": [
+  {
+   "claim": "Weger produce dispositivi di ventilazione e climatizzazione personalizzati per farmaceutico, sanità, marina e offshore, infrastrutture e industria alimentare.",
+   "url": "https://www.weger.com/it",
+   "quote": "WEGER è un produttore leader di dispositivi di ventilazione e climatizzazione personalizzati di qualità premium. || Attualmente, WEGER dispone di una rete di produzione e vendita attiva a livello globale. || Industria farmaceutica e medica Stabilimenti Cura e sanitarie Marina & Offshore Infrastrutture Sport e tempo libero Industria alimentare"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q1_clean.json)"
+}

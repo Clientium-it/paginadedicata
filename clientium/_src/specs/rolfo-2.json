@@ -1,0 +1,28 @@
+{
+ "slug": "rolfo-2",
+ "company": "Rolfo",
+ "first_name": "Dario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rolfo dal 1885 produce allestimenti per il trasporto veicoli e furgonature isotermiche, con sede principale a Bra e presenza nei principali mercati internazionali. Qui trova come lavoriamo e cosa potremmo fare per Rolfo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rolfo.",
+ "evidence": [
+  {
+   "claim": "Rolfo dal 1885 produce allestimenti per il trasporto veicoli e furgonature isotermiche, con sede principale a Bra e presenza nei principali mercati internazionali.",
+   "url": "https://rolfo.it/chi-siamo",
+   "quote": "Dal 1885, Rolfo è sinonimo di eccellenza nella produzione di allestimenti per il trasporto veicoli e allestimenti di furgonature isotermiche || Con sedi in Italia e all’estero e un servizio post-vendita sempre vicino al cliente, Rolfo è presente nei principali mercati internazionali, offrendo qualità, supporto e affidabilità in ogni fase. La sede principale è a Bra (Cuneo)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q1_clean.json)"
+}

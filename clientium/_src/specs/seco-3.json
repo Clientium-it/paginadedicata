@@ -1,0 +1,28 @@
+{
+ "slug": "seco-3",
+ "company": "SECO",
+ "first_name": "Sven",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SECO crea soluzioni hardware e software per vending, medicale e automazione industriale, con 10 centri di ricerca e 5 stabilimenti di proprietà. Qui trova come lavoriamo e cosa potremmo fare per SECO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SECO.",
+ "evidence": [
+  {
+   "claim": "SECO crea soluzioni hardware e software per vending, medicale e automazione industriale, con 10 centri di ricerca e 5 stabilimenti di proprietà.",
+   "url": "https://clea.ai/it/chi-siamo",
+   "quote": "creiamo un ecosistema integrato di soluzioni hardware e software end-to-end per abilitare l’evoluzione high-tech dei nostri clienti. || 10 Innovation R&D centers worldwide apartment 5 Production Owned production plants memory 1M+ Impact Devices manufactured/year || Coffee & Vending local_shipping Transportation medical_services Medical factory Industrial Automation bolt Energy & Utilities"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q1_clean.json)"
+}
