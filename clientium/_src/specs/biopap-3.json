@@ -1,0 +1,28 @@
+{
+ "slug": "biopap-3",
+ "company": "Biopap",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Biopap ha 3 siti con una capacità di 100 milioni di contenitori l'anno per ristorazione collettiva, industria alimentare, delivery, GdO e catering aereo e ferroviario. Qui trova come lavoriamo e cosa potremmo fare per Biopap.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Biopap.",
+ "evidence": [
+  {
+   "claim": "Biopap ha 3 siti con una capacità di 100 milioni di contenitori l'anno per ristorazione collettiva, industria alimentare, delivery, GdO e catering aereo e ferroviario.",
+   "url": "https://www.biopap.com/chi-siamo/",
+   "quote": "Con questa ulteriore espansione abbiamo raggiunto i 100 milioni di contenitori anno di capacità produttiva con la possibilità di una ulteriore crescita a 175 Milioni di contenitori anno. || BIOPAP S.r.l. Società Benefit oggi è composta da 3 Siti completamente indipendenti ma vicini || Operiamo dalla ristorazione collettiva, all’industria alimentare, dalla delivery al banco gastronomia della GdO, nel catering aereo e ferroviario."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q3_clean.json)"
+}

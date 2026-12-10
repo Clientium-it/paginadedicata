@@ -1,0 +1,28 @@
+{
+ "slug": "serima-2",
+ "company": "Serima",
+ "first_name": "Lisa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Serima stampa nella propria tipografia a Bressanone e lavora per clienti in tutta l'area di lingua tedesca e a livello internazionale. Qui trova come lavoriamo e cosa potremmo fare per Serima.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Serima.",
+ "evidence": [
+  {
+   "claim": "Serima stampa nella propria tipografia a Bressanone e lavora per clienti in tutta l'area di lingua tedesca e a livello internazionale.",
+   "url": "https://www.serima.it/",
+   "quote": "Unsere Druckprodukte entstehen in unserer eigenen Druckerei in Brixen und stehen für Qualität, Präzision und Verlässlichkeit. || In Südtirol verwurzelt, arbeiten wir für Kunden im gesamten deutschsprachigen Raum und international. || Serima ist unser Partner, kompetent, qualitätsbewusst und immer für uns da.“ Ivo Barth, barth Innenausbau"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q3_clean.json)"
+}

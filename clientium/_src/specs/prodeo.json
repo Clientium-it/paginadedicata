@@ -1,0 +1,28 @@
+{
+ "slug": "prodeo",
+ "company": "Prodeo",
+ "first_name": "Marina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Prodeo da 40 anni conserva e digitalizza archivi documentali per pubblica amministrazione, sanità, banche e imprese con un deposito da 150.000 metri lineari. Qui trova come lavoriamo e cosa potremmo fare per Prodeo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Prodeo.",
+ "evidence": [
+  {
+   "claim": "Prodeo da 40 anni conserva e digitalizza archivi documentali per pubblica amministrazione, sanità, banche e imprese con un deposito da 150.000 metri lineari.",
+   "url": "https://www.prodeo.it/",
+   "quote": "Prodeo si occupa da 40 anni di conservare, organizzare e digitalizzare archivi documentali a norma di legge e secondo i più moderni standard tecnologici || Deposito e sede operativa con capacità di custodia di 150.000 metri lineari || Pubblica amministrazione Sanità Banche e Assicurazioni Impresa"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q3_clean.json)"
+}

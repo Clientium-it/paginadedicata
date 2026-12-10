@@ -1,0 +1,28 @@
+{
+ "slug": "graziani-2",
+ "company": "Graziani",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Graziani da Mercato Saraceno produce angolari e reggette per la pallettizzazione di prodotti agroalimentari e industriali in oltre 40 paesi. Qui trova come lavoriamo e cosa potremmo fare per Graziani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Graziani.",
+ "evidence": [
+  {
+   "claim": "Graziani da Mercato Saraceno produce angolari e reggette per la pallettizzazione di prodotti agroalimentari e industriali in oltre 40 paesi.",
+   "url": "https://www.graziani.com/azienda/chi-siamo/",
+   "quote": "prodotti accessori come reggiatrici e carrelli ; ma soprattutto l’angolare Magic-Corner® e la reggetta Magic-Strap® che rappresentano il core-business dell’azienda. || La nostra sede si trova a Cesena, in località Bora di Mercato Saraceno, e operiamo in oltre 40 paesi in tutto il mondo. || per la pallettizzazione e la movimentazione di prodotti agroalimentari ed industriali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q3_clean.json)"
+}

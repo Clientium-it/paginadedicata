@@ -1,0 +1,28 @@
+{
+ "slug": "delducaprint",
+ "company": "Delducaprint",
+ "first_name": "Sebastiano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Delducaprint è una società web to print che produce a Marigliano su 2.500 mq e ha una seconda sede produttiva a Canegrate. Qui trova come lavoriamo e cosa potremmo fare per Delducaprint.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Delducaprint.",
+ "evidence": [
+  {
+   "claim": "Delducaprint è una società web to print che produce a Marigliano su 2.500 mq e ha una seconda sede produttiva a Canegrate.",
+   "url": "https://delducaprint.com/about-us",
+   "quote": "sul mercato della stampa digitale, perché essa è il risultato di un insieme di idee vincenti. Oggi Delducaprint è una società web-to-print che opera e produce presso la sede di Marigliano (Napoli) e si sviluppa su un’area di 2.500 mq. || Sede produttiva Napoli Via Vecchia del Bosco s.n.c., 80034 Marigliano Sede produttiva Milano Via San Gaetano, 8, 20039 Canegrate"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q3_clean.json)"
+}
