@@ -1,0 +1,28 @@
+{
+ "slug": "sm-art",
+ "company": "SM'ART",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SM'ART disegna e produce pannelli e laminati decorativi coordinati, dal pannello TFT al laminato HPL, al compact HPL e al bordo ABS. Qui trova come lavoriamo e cosa potremmo fare per SM'ART.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SM'ART.",
+ "evidence": [
+  {
+   "claim": "SM'ART disegna e produce pannelli e laminati decorativi coordinati, dal pannello TFT al laminato HPL, al compact HPL e al bordo ABS.",
+   "url": "https://s-m-art.it/azienda/",
+   "quote": "Siamo un’azienda giovane, dinamica e flessibile che disegna e produce, con passione ed estro, un’esclusiva gamma di pannelli e laminati decorativi. || Offriamo una gamma di prodotti tutti coordinati : il pannello TFT per le superfici verticali, il laminato HPL per superfici curve ed orizzontali, il compact HPL autoportante per piani e tavoli, il bordo ABS"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q2_clean.json)"
+}

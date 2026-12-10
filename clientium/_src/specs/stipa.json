@@ -1,0 +1,28 @@
+{
+ "slug": "stipa",
+ "company": "Stipa",
+ "first_name": "Sandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Stipa segue dal concept all'installazione fiere, eventi, showroom, negozi e musei, con presenza in oltre 100 fiere nazionali e internazionali. Qui trova come lavoriamo e cosa potremmo fare per Stipa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Stipa.",
+ "evidence": [
+  {
+   "claim": "Stipa segue dal concept all'installazione fiere, eventi, showroom, negozi e musei, con presenza in oltre 100 fiere nazionali e internazionali.",
+   "url": "https://www.stipa.it/en/services",
+   "quote": "From concept to installation, Stipa manages every stage of the project for trade fairs, events, conventions, showrooms, retail spaces, museums, and exhibitions || it is present in over 100 national and international trade-fairs; it organizes work activities in more than 20 locations around the world, at the same time."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q2_clean.json)"
+}

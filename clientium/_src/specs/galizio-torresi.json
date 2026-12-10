@@ -1,0 +1,28 @@
+{
+ "slug": "galizio-torresi",
+ "company": "Galizio Torresi",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Galizio Torresi produce calzature da uomo nelle Marche dal 1979 con oltre 100 collaboratori su 3.000 mq. Qui trova come lavoriamo e cosa potremmo fare per Galizio Torresi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Galizio Torresi.",
+ "evidence": [
+  {
+   "claim": "Galizio Torresi produce calzature da uomo nelle Marche dal 1979 con oltre 100 collaboratori su 3.000 mq.",
+   "url": "https://www.galiziotorresi.it/it/la-nostra-storia.html",
+   "quote": "il 1979 quando Galizio Torresi decide di creare una piccola impresa artigianale di calzature da uomo in un distretto tra i piÃ¹ importanti al mondo, le Marche || si sviluppa su 3.000 mq di superficie e si avvale di oltre 100 collaboratori impegnati nei vari settori presenti al suo interno"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q2_clean.json)"
+}
