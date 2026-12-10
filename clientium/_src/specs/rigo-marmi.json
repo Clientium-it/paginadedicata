@@ -1,0 +1,28 @@
+{
+ "slug": "rigo-marmi",
+ "company": "Rigo Marmi",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rigo Marmi lavora il marmo nei laboratori di Milano, Verona e Carrara per architetti, progettisti e imprese. Qui trova come lavoriamo e cosa potremmo fare per Rigo Marmi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rigo Marmi.",
+ "evidence": [
+  {
+   "claim": "Rigo Marmi lavora il marmo nei laboratori di Milano, Verona e Carrara per architetti, progettisti e imprese.",
+   "url": "https://www.rigomarmi.it/chi-siamo/",
+   "quote": "Rigo Marmi nasce da una profonda vocazione verso la materia più nobile: il marmo || Rigo Marmi : i nostri laboratori Milano Verona Carrara || come partner affidabile per architetti, progettisti e imprese"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

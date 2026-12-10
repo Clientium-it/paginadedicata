@@ -1,0 +1,28 @@
+{
+ "slug": "redmark",
+ "company": "Redmark",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Redmark dal 2001 progetta e produce accessori per l'abbigliamento con sedi a New York, Los Angeles, Istanbul e in Cina. Qui trova come lavoriamo e cosa potremmo fare per Redmark.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Redmark.",
+ "evidence": [
+  {
+   "claim": "Redmark dal 2001 progetta e produce accessori per l'abbigliamento con sedi a New York, Los Angeles, Istanbul e in Cina.",
+   "url": "https://redmark.it/",
+   "quote": "Dal 2001 offriamo la nostra esperienza e professionalità nella progettazione e produzione degli accessori per l’abbigliamento. || Altre sedi Redmark NYC Redmark LA Redmark Istanbul Redmark Asia Redmark China"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

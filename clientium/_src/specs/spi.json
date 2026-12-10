@@ -1,0 +1,28 @@
+{
+ "slug": "spi",
+ "company": "SPI",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SPI produce conci prefabbricati in calcestruzzo armato per gallerie TBM con due siti produttivi in provincia di Alessandria per tunnel ferroviari e idraulici. Qui trova come lavoriamo e cosa potremmo fare per SPI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SPI.",
+ "evidence": [
+  {
+   "claim": "SPI produce conci prefabbricati in calcestruzzo armato per gallerie TBM con due siti produttivi in provincia di Alessandria per tunnel ferroviari e idraulici.",
+   "url": "https://www.spi-prefabbricati.it/azienda/",
+   "quote": "SPI produce rivestimenti prefabbricati per gallerie TBM, con conci semicircolari in calcestruzzo armato ad alta precisione che formano l’anello strutturale. || Attualmente ha all’attivo due siti produttivi e molteplici aree di stoccaggio in provincia di Alessandria per le commesse riguardanti tunnel ferroviari ed idraulici nelle regioni Liguria e Piemonte."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}

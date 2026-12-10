@@ -1,0 +1,28 @@
+{
+ "slug": "fitt-3",
+ "company": "FITT",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FITT sviluppa dal 1969 soluzioni per il trasferimento dei fluidi, è certificata B Corp e ha aperto in Indiana il suo quindicesimo sito. Qui trova come lavoriamo e cosa potremmo fare per FITT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FITT.",
+ "evidence": [
+  {
+   "claim": "FITT sviluppa dal 1969 soluzioni per il trasferimento dei fluidi, è certificata B Corp e ha aperto in Indiana il suo quindicesimo sito.",
+   "url": "https://www.fitt.com/",
+   "quote": "FITT, a leading global group established in Italy in 1969 - and today a B Corp Certified - is a pioneer in the production and development of solutions for the transfer of fluids || FITT inaugurated its new Headquarters in Anderson, Indiana: the Group’s first site in the United States and the fifteenth worldwide. || Agriculture Building Food & Beverage Gardening Industrial Infrastructure Marine Pool & Spa Ventilation"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q3_clean.json)"
+}
