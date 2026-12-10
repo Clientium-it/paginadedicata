@@ -1,0 +1,14 @@
+{
+ "slug": "test-industry-s-r-l",
+ "company": "Test Industry",
+ "first": "Gianni",
+ "fact": "Test Industry progetta e costruisce macchine di prova per linee di produzione e laboratorio",
+ "idea": "Immagino che quando un cliente chiede di provare un componente nuovo su una macchina di prova in linea, adattare il software passi da uno o due specialisti, e che nel frattempo i pezzi escano senza collaudo.",
+ "evidence": [
+  {
+   "url": "https://www.test-industry.com/",
+   "quote": "The Test Industry Group brings together important international brands specialised in the design and construction of test machines for production line and laboratory."
+  }
+ ],
+ "checked": "2026-12-10 VPS playwright verbatim check (ms_pages_request_dwms5)"
+}

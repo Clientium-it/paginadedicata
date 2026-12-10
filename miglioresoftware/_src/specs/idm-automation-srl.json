@@ -1,0 +1,14 @@
+{
+ "slug": "idm-automation-srl",
+ "company": "Idm Automation",
+ "first": "Davide",
+ "fact": "Idm Automation produce macchinari e tecnologie di automazione per la produzione cosmetica",
+ "idea": "Immagino che quando un cliente chiede di lanciare un nuovo prodotto cosmetico sulla macchina, ogni parametro da aggiungere nel software passi da uno o due specialisti, e che il lancio slitti mentre il cliente aspetta.",
+ "evidence": [
+  {
+   "url": "https://idmautomation.com/about-us/",
+   "quote": "Born in Vigevano in 2009, we are a manufacturer of machinery and automation technologies with high experience in the cosmetic manufacturing sector."
+  }
+ ],
+ "checked": "2026-12-10 VPS playwright verbatim check (ms_pages_request_dwms5)"
+}
