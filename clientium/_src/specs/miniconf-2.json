@@ -1,0 +1,28 @@
+{
+ "slug": "miniconf-2",
+ "company": "Miniconf",
+ "first_name": "Leonardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Miniconf crea e distribuisce abbigliamento da 0 a 16 anni dal 1973, con i propri brand in Spagna, UK, Germania e altri mercati europei. Qui trova come lavoriamo e cosa potremmo fare per Miniconf.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Miniconf.",
+ "evidence": [
+  {
+   "claim": "Miniconf crea e distribuisce abbigliamento da 0 a 16 anni dal 1973, con i propri brand in Spagna, UK, Germania e altri mercati europei.",
+   "url": "https://www.miniconf.it/chi-siamo/",
+   "quote": "Fondata nel 1973 dall’attuale Presidente e Cavaliere del Lavoro Giovanni Basagni , Miniconf è un’azienda italiana multibrand & multichannel specializzata nella creazione e distribuzione di abbigliamento da 0 a 16 anni || Miniconf infatti, è presente con i propri brand nei seguenti mercati internazionali: Europa e mercati domestici Spagna UK Portogallo Austria Germania Benelux Svizzera"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}

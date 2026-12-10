@@ -1,0 +1,28 @@
+{
+ "slug": "olimpias-2",
+ "company": "Olimpias",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Olimpias produce filati cardati di lana, tessuti a navetta e accessori per l'abbigliamento con oltre l'80% dei ricavi da clienti terzi. Qui trova come lavoriamo e cosa potremmo fare per Olimpias.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Olimpias.",
+ "evidence": [
+  {
+   "claim": "Olimpias produce filati cardati di lana, tessuti a navetta e accessori per l'abbigliamento con oltre l'80% dei ricavi da clienti terzi.",
+   "url": "https://olimpias.com/pages/la-nostra-storia",
+   "quote": "Le realtà produttive ora operanti rappresentano pertanto le eccellenze produttive nel settore dei filati cardati di lana, dei tessuti a navetta e degli accessori per l’abbigliamento. || Ad oggi, oltre l’80% dei ricavi complessivi deriva da clienti terzi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}

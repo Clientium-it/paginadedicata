@@ -1,0 +1,28 @@
+{
+ "slug": "elleci-2",
+ "company": "Elleci",
+ "first_name": "Graziano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elleci progetta, produce e distribuisce lavelli, lavabi e accessori per cucina e bagno con filiali a Shanghai, in Polonia, Germania, Regno Unito e Baltici. Qui trova come lavoriamo e cosa potremmo fare per Elleci.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elleci.",
+ "evidence": [
+  {
+   "claim": "Elleci progetta, produce e distribuisce lavelli, lavabi e accessori per cucina e bagno con filiali a Shanghai, in Polonia, Germania, Regno Unito e Baltici.",
+   "url": "https://www.elleci.com/company/",
+   "quote": "Elleci is an international company of Italian origin that designs, manufactures and distributes sinks, basins and design accessories for the kitchen and bathroom. || wholly owned subsidiaries abroad for marketing and distribution: Elleci Shanghai | Elleci Polska | Elleci Deutschland | Elleci UK | Elleci Baltic."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}

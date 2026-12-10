@@ -1,0 +1,28 @@
+{
+ "slug": "raspini-2",
+ "company": "Raspini",
+ "first_name": "Guido",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Raspini produce prosciutti cotti, cotechini, zamponi e salami stagionati nello stabilimento di Scalenghe e li affetta e confeziona sottovuoto o in ATM. Qui trova come lavoriamo e cosa potremmo fare per Raspini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Raspini.",
+ "evidence": [
+  {
+   "claim": "Raspini produce prosciutti cotti, cotechini, zamponi e salami stagionati nello stabilimento di Scalenghe e li affetta e confeziona sottovuoto o in ATM.",
+   "url": "https://raspinisalumi.it/lazienda/qualita/",
+   "quote": "Produzione di prosciutti cotti, arrosti, cotechini, zamponi, stinchi e altri prodotti a base di carni suine cotte. Produzione di salami a altri salumi interi stagionati. Porzionamento , affettamento e confezionamento sottovuoto o in ATM di salumi cotti e stagionati. || Nel 2023, l’impianto installato sui tetti dello stabilimento di Scalenghe è stato ampliato da 50 a 500 kW"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "fischer",
+ "company": "Fischer",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fischer lavora a Padova dal 1963 con progettisti, imprese, installatori e rivenditori dell'edilizia civile e industriale, producendo anche nello stabilimento di Padova. Qui trova come lavoriamo e cosa potremmo fare per Fischer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fischer.",
+ "evidence": [
+  {
+   "claim": "Fischer lavora a Padova dal 1963 con progettisti, imprese, installatori e rivenditori dell'edilizia civile e industriale, producendo anche nello stabilimento di Padova.",
+   "url": "https://www.fischer.it/it-it/azienda",
+   "quote": "fischer Italia ha iniziato la propria attività a Padova nel 1963. Punto di riferimento per Progettisti, Imprese e Installatori nell’edilizia civile e industriale || 2019 inizia la produzione nello stabilimento di Padova di fischer DuoPower || Da oltre sessant'anni al fianco di Rivenditori, Imprese, Progettisti e Hobbisti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}

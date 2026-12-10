@@ -1,0 +1,28 @@
+{
+ "slug": "lanificio-colombo",
+ "company": "Lanificio Colombo",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lanificio Colombo produce tessuti in cashmere e fibre nobili ed è nato nel 1967 a Borgosesia. Qui trova come lavoriamo e cosa potremmo fare per Lanificio Colombo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lanificio Colombo.",
+ "evidence": [
+  {
+   "claim": "Lanificio Colombo produce tessuti in cashmere e fibre nobili ed è nato nel 1967 a Borgosesia.",
+   "url": "https://www.lanificiocolombo.com/de-de",
+   "quote": "Lanificio Colombo becomes a world leader in the production of fabrics in cashmere and noble fibres || 1967 Lanificio Colombo is founded in Borgosesia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}

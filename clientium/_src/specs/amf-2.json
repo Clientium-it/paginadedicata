@@ -1,0 +1,28 @@
+{
+ "slug": "amf-2",
+ "company": "AMF",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AMF conta 400 dipendenti e 4 sedi in Italia, un hub creativo a Parigi e un ufficio logistico a Hong Kong per moda e lusso. Qui trova come lavoriamo e cosa potremmo fare per AMF.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AMF.",
+ "evidence": [
+  {
+   "claim": "AMF conta 400 dipendenti e 4 sedi in Italia, un hub creativo a Parigi e un ufficio logistico a Hong Kong per moda e lusso.",
+   "url": "https://www.amf.tech/ita/about/struttura",
+   "quote": "400 dipendenti, 4 sedi in Italia, un hub creativo a Parigi, Palais-Royal, a pochi passi dalle sedi delle grandi maison francesi e un ufficio logistico a Hong Kong. || Una delle sedi di AMF è dedicata esclusivamente alla produzione di accessori in pelle per la moda e l’industria del lusso || tutto ciò contribuisce a comporre un quadro unico nel B2B per la moda e, più in generale, l’industria del lusso"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}

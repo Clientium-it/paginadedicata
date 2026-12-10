@@ -1,0 +1,28 @@
+{
+ "slug": "opocrin",
+ "company": "Opocrin",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Opocrin produce derivati dell'eparina e API negli stabilimenti di Corlo di Formigine e Nonantola, partendo da un laboratorio di ricerca. Qui trova come lavoriamo e cosa potremmo fare per Opocrin.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Opocrin.",
+ "evidence": [
+  {
+   "claim": "Opocrin produce derivati dell'eparina e API negli stabilimenti di Corlo di Formigine e Nonantola, partendo da un laboratorio di ricerca.",
+   "url": "https://opocringroup.it/about/",
+   "quote": "Il piccolo laboratorio di ricerca nato a metà degli anni ’60 dal farmacologo Prof. Pietro Bianchini è diventato oggi un’azienda leader mondiale nella produzione di derivati dell’eparina e uno dei maggiori player nel settore API. || Corlo di Formigine, Italy Registered Office, Manufacturing Plant and R&D Centre Via Pacinotti, 3 41043 Frazione Corlo (MO) Italy Opocrin Group Global presence Nonantola, Italy Manufacturing Plant"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q0_clean.json)"
+}
