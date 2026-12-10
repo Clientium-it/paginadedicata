@@ -1,0 +1,28 @@
+{
+ "slug": "vivisol-6",
+ "company": "Vivisol",
+ "first_name": "Lucio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vivisol offre assistenza domiciliare per ossigenoterapia, supporto ventilatorio, nutrizione artificiale, terapia infusionale e telemedicina. Qui trova come lavoriamo e cosa potremmo fare per Vivisol.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vivisol.",
+ "evidence": [
+  {
+   "claim": "Vivisol offre assistenza domiciliare per ossigenoterapia, supporto ventilatorio, nutrizione artificiale, terapia infusionale e telemedicina.",
+   "url": "https://vivisol.com/",
+   "quote": "We offer home care assistance services in the following fields: Oxygen Therapy, Ventilatory Support, Sleep-related respiratory disturbances, Aerosol Therapy, Artificial Nutrition, Infusion Therapy, At-Home Medical Care, Management of Assistive Devices and Telemedicine."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl6arw.json)"
+}

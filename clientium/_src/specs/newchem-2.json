@@ -1,0 +1,28 @@
+{
+ "slug": "newchem-2",
+ "company": "Newchem",
+ "first_name": "Speranza",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Newchem produce principi attivi farmaceutici in linea con le normative GMP, tra cui corticosteroidi, ormoni e prostaglandine. Qui trova come lavoriamo e cosa potremmo fare per Newchem.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Newchem.",
+ "evidence": [
+  {
+   "claim": "Newchem produce principi attivi farmaceutici in linea con le normative GMP, tra cui corticosteroidi, ormoni e prostaglandine.",
+   "url": "https://www.newchemspa.com/it/chi-siamo/",
+   "quote": "Newchem, con stabilimenti produttivi a Verona e Pavia e sede centrale a Milano, produce una vasta gamma di API ( principi attivi farmaceutici) , in linea con le normative GMP, dalle seguenti categorie: Corticosteroidi Ormoni Prostaglandine"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl6arw.json)"
+}

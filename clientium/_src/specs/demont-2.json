@@ -1,0 +1,28 @@
+{
+ "slug": "demont-2",
+ "company": "Demont",
+ "first_name": "Leonardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Demont fornisce servizi di montaggio e installazione nell'oil and gas, nella generazione di energia e soprattutto nella cantieristica navale. Qui trova come lavoriamo e cosa potremmo fare per Demont.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Demont.",
+ "evidence": [
+  {
+   "claim": "Demont fornisce servizi di montaggio e installazione nell'oil and gas, nella generazione di energia e soprattutto nella cantieristica navale.",
+   "url": "https://www.demont.it/",
+   "quote": "We provide erection and installation services in Oil&Gas , Power Generation and many other industrial key sectors – particularly in Shipbuilding sector"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_cl6arw.json)"
+}
