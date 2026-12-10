@@ -1,0 +1,28 @@
+{
+ "slug": "indena-4",
+ "company": "Indena",
+ "first_name": "Dario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Indena svolge attività di ricerca e produzione fitochimica nel suo sito produttivo principale. Qui trova come lavoriamo e cosa potremmo fare per Indena.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Indena.",
+ "evidence": [
+  {
+   "claim": "Indena svolge attività di ricerca e produzione fitochimica nel suo sito produttivo principale.",
+   "url": "https://www.indena.com/",
+   "quote": "At our main production site in Settala, near Milan, we carry out many of the activities now at the core of cutting-edge phytochemical research and production."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (src_sncarw.json)"
+}
