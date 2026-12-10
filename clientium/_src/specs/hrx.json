@@ -1,0 +1,28 @@
+{
+ "slug": "hrx",
+ "company": "HRX",
+ "first_name": "Agostino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "HRX realizza su misura capi omologati FIA per piloti e team, prodotti interamente nelle sue fabbriche di Torino. Qui trova come lavoriamo e cosa potremmo fare per HRX.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per HRX.",
+ "evidence": [
+  {
+   "claim": "HRX realizza su misura capi omologati FIA per piloti e team, prodotti interamente nelle sue fabbriche di Torino.",
+   "url": "https://hrxtech.eu/pages/about-us",
+   "quote": "We create unique, customised products for drivers and teams; they are true masterpieces of tailoring, FIA homologated. || Our products are not only 100% Made in Italy, but are manufactured entirely in our own factories in Turin. || Today we are suppliers to world-class teams and pilots."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q1_clean.json)"
+}

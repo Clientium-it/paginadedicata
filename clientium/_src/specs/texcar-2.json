@@ -1,0 +1,28 @@
+{
+ "slug": "texcar-2",
+ "company": "Texcar",
+ "first_name": "Diego",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Texcar, nata nel 1986 per i tessuti per auto e arredamento, produce oltre 3 milioni di metri all'anno ed è presente in oltre 40 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Texcar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Texcar.",
+ "evidence": [
+  {
+   "claim": "Texcar, nata nel 1986 per i tessuti per auto e arredamento, produce oltre 3 milioni di metri all'anno ed è presente in oltre 40 Paesi.",
+   "url": "https://texcarspa.it/azienda.php",
+   "quote": "Da qui la suddivisione in tre categorie merceologiche: TXC per i tessuti per auto ed arredamento, MELANGE per i tessuti per dormire || Una produzione di oltre 3 milioni di metri all’anno e la presenza in oltre 40 Paesi del Mondo || L’Azienda nasce nel 1986 per la produzione di tessuti per auto ed arredamento."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q1_clean.json)"
+}
