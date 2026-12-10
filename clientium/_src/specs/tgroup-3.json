@@ -1,0 +1,28 @@
+{
+ "slug": "tgroup-3",
+ "company": "TGroup",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TGroup distribuisce merce su pallet e colli in Italia ed Europa con oltre 45 filiali e 150.000 m² per Horeca, GD e GDO. Qui trova come lavoriamo e cosa potremmo fare per TGroup.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TGroup.",
+ "evidence": [
+  {
+   "claim": "TGroup distribuisce merce su pallet e colli in Italia ed Europa con oltre 45 filiali e 150.000 m² per Horeca, GD e GDO.",
+   "url": "https://www.tgroupspa.com/chi-siamo/",
+   "quote": "offrendo soluzioni integrate e su misura per merce su pallet e colli. Con una rete di distribuzione all’avanguardia e tecnologie IT avanzate, serviamo con efficienza l’Italia e l’Europa || Con una rete in espansione di +45 filiali logistiche e 150.000 m² di superfici dedicate || rispondendo alle esigenze di diversi settori, tra cui Ho.Re.Ca, Normal Trade, G.D., e G.D.O."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q1_clean.json)"
+}

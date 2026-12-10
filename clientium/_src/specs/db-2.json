@@ -1,0 +1,28 @@
+{
+ "slug": "db-2",
+ "company": "DB Group",
+ "first_name": "Catia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DB Group fa spedizioni internazionali e logistica integrata dagli anni Ottanta con 1500 dipendenti e 80 filiali. Qui trova come lavoriamo e cosa potremmo fare per DB Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DB Group.",
+ "evidence": [
+  {
+   "claim": "DB Group fa spedizioni internazionali e logistica integrata dagli anni Ottanta con 1500 dipendenti e 80 filiali.",
+   "url": "https://www.dbgroup.net/en/about-us",
+   "quote": "D.B Group was founded in the 1980s, when the brothers Valter and Vittorino De Bortoli teamed up to provide international forwarding services. || Employees 1500 Our personnel has been growing constantly since the year of our foundation. We seek and cultivate the enthusiasm for integrated logistics worldwide. Branch offices 80"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6a_q1_clean.json)"
+}
