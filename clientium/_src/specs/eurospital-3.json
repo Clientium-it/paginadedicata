@@ -1,0 +1,28 @@
+{
+ "slug": "eurospital-3",
+ "company": "Eurospital",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurospital dalla sede di Trieste ricerca, produce e commercializza farmaci, dispositivi medici, diagnostici e integratori in oltre 50 paesi con 150 persone. Qui trova come lavoriamo e cosa potremmo fare per Eurospital.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurospital.",
+ "evidence": [
+  {
+   "claim": "Eurospital dalla sede di Trieste ricerca, produce e commercializza farmaci, dispositivi medici, diagnostici e integratori in oltre 50 paesi con 150 persone.",
+   "url": "https://www.eurospital.com/chi-siamo/",
+   "quote": "si occupa di ricerca, produzione e commercializzazione di prodotti farmaceutici, dispositivi medici e diagnostici in-vitro, prodotti alimentari speciali, integratori alimentari e cosmetici. || dalla sede di Trieste un team di 150 persone opera in oltre 50 Paesi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

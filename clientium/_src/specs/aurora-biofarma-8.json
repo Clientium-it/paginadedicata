@@ -1,0 +1,28 @@
+{
+ "slug": "aurora-biofarma-8",
+ "company": "Aurora Biofarma",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Aurora Biofarma ricerca, produce e distribuisce da Milano farmaci, dispositivi medici e integratori per le persone e mangimi complementari per cani e gatti. Qui trova come lavoriamo e cosa potremmo fare per Aurora Biofarma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Aurora Biofarma.",
+ "evidence": [
+  {
+   "claim": "Aurora Biofarma ricerca, produce e distribuisce da Milano farmaci, dispositivi medici e integratori per le persone e mangimi complementari per cani e gatti.",
+   "url": "https://www.aurorabiofarma.it/chi-siamo/",
+   "quote": "La divisione umana propone un ampio portfolio di farmaci, dispositivi medici e integratore rivolti a numerose aree terapeutiche. La divisione veterinaria ha sviluppato un’ampia linea di mangimi complementari e alimenti completi per cani e gatti. || Siamo una società farmaceutica italiana con sede a Milano impegnata nella ricerca, produzione e distribuzione di soluzioni per il benessere delle persone e degli animali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

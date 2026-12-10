@@ -1,0 +1,28 @@
+{
+ "slug": "pqe",
+ "company": "PQE Group",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "PQE Group segue pharma, biotech e dispositivi medici su GxP Compliance, CQV e Market Access con oltre 2.000 professionisti in più di 40 uffici. Qui trova come lavoriamo e cosa potremmo fare per PQE Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per PQE Group.",
+ "evidence": [
+  {
+   "claim": "PQE Group segue pharma, biotech e dispositivi medici su GxP Compliance, CQV e Market Access con oltre 2.000 professionisti in più di 40 uffici.",
+   "url": "https://www2.pqegroup.com/about/",
+   "quote": "to achieve reliable and sustainable frameworks in the fields of IT Quality, GxP Compliance, CQV & Market Access || With 2,000+ professionals across 40+ offices || Pharma & API Learn more MD & IVD Learn more Biotech Learn more Startups Learn more Veterinary"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

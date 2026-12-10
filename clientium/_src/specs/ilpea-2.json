@@ -1,0 +1,28 @@
+{
+ "slug": "ilpea-2",
+ "company": "Ilpea",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ilpea progetta e produce dal 1960 componenti in plastica, gomma e magnetici per elettrodomestici, automotive ed edilizia, con sede a Malgesso e siti produttivi tra Europa, Americhe, Africa e Asia. Qui trova come lavoriamo e cosa potremmo fare per Ilpea.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ilpea.",
+ "evidence": [
+  {
+   "claim": "Ilpea progetta e produce dal 1960 componenti in plastica, gomma e magnetici per elettrodomestici, automotive ed edilizia, con sede a Malgesso e siti produttivi tra Europa, Americhe, Africa e Asia.",
+   "url": "https://ilpea.com/about-us/",
+   "quote": "Founded in 1960, ILPEA is a global leader in designing and manufacturing advanced plastic, rubber, and magnetic components for the home appliance, automotive , and building sectors . || Headquartered in Malgesso, Italy, the company has grown steadily over the past six decades, developing a global footprint with production sites across Europe, the Americas, Africa , and Asia . || It designs and manufactures innovative extruded and injected components for multiple sectors, including home appliances, automotive, windows and doors, and shower enclosures for residential construction."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

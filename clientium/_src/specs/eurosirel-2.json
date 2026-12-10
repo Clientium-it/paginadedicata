@@ -1,0 +1,28 @@
+{
+ "slug": "eurosirel-2",
+ "company": "Eurosirel",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurosirel produce da oltre 50 anni dispositivi medici e cosmetici a marchio privato ed esporta in oltre 60 paesi. Qui trova come lavoriamo e cosa potremmo fare per Eurosirel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurosirel.",
+ "evidence": [
+  {
+   "claim": "Eurosirel produce da oltre 50 anni dispositivi medici e cosmetici a marchio privato ed esporta in oltre 60 paesi.",
+   "url": "https://eurosirel.it/",
+   "quote": "produzione a Marchio Privato di Dispositivi Medici e Cosmetici Da oltre 50 anni siamo partner di riferimento || Ogni anno produciamo oltre 1,5 miliardi di pezzi, esportando in oltre 60 Paesi || partner di riferimento per le principali catene farmaceutiche, aziende retail e multinazionali del settore care & beauty"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

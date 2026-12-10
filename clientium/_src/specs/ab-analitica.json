@@ -1,0 +1,28 @@
+{
+ "slug": "ab-analitica",
+ "company": "AB Analitica",
+ "first_name": "Dino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AB Analitica produce diagnostici in vitro a Padova con 2600 mq di laboratori e ha sedi di ricerca a Trieste e in Puglia. Qui trova come lavoriamo e cosa potremmo fare per AB Analitica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AB Analitica.",
+ "evidence": [
+  {
+   "claim": "AB Analitica produce diagnostici in vitro a Padova con 2600 mq di laboratori e ha sedi di ricerca a Trieste e in Puglia.",
+   "url": "https://www.abanalitica.com/chi-siamo/",
+   "quote": "I nostri diagnostici in vitro (IVD) sono prodotti presso la sede principale a Padova, dove 2600 mq di laboratori sono dedicati ai Dipartimenti di Produzione e Ricerca. || Inoltre, disponiamo di due sedi dedicate alla ricerca e progettazione: una presso l’AREA SCIENCE PARK a Padriciano – Trieste (TS) e l’altra nell’ambito del distretto H-Bio Puglia scrl."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

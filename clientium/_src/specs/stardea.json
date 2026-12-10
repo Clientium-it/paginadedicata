@@ -1,0 +1,28 @@
+{
+ "slug": "stardea",
+ "company": "Stardea",
+ "first_name": "Pietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Stardea nasce nel 2005 da professionisti del settore farmaceutico e oggi propone più di 80 prodotti per professionisti sanitari e consumatori. Qui trova come lavoriamo e cosa potremmo fare per Stardea.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Stardea.",
+ "evidence": [
+  {
+   "claim": "Stardea nasce nel 2005 da professionisti del settore farmaceutico e oggi propone più di 80 prodotti per professionisti sanitari e consumatori.",
+   "url": "https://stardea.com/site/chi-siamo/",
+   "quote": "oggi Stardea è una realtà consolidata, conosciuta dai professionisti sanitari e dai consumatori, grazie ai più di 80 prodotti che rispondono in modo efficace e con sicurezza alle diverse esigenze del paziente. || Stardea nasce nel 2005 da un gruppo di professionisti del settore farmaceutico || conosciuta dai professionisti sanitari e dai consumatori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

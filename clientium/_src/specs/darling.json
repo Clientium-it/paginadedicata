@@ -1,0 +1,28 @@
+{
+ "slug": "darling",
+ "company": "Darling",
+ "first_name": "Ilenia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Darling crea protezione solare, skincare e bodycare e li porta sul mercato tramite una rete curata di retailer fisici e online. Qui trova come lavoriamo e cosa potremmo fare per Darling.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Darling.",
+ "evidence": [
+  {
+   "claim": "Darling crea protezione solare, skincare e bodycare e li porta sul mercato tramite una rete curata di retailer fisici e online.",
+   "url": "https://www.darlingsun.com/it/pages/about",
+   "quote": "Dalla protezione solare avanzata alla skincare e bodycare di nuova generazione, DARLING crea prodotti che uniscono performance, piacere e un'identità estetica inconfondibile. || attraverso una rete altamente curata di retailer fisici e online"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

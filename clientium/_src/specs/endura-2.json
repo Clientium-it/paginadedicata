@@ -1,0 +1,28 @@
+{
+ "slug": "endura-2",
+ "company": "Endura",
+ "first_name": "Saturno",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Endura produce dal 1999 piperonil butossido nello stabilimento al polo chimico di Ravenna per insetticidi domestici, professionali e agricoli. Qui trova come lavoriamo e cosa potremmo fare per Endura.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Endura.",
+ "evidence": [
+  {
+   "claim": "Endura produce dal 1999 piperonil butossido nello stabilimento al polo chimico di Ravenna per insetticidi domestici, professionali e agricoli.",
+   "url": "https://www.endura.it/about-us",
+   "quote": "our team of certified professionals is well-equipped with the know-how and tools to offer a wide range of solutions, from active ingredients to formulations, catering to the household, professional, and agricultural sectors. || In 1999, the Endura plant at the Chemical Hub of Ravenna, Italy, was set up from greenfield to produce Piperonyl Butoxide (PBO) || Both products, PBO and TTM, play a significant role in the insecticide industry, contributing to pest control in household, professional, and agricultural environments."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

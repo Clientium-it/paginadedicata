@@ -1,0 +1,28 @@
+{
+ "slug": "chematek-3",
+ "company": "Chematek",
+ "first_name": "Ivan",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Chematek sviluppa dalla sede di Milano agenti riducenti, marcatori fiscali, coloranti e lubrificanti per realtà industriali in pharma, agrochimica, aromi e oil and gas. Qui trova come lavoriamo e cosa potremmo fare per Chematek.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Chematek.",
+ "evidence": [
+  {
+   "claim": "Chematek sviluppa dalla sede di Milano agenti riducenti, marcatori fiscali, coloranti e lubrificanti per realtà industriali in pharma, agrochimica, aromi e oil and gas.",
+   "url": "https://chematek.com/about-us",
+   "quote": "proprietary R&D at our Milan headquarters and a trusted production network, our specialist teams develop a diverse range of products, including reducing agents, fiscal markers, dyes, lubricants and water treatment solutions. || Italy, Milan - HQ Australia China India USA France Singapore Suisse UK || working with the world's largest industrial organisations and product developers across Pharma, AgChem, Flavour & Fragrance, and Downstream Oil & Gas."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

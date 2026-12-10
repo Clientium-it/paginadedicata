@@ -1,0 +1,28 @@
+{
+ "slug": "azienda-2",
+ "company": "SPA",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SPA nasce a Milano nel 1947 e sviluppa nei propri laboratori farmaci per l'area ginecologica, urologica e osteoarticolare. Qui trova come lavoriamo e cosa potremmo fare per SPA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SPA.",
+ "evidence": [
+  {
+   "claim": "SPA nasce a Milano nel 1947 e sviluppa nei propri laboratori farmaci per l'area ginecologica, urologica e osteoarticolare.",
+   "url": "https://spafarma.com/it/azienda/storia/",
+   "quote": "Il costante impegno in attività di ricerca e sviluppo, presso i propri laboratori, ha portato alla produzione e commercializzazione di farmaci utilizzati in diverse aree terapeutiche quali: ginecologica, urologica e osteoarticolare. || Milano, 24 maggio 1947. Il fisiologo Rodolfo Ferrari e il microbiologo Carlo Callerio fondano SPA - Società Prodotti Antibiotici || farmaci ancor oggi apprezzati ed utilizzati da medici di medicina generale e specialisti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}

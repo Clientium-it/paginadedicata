@@ -1,0 +1,28 @@
+{
+ "slug": "repi-3",
+ "company": "REPI",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "REPI dal 1973 sviluppa e produce coloranti e additivi liquidi per materie plastiche con sedi in Italia, Stati Uniti, Germania, Regno Unito, Russia, Tailandia e Singapore. Qui trova come lavoriamo e cosa potremmo fare per REPI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per REPI.",
+ "evidence": [
+  {
+   "claim": "REPI dal 1973 sviluppa e produce coloranti e additivi liquidi per materie plastiche con sedi in Italia, Stati Uniti, Germania, Regno Unito, Russia, Tailandia e Singapore.",
+   "url": "https://repi.com/azienda",
+   "quote": "Il Gruppo REPI nasce nel 1973 in Italia con l’obiettivo di sviluppare e produrre coloranti e additivi in forma liquida per materie plastiche. || Il Gruppo REPI è basato oggi in Svizzera e opera a livello mondiale con sedi in Italia negli Stati Uniti, Germania, Regno Unito, Russia, Tailandia e Singapore. || Industrie Cibi e Bevande Cosmetica e Cura della Persona Farmaceutico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_snca_q0_clean.json)"
+}
