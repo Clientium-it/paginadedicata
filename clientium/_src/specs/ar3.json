@@ -1,0 +1,28 @@
+{
+ "slug": "ar3",
+ "company": "AR3",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AR3 produce dal 1988 prefabbricati per edilizia civile e arredo urbano e affianca enti pubblici, progettisti e imprese in Italia e all'estero. Qui trova come lavoriamo e cosa potremmo fare per AR3.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AR3.",
+ "evidence": [
+  {
+   "claim": "AR3 produce dal 1988 prefabbricati per edilizia civile e arredo urbano e affianca enti pubblici, progettisti e imprese in Italia e all'estero.",
+   "url": "https://ar3.it/chi-siamo/",
+   "quote": "La AR3 nasce nel 1988 con la produzione di elementi prefabbricati per edilizia civile ed arredo urbano. Grazie al favore della clientela in poco tempo ha avuto una notevole espansione, in Italia come sul mercato estero. || AR3 affianca enti pubblici, progettisti e imprese nella realizzazione di interventi di arredo urbano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q4_clean.json)"
+}

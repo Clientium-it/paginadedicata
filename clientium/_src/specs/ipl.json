@@ -1,0 +1,28 @@
+{
+ "slug": "ipl",
+ "company": "IPL",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IPL produce e vende bulloni, tiranti, viti e barre filettate per diversi settori dalla zona industriale di Uboldo. Qui trova come lavoriamo e cosa potremmo fare per IPL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IPL.",
+ "evidence": [
+  {
+   "claim": "IPL produce e vende bulloni, tiranti, viti e barre filettate per diversi settori dalla zona industriale di Uboldo.",
+   "url": "https://www.ipl-plus.it/",
+   "quote": "IPL si occupa di produzione e vendita di bulloni, tiranti, viti e barre filettate per svariati settori applicativi. || ci trovate nella zona industriale di Uboldo, vicino all'uscita dell'autostrada."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q4_clean.json)"
+}
