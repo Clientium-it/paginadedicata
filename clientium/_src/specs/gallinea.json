@@ -1,0 +1,28 @@
+{
+ "slug": "gallinea",
+ "company": "Gallinea",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gallinea realizza tergicristalli nautici dal 1987 a Palazzolo sull'Oglio e tra i primi clienti ha avuto Azimut, Ferretti e Riva. Qui trova come lavoriamo e cosa potremmo fare per Gallinea.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gallinea.",
+ "evidence": [
+  {
+   "claim": "Gallinea realizza tergicristalli nautici dal 1987 a Palazzolo sull'Oglio e tra i primi clienti ha avuto Azimut, Ferretti e Riva.",
+   "url": "https://www.gallinea.it/it/seopagemenulabel/chi-siamo/pm-1-33",
+   "quote": "Nel 1987 Gallinea realizza la prima gamma di tergicristalli nautici conquistandosi la fiducia dei suoi primi clienti: Azimut , Ferretti e Riva . || Sede operativa Via Perrucchetti, 4 25036 Palazzolo sull'Oglio (Brescia), Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

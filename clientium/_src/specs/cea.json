@@ -1,0 +1,28 @@
+{
+ "slug": "cea",
+ "company": "CEA",
+ "first_name": "Igor",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CEA è nata nel 1988 a Fossano e produce oltre 80 attrezzature forestali, tra cui pinze, cesoie, spaccalegna, frese ceppi e caricatori. Qui trova come lavoriamo e cosa potremmo fare per CEA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CEA.",
+ "evidence": [
+  {
+   "claim": "CEA è nata nel 1988 a Fossano e produce oltre 80 attrezzature forestali, tra cui pinze, cesoie, spaccalegna, frese ceppi e caricatori.",
+   "url": "https://cea-agriforest.com/it/azienda",
+   "quote": "Con oltre 35 anni di esperienza, l'azienda ha ampliato la propria gamma fino a includere più di 80 prodotti, tra cui pinze forestali, cesoie, polipi per legna tagliata, spaccalegna, frese ceppi, caricatori || Fondata nel 1988 a Fossano, in provincia di Cuneo, la C.E.A. di Cornaglia srl ha presto fatto strada nel settore delle attrezzature forestali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

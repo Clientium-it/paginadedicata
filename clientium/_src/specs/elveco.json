@@ -1,0 +1,28 @@
+{
+ "slug": "elveco",
+ "company": "Elveco",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elveco a Monza progetta e realizza quadri elettrici, cablaggi, bordo macchina e impianti industriali, e programma PLC e sistemi SCADA. Qui trova come lavoriamo e cosa potremmo fare per Elveco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elveco.",
+ "evidence": [
+  {
+   "claim": "Elveco a Monza progetta e realizza quadri elettrici, cablaggi, bordo macchina e impianti industriali, e programma PLC e sistemi SCADA.",
+   "url": "https://elveco.it/",
+   "quote": "Progettiamo e realizziamo quadri elettrici in corrente continua e alternata, cablaggi, bordo macchina e impianti industriali. Programmiamo PLC e sistemi SCADA per garantire il massimo controllo dei processi. || UFFICI Via G. B. Stucchi, 62/4 20900 Monza"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

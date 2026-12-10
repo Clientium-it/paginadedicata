@@ -1,0 +1,28 @@
+{
+ "slug": "an-light",
+ "company": "An Light",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "An Light produce apparecchi illuminanti a LED a marchio proprio con processi produttivi completi nell'impianto di Casalmaiocco in provincia di Lodi. Qui trova come lavoriamo e cosa potremmo fare per An Light.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per An Light.",
+ "evidence": [
+  {
+   "claim": "An Light produce apparecchi illuminanti a LED a marchio proprio con processi produttivi completi nell'impianto di Casalmaiocco in provincia di Lodi.",
+   "url": "https://www.anlight.it/it/chi-siamo.php",
+   "quote": "L'azienda produce apparecchi illuminanti, prevalentemente con tecnologia LED, a marchio proprio attraverso processi produttivi completi eseguiti nell'impianto di Casalmaiocco in provincia di Lodi. || Sede Operativa: Via Parma 16 – 26831 Casalmaiocco (LO). Sede Legale: Via Aurelio Saffi 21, 20123 Milano (MI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

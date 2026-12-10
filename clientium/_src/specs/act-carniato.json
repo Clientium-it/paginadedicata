@@ -1,0 +1,28 @@
+{
+ "slug": "act-carniato",
+ "company": "ACT Carniato",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ACT Carniato progetta e realizza dal 1928 cucine artigianali su misura per il settore professionale e per quello residenziale. Qui trova come lavoriamo e cosa potremmo fare per ACT Carniato.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ACT Carniato.",
+ "evidence": [
+  {
+   "claim": "ACT Carniato progetta e realizza dal 1928 cucine artigianali su misura per il settore professionale e per quello residenziale.",
+   "url": "https://actcarniato.com/",
+   "quote": "Dal 1928, ACT Carniato progetta e realizza cucine artigianali su misura. || ACT opera nei settori professionale e residenziale, applicando lo stesso approccio su misura, orientato a prestazioni, design e durata nel tempo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

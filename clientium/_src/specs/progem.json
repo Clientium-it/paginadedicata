@@ -1,0 +1,28 @@
+{
+ "slug": "progem",
+ "company": "Progem",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Progem è fornitore Tier1 a Carmagnola e progetta, produce, assembla e collauda strutture e componenti per aerospazio e difesa. Qui trova come lavoriamo e cosa potremmo fare per Progem.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Progem.",
+ "evidence": [
+  {
+   "claim": "Progem è fornitore Tier1 a Carmagnola e progetta, produce, assembla e collauda strutture e componenti per aerospazio e difesa.",
+   "url": "https://progem.eu/company",
+   "quote": "ProgeM is a Tier1 supplier that design, produce, assemble and test aerospace and defence structures and components. || Progem Srl Via Monteu Roero 12/16 – 10022 Carmagnola (TO) || other sectors like industrial automation, automotive, agricultural, textile, nautical"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

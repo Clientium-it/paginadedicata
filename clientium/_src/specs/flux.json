@@ -1,0 +1,28 @@
+{
+ "slug": "flux",
+ "company": "Flux",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Flux produce illuminazione dal 2019 per retail, hospitality e spazi architettonici ed è collegata a una rete internazionale di oltre 550 persone. Qui trova come lavoriamo e cosa potremmo fare per Flux.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Flux.",
+ "evidence": [
+  {
+   "claim": "Flux produce illuminazione dal 2019 per retail, hospitality e spazi architettonici ed è collegata a una rete internazionale di oltre 550 persone.",
+   "url": "https://fluxitalia.com/about-us/",
+   "quote": "Established in 2019, our company is not just a lighting manufacturer || Flux is connected to an international network of over 550 people , with 7 production facilities across Italy, Germany, China and the United States, and 10 sales offices || designed to meet the evolving needs of retail, hospitality and architectural spaces"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}

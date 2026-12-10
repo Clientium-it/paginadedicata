@@ -1,0 +1,28 @@
+{
+ "slug": "ted",
+ "company": "TED",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TED assembla quadri elettrici per l'automazione industriale e realizza anche impianti a bordo macchina con personale specializzato. Qui trova come lavoriamo e cosa potremmo fare per TED.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TED.",
+ "evidence": [
+  {
+   "claim": "TED assembla quadri elettrici per l'automazione industriale e realizza anche impianti a bordo macchina con personale specializzato.",
+   "url": "https://tedsrl.it/",
+   "quote": "TED assembla quadri elettrici per l’automazione industriale, si avvale di personale specializzato in grado anche di realizzare impianti a bordo macchina."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q5_clean.json)"
+}
