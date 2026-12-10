@@ -1,0 +1,18 @@
+{
+ "slug": "eurotherm-s-p-a",
+ "company": "Eurotherm",
+ "first": "Paolo",
+ "fact": "Eurotherm produce internamente impianti di verniciatura industriale",
+ "idea": "Immagino che quando un cliente chiede di verniciare un pezzo nuovo su un impianto già installato, adattare il software passi da uno o due specialisti, e che nel frattempo la linea resti ferma.",
+ "evidence": [
+  {
+   "url": "https://eurotherm.eu/en/about-us/",
+   "quote": "Today 95 people work at the Volpiano (TO) headquarters, employed in the various business units and organized into teams for in-house production of Eurotherm industrial painting systems."
+  },
+  {
+   "url": "https://eurotherm.eu/en/",
+   "quote": "We design innovative solutions that integrate Industry 4.0 technologies, contribute to energy savings, and ensure high operational flexibility and profitability of the systems."
+  }
+ ],
+ "checked": "2026-12-10 VPS playwright verbatim check (ms_pages_request_dwms5)"
+}
