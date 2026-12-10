@@ -1,0 +1,28 @@
+{
+ "slug": "brianpack",
+ "company": "Brianpack",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Brianpack è nata nel 1988 e produce maniglie in carta, plastica e tessuto per scatole in cartone teso e ondulato, con sede a Lissone. Qui trova come lavoriamo e cosa potremmo fare per Brianpack.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Brianpack.",
+ "evidence": [
+  {
+   "claim": "Brianpack è nata nel 1988 e produce maniglie in carta, plastica e tessuto per scatole in cartone teso e ondulato, con sede a Lissone.",
+   "url": "https://www.brianpack.it/chi-siamo",
+   "quote": "Nata nel 1988, Brianpack è oggi un’azienda solida e innovativa, specializzata nella produzione di maniglie in carta, plastica e tessuto per scatole in cartone teso e ondulato. || Sede legale, operativa e amministrativa: Via Leonardo da Vinci 49-51 20851 Lissone (MB) Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q2_clean.json)"
+}

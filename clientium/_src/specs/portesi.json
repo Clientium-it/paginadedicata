@@ -1,0 +1,28 @@
+{
+ "slug": "portesi",
+ "company": "Portesi",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Portesi è nel settore del legno dal 1951 e a Gavardo produce e posa strutture e coperture in legno. Qui trova come lavoriamo e cosa potremmo fare per Portesi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Portesi.",
+ "evidence": [
+  {
+   "claim": "Portesi è nel settore del legno dal 1951 e a Gavardo produce e posa strutture e coperture in legno.",
+   "url": "http://www.portesi.com/chi-siamo/",
+   "quote": "azienda presente nel settore del legno dal 1951, si è specializzata nella produzione e posa di strutture e coperture in legno. || Portesi S.r.l. Via Giovanni Quarena, 205 - 25085 Gavardo (Bs)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q2_clean.json)"
+}
