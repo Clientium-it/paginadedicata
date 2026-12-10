@@ -1,0 +1,28 @@
+{
+ "slug": "ripani-2",
+ "company": "Ripani",
+ "first_name": "Gabriella",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ripani è certificata ISO 9001 dal 2000, è presente in oltre 300 negozi all'estero e partecipa alle fiere internazionali in Europa e Asia. Qui trova come lavoriamo e cosa potremmo fare per Ripani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ripani.",
+ "evidence": [
+  {
+   "claim": "Ripani è certificata ISO 9001 dal 2000, è presente in oltre 300 negozi all'estero e partecipa alle fiere internazionali in Europa e Asia.",
+   "url": "https://www.ripani.com/en/about-us",
+   "quote": "Since 2000, Ripani has consistently maintained ISO 9001 certification || Ripani is present abroad in more than 300 stores thanks to its collaboration with prestigious showrooms, distributors and chain stores around the World. || The company also constantly participates in major international trade fairs in Europe and Asia to present new collections to distributors and retailers"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}

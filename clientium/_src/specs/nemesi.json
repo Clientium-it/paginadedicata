@@ -1,0 +1,28 @@
+{
+ "slug": "nemesi",
+ "company": "Nemesi",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nemesi sviluppa e produce solette per calzature di alta moda a San Pietro di Stra. Qui trova come lavoriamo e cosa potremmo fare per Nemesi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nemesi.",
+ "evidence": [
+  {
+   "claim": "Nemesi sviluppa e produce solette per calzature di alta moda a San Pietro di Stra.",
+   "url": "https://nemesisrl.org/",
+   "quote": "Sviluppo e produzione di solette per calzature di alta moda Sede Via Brenton 2 int.1 30039 San Pietro di Stra (VE) Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "albini-4",
+ "company": "Albini",
+ "first_name": "Giulia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Albini fornisce tessuti al taglio a sarti e camiciai in oltre 80 paesi, con consegna in 24/48 ore e una sede a New York. Qui trova come lavoriamo e cosa potremmo fare per Albini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Albini.",
+ "evidence": [
+  {
+   "claim": "Albini fornisce tessuti al taglio a sarti e camiciai in oltre 80 paesi, con consegna in 24/48 ore e una sede a New York.",
+   "url": "https://www.albinigroup.com/",
+   "quote": "Il servizio al taglio è disponibile in oltre 80 paesi grazie anche alla nostra piattaforma digitale di e-commerce che consente ai clienti di effettuare gli ordini online. I tessuti vengono consegnati in 24/48 ore dalla richiesta || Albini USA Corporation Regione 260 West 39th Street, Suite 1801, New York, NY, 10018 || Il nostro esclusivo servizio di tessuti al taglio offre una vasta selezione di tessuti ai migliori sarti e camiciai in Italia e nel mondo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}

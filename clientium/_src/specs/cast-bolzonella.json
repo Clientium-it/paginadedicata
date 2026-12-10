@@ -1,0 +1,28 @@
+{
+ "slug": "cast-bolzonella",
+ "company": "Cast Bolzonella",
+ "first_name": "Denis",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cast Bolzonella produce da oltre 50 anni abiti professionali e divise eleganti, con sedi commerciali a Milano, Torino, Roma e Padova. Qui trova come lavoriamo e cosa potremmo fare per Cast Bolzonella.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cast Bolzonella.",
+ "evidence": [
+  {
+   "claim": "Cast Bolzonella produce da oltre 50 anni abiti professionali e divise eleganti, con sedi commerciali a Milano, Torino, Roma e Padova.",
+   "url": "https://www.castbolzonella.it/",
+   "quote": "Oltre 50 anni di esperienza nella produzione di abiti per uso professionale e divise eleganti ci hanno insegnato che i nostri clienti meritano attenzione, serietà e professionalità. || Le nostre sedi commerciali in Italia si trovano a Milano, Torino, Roma e Padova || Che sia una fabbrica di componenti meccaniche, un laboratorio chimico all’avanguardia o un rinomato centro convegni"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}

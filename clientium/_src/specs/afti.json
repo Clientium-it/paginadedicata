@@ -1,0 +1,28 @@
+{
+ "slug": "afti",
+ "company": "Afti",
+ "first_name": "Ambrogio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Afti produce dal 1943 abbigliamento da lavoro professionale personalizzato a Magnago, in provincia di Milano. Qui trova come lavoriamo e cosa potremmo fare per Afti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Afti.",
+ "evidence": [
+  {
+   "claim": "Afti produce dal 1943 abbigliamento da lavoro professionale personalizzato a Magnago, in provincia di Milano.",
+   "url": "https://www.afti.it/",
+   "quote": "Afti è dal 1943 leader nella produzione di abbigliamento da lavoro professionale personalizzato. || AFTI S.p.a. Forniture Industriali Via P.F. Calvi, 34/36 20020 Magnago (MI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q1_clean.json)"
+}
