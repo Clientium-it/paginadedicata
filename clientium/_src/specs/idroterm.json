@@ -1,0 +1,28 @@
+{
+ "slug": "idroterm",
+ "company": "Idroterm",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Idroterm nasce nel 1973 e dagli anni '80 produce sistemi di riscaldamento, irrigazione, vagliatura e risparmio energetico per colture protette. Qui trova come lavoriamo e cosa potremmo fare per Idroterm.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Idroterm.",
+ "evidence": [
+  {
+   "claim": "Idroterm nasce nel 1973 e dagli anni '80 produce sistemi di riscaldamento, irrigazione, vagliatura e risparmio energetico per colture protette.",
+   "url": "http://www.idrotermserre.com/chi-siamo/",
+   "quote": "Idroterm nasce nel 1973 come azienda di idraulica civile. All’inizio degli anni ’80 l’azienda decide di concentrare la propria produzione su sistemi per colture protette come riscaldamento, irrigazione, vagliatura e risparmio energetico."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q4_clean.json)"
+}

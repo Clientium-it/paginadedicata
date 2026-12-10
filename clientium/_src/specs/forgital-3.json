@@ -1,0 +1,28 @@
+{
+ "slug": "forgital-3",
+ "company": "Forgital",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Forgital produce anelli laminati senza saldatura e moduli fan per motori aeronautici, spazio, difesa, oil and gas ed energia, con siti in Italia, Francia e USA. Qui trova come lavoriamo e cosa potremmo fare per Forgital.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Forgital.",
+ "evidence": [
+  {
+   "claim": "Forgital produce anelli laminati senza saldatura e moduli fan per motori aeronautici, spazio, difesa, oil and gas ed energia, con siti in Italia, Francia e USA.",
+   "url": "https://www.forgital.com/about-us/",
+   "quote": "Forgital is a leading, vertically integrated Group focused on the manufacturing of seamless rolled rings in rectangular or profiled sections, as well as assembled fan modules, covering the largest range of sizes. || Forgital Italy Forgital France - Hautmont site Forgital France - Le Chambon-Feugerolles site Forgital USA RTM Breda Fly || Aero Engine Space Defence General Mechanics Oil & Gas Power Generation Transmission"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q4_clean.json)"
+}

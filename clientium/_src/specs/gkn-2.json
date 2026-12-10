@@ -1,0 +1,28 @@
+{
+ "slug": "gkn-2",
+ "company": "GKN",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GKN produce componenti in metallo di precisione con metallurgia delle polveri, metal injection molding e additive manufacturing per automotive, energia, medicale e aerospazio. Qui trova come lavoriamo e cosa potremmo fare per GKN.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GKN.",
+ "evidence": [
+  {
+   "claim": "GKN produce componenti in metallo di precisione con metallurgia delle polveri, metal injection molding e additive manufacturing per automotive, energia, medicale e aerospazio.",
+   "url": "https://www.gknpm.com/en/about-us/our-businesses/",
+   "quote": "Our precision-engineered metal components are manufactured using advanced technologies, including conventional powder metallurgy, metal injection molding, and additive manufacturing. || Having global locations means we can support our customers worldwide. || Industries Close Industries Automotive Industrial Consumer Goods & Electronics Energy Food & Beverage Medical & Life Sciences Aerospace & Defense Marine"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q4_clean.json)"
+}

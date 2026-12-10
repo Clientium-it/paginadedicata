@@ -1,0 +1,28 @@
+{
+ "slug": "trivium",
+ "company": "Trivium",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Trivium produce imballaggi in metallo come bottiglie filettate, aerosol e lattine per bevande, caffè e cibo in acciaio, banda stagnata e alluminio. Qui trova come lavoriamo e cosa potremmo fare per Trivium.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trivium.",
+ "evidence": [
+  {
+   "claim": "Trivium produce imballaggi in metallo come bottiglie filettate, aerosol e lattine per bevande, caffè e cibo in acciaio, banda stagnata e alluminio.",
+   "url": "https://www.triviumpackaging.com/",
+   "quote": "Trivium produces a wide variety of metal packaging across different industries. Our product categories include threaded bottles, aerosols, beverage containers, food cans, and other packaging created from steel, tinplate and aluminum. || Food Seafood, vegetables and other wet and dry food products Beverages Water, soft drinks, beers, wines and spirits Coffee Ready-to-drink coffee, as well as instant, ground and coffee beans"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q4_clean.json)"
+}

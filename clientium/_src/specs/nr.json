@@ -1,0 +1,28 @@
+{
+ "slug": "nr",
+ "company": "NR",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "NR produce in Italia parti di montaggio per cilindri pneumatici e le commercializza anche da New York e dal centro logistico di Dayton. Qui trova come lavoriamo e cosa potremmo fare per NR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per NR.",
+ "evidence": [
+  {
+   "claim": "NR produce in Italia parti di montaggio per cilindri pneumatici e le commercializza anche da New York e dal centro logistico di Dayton.",
+   "url": "https://www.nrnisoli.com/azienda/",
+   "quote": "NR esporta in tutto il mondo, grazie a partnership con i più grandi produttori mondiali di cilindri pneumatici. || NR apre uffici a New York e un centro logistico a Dayton (OH) per commercializzare le parti di montaggio per cilindri pneumatici prodotte in Italia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q4_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "duedi",
+ "company": "Duedi",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Duedi è un'officina meccanica di precisione nata nel 1985 nel Nord Est e oggi lavora in due complessi di proprietà su 6000 mq. Qui trova come lavoriamo e cosa potremmo fare per Duedi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Duedi.",
+ "evidence": [
+  {
+   "claim": "Duedi è un'officina meccanica di precisione nata nel 1985 nel Nord Est e oggi lavora in due complessi di proprietà su 6000 mq.",
+   "url": "https://www.offmeccduedi.it/azienda",
+   "quote": "La DUEDI nasce nel 1985 come officina meccanica di precisione situata nel Nord-Est Italia. Oggi l’azienda si sviluppa in due complessi industriali di proprietà su un’ area complessiva di 6000 mq di cui 4000 mq coperti. || due complessi industriali di proprietà su un’ area complessiva di 6000 mq di cui 4000 mq coperti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q4_clean.json)"
+}
