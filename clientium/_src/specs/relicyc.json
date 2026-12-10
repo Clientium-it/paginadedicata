@@ -1,0 +1,28 @@
+{
+ "slug": "relicyc",
+ "company": "Relicyc",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Relicyc produce pallet ricavati al 100% dal riciclo di materie plastiche e legno. Qui trova come lavoriamo e cosa potremmo fare per Relicyc.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Relicyc.",
+ "evidence": [
+  {
+   "claim": "Relicyc produce pallet ricavati al 100% dal riciclo di materie plastiche e legno.",
+   "url": "https://www.relicyc.com/it/",
+   "quote": "Relicyc è un’azienda attiva nella produzione di pallet derivanti al 100% dal riciclo di materie plastiche e legno"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q2_clean.json)"
+}

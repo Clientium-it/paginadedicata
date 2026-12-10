@@ -1,0 +1,28 @@
+{
+ "slug": "dani-2",
+ "company": "Dani",
+ "first_name": "Umberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dani produce pelli dal 1950 per automotive, casa e moda con stabilimenti di taglio e cucito anche in Tunisia e Slovenia. Qui trova come lavoriamo e cosa potremmo fare per Dani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dani.",
+ "evidence": [
+  {
+   "claim": "Dani produce pelli dal 1950 per automotive, casa e moda con stabilimenti di taglio e cucito anche in Tunisia e Slovenia.",
+   "url": "https://www.gruppodani.com/it/chi-siamo",
+   "quote": "Dal 1950 DANI produce pelli, facendo della sostenibilità il suo principio guida. Con le due Business Unit, DANI Automotive e DANI Home Style and Fashion, l’azienda soddisfa le esigenze di moltissimi settori. || Un percorso di crescita costante che porta in Tunisia e Slovenia dove vengono inaugurati due stabilimenti specializzati nel taglio e cucito delle pelli per i settori automotive e arredamento/contract."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q2_clean.json)"
+}
