@@ -1,0 +1,28 @@
+{
+ "slug": "victoria",
+ "company": "Victoria",
+ "first_name": "Sandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Conceria Victoria produce dal 1988 vitelli di alta gamma per le griffe del lusso, con 30 persone e 300.000 metri quadrati l'anno. Qui trova come lavoriamo e cosa potremmo fare per Victoria.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Victoria.",
+ "evidence": [
+  {
+   "claim": "Conceria Victoria produce dal 1988 vitelli di alta gamma per le griffe del lusso, con 30 persone e 300.000 metri quadrati l'anno.",
+   "url": "https://conceriavictoria.it/",
+   "quote": "Dal 1988 progettiamo e produciamo pellami di alta gamma per i principali brand del lusso || l nostro stabilimento produttivo si estende su una superficie di 5000 metri quadrati, accoglie un organico di 30 persone e produce attualmente 300.000 metri quadrati di vitelli all’anno || Oggi i nostri interlocutori principali sono le grandi griffe del lusso che firmano calzature e accessori in pelle."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q1_clean.json)"
+}

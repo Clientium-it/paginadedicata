@@ -1,0 +1,28 @@
+{
+ "slug": "artigiani-veneziani",
+ "company": "Artigiani Veneziani",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Artigiani Veneziani produce borse di lusso per grandi firme da oltre cinquant'anni e ha uno stabilimento in Slovenia. Qui trova come lavoriamo e cosa potremmo fare per Artigiani Veneziani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Artigiani Veneziani.",
+ "evidence": [
+  {
+   "claim": "Artigiani Veneziani produce borse di lusso per grandi firme da oltre cinquant'anni e ha uno stabilimento in Slovenia.",
+   "url": "https://www.artigianiveneziani.it/chi-siamo/",
+   "quote": "nella produzione di borse di lusso. Con oltre cinquant’anni di esperienza, la cura dei dettagli e gli alti standard qualitativi raccontano lo stile unico delle grandi firme per cui lavora. || Artigiani Veneziani assorbe un laboratorio di pelletteria in Slovenia trasformandolo in uno stabilimento all’avanguardia con personale formato direttamente in azienda. || raccontano lo stile unico delle grandi firme per cui lavora"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q1_clean.json)"
+}

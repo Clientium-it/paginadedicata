@@ -1,0 +1,28 @@
+{
+ "slug": "la-manuelita",
+ "company": "La Manuelita",
+ "first_name": "Giordano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Manuelita produce calzature di lusso per altri brand e per l'industria calzaturiera, dando lavoro a 65 persone. Qui trova come lavoriamo e cosa potremmo fare per La Manuelita.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Manuelita.",
+ "evidence": [
+  {
+   "claim": "La Manuelita produce calzature di lusso per altri brand e per l'industria calzaturiera, dando lavoro a 65 persone.",
+   "url": "https://manuelitaitaly.com/it/chi-siamo/",
+   "quote": "La Manuelita riesce così ad emergere nel segmento delle calzature di lusso ed è in grado di dedicarsi alla produzione per altri Brand || attualmente, garantisce occupazione a 65 persone || si rivolge quotidianamente ai Brand e all’industria del mondo calzaturiero."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q1_clean.json)"
+}

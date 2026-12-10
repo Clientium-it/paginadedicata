@@ -1,0 +1,28 @@
+{
+ "slug": "casadei",
+ "company": "Casadei",
+ "first_name": "Arianna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Casadei è nata nel 1958 in un piccolo laboratorio a San Mauro Pascoli e poi ha esportato in Germania, Stati Uniti e Giappone. Qui trova come lavoriamo e cosa potremmo fare per Casadei.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Casadei.",
+ "evidence": [
+  {
+   "claim": "Casadei è nata nel 1958 in un piccolo laboratorio a San Mauro Pascoli e poi ha esportato in Germania, Stati Uniti e Giappone.",
+   "url": "https://www.casadei.com/en-de/heritage/",
+   "quote": "Casadei was founded in 1958, in a small workshop in San Mauro Pascoli, where Quinto and Flora Casadei created the first collection of sandals designed for tourists holidaying on the Italian Riviera. || In just ten years, the workshop was transformed into a small, highly specialized footwear business which exported its products to Germany and the USA, later in Japan."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q1_clean.json)"
+}
