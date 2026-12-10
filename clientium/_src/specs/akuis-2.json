@@ -1,0 +1,28 @@
+{
+ "slug": "akuis-2",
+ "company": "Akuis",
+ "first_name": "Mattia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Akuis ha sede a Tolmezzo e propone Stadia Quattro per il training professionale, pensata per studi di personal training e centri estetici. Qui trova come lavoriamo e cosa potremmo fare per Akuis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Akuis.",
+ "evidence": [
+  {
+   "claim": "Akuis ha sede a Tolmezzo e propone Stadia Quattro per il training professionale, pensata per studi di personal training e centri estetici.",
+   "url": "https://akuis.tech/products/stadia-quattro",
+   "quote": "Stadia Quattro is the new frontier of professional training, designed to deliver maximum results and unparalleled versatility. || AKUIS srl - Advanced Kinetic User Interaction Systems Via Aita Menotti, 2, 33028 Tolmezzo (UD), Italy || ideal for personal training studios and beauty centers seeking a technologically advanced positioning"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

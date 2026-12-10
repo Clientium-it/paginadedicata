@@ -1,0 +1,28 @@
+{
+ "slug": "westport",
+ "company": "Westport",
+ "first_name": "Frank",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Westport fornisce sistemi e componenti per GPL, metano, GNL e idrogeno a costruttori e aftermarket, con sede a Cherasco e stabilimenti a Brescia e Cesena. Qui trova come lavoriamo e cosa potremmo fare per Westport.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Westport.",
+ "evidence": [
+  {
+   "claim": "Westport fornisce sistemi e componenti per GPL, metano, GNL e idrogeno a costruttori e aftermarket, con sede a Cherasco e stabilimenti a Brescia e Cesena.",
+   "url": "https://wfsinc.com/about-wfs/",
+   "quote": "The company provides advanced systems and components for LPG, CNG, LNG, and H2 to OEMs (Original Equipment Manufacturers), D-OEMs (delayed OEMs), and the aftermarket sector worldwide. || Westport Fuel Systems’ headquarters are located in Cherasco (Cuneo), Italy, and the company has offices and manufacturing facilities in Brescia (IT), Cesena (IT), Slupsk (PL), Eindhoven (NL), and Buenos Aires (ARG). || The company provides advanced systems and components for LPG, CNG, LNG, and H2 to OEMs (Original Equipment Manufacturers), D-OEMs (delayed OEMs), and the aftermarket sector worldwide."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

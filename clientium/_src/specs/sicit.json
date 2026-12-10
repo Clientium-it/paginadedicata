@@ -1,0 +1,28 @@
+{
+ "slug": "sicit",
+ "company": "Sicit",
+ "first_name": "Cesare",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sicit produce crociere cardaniche dal 1953 e lavora come fornitore OEM per clienti come AGCO, DANA, CNH e IVECO, oltre che per ricambisti e società di service. Qui trova come lavoriamo e cosa potremmo fare per Sicit.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sicit.",
+ "evidence": [
+  {
+   "claim": "Sicit produce crociere cardaniche dal 1953 e lavora come fornitore OEM per clienti come AGCO, DANA, CNH e IVECO, oltre che per ricambisti e società di service.",
+   "url": "https://www.sicit.it/azienda/",
+   "quote": "Sicit inizia la sua attività artigianale nel 1953 , come officina di produzione di crociere cardaniche . || Sicit sa rispondere con prontezza, tanto da essere a fianco di clienti prestigiosi come AGCO, DANA, CNH, IVECO, NAF, come fornitore OEM (primo impianto). || Oggi Sicit è uno dei più qualificati partner a livello mondiale per le aziende di ricambistica e per le società di service, sia per applicazioni automotive che industriali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

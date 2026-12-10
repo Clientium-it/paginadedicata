@@ -1,0 +1,28 @@
+{
+ "slug": "iron-2",
+ "company": "Iron",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Iron nasce nel 1987 producendo dispositivi di protezione individuale e accessori per la saldatura e nel 2013 apre un punto vendita con servizio di personalizzazione. Qui trova come lavoriamo e cosa potremmo fare per Iron.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Iron.",
+ "evidence": [
+  {
+   "claim": "Iron nasce nel 1987 producendo dispositivi di protezione individuale e accessori per la saldatura e nel 2013 apre un punto vendita con servizio di personalizzazione.",
+   "url": "https://antinfortunisticairon.com/iron-s-r-l/azienda/chi-siamo",
+   "quote": "Iron s.r.l è stata fondata nel 1987 come produttore di dispositivi di protezione individuali ed accessori per la saldatura. Nel 2013 la società Iron apre il suo punto vendita di articoli di protezione e abbigliamento professionale con servizio di personalizzazione. || Attualmente la produzione, il magazzino e il punto vendita sono dislocati a S.Martino Buon Albergo (Verona) in Viale del Lavoro 15/L."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

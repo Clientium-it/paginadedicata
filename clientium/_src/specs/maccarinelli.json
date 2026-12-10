@@ -1,0 +1,28 @@
+{
+ "slug": "maccarinelli",
+ "company": "Maccarinelli",
+ "first_name": "Danilo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Maccarinelli in 60 anni di attività a Paitone ha prodotto oltre 2000 autonegozi. Qui trova come lavoriamo e cosa potremmo fare per Maccarinelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Maccarinelli.",
+ "evidence": [
+  {
+   "claim": "Maccarinelli in 60 anni di attività a Paitone ha prodotto oltre 2000 autonegozi.",
+   "url": "https://maccarinelli.it/maccarinelli.php",
+   "quote": "Ha creato nel corso di 60 anni di attività un autonegozio che è ormai considerato simbolo di una filosofia di lavoro, sono infatti ormai oltre 2000 gli autonegozi prodotti. || Maccarinelli Luciano & F.lli srl 25080 Paitone (Brescia) Via Schiave 5 Zona Industriale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

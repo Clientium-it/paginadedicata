@@ -1,0 +1,28 @@
+{
+ "slug": "sisa",
+ "company": "SISA",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SISA progetta, realizza e distribuisce dispositivi per tutelare chi lavora in ambienti con rischio di caduta dall'alto. Qui trova come lavoriamo e cosa potremmo fare per SISA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SISA.",
+ "evidence": [
+  {
+   "claim": "SISA progetta, realizza e distribuisce dispositivi per tutelare chi lavora in ambienti con rischio di caduta dall'alto.",
+   "url": "https://sisa-srl.com/azienda",
+   "quote": "SISA ® è un'azienda specialista della sicurezza che si occupa della progettazione, realizzazione e distribuzione di dispositivi per la tutela della salute e della vita dei lavoratori che operano in ambienti con rischi di caduta dall'alto."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}

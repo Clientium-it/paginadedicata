@@ -1,0 +1,28 @@
+{
+ "slug": "trasmec-4",
+ "company": "Trasmec",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Trasmec costruisce giunti cardanici per veicoli privati, commerciali e speciali e trasmissioni industriali in un nuovo sito di quasi 5000 mq. Qui trova come lavoriamo e cosa potremmo fare per Trasmec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trasmec.",
+ "evidence": [
+  {
+   "claim": "Trasmec costruisce giunti cardanici per veicoli privati, commerciali e speciali e trasmissioni industriali in un nuovo sito di quasi 5000 mq.",
+   "url": "https://www.trasmec.net/",
+   "quote": "Trasmec Srl costruisce giunti cardanici per veicoli ad uso privato, commerciale e speciale; realizza inoltre trasmissioni meccaniche per uso industriale. Nata nel 1988 come officina meccanica || Il nuovo sito produttivo si sviluppa su un’area di quasi 5000 mq dei quali 3.000 mq sono adibiti ai reparti produttivi e di stoccaggio"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl5a_q6_clean.json)"
+}
