@@ -1,0 +1,15 @@
+{
+ "slug": "agi",
+ "company": "Agi",
+ "full_name": "Rita",
+ "cover_note": "Agi ha una rete di corrispondenti locali in paesi come Turchia, Iran, Vietnam, Congo, Nigeria e Kazakistan.",
+ "idea": "Per la rete di corrispondenti locali tra Turchia, Iran, Vietnam, Congo, Nigeria e Kazakistan possiamo realizzare interviste ai corrispondenti e video di brand sul lavoro redazionale.",
+ "evidence": [
+  {
+   "claim": "Agi ha una rete di corrispondenti locali in paesi come Turchia, Iran, Vietnam, Congo, Nigeria e Kazakistan.",
+   "url": "https://www.agi.it/info/la-nostra-storia/",
+   "quote": "Agi ha steso un rete di corrispondenti (quasi sempre giornalisti locali) che sono in grado di apportare un valore aggiunto alle informazioni provenienti da quei Paesi (Turchia, Iran, Vietnam, Congo, Nigeria, Kazakistan, ecc."
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

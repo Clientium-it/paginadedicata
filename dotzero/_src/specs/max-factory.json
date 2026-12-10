@@ -1,0 +1,20 @@
+{
+ "slug": "max-factory",
+ "company": "Max Factory",
+ "full_name": "Elena",
+ "cover_note": "Max Factory vende abbigliamento, casalinghi, giocattoli, articoli per animali e bricolage in 45 negozi distribuiti in 8 regioni italiane.",
+ "idea": "Per i negozi di abbigliamento, casalinghi, giocattoli, articoli per animali e bricolage nelle otto regioni possiamo realizzare video di prodotto e reel brevi per ogni reparto.",
+ "evidence": [
+  {
+   "claim": "Max Factory vende abbigliamento, casalinghi, giocattoli, articoli per animali e bricolage in 45 negozi distribuiti in 8 regioni italiane.",
+   "url": "https://maxfactory.eu/chi-siamo/",
+   "quote": "abbigliamento uomo, donna e bambino, asian food, casalinghi e articoli per la cucina, decorazione e tessile per la casa, cartoleria, pet, giocattoli e bricolage"
+  },
+  {
+   "claim": "Max Factory vende abbigliamento, casalinghi, giocattoli, articoli per animali e bricolage in 45 negozi distribuiti in 8 regioni italiane.",
+   "url": "https://maxfactory.eu/chi-siamo/",
+   "quote": "abbiamo portato la nostra offerta in 8 regioni italiane (Piemonte, Lombardia, Liguria, Trentino Alto Adige, Vento, Toscana, Emilia Romagna, Lazio) con 45 store"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

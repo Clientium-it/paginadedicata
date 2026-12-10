@@ -1,0 +1,25 @@
+{
+ "slug": "myfamily-2",
+ "company": "MyFamily",
+ "full_name": "Stefania",
+ "cover_note": "MyFamily ha 15 reparti interni con 150 persone ed è presente in 109 paesi, con sedi dirette negli Stati Uniti e in Brasile.",
+ "idea": "Per le persone dei reparti interni e per i clienti presenti in tanti paesi possiamo realizzare interviste, un video di brand e contenuti brevi con sottotitoli in più lingue.",
+ "evidence": [
+  {
+   "claim": "MyFamily ha 15 reparti interni con 150 persone ed è presente in 109 paesi, con sedi dirette negli Stati Uniti e in Brasile.",
+   "url": "https://www.myfamily.it/pages/company-tour",
+   "quote": "Oggi i nostri 15 reparti interni sono vere “ aziende nell'azienda ” con 150 persone che lavorano in sinergia e possono contare sull'efficienza di un parco macchine di ultimissima generazione."
+  },
+  {
+   "claim": "MyFamily ha 15 reparti interni con 150 persone ed è presente in 109 paesi, con sedi dirette negli Stati Uniti e in Brasile.",
+   "url": "https://www.myfamily.it/pages/la-nostra-storia",
+   "quote": "Presenza globale 109 Paesi nel mondo Rete specializzata Oltre 20k pet shop partner Filiali internazionali Sedi dirette in USA e Brasile"
+  },
+  {
+   "claim": "MyFamily ha 15 reparti interni con 150 persone ed è presente in 109 paesi, con sedi dirette negli Stati Uniti e in Brasile.",
+   "url": "https://www.myfamily.it/pages/la-nostra-storia",
+   "quote": "Rete specializzata Oltre 20k pet shop partner"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "tas-2",
+ "company": "TAS",
+ "full_name": "Fabio",
+ "cover_note": "TAS sviluppa software per pagamenti e servizi finanziari usato da grandi banche commerciali e centrali e dai principali centri finanziari europei.",
+ "idea": "Per il software dedicato a pagamenti e servizi finanziari usato da banche e centri finanziari europei possiamo realizzare video dimostrativi in motion design e interviste ai clienti, con sottotitoli.",
+ "evidence": [
+  {
+   "claim": "TAS sviluppa software per pagamenti e servizi finanziari usato da grandi banche commerciali e centrali e dai principali centri finanziari europei.",
+   "url": "https://www.tasgroup.eu/company/about-us/",
+   "quote": "TAS is a Fintech specialising in innovative software solutions for payments and financial services . For over 40 years we have been designing customised , reliable and scalable solutions enabling our customers to master evolution of the payments ecosystem."
+  },
+  {
+   "claim": "TAS sviluppa software per pagamenti e servizi finanziari usato da grandi banche commerciali e centrali e dai principali centri finanziari europei.",
+   "url": "https://www.tasgroup.eu/company/about-us/",
+   "quote": "TAS serves major commercial and central banks , the main European Financial Services centres and several of the main Global Fortune 500 broker dealers"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

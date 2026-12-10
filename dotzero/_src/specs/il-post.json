@@ -1,0 +1,15 @@
+{
+ "slug": "il-post",
+ "company": "Il Post",
+ "full_name": "Giulia",
+ "cover_note": "Il Post è un giornale online registrato come testata giornalistica.",
+ "idea": "Per la vostra testata online possiamo realizzare video esplicativi in motion design, reel e short che portano le notizie sui social, con sottotitoli per la visione senza audio.",
+ "evidence": [
+  {
+   "claim": "Il Post è un giornale online registrato come testata giornalistica.",
+   "url": "https://www.ilpost.it:443/chi-siamo/",
+   "quote": "Il Post - testata giornalistica n. 419 del 28 settembre 2009 Il Post è un giornale online pubblicato dal 19 aprile 2010"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

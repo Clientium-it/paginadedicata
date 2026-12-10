@@ -1,0 +1,20 @@
+{
+ "slug": "takeda-3",
+ "company": "Takeda",
+ "full_name": "Riccardo",
+ "cover_note": "Takeda è un'azienda biofarmaceutica globale guidata dalla ricerca e sviluppo, nata in Giappone.",
+ "idea": "Per un'azienda biofarmaceutica guidata dalla ricerca e sviluppo possiamo realizzare video esplicativi in motion design e interviste ai ricercatori, con sottotitoli in più lingue.",
+ "evidence": [
+  {
+   "claim": "Takeda è un'azienda biofarmaceutica globale guidata dalla ricerca e sviluppo, nata in Giappone.",
+   "url": "https://www.takeda.com/about/our-company/",
+   "quote": "Takeda is unlocking a new era of impact guided by a storied history of transformation and values-driven performance that has defined us for more than two centuries since our founding in Japan in 1781."
+  },
+  {
+   "claim": "Takeda è un'azienda biofarmaceutica globale guidata dalla ricerca e sviluppo, nata in Giappone.",
+   "url": "https://www.takeda.com/about/our-company/",
+   "quote": "We are a global R&D-driven biopharmaceutical company united in our purpose to create better health for people and a brighter future for the world."
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

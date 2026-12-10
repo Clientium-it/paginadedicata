@@ -1,0 +1,20 @@
+{
+ "slug": "tarros",
+ "company": "Tarros",
+ "full_name": "Mauro",
+ "cover_note": "Tarros con 750 dipendenti e una flotta di 16 navi collega 31 porti in 16 paesi del Mediterraneo.",
+ "idea": "Per la flotta di navi che collega i porti del Mediterraneo possiamo realizzare riprese a bordo e nei porti, un video di brand e video esplicativi sulle rotte.",
+ "evidence": [
+  {
+   "claim": "Tarros con 750 dipendenti e una flotta di 16 navi collega 31 porti in 16 paesi del Mediterraneo.",
+   "url": "https://www.tarros.it/",
+   "quote": "Tarros Group thanks to the efforts/work of 750 employees, connects the different part of the Mediterranean Sea, 16 countries, 31 ports and over 500 million people"
+  },
+  {
+   "claim": "Tarros con 750 dipendenti e una flotta di 16 navi collega 31 porti in 16 paesi del Mediterraneo.",
+   "url": "https://www.tarros.it/the-group/history/",
+   "quote": "Nowadays our fleet is made up of 16 ships sailing all over the mediterranean sea"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

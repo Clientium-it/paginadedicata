@@ -1,0 +1,20 @@
+{
+ "slug": "pagopa-2",
+ "company": "PagoPA",
+ "full_name": "Francesca",
+ "cover_note": "PagoPA, con sede a Roma, permette alle Pubbliche Amministrazioni di gestire gli incassi in modo centralizzato con rendicontazione e riconciliazione automatiche.",
+ "idea": "Per la gestione centralizzata degli incassi delle Pubbliche Amministrazioni con rendicontazione e riconciliazione automatiche possiamo realizzare video esplicativi in motion design e interviste agli enti utilizzatori.",
+ "evidence": [
+  {
+   "claim": "PagoPA, con sede a Roma, permette alle Pubbliche Amministrazioni di gestire gli incassi in modo centralizzato con rendicontazione e riconciliazione automatiche.",
+   "url": "https://www.pagopa.gov.it/",
+   "quote": "pagoPA permette alle Pubbliche Amministrazioni di gestire gli incassi in modo centralizzato, offrendo servizi automatici di rendicontazione e riconciliazione con un significativo risparmio nei costi di gestione"
+  },
+  {
+   "claim": "PagoPA, con sede a Roma, permette alle Pubbliche Amministrazioni di gestire gli incassi in modo centralizzato con rendicontazione e riconciliazione automatiche.",
+   "url": "https://www.pagopa.gov.it/",
+   "quote": "sede legale in Roma, Piazza Colonna 370, CAP 00187"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

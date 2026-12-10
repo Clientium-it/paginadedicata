@@ -1,0 +1,20 @@
+{
+ "slug": "cadf",
+ "company": "CADF",
+ "full_name": "Elèna",
+ "cover_note": "CADF gestisce il servizio idrico integrato in 11 Comuni del basso Ferrarese, con acquedotti e fognature per 69.063 utenze.",
+ "idea": "Per il servizio idrico integrato nei Comuni del basso Ferrarese possiamo realizzare video chiari per i cittadini, motion design su acquedotti e fognature e riprese sugli impianti.",
+ "evidence": [
+  {
+   "claim": "CADF gestisce il servizio idrico integrato in 11 Comuni del basso Ferrarese, con acquedotti e fognature per 69.063 utenze.",
+   "url": "https://www.cadf.it/servizio-idrico-integrato/",
+   "quote": "Con un numero complessivo di utenze servite pari a 69.063 , l’erogazione del servizio idrico, nei suoi tre settori aziendali, richiede la presenza di un’efficiente e capillare rete di acquedotti e fognature"
+  },
+  {
+   "claim": "CADF gestisce il servizio idrico integrato in 11 Comuni del basso Ferrarese, con acquedotti e fognature per 69.063 utenze.",
+   "url": "https://www.cadf.it/",
+   "quote": "gestisce il servizio idrico integrato nel territorio di 11 Comuni del basso Ferrarese: Codigoro, Comacchio, Copparo, Fiscaglia, Goro, Jolanda di Savoia, Lagosanto, Mesola, Ostellato, Riva del Po e Tresignana"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

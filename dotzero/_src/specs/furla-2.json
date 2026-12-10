@@ -1,0 +1,20 @@
+{
+ "slug": "furla-2",
+ "company": "Furla",
+ "full_name": "Alessandro",
+ "cover_note": "Furla vende borse, portafogli e accessori anche dal suo sito ufficiale, con sede a San Lazzaro di Savena.",
+ "idea": "Per borse, portafogli e accessori venduti anche dal sito ufficiale possiamo realizzare video di prodotto curati nei dettagli e reel brevi, con riprese dalla sede di San Lazzaro di Savena.",
+ "evidence": [
+  {
+   "claim": "Furla vende borse, portafogli e accessori anche dal suo sito ufficiale, con sede a San Lazzaro di Savena.",
+   "url": "https://www.furla.com/de/de/eshop/homepage/",
+   "quote": "Furla | Online-Shop und offizielle Website - Taschen, Geldbörsen und Accessoires"
+  },
+  {
+   "claim": "Furla vende borse, portafogli e accessori anche dal suo sito ufficiale, con sede a San Lazzaro di Savena.",
+   "url": "https://www.furla.com/de/de/eshop/footer/Company-Information.html",
+   "quote": "FURLA S.p.A. Sitz in Via Bellaria 3/5 40068, San Lazzaro di Savena (BO), Italien"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

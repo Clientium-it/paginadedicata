@@ -1,0 +1,20 @@
+{
+ "slug": "roland-berger-2",
+ "company": "Roland Berger",
+ "full_name": "Simone",
+ "cover_note": "Roland Berger ha oltre 50 uffici e 3.000 colleghi nei principali mercati, con una sede a Milano.",
+ "idea": "Per la sede di Milano e la rete dei colleghi nei principali mercati possiamo realizzare interviste ai consulenti, video di brand e contenuti brevi con sottotitoli in più lingue.",
+ "evidence": [
+  {
+   "claim": "Roland Berger ha oltre 50 uffici e 3.000 colleghi nei principali mercati, con una sede a Milano.",
+   "url": "https://www.rolandberger.com/en/about/people",
+   "quote": "With over 50 offices and 3000 colleagues we have a presence in all major markets."
+  },
+  {
+   "claim": "Roland Berger ha oltre 50 uffici e 3.000 colleghi nei principali mercati, con una sede a Milano.",
+   "url": "https://www.rolandberger.com/en/about/people",
+   "quote": "Senior Partner, Global Managing Director Milan Office , Southern Europe"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

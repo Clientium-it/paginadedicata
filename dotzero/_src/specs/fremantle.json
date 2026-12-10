@@ -1,0 +1,25 @@
+{
+ "slug": "fremantle",
+ "company": "Fremantle",
+ "full_name": "Alice",
+ "cover_note": "Fremantle produce in Italia programmi come X Factor, Italia's Got Talent e Un Posto al Sole, con uffici a Roma, Milano e Napoli.",
+ "idea": "Per programmi come X Factor, Italia's Got Talent e Un Posto al Sole possiamo realizzare video dietro le quinte, interviste al cast e short per i social, dagli uffici di Roma, Milano e Napoli.",
+ "evidence": [
+  {
+   "claim": "Fremantle produce in Italia programmi come X Factor, Italia's Got Talent e Un Posto al Sole, con uffici a Roma, Milano e Napoli.",
+   "url": "https://www.fremantle.it/chi-siamo/",
+   "quote": "In Italia Fremantle produce, tra gli altri, programmi di successo come X Factor, Italia’s Got talent, Un Posto al Sole."
+  },
+  {
+   "claim": "Fremantle produce in Italia programmi come X Factor, Italia's Got Talent e Un Posto al Sole, con uffici a Roma, Milano e Napoli.",
+   "url": "https://www.fremantle.it/chi-siamo/",
+   "quote": "Fremantle Italia ha uffici a Roma, Milano e Napoli."
+  },
+  {
+   "claim": "Fremantle produce in Italia programmi come X Factor, Italia's Got Talent e Un Posto al Sole, con uffici a Roma, Milano e Napoli.",
+   "url": "https://www.fremantle.it/",
+   "quote": "sviluppare prodotti originali per i broadcaster e le nuove piattaforme"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

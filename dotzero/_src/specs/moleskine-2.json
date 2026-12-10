@@ -1,0 +1,20 @@
+{
+ "slug": "moleskine-2",
+ "company": "Moleskine",
+ "full_name": "Delia",
+ "cover_note": "Moleskine crea taccuini, diari, borse, bagagli, strumenti di scrittura e accessori per la lettura, con 400 dipendenti e una grande rete di partner.",
+ "idea": "Per taccuini, diari, borse e strumenti di scrittura possiamo realizzare video di prodotto curati nei dettagli e reel brevi su viaggio, studio e creatività.",
+ "evidence": [
+  {
+   "claim": "Moleskine crea taccuini, diari, borse, bagagli, strumenti di scrittura e accessori per la lettura, con 400 dipendenti e una grande rete di partner.",
+   "url": "https://www.moleskine.com/de-de/about-us.html",
+   "quote": "vielseitige Werkzeuge sowohl für alltägliche als auch außergewöhnliche Reisen: Notizbücher, Journale, Taschen, Gepäck, Apps, Schreibinstrumente und Lesezubehör"
+  },
+  {
+   "claim": "Moleskine crea taccuini, diari, borse, bagagli, strumenti di scrittura e accessori per la lettura, con 400 dipendenti e una grande rete di partner.",
+   "url": "https://www.moleskine.com/de-de/about-us.html",
+   "quote": "Heute verfügt die Firma Moleskine über 400 Angestellte und ein großes Netzwerk an Partnern."
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

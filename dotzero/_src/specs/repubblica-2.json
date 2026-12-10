@@ -1,0 +1,20 @@
+{
+ "slug": "repubblica-2",
+ "company": "Repubblica",
+ "full_name": "Marco",
+ "cover_note": "Repubblica ha edizioni locali a Roma, Milano, Bari, Bologna, Firenze, Genova, Napoli, Palermo e Torino.",
+ "idea": "Per le edizioni locali di Roma, Milano, Bari, Bologna, Firenze, Genova, Napoli, Palermo e Torino possiamo realizzare video brevi di cronaca locale e interviste ai giornalisti, con sottotitoli.",
+ "evidence": [
+  {
+   "claim": "Repubblica ha edizioni locali a Roma, Milano, Bari, Bologna, Firenze, Genova, Napoli, Palermo e Torino.",
+   "url": "https://www.repubblica.it/cultura/dossier/1976-2026-repubblica-50-una-storia-di-futuro/",
+   "quote": "Il 14 gennaio 1976 esce il primo numero e fa il tutto esaurito"
+  },
+  {
+   "claim": "Repubblica ha edizioni locali a Roma, Milano, Bari, Bologna, Firenze, Genova, Napoli, Palermo e Torino.",
+   "url": "https://www.repubblica.it/cultura/dossier/1976-2026-repubblica-50-una-storia-di-futuro/",
+   "quote": "Edizioni Locali Roma Milano Bari Bologna Firenze Genova Napoli Palermo Torino"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

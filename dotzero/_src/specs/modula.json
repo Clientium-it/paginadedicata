@@ -1,0 +1,20 @@
+{
+ "slug": "modula",
+ "company": "Modula",
+ "full_name": "Alice",
+ "cover_note": "Modula sviluppa e produce magazzini verticali automatici per settori come aerospaziale, agricolo, automobilistico, cartario e ceramico.",
+ "idea": "Sui magazzini verticali automatici usati in aerospaziale, agricolo, automobilistico, cartario e ceramico possiamo realizzare video dimostrativi in azienda e motion design sul funzionamento.",
+ "evidence": [
+  {
+   "claim": "Modula sviluppa e produce magazzini verticali automatici per settori come aerospaziale, agricolo, automobilistico, cartario e ceramico.",
+   "url": "https://www.modula.eu/de/",
+   "quote": "Modula ist der Name der italienischen Firma, die vertikale automatische Lager entwickelt und herstellt, die für jeden Sektor und jedes industrielle Umfeld ideal sind."
+  },
+  {
+   "claim": "Modula sviluppa e produce magazzini verticali automatici per settori come aerospaziale, agricolo, automobilistico, cartario e ceramico.",
+   "url": "https://www.modula.eu/de/",
+   "quote": "Aerospace Agrarbranche Automotive Papierindustrie / Verlagswesen Keramikbranche"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

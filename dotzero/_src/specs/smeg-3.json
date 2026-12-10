@@ -1,0 +1,20 @@
+{
+ "slug": "smeg-3",
+ "company": "Smeg",
+ "full_name": "Roberto",
+ "cover_note": "Smeg produce grandi elettrodomestici come i forni Omnichef 3 in 1 e piccoli elettrodomestici per la colazione come i bollitori.",
+ "idea": "Per i forni Omnichef 3 in 1 e per i bollitori da colazione possiamo realizzare video di prodotto in cucina e reel brevi che mostrano ogni elettrodomestico mentre lavora.",
+ "evidence": [
+  {
+   "claim": "Smeg produce grandi elettrodomestici come i forni Omnichef 3 in 1 e piccoli elettrodomestici per la colazione come i bollitori.",
+   "url": "https://www.smeg.com/",
+   "quote": "MAJOR APPLIANCES MAJOR APPLIANCES Ovens Ovens Cooking method Cooking method Omnichef 3-in-1 ovens"
+  },
+  {
+   "claim": "Smeg produce grandi elettrodomestici come i forni Omnichef 3 in 1 e piccoli elettrodomestici per la colazione come i bollitori.",
+   "url": "https://www.smeg.com/",
+   "quote": "SMALL APPLIANCES SMALL APPLIANCES BREAKFAST Kettles Kettles Select by Kettle type"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

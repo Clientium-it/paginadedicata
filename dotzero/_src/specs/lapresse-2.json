@@ -1,0 +1,25 @@
+{
+ "slug": "lapresse-2",
+ "company": "LaPresse",
+ "full_name": "Irene",
+ "cover_note": "LaPresse produce notizie e video 7 giorni su 7 per oltre il 90% del mercato editoriale italiano, con dieci sedi da Milano a Messina.",
+ "idea": "Per la produzione quotidiana di notizie e video per il mercato editoriale possiamo realizzare video di brand dalle dieci sedi, interviste ai fotografi e reel brevi con sottotitoli.",
+ "evidence": [
+  {
+   "claim": "LaPresse produce notizie e video 7 giorni su 7 per oltre il 90% del mercato editoriale italiano, con dieci sedi da Milano a Messina.",
+   "url": "https://www.lapresse.it/chi-siamo/",
+   "quote": "LaPresse produce notizie sotto forma di testi, immagini fotografiche e video, in tempo reale 7 giorni su 7, 365 giorni l’anno, e fornisce i propri contenuti a oltre il 90% del mercato editoriale e broadcast in Italia."
+  },
+  {
+   "claim": "LaPresse produce notizie e video 7 giorni su 7 per oltre il 90% del mercato editoriale italiano, con dieci sedi da Milano a Messina.",
+   "url": "https://www.lapresse.it/chi-siamo/",
+   "quote": "Dieci le sedi oggi in Italia, Milano, Roma, Torino, Firenze, Napoli, Verona, Treviso, Oristano, Messina, Lamezia Terme"
+  },
+  {
+   "claim": "LaPresse produce notizie e video 7 giorni su 7 per oltre il 90% del mercato editoriale italiano, con dieci sedi da Milano a Messina.",
+   "url": "https://www.lapresse.it/chi-siamo/",
+   "quote": "LaPresse è il multimedia content provider di riferimento per editori, broadcast, aziende e istituzioni"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "rainbow",
+ "company": "Rainbow",
+ "full_name": "Tommaso",
+ "cover_note": "Rainbow ha sede a Loreto in provincia di Ancona e gestisce i siti di tutte le società del gruppo.",
+ "idea": "Per le società del gruppo con sede a Loreto possiamo realizzare un video di brand, interviste ai team e reel brevi che raccontano ogni attività con un'identità condivisa.",
+ "evidence": [
+  {
+   "claim": "Rainbow ha sede a Loreto in provincia di Ancona e gestisce i siti di tutte le società del gruppo.",
+   "url": "https://www.rbw.it/it/note-legali/dati-aziendali-della-rainbow/",
+   "quote": "Il presente sito e gli altri siti del gruppo sono di proprietà e sono gestiti da Rainbow S.p.A. Sede legale: via Brecce 257, 60025 Loreto (AN) Italia"
+  },
+  {
+   "claim": "Rainbow ha sede a Loreto in provincia di Ancona e gestisce i siti di tutte le società del gruppo.",
+   "url": "https://www.rbw.it/it/note-legali/dati-aziendali-della-rainbow/",
+   "quote": "Sede legale: via Brecce 257, 60025 Loreto (AN) Italia"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

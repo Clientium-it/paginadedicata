@@ -1,0 +1,20 @@
+{
+ "slug": "illy-2",
+ "company": "illy",
+ "full_name": "Evangelos",
+ "cover_note": "Illy offre caffè in grani, macinato, cialde e solubile, con una proposta dedicata a bar, pasticcerie, ristoranti e hotel.",
+ "idea": "Per caffè in grani, macinato, cialde e solubile e per la proposta dedicata a bar, pasticcerie, ristoranti e hotel possiamo realizzare video di prodotto e reel brevi di preparazione.",
+ "evidence": [
+  {
+   "claim": "Illy offre caffè in grani, macinato, cialde e solubile, con una proposta dedicata a bar, pasticcerie, ristoranti e hotel.",
+   "url": "https://www.illy.com/de-de",
+   "quote": "E.S.E.-Kaffeepads Kaffeebohnen Gemahlener Kaffee Arabica Selection Kaffee Filterkaffee Instantkaffee"
+  },
+  {
+   "claim": "Illy offre caffè in grani, macinato, cialde e solubile, con una proposta dedicata a bar, pasticcerie, ristoranti e hotel.",
+   "url": "https://www.illy.com/de-de",
+   "quote": "BUSINESS-ANGEBOT Cafés Konditoreien und Bäckereien Restaurants Hotels Lebensmittelgeschäfte"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

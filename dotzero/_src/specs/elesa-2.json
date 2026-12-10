@@ -1,0 +1,15 @@
+{
+ "slug": "elesa-2",
+ "company": "Elesa",
+ "full_name": "Francesca",
+ "cover_note": "Elesa produce componenti per l'industria meccanica.",
+ "idea": "Per i componenti destinati all'industria meccanica possiamo realizzare video di prodotto in macro, video tutorial di montaggio e riprese nello stabilimento.",
+ "evidence": [
+  {
+   "claim": "Elesa produce componenti per l'industria meccanica.",
+   "url": "https://www.elesa.com/en/elesab2bstoreoc",
+   "quote": "Elesa: components for the mechanical industry Skip to Main content"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}

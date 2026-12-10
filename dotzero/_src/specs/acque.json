@@ -1,0 +1,20 @@
+{
+ "slug": "acque",
+ "company": "Acque",
+ "full_name": "Giorgio",
+ "cover_note": "Acque gestisce acquedotto, fognatura e depurazione per i cittadini del Basso Valdarno, con sede legale a Empoli e sede amministrativa a Ospedaletto di Pisa.",
+ "idea": "Per acquedotto, fognatura e depurazione nel Basso Valdarno possiamo realizzare video chiari per i cittadini, motion design sul percorso dell'acqua e riprese sugli impianti.",
+ "evidence": [
+  {
+   "claim": "Acque gestisce acquedotto, fognatura e depurazione per i cittadini del Basso Valdarno, con sede legale a Empoli e sede amministrativa a Ospedaletto di Pisa.",
+   "url": "https://www.acque.net/azienda/",
+   "quote": "Acque SpA è l’azienda che gestisce l’acquedotto, la fognatura e la depurazione per 800mila cittadini nel Basso Valdarno"
+  },
+  {
+   "claim": "Acque gestisce acquedotto, fognatura e depurazione per i cittadini del Basso Valdarno, con sede legale a Empoli e sede amministrativa a Ospedaletto di Pisa.",
+   "url": "https://www.acque.net/azienda/",
+   "quote": "Sede legale: Via Garigliano 1, 50053, Empoli (FI) - Sede Amministrativa: Via Bellatalla 1, 56121, Ospedaletto-PISA"
+  }
+ ],
+ "checked": "VPS playwright verbatim check 10/12 (dotzero_refill_dz5)"
+}
