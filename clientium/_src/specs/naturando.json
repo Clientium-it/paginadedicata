@@ -1,0 +1,28 @@
+{
+ "slug": "naturando",
+ "company": "Naturando",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Naturando da 50 anni commercializza integratori alimentari, prodotti fitoterapici e cosmetici funzionali che si trovano in erboristerie, farmacie e parafarmacie. Qui trova come lavoriamo e cosa potremmo fare per Naturando.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Naturando.",
+ "evidence": [
+  {
+   "claim": "Naturando da 50 anni commercializza integratori alimentari, prodotti fitoterapici e cosmetici funzionali che si trovano in erboristerie, farmacie e parafarmacie.",
+   "url": "https://www.naturando.it/azienda/",
+   "quote": "Così nacque 50 anni fa Naturando, impresa pionieristica nella commercializzazione di integratori alimentari e prodotti fitoterapici nonché cosmetici funzionali per la salute e il benessere. || NATURANDO S.r.l. Via del Pascolo, 26 24046 Osio Sotto (Bergamo) || Puoi trovare tutti i nostri prodotti in Erboristeria, Farmacia e Parafarmacia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q12_clean.json)"
+}

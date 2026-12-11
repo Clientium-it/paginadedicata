@@ -1,0 +1,28 @@
+{
+ "slug": "acciai-vender-2",
+ "company": "Acciai Vender",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Acciai Vender distribuisce e trasforma acciaio inossidabile dal 1976, con filiali ad Agrate Brianza e Fiume Veneto. Qui trova come lavoriamo e cosa potremmo fare per Acciai Vender.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Acciai Vender.",
+ "evidence": [
+  {
+   "claim": "Acciai Vender distribuisce e trasforma acciaio inossidabile dal 1976, con filiali ad Agrate Brianza e Fiume Veneto.",
+   "url": "https://acciaivender.it/azienda/",
+   "quote": "A partire dal 1976, anno della sua fondazione, Acciai Vender si è specializzata nella distribuzione e trasformazione di acciaio inossidabile || con l’apertura delle filiali di Agrate Brianza e di Fiume Veneto."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q12_clean.json)"
+}
