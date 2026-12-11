@@ -1,0 +1,28 @@
+{
+ "slug": "alba-2",
+ "company": "Alba",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alba dal 1981 progetta e produce a Treviso sedie, tavoli, sgabelli e panche per ospedali, scuole, aeroporti, uffici e Ho.Re.Ca. Qui trova come lavoriamo e cosa potremmo fare per Alba.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alba.",
+ "evidence": [
+  {
+   "claim": "Alba dal 1981 progetta e produce a Treviso sedie, tavoli, sgabelli e panche per ospedali, scuole, aeroporti, uffici e Ho.Re.Ca.",
+   "url": "https://www.alba.it/it/azienda",
+   "quote": "Nata nel 1981, Alba è una realtà che negli anni si è fortemente specializzata nella progettazione e produzione di sedie , tavoli , sgabelli e panche per l’attesa || Dalla progettazione innovativa alla produzione Made in Italy all’interno dello stabilimento di Treviso, dal servizio clienti attento e tempestivo fino alla logistica ottimizzata || in particolare quelli del mondo Community (ospedali, scuole, food court, aeroporti), Office , Contract, Ho.Re.Ca"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q11_clean.json)"
+}

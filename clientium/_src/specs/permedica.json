@@ -1,0 +1,28 @@
+{
+ "slug": "permedica",
+ "company": "Permedica",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Permedica è focalizzata su impianti ortopedici per anca e ginocchio e opera in cinque continenti con 6 filiali e oltre 30 distributori. Qui trova come lavoriamo e cosa potremmo fare per Permedica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Permedica.",
+ "evidence": [
+  {
+   "claim": "Permedica è focalizzata su impianti ortopedici per anca e ginocchio e opera in cinque continenti con 6 filiali e oltre 30 distributori.",
+   "url": "https://www.permedica.it/corporate/storia/",
+   "quote": "Permedica S.p.A. viene fondata da Marco Perego. Impianti ortopedici per anca e ginocchio sono il focus dell’azienda. || Con 6 filiali e più di 30 distributori, Permedica è presente e opera in cinque continenti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q11_clean.json)"
+}

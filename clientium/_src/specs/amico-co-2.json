@@ -1,0 +1,28 @@
+{
+ "slug": "amico-co-2",
+ "company": "Amico & Co",
+ "first_name": "Bruno",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Amico & Co fa refit e riparazioni di super e megayacht a Genova su 60.000 m² con uno shiplift da 4.000 tonnellate. Qui trova come lavoriamo e cosa potremmo fare per Amico & Co.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Amico & Co.",
+ "evidence": [
+  {
+   "claim": "Amico & Co fa refit e riparazioni di super e megayacht a Genova su 60.000 m² con uno shiplift da 4.000 tonnellate.",
+   "url": "https://amicoshipyard.com/",
+   "quote": "Amico & Co is one of the few refit and repair centres operating worldwide catering for super and megayachts. Based in the historical naval city of Genoa || With 60,000 m² of docking and yard area alongside a technical marina, in-house workshops, dry-docks , crew facilities, a new, state of the art 4,000T ShipLift"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q11_clean.json)"
+}
