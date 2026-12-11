@@ -1,0 +1,28 @@
+{
+ "slug": "palma",
+ "company": "Palma",
+ "first_name": "Daniele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Palma è certificata FSC, usa legno da boschi europei e con il brand Origins 1971 arreda ambienti dal contract al residenziale. Qui trova come lavoriamo e cosa potremmo fare per Palma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Palma.",
+ "evidence": [
+  {
+   "claim": "Palma è certificata FSC, usa legno da boschi europei e con il brand Origins 1971 arreda ambienti dal contract al residenziale.",
+   "url": "https://palmaspa.com/it/chi-siamo",
+   "quote": "Siamo certificati FSC® (FSC-C128113) e il legno proviene da boschi europei gestiti responsabilmente. || Generiamo più energia solare di quanta ne serva per produrre gli articoli dei nostri brand Palma e Origins1971. || Origins 1971 è uno strumento trasversale e flessibile per arredare qualsiasi ambiente, dal contract al residenziale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q10_clean.json)"
+}

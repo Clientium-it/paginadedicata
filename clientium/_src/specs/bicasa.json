@@ -1,0 +1,28 @@
+{
+ "slug": "bicasa",
+ "company": "Bicasa",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bicasa progetta laboratori completi con banchi, mobili e cappe chimiche e ha aperto società a Dubai, San Pietroburgo, Sinsheim e Kuwait City. Qui trova come lavoriamo e cosa potremmo fare per Bicasa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bicasa.",
+ "evidence": [
+  {
+   "claim": "Bicasa progetta laboratori completi con banchi, mobili e cappe chimiche e ha aperto società a Dubai, San Pietroburgo, Sinsheim e Kuwait City.",
+   "url": "https://www.bicasa.it/",
+   "quote": "Banchi e mobili per laboratorio, cappe chimiche e complementi di arredo in una soluzione completa per la progettazione del laboratorio. || 2012 BICASA MIDDLE EAST Nuova società a Dubai 2017 BICASARU Nuova società a San Pietroburgo 2018 BICASA DEUTSCHLAND Nuova società a Sinsheim 2023 BICASA KUWAIT Nuova società a Kuwait City"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q10_clean.json)"
+}

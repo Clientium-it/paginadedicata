@@ -1,0 +1,28 @@
+{
+ "slug": "formula-2",
+ "company": "Formula",
+ "first_name": "Daniela",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Formula ha creato con lo Standard il primo freno a disco idraulico pensato solo per la mountain bike e ha il quartier generale a Prato. Qui trova come lavoriamo e cosa potremmo fare per Formula.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Formula.",
+ "evidence": [
+  {
+   "claim": "Formula ha creato con lo Standard il primo freno a disco idraulico pensato solo per la mountain bike e ha il quartier generale a Prato.",
+   "url": "https://www.rideformula.com/it/page/la-nostra-storia/",
+   "quote": "Con l’introduzione dello Standard, abbiamo creato il primo freno a disco idraulico della storia studiato esclusivamente per per l’utilizzo in mountain bike. || Leonardo da Vinci, il primo ingegnere della storia, è nato e cresciuto a pochi chilometri dal nostro quartier generale di Prato."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q10_clean.json)"
+}
