@@ -1,0 +1,28 @@
+{
+ "slug": "comem-2",
+ "company": "Comem",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Comem da 60 anni produce e fornisce componenti per trasformatori a costruttori, centri di assistenza e utilizzatori finali, con sede a Montebello Vicentino. Qui trova come lavoriamo e cosa potremmo fare per Comem.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Comem.",
+ "evidence": [
+  {
+   "claim": "Comem da 60 anni produce e fornisce componenti per trasformatori a costruttori, centri di assistenza e utilizzatori finali, con sede a Montebello Vicentino.",
+   "url": "https://comem.com/en/about/",
+   "quote": "With a history of 60 years on the market, COMEM Group is connecting experience from manufacturing and supply of different types of transformer components to Transformer manufacturers, Service organizations, and End-users || COMEM S.p.A., Località Signolo, 22 – SR 11, Montebello Vicentino (VI), 36054, Italy || to Transformer manufacturers, Service organizations, and End-users"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q7_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "solgeo",
+ "company": "Solgeo",
+ "first_name": "Delfino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Solgeo da oltre 25 anni sviluppa, produce e distribuisce apparecchiature di monitoraggio dinamico e controllo non distruttivo per strutture civili e industriali. Qui trova come lavoriamo e cosa potremmo fare per Solgeo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Solgeo.",
+ "evidence": [
+  {
+   "claim": "Solgeo da oltre 25 anni sviluppa, produce e distribuisce apparecchiature di monitoraggio dinamico e controllo non distruttivo per strutture civili e industriali.",
+   "url": "https://solgeo.it/",
+   "quote": "sviluppa, produce e distribuisce apparecchiature di monitoraggio dinamico e strumenti per il controllo non distruttivo di strutture civili e industriali. || Da oltre 25 anni, Solgeo è il punto di riferimento in Italia per la fornitura di servizi e apparecchiature geofisiche ad alto contenuto tecnologico. || Siamo partner tecnologici dei più grandi gruppi industriali italiani del settore Oil & Gas e dell’ingegneria civile."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q7_clean.json)"
+}
