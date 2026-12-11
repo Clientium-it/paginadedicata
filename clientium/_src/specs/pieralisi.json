@@ -1,0 +1,28 @@
+{
+ "slug": "pieralisi",
+ "company": "Gruppo Pieralisi",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gruppo Pieralisi con PAN noleggia auto e mezzi commerciali ad aziende e privati con un parco di circa 2000 mezzi e 9 sedi. Qui trova come lavoriamo e cosa potremmo fare per Gruppo Pieralisi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gruppo Pieralisi.",
+ "evidence": [
+  {
+   "claim": "Gruppo Pieralisi con PAN noleggia auto e mezzi commerciali ad aziende e privati con un parco di circa 2000 mezzi e 9 sedi.",
+   "url": "https://www.gruppopieralisi.it/chi-siamo",
+   "quote": "Ad oggi PAN, vanta un parco macchine di circa 2000 mezzi tra autovetture e mezzi commerciali. || Tutti i nostri riferimenti per contattarci o venire a trovarci in una delle nostre 9 sedi || si occupa del noleggio di auto per aziende e non solo, infatti, negli ultimi anni, è sempre più diffuso anche tra i privati la formula del Noleggio a Lungo Termine"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q12_clean.json)"
+}

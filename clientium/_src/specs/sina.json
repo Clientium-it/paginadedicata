@@ -1,0 +1,28 @@
+{
+ "slug": "sina",
+ "company": "Sina",
+ "first_name": "Cinzia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sina è concessionaria Fiat, Alfa Romeo, Jeep, Lancia, Nissan e Volvo con cinque sedi tra Veneto e Friuli. Qui trova come lavoriamo e cosa potremmo fare per Sina.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sina.",
+ "evidence": [
+  {
+   "claim": "Sina è concessionaria Fiat, Alfa Romeo, Jeep, Lancia, Nissan e Volvo con cinque sedi tra Veneto e Friuli.",
+   "url": "https://www.sinaspa.com/sedi/pordenone/",
+   "quote": "Sina è una concessionaria ufficiale di prestigiosi marchi automobilistici: Fiat, Abarth, Alfa Romeo, Lancia, FIAT Professional, Jeep, Lancia, Nissan, Nissan Veicoli commerciali, Volvo || Siamo presenti con cinque sedi tra Veneto e Friuli per essere sempre vicini ai nostri clienti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q12_clean.json)"
+}

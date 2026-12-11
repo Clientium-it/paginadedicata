@@ -1,0 +1,28 @@
+{
+ "slug": "sirmec",
+ "company": "Sirmec",
+ "first_name": "Rocco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sirmec distribuisce ricambi originali Stellantis, Eurorepar e di oltre 60 produttori con più di 500.000 referenze e sedi a Senise ed Elmas. Qui trova come lavoriamo e cosa potremmo fare per Sirmec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sirmec.",
+ "evidence": [
+  {
+   "claim": "Sirmec distribuisce ricambi originali Stellantis, Eurorepar e di oltre 60 produttori con più di 500.000 referenze e sedi a Senise ed Elmas.",
+   "url": "https://web.sirmec.eu/",
+   "quote": "Sirmec distribuisce ricambi originali del gruppo Stellantis, Eurorepar e di oltre 60 produttori internazionali (IAM). Diventa Cliente Il nostro business Disponibilità immediata di oltre di 500.000 referenze tra meccanica, elettronica, carrozzeria e vetri. || Sede Legale: Zona Industriale, Snc - 85038 Senise (PZ) Sede Sardegna: Via Natta, 10 - 09067 Elmas (CA)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q12_clean.json)"
+}

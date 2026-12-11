@@ -1,0 +1,28 @@
+{
+ "slug": "de-stefani",
+ "company": "De Stefani",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "De Stefani tratta veicoli nuovi, aziendali, km zero e usato multimarca per privati, professionisti e aziende a Ravenna, Imola, Forlì, Cesena e Lugo. Qui trova come lavoriamo e cosa potremmo fare per De Stefani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per De Stefani.",
+ "evidence": [
+  {
+   "claim": "De Stefani tratta veicoli nuovi, aziendali, km zero e usato multimarca per privati, professionisti e aziende a Ravenna, Imola, Forlì, Cesena e Lugo.",
+   "url": "https://www.destefanigroup.com/chi-siamo/",
+   "quote": "Trattiamo veicoli nuovi, aziendali, km zero e un’ampia gamma di usato multimarca garantito, rivolgendoci sia a clienti privati sia a professionisti e aziende. || siamo presenti a Ravenna, Imola, Forlì, Cesena e Lugo || rivolgendoci sia a clienti privati sia a professionisti e aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q12_clean.json)"
+}

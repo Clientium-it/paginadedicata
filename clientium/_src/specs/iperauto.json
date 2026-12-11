@@ -1,0 +1,28 @@
+{
+ "slug": "iperauto",
+ "company": "Iperauto",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Iperauto è nata in Valtellina nel 1988 e oggi in Lombardia tratta Ford, Kia, Mazda, Volvo, Maserati e Porsche per privati e aziende. Qui trova come lavoriamo e cosa potremmo fare per Iperauto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Iperauto.",
+ "evidence": [
+  {
+   "claim": "Iperauto è nata in Valtellina nel 1988 e oggi in Lombardia tratta Ford, Kia, Mazda, Volvo, Maserati e Porsche per privati e aziende.",
+   "url": "https://www.iperauto.it/chi-siamo",
+   "quote": "Nato in Valtellina nel 1988, oggi Iperauto è diventato un gruppo automotive di riferimento in Lombardia , dove vanta una presenza capillare sul territorio || Accanto ai marchi storici come Ford , Kia , Mazda e Volvo , il Gruppo presidia il segmento luxury con Maserati e Porsche || capace di accompagnare ogni cliente, privato o business, nella scelta della soluzione più adatta"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q12_clean.json)"
+}

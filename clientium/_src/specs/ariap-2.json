@@ -1,0 +1,28 @@
+{
+ "slug": "ariap-2",
+ "company": "Ariap",
+ "first_name": "Salvatore",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ariap è nata a Ragusa nel 1970 e oggi gestisce un magazzino con oltre 26.000 referenze in stock. Qui trova come lavoriamo e cosa potremmo fare per Ariap.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ariap.",
+ "evidence": [
+  {
+   "claim": "Ariap è nata a Ragusa nel 1970 e oggi gestisce un magazzino con oltre 26.000 referenze in stock.",
+   "url": "https://www.ariap.com/chi-siamo",
+   "quote": "Il nostro cuore operativo batte all'interno di un magazzino che ospita oltre 26.000 referenze in stock , dove un team logistico coordinato prepara con cura ogni ordine. || Fondata a Ragusa nel 1970, Ariap SpA ha le sue radici nell’era in cui i camion erano pura meccanica."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q12_clean.json)"
+}

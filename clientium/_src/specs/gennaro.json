@@ -1,0 +1,28 @@
+{
+ "slug": "gennaro",
+ "company": "Gennaro",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gennaro fa riparazioni elettromeccaniche nel porto di Genova dal 1933 con quattro reparti tra elettrico, meccanico, saldature speciali e riporti galvanici. Qui trova come lavoriamo e cosa potremmo fare per Gennaro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gennaro.",
+ "evidence": [
+  {
+   "claim": "Gennaro fa riparazioni elettromeccaniche nel porto di Genova dal 1933 con quattro reparti tra elettrico, meccanico, saldature speciali e riporti galvanici.",
+   "url": "https://gennaro.it/",
+   "quote": "opera nel distretto delle Riparazioni Navali del porto di Genova dal 1933 con l'obiettivo di offrire riparazioni elettromeccaniche || grazie ai propri quattro reparti specializzati: elettrico, meccanico, saldature speciali e riporti galvanici."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q12_clean.json)"
+}
