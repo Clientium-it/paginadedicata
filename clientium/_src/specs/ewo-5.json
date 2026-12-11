@@ -1,0 +1,28 @@
+{
+ "slug": "ewo-5",
+ "company": "Ewo",
+ "first_name": "Hannes",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ewo dal 1996 progetta l'illuminazione di spazi urbani, industriali e paesaggistici da Cortaccia, con filiali in Germania, Austria, Francia e Stati Uniti. Qui trova come lavoriamo e cosa potremmo fare per Ewo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ewo.",
+ "evidence": [
+  {
+   "claim": "Ewo dal 1996 progetta l'illuminazione di spazi urbani, industriali e paesaggistici da Cortaccia, con filiali in Germania, Austria, Francia e Stati Uniti.",
+   "url": "https://ewo.com/it",
+   "quote": "Dal 1996 progettiamo spazi urbani, industriali e paesaggistici con apparecchi sostenibili e tecnologicamente all'avanguardia. || Dalla sede centrale di Cortaccia, in Italia, e dalle filiali in Germania, Austria, Francia e Stati Uniti, con un team di oltre 130 persone ewo porta la sua filosofia di illuminazione in tutto il mondo. || Strutture portuali, centri logistici, magazzini – la tecnologia LED efficiente di ewo detta lo standard per l'illuminazione di grandi aree."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q8_clean.json)"
+}

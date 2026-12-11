@@ -1,0 +1,28 @@
+{
+ "slug": "fas-2",
+ "company": "FAS",
+ "first_name": "Mariangela",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FAS progetta vending machine dal 1967 e ne porta ogni anno oltre 15.000 nei punti vendita di tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per FAS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FAS.",
+ "evidence": [
+  {
+   "claim": "FAS progetta vending machine dal 1967 e ne porta ogni anno oltre 15.000 nei punti vendita di tutto il mondo.",
+   "url": "https://www.fas.it/it/chi-siamo/",
+   "quote": "Ogni anno oltre 15.000 vending machine FAS portano tecnologia avanzata e sostenibilità nei punti vendita di tutto il mondo. || Dal 1967 progettiamo soluzioni smart e sostenibili che trasformano ogni punto vendita in un ecosistema connesso e fluido."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q8_clean.json)"
+}

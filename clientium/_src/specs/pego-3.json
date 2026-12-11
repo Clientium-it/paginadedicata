@@ -1,0 +1,28 @@
+{
+ "slug": "pego-3",
+ "company": "Pego",
+ "first_name": "Martino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pego progetta e produce a Occhiobello quadri elettrici e controlli elettronici per refrigerazione e condizionamento, distribuiti in più di 50 paesi. Qui trova come lavoriamo e cosa potremmo fare per Pego.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pego.",
+ "evidence": [
+  {
+   "claim": "Pego progetta e produce a Occhiobello quadri elettrici e controlli elettronici per refrigerazione e condizionamento, distribuiti in più di 50 paesi.",
+   "url": "https://www.pego.it/azienda/",
+   "quote": "Progettazione e produzione di quadri elettrici e controlli elettronici per la refrigerazione commerciale ed industriale e per il condizionamento dell’aria. || Con una produzione interamente realizzata in Italia presso lo stabilimento di Occhiobello (RO), con energia rinnovabile ed in totale autonomia energetica, PEGO è distribuita in più di 50 paesi nel mondo || non solo ai distributori ed ai costruttori, ma anche direttamente agli installatori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q8_clean.json)"
+}
