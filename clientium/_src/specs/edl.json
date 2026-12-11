@@ -1,0 +1,28 @@
+{
+ "slug": "edl",
+ "company": "EDL",
+ "first_name": "Alessio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "EDL fa logistica integrata, magazzinaggio conto terzi e confezionamento personalizzato dal 1996 con sedi a San Damiano d'Asti e Neive. Qui trova come lavoriamo e cosa potremmo fare per EDL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EDL.",
+ "evidence": [
+  {
+   "claim": "EDL fa logistica integrata, magazzinaggio conto terzi e confezionamento personalizzato dal 1996 con sedi a San Damiano d'Asti e Neive.",
+   "url": "https://www.edlnet.it/azienda",
+   "quote": "Dal 1996 siamo l' azienda logistica leader in Piemonte Con sedi operative a San Damiano d’Asti e Neive , EDL è il punto di riferimento per la logistica integrata e il magazzinaggio conto terzi in Piemonte. || Siamo specializzati in stoccaggio, movimentazione merci, lavorazioni e confezionamento personalizzato || Che tu gestisca un e-commerce o una rete distributiva internazionale, EDL può diventare il tuo punto di riferimento per tutte le attività logistiche"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q13_clean.json)"
+}
