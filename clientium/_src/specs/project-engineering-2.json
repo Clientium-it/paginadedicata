@@ -1,0 +1,28 @@
+{
+ "slug": "project-engineering-2",
+ "company": "Project Engineering",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Project Engineering produce da più di 30 anni controllori custom e dispositivi medici, con oltre 20 tecnici e circa 30.000 schede l'anno. Qui trova come lavoriamo e cosa potremmo fare per Project Engineering.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Project Engineering.",
+ "evidence": [
+  {
+   "claim": "Project Engineering produce da più di 30 anni controllori custom e dispositivi medici, con oltre 20 tecnici e circa 30.000 schede l'anno.",
+   "url": "https://www.proeng.it/azienda/",
+   "quote": "Da più di 30 anni, con un team di oltre 20 tecnici professionali e una produzione di circa 30.000 schede l’anno || è un’azienda manifatturiera che ha sia una vasta produzione in serie di controllori custom e di dispositivi medici che una completa produzione di sistemi di test || E’ comunque iniziata l’espansione anche in altri settori, dal biomedicale al tessile, dallo stampaggio plastica all’enologia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q11_clean.json)"
+}

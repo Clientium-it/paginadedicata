@@ -1,0 +1,28 @@
+{
+ "slug": "somin-2",
+ "company": "Somin",
+ "first_name": "Umberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Somin fa preassiemaggio e montaggio di impianti industriali in Italia, Germania e Francia, da Genova e Taranto fino ad Amburgo e Parigi. Qui trova come lavoriamo e cosa potremmo fare per Somin.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Somin.",
+ "evidence": [
+  {
+   "claim": "Somin fa preassiemaggio e montaggio di impianti industriali in Italia, Germania e Francia, da Genova e Taranto fino ad Amburgo e Parigi.",
+   "url": "https://www.sominsrl.it/somin-s-r-l-la-nostra-azienda/",
+   "quote": "SOMIN è un’azienda leader nel settore del pre-assiemaggio e montaggio di impianti industriali. || Dove lavoriamo Italia Genova Milano Taranto Udine Messina Torino Napoli Roma Brescia Trieste Bergamo Ravenna Bari GERMANIA Berlin Hamburg Munich Bremen Dusseldorf Salzgitter FRANCIA Parigi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q11_clean.json)"
+}

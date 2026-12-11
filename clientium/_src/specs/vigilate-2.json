@@ -1,0 +1,28 @@
+{
+ "slug": "vigilate-2",
+ "company": "Vigilate",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vigilate realizza prodotti tecnologici e software di analisi delle immagini per sicurezza e controllo del traffico, con un team di 45 professionisti. Qui trova come lavoriamo e cosa potremmo fare per Vigilate.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vigilate.",
+ "evidence": [
+  {
+   "claim": "Vigilate realizza prodotti tecnologici e software di analisi delle immagini per sicurezza e controllo del traffico, con un team di 45 professionisti.",
+   "url": "https://www.vigilatevision.com/perche-vigilate/chi-siamo/",
+   "quote": "Operante nei settori della sicurezza e del controllo del traffico, l’azienda è specializzata nella realizzazione di prodotti tecnologici e software di analisi delle immagini. Ad oggi, Vigilate vanta un team di 45 professionisti || Sede Legale e operativa: Via Napoleonica, 6 || Security PA Infrastrutture critiche Retail, fashion, GDO Control room Logistica Banche"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q11_clean.json)"
+}
