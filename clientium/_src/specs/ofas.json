@@ -1,0 +1,28 @@
+{
+ "slug": "ofas",
+ "company": "OFAS",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OFAS produce attrezzature per l'agricoltura e ricambi per macchine agricole, con una presenza in Spagna dal 2012 e uno stabilimento in Polonia dal 2017. Qui trova come lavoriamo e cosa potremmo fare per OFAS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OFAS.",
+ "evidence": [
+  {
+   "claim": "OFAS produce attrezzature per l'agricoltura e ricambi per macchine agricole, con una presenza in Spagna dal 2012 e uno stabilimento in Polonia dal 2017.",
+   "url": "https://www.ofas.it/en-UK/about-us.php",
+   "quote": "During the 60s the company moved to the present site developing a new range of products for farming and of spare parts for agricultural machinery. || Already strong from the experience of a participation in Spain, which began in 2012, in 2017 O.F.A.S. expands again its borders. The passion for work is brought in a new production plant in Poland"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q7_clean.json)"
+}

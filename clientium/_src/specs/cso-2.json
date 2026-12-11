@@ -1,0 +1,28 @@
+{
+ "slug": "cso-2",
+ "company": "CSO",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CSO progetta e produce strumenti oftalmici nella storica sede di Scandicci, dove ha rinnovato un reparto hi tech di 2.000 metri quadrati. Qui trova come lavoriamo e cosa potremmo fare per CSO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CSO.",
+ "evidence": [
+  {
+   "claim": "CSO progetta e produce strumenti oftalmici nella storica sede di Scandicci, dove ha rinnovato un reparto hi tech di 2.000 metri quadrati.",
+   "url": "https://csoitalia.it/",
+   "quote": "CSO, azienda specializzata nella progettazione e produzione di strumenti oftalmici, ha recentemente completato un ambizioso rinnovamento del reparto hi-tech presso la sua storica séde di Scandicci, alle porte di Firenze || La nuova struttura, estesa su una superficie di 2.000 metri quadrati, ha unificato le"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q7_clean.json)"
+}

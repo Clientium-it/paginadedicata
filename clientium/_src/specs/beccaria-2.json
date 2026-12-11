@@ -1,0 +1,28 @@
+{
+ "slug": "beccaria-2",
+ "company": "Beccaria",
+ "first_name": "Livio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Beccaria è una torneria di precisione su acciaio inox nata nel 1976 a Volpiano e lavora per multinazionali di automotive, alimentare ed elettrodomestico. Qui trova come lavoriamo e cosa potremmo fare per Beccaria.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Beccaria.",
+ "evidence": [
+  {
+   "claim": "Beccaria è una torneria di precisione su acciaio inox nata nel 1976 a Volpiano e lavora per multinazionali di automotive, alimentare ed elettrodomestico.",
+   "url": "https://beccariasrl.it/it/",
+   "quote": "Beccaria S.r.l. è una torneria di precisione specializzata nella lavorazione dell' acciaio inox , con sede a Volpiano, in provincia di Torino. Siamo nati nel 1976 || L'area produttiva occupa una superficie di 6.500 mq coperti su 15.000 mq totali. || interlocutori privilegiati di importanti multinazionali in diversi ambiti industriali (automotive, laboratori di ricerca, alimentare, elettrodomestico, vuoto)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q7_clean.json)"
+}

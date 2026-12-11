@@ -1,0 +1,28 @@
+{
+ "slug": "metal-camuna",
+ "company": "Metal Camuna",
+ "first_name": "Margaret",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Metal Camuna realizza semilavorati in lamiera di medie e grandi dimensioni e lavorazioni meccaniche di precisione su tre siti produttivi. Qui trova come lavoriamo e cosa potremmo fare per Metal Camuna.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Metal Camuna.",
+ "evidence": [
+  {
+   "claim": "Metal Camuna realizza semilavorati in lamiera di medie e grandi dimensioni e lavorazioni meccaniche di precisione su tre siti produttivi.",
+   "url": "https://metalcamuna.it/about",
+   "quote": "Siamo specializzati nella realizzazione di semilavorati in lamiera di medie-grandi dimensioni e nelle lavorazioni meccaniche di precisione. || Attualmente siamo operativi su tre siti produttivi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q7_clean.json)"
+}

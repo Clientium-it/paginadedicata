@@ -1,0 +1,28 @@
+{
+ "slug": "open-co-2",
+ "company": "Open Co",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Open Co lavora da oltre 23 anni nel mondo LIMS con ProLab.Q per laboratori di prova, laboratori conto terzi, produzioni e cantine. Qui trova come lavoriamo e cosa potremmo fare per Open Co.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Open Co.",
+ "evidence": [
+  {
+   "claim": "Open Co lavora da oltre 23 anni nel mondo LIMS con ProLab.Q per laboratori di prova, laboratori conto terzi, produzioni e cantine.",
+   "url": "https://www.openco.it/",
+   "quote": "Open‑Co è un'azienda italiana con oltre 23 anni di esperienza nel mondo LIMS, specializzata in soluzioni software per ambiti eterogenei. || Sede Legale e Amministrativa: Via Corte Ronchi, 81C 37015 S. Ambrogio di Valpolicella (VR) || ProLab.Q è pensato per laboratori di prova, laboratori conto terzi, produzioni e cantine ."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q7_clean.json)"
+}

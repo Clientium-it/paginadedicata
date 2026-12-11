@@ -1,0 +1,28 @@
+{
+ "slug": "emk-2",
+ "company": "EMK",
+ "first_name": "Attilio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "EMK sviluppa finestre dagli anni Cinquanta, quando inventò i primi modelli multiprofilo, e oggi conta tre entità produttive e una sede dedicata alla ricerca. Qui trova come lavoriamo e cosa potremmo fare per EMK.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EMK.",
+ "evidence": [
+  {
+   "claim": "EMK sviluppa finestre dagli anni Cinquanta, quando inventò i primi modelli multiprofilo, e oggi conta tre entità produttive e una sede dedicata alla ricerca.",
+   "url": "https://www.emkgroup.it/azienda",
+   "quote": "EMK è nota come capostipite dello sviluppo tecnologico delle finestre, a partire dagli anni Cinquanta, con l'invenzione dei primi modelli multiprofilo || consta oggi di tre entità produttive dedicate con tecnologie proprie, oltre a una sede centrale, destinata anche alla ricerca e sviluppo, su un patrimonio di prodotti || Il Certificato di Garanzia si può scaricare accedendo all' Area Pro riservata ai consumatori e ai progettisti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q7_clean.json)"
+}
