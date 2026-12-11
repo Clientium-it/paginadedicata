@@ -1,0 +1,28 @@
+{
+ "slug": "normalien-3",
+ "company": "Normalien",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Normalien produce a Montichiari su 65.000 metri quadri con oltre 100 dipendenti componenti per automotive, illuminazione, pneumatica e applicazioni gas. Qui trova come lavoriamo e cosa potremmo fare per Normalien.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Normalien.",
+ "evidence": [
+  {
+   "claim": "Normalien produce a Montichiari su 65.000 metri quadri con oltre 100 dipendenti componenti per automotive, illuminazione, pneumatica e applicazioni gas.",
+   "url": "https://www.normalien.com/company.html",
+   "quote": "In 1997 the production site was relocated to Montichiari (BS), where it currently occupies an area of 65.000 mq and over 100 employees. || In 1997 the production site was relocated to Montichiari (BS), where it currently occupies an area of 65.000 mq and over 100 employees. || Automotive (electric) Automotive structural part Automotive Automotive structural part 2 Lighting Components for pneumatics Components for gas application"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q6_clean.json)"
+}
