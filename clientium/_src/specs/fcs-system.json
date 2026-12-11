@@ -1,0 +1,28 @@
+{
+ "slug": "fcs-system",
+ "company": "FCS System",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FCS System produce il sistema di bloccaggio modulare Breyl per aerospace, stampi e meccanica generale, con sede a Casale sul Sile e filiale negli USA. Qui trova come lavoriamo e cosa potremmo fare per FCS System.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FCS System.",
+ "evidence": [
+  {
+   "claim": "FCS System produce il sistema di bloccaggio modulare Breyl per aerospace, stampi e meccanica generale, con sede a Casale sul Sile e filiale negli USA.",
+   "url": "https://fcssystem.com/company/",
+   "quote": "FCS System is the manufacturer of the original Breyl clamping system , composed of modular elements to adapt to the different shapes and sizes of the workpieces to be machined. || FCS USA Corp. BRANCH 34417 Rosati Ave Suite 101 Livonia, MI 48150-1429 USA Ph. +1 734-838-0004 FCS SYSTEM SRL HEADQUARTERS Via Belvedere, 48 31032 Casale sul Sile (TV) ITALY || Our solutions are designed for a variety of industry sectors AEROSPACE TOOLMAKING GENERAL MECHANICS"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q8_clean.json)"
+}

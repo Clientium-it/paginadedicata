@@ -1,0 +1,28 @@
+{
+ "slug": "carmenta",
+ "company": "Carmenta",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Carmenta è nata nel 1949 a Carmignano di Brenta e oggi realizza a mano saune e bagni turchi per hotel, palestre, spa e privati. Qui trova come lavoriamo e cosa potremmo fare per Carmenta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Carmenta.",
+ "evidence": [
+  {
+   "claim": "Carmenta è nata nel 1949 a Carmignano di Brenta e oggi realizza a mano saune e bagni turchi per hotel, palestre, spa e privati.",
+   "url": "https://www.carmentasrl.com/about/",
+   "quote": "sono pensati, progettati e realizzati a mano artigianalmente, nel nostro stabilimento di Carmignano di Brenta (PD). Per questo ci definiamo come produttori di saune e bagni turchi. || Fondata nel 1949 a Carmignano di Brenta nel cuore del nord-est italiano, Carmenta ha da decenni un ruolo importante nel mercato internazionale || Hotel, palestre, spa e privati in tutto il mondo hanno scelto Carmenta"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q8_clean.json)"
+}

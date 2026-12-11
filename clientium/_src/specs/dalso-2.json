@@ -1,0 +1,28 @@
+{
+ "slug": "dalso-2",
+ "company": "Dalso",
+ "first_name": "Lucio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dalso realizza macchine personalizzate per l'automazione industriale usate dai serramenti al parquet, ha uno stabilimento di 4.000 metri quadrati ed esporta il 60% dei prodotti. Qui trova come lavoriamo e cosa potremmo fare per Dalso.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dalso.",
+ "evidence": [
+  {
+   "claim": "Dalso realizza macchine personalizzate per l'automazione industriale usate dai serramenti al parquet, ha uno stabilimento di 4.000 metri quadrati ed esporta il 60% dei prodotti.",
+   "url": "https://www.dalso.it/it/chi-siamo",
+   "quote": "I nostri macchinari per l’automazione industriale sono progettati e realizzati per rispondere alle esigenze di ogni impresa. Completamente personalizzati || 60% dei prodotti esportati all'estero 4.000 metri quadrati di stabilimento || Le tipologie di automazioni Dalso sono oggi applicate in molti settori, dai serramenti al pannello listellare, dal parquet all’arredo in legno massiccio e non solo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q8_clean.json)"
+}
