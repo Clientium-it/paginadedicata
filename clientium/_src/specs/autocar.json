@@ -1,0 +1,28 @@
+{
+ "slug": "autocar",
+ "company": "Autocar",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Autocar progetta e produce da oltre 60 anni tetti scorrevoli e fissi, porte posteriori in alluminio e chiusure per sponde per veicoli industriali. Qui trova come lavoriamo e cosa potremmo fare per Autocar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Autocar.",
+ "evidence": [
+  {
+   "claim": "Autocar progetta e produce da oltre 60 anni tetti scorrevoli e fissi, porte posteriori in alluminio e chiusure per sponde per veicoli industriali.",
+   "url": "https://autocar.it/",
+   "quote": "Autocar produce sistemi completi di carrozzeria industriale, quali tetti scorrevoli e fissi, piantoni centrali, porte posteriori in alluminio e chiusure per sponde. || Da oltre 60 anni, Autocar è un punto di riferimento nella progettazione e produzione di sistemi tetti e porte per veicoli industriali. || instaurando rapporti di collaborazione con i principali costruttori OEM del mercato"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q9_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "skg-italia",
+ "company": "SKG Italia",
+ "first_name": "Ugo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SKG Italia progetta e realizza componenti meccanici e filtri disidratatori per OEM e Tier 1 dell'auto, con un'unità produttiva attiva da trent'anni. Qui trova come lavoriamo e cosa potremmo fare per SKG Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SKG Italia.",
+ "evidence": [
+  {
+   "claim": "SKG Italia progetta e realizza componenti meccanici e filtri disidratatori per OEM e Tier 1 dell'auto, con un'unità produttiva attiva da trent'anni.",
+   "url": "https://www.skgitalia.it/contatti/",
+   "quote": "Progettiamo e realizziamo componenti per OEM e Tier 1 per le auto di oggi e di domani. || In questa unità di produzione, operativa da trent’anni, vengono realizzati componenti meccanici e filtri disidratatori per l’auto. || siamo in continua evoluzione per rispondere ai bisogni di OEM e Tier 1"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q9_clean.json)"
+}

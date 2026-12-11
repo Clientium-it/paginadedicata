@@ -1,0 +1,28 @@
+{
+ "slug": "bode-sud",
+ "company": "Bode Sud",
+ "first_name": "Gian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bode Sud produce porte automatiche e rampe per disabili per autobus ed è attiva in Europa, Nord Asia, Nord America e parte del Medio Oriente. Qui trova come lavoriamo e cosa potremmo fare per Bode Sud.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bode Sud.",
+ "evidence": [
+  {
+   "claim": "Bode Sud produce porte automatiche e rampe per disabili per autobus ed è attiva in Europa, Nord Asia, Nord America e parte del Medio Oriente.",
+   "url": "https://it.bodesud.com/about-us/",
+   "quote": "It was at that time that the entirely in-house design and consequent production of automatic doors and disabled access ramps, both manual and electric, for the bus sector began. || Today the company is active in Europe, part of the Middle East, North Asia and North America."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q9_clean.json)"
+}
