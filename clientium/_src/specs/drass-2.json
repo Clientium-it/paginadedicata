@@ -1,0 +1,28 @@
+{
+ "slug": "drass-2",
+ "company": "Drass",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Drass da Livorno fornisce alle marine minisommergibili e sistemi di soccorso sottomarino, con oltre 200 dipendenti e produzione in Italia e Romania. Qui trova come lavoriamo e cosa potremmo fare per Drass.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Drass.",
+ "evidence": [
+  {
+   "claim": "Drass da Livorno fornisce alle marine minisommergibili e sistemi di soccorso sottomarino, con oltre 200 dipendenti e produzione in Italia e Romania.",
+   "url": "https://www.drass.tech/drass-group/",
+   "quote": "DRASS Group, headquartered in Livorno, with production facilities in Italy and Romania and commercial offices in Dubai, has over 200 direct employees operating in 13,000 sqm of covered facilities. || with production facilities in Italy and Romania and commercial offices in Dubai || DRASS continue to supply navies with state-of-the-art midget submarines, swimmer delivery vehicles, submarine rescue solutions"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q9_clean.json)"
+}

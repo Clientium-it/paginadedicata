@@ -1,0 +1,28 @@
+{
+ "slug": "fiamma-2",
+ "company": "Fiamma",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fiamma progetta a Cardano al Campo accessori tecnici per i veicoli ricreativi e li distribuisce nel mondo con otto stabilimenti di produzione. Qui trova come lavoriamo e cosa potremmo fare per Fiamma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fiamma.",
+ "evidence": [
+  {
+   "claim": "Fiamma progetta a Cardano al Campo accessori tecnici per i veicoli ricreativi e li distribuisce nel mondo con otto stabilimenti di produzione.",
+   "url": "https://www.fiamma.it/chi-e-fiamma/",
+   "quote": "Fiamma è conosciuta in tutto il mondo come azienda pioniera e leader nella produzione di accessori tecnici per il mercato dei veicoli ricreativi. || La sede centrale di Cardano al Campo si occupa della progettazione dei prodotti e della distribuzione a livello mondiale. Inoltre, ci sono otto stabilimenti di produzione"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q9_clean.json)"
+}
