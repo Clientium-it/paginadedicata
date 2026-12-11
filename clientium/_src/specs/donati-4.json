@@ -1,0 +1,28 @@
+{
+ "slug": "donati-4",
+ "company": "Donati",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Donati dal 1963 commercializza componenti per ascensori e scale mobili, con oltre 20.500 articoli, sede a Settala e centri a Roma, Torino e Firenze. Qui trova come lavoriamo e cosa potremmo fare per Donati.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Donati.",
+ "evidence": [
+  {
+   "claim": "Donati dal 1963 commercializza componenti per ascensori e scale mobili, con oltre 20.500 articoli, sede a Settala e centri a Roma, Torino e Firenze.",
+   "url": "https://www.donati.it/it/chi-siamo",
+   "quote": "Fondata nel 1963, Donati si è progressivamente consolidata affermando la propria esperienza nella commercializzazione di componenti per ascensori e scale mobili con un portafoglio di oltre 20.500 articoli in continua crescita. || In Italia siamo presenti a Settala (Milano) con la sede centrale ed un magazzino modernamente organizzato di oltre 8.000 mq. Abbiamo centri di distribuzione diretti con vendita al banco a Roma (con due sedi), Torino e Firenze."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q13_clean.json)"
+}

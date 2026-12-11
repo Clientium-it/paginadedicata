@@ -1,0 +1,28 @@
+{
+ "slug": "cosepuri",
+ "company": "Cosepuri",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cosepuri è un consorzio fondato a Bologna nel 1972 che opera in trasporto e turismo con corrispondenti selezionati in ogni regione. Qui trova come lavoriamo e cosa potremmo fare per Cosepuri.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cosepuri.",
+ "evidence": [
+  {
+   "claim": "Cosepuri è un consorzio fondato a Bologna nel 1972 che opera in trasporto e turismo con corrispondenti selezionati in ogni regione.",
+   "url": "https://www.cosepuri.it/chi-siamo/",
+   "quote": "Fondato a Bologna nel 1972 , COSEPURI è un consorzio di imprese altamente qualificate che operano nei settori del trasporto e del turismo. || Attraverso una rete di corrispondenti selezionati in ciascuna regione, COSEPURI si propone alla clientela quale interlocutore unico per tutto il territorio nazionale || Auto blu prestigiose e confortevoli, condotte da autisti eleganti, discreti e professionali per le esigenze di aziende e privati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q13_clean.json)"
+}
