@@ -1,0 +1,18 @@
+{
+ "slug": "microplan-s-r-l",
+ "company": "Microplan",
+ "first": "Luigi",
+ "fact": "Microplan progetta e produce banchi prova automatizzati per componenti, apparecchi e sistemi, soprattutto HVAC",
+ "idea": "Immagino che quando un cliente vuole provare un componente HVAC nuovo sul banco, adattare il software di prova passi sempre dalle stesse poche persone, e che nel frattempo il collaudo del componente resti fermo.",
+ "evidence": [
+  {
+   "url": "https://www.microplan.it/",
+   "quote": "Since 1986 We design and manufacture automated test benches for components, appliances and systems, with a focus on the HVAC industry."
+  },
+  {
+   "url": "https://www.microplan.it/",
+   "quote": "Since 1986, we have combined hardware, software and automation into bespoke testing solutions, driven by a data-oriented engineering approach that ensures measurement repeatability and supports the evolution of products and industrial processes."
+  }
+ ],
+ "checked": "2026-12-14 VPS playwright verbatim check (ms_pages_request_dwms7)"
+}

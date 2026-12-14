@@ -1,0 +1,18 @@
+{
+ "slug": "micronica-srl",
+ "company": "Micronica",
+ "first": "Massimo",
+ "fact": "Micronica progetta e produce internamente sistemi ad arco a C per fluoroscopia digitale",
+ "idea": "Immagino che quando un cliente chiede di collegare l'arco a C ai sistemi DICOM del proprio reparto, adattare il software passi sempre dalle stesse poche persone, e che nel frattempo il reparto lavori con passaggi manuali.",
+ "evidence": [
+  {
+   "url": "https://micronicasrl.com/",
+   "quote": "With over 30 years of experience in digital fluoroscopy, MICRONICA specializes in designing and manufacturing high-end C-Arm systems entirely in-house."
+  },
+  {
+   "url": "https://micronicasrl.com/",
+   "quote": "Micronica designs every piece of its equipment in-house: mechanical and electronic components, firmware and software are all developed internally to guarantee full control over quality, innovation and performance."
+  }
+ ],
+ "checked": "2026-12-14 VPS playwright verbatim check (ms_pages_request_dwms7)"
+}

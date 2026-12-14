@@ -1,0 +1,18 @@
+{
+ "slug": "flyfire-s-r-l",
+ "company": "Flyfire",
+ "first": "Alexey",
+ "fact": "Flyfire realizza droni per spettacoli di luci",
+ "idea": "Immagino che quando un cliente chiede una coreografia con più droni per un nuovo spettacolo, adattare il software di controllo della flotta passi sempre dalle stesse poche persone, e che con la data fissata il cliente non possa aspettare.",
+ "evidence": [
+  {
+   "url": "https://flyfire.io/",
+   "quote": "Weighing-in at 270 grams with battery, Kaiken is one of the lightest and smallest light show drones."
+  },
+  {
+   "url": "https://flyfire.io/kaiken",
+   "quote": "Flyfire Ground Control Software gives full system monitoring and control over the entire fleet."
+  }
+ ],
+ "checked": "2026-12-14 VPS playwright verbatim check (ms_pages_request_dwms7)"
+}
