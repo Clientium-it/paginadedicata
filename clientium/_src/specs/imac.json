@@ -1,0 +1,28 @@
+{
+ "slug": "imac",
+ "company": "Imac",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Imac produce calzature per uomo, donna e bambino dal 1975 con realtà industriali in Tunisia e Bulgaria e più di 750 persone. Qui trova come lavoriamo e cosa potremmo fare per Imac.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Imac.",
+ "evidence": [
+  {
+   "claim": "Imac produce calzature per uomo, donna e bambino dal 1975 con realtà industriali in Tunisia e Bulgaria e più di 750 persone.",
+   "url": "https://www.imac-italia.it/lazienda/chi-siamo/",
+   "quote": "La Imac S.P.A. opera dal 1975 nel settore calzaturiero affermandosi come uno dei gruppi italiani e internazionali leader nella produzione delle calzature per uomo, donna e bambino. || TUNIMA Sarl in Tunisia e BULIMA Srlu in Bulgaria oggi sono realtà industriali che danno lavoro a più di 750 persone."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q0_clean.json)"
+}
