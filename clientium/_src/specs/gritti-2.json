@@ -1,0 +1,28 @@
+{
+ "slug": "gritti-2",
+ "company": "Gritti",
+ "first_name": "Ennio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gritti realizza accessori per abbigliamento, calzature e pelletteria dal 1924 con 130 addetti a Grassobbio e una seconda sede produttiva in Vietnam. Qui trova come lavoriamo e cosa potremmo fare per Gritti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gritti.",
+ "evidence": [
+  {
+   "claim": "Gritti realizza accessori per abbigliamento, calzature e pelletteria dal 1924 con 130 addetti a Grassobbio e una seconda sede produttiva in Vietnam.",
+   "url": "https://www.grittigroup.com/azienda.php",
+   "quote": "Con 130 addetti impiegati nella produzione del sito di Grassobbio (BG), sede produttiva a pochi minuti dall'aeroporto di Bergamo BGY ed a mezz'ora da Milano, una seconda sede produttiva in Vietnam || La nostra storia comincia nel 1924 quando Vincenzo Gritti fonda l'Azienda specializzata nella lavorazione di bottoni ed accessori in vera madreperla. || Siamo partiti dall'abbigliamento per arrivare a soluzioni di primissimo livello nel mondo delle calzature, della pelletteria."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q2_clean.json)"
+}
