@@ -1,0 +1,28 @@
+{
+ "slug": "microtec-5",
+ "company": "Microtec",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Microtec fornisce soluzioni di scansione del legno all'industria con oltre 6000 referenze in più di 50 paesi e sede a Bressanone. Qui trova come lavoriamo e cosa potremmo fare per Microtec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Microtec.",
+ "evidence": [
+  {
+   "claim": "Microtec fornisce soluzioni di scansione del legno all'industria con oltre 6000 referenze in più di 50 paesi e sede a Bressanone.",
+   "url": "https://www.microtec.com/en/company",
+   "quote": "MiCROTEC provides world leading wood scanning solutions and excellent service to the industry. 6000+ References in 50+ Countries || MiCROTEC Locations References Bressanone, IT HQ Vancouver, CA Corvallis, US Rosenheim, DE Venice, IT Örebro, SE Espoo, FI"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "smi-2",
+ "company": "SMI",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SMI costruisce stirosoffiatrici rotative per contenitori in PET, rPET e PP fino a 55.000 bottiglie l'ora e opera all'estero con una rete di filiali. Qui trova come lavoriamo e cosa potremmo fare per SMI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SMI.",
+ "evidence": [
+  {
+   "claim": "SMI costruisce stirosoffiatrici rotative per contenitori in PET, rPET e PP fino a 55.000 bottiglie l'ora e opera all'estero con una rete di filiali.",
+   "url": "https://www.smigroup.it/",
+   "quote": "Stiro-soffiatrici rotative per la produzione di contenitori PET/ rPET/ PP fino a 55.000 bottiglie/ora || il Gruppo SMI opera all’estero attraverso una rete capillare di filiali ed uffici di rappresentanza."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}

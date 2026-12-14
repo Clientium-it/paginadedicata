@@ -1,0 +1,28 @@
+{
+ "slug": "piovan-5",
+ "company": "Piovan",
+ "first_name": "Darren",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Piovan ha 18 stabilimenti e oltre 40 società di servizio e vendita nel mondo con 2.300 persone e lavora anche le polveri alimentari. Qui trova come lavoriamo e cosa potremmo fare per Piovan.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Piovan.",
+ "evidence": [
+  {
+   "claim": "Piovan ha 18 stabilimenti e oltre 40 società di servizio e vendita nel mondo con 2.300 persone e lavora anche le polveri alimentari.",
+   "url": "https://www.piovan.com/the-group/",
+   "quote": "With Piovan Food&Powders, the Group is also present in the processing of food powders and creams, providing systems for the handling and processing of raw materials, with very important growth prospects. || leading us to be a multinational organisation with 18 production plants and 40+ service and sales companies around the world, employing 2,300 people. || Flour cooling is one of the most important processes when it comes to handling powdered ingredients and in particular products such as biscuits, brioche or other bakery products."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}

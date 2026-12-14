@@ -1,0 +1,28 @@
+{
+ "slug": "selcom-4",
+ "company": "Selcom",
+ "first_name": "Mosharraf",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Selcom produce e testa schede elettroniche per automazione industriale, elettrodomestici, biomedicale ed energia con tre stabilimenti in Italia e uno in Cina. Qui trova come lavoriamo e cosa potremmo fare per Selcom.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Selcom.",
+ "evidence": [
+  {
+   "claim": "Selcom produce e testa schede elettroniche per automazione industriale, elettrodomestici, biomedicale ed energia con tre stabilimenti in Italia e uno in Cina.",
+   "url": "https://www.selcomgroup.com/it/chi-siamo",
+   "quote": "Produciamo e testiamo schede elettroniche (PCBA) e soluzioni integrate per soddisfare le esigenze di diversi settori, come industrial automation, home appliance, biomedicale ed energia. || possiede tre stabilimenti produttivi in Italia e uno in Cina e, dal 2023, fa parte del Gruppo Bonfiglioli. || per soddisfare le esigenze di diversi settori, come industrial automation, home appliance, biomedicale ed energia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}

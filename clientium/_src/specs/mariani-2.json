@@ -1,0 +1,28 @@
+{
+ "slug": "mariani-2",
+ "company": "Mariani",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mariani dal 1970 costruisce linee di confezionamento secondario e pallettizzazione per latticini, alimenti liquidi e bevande, con oltre 6000 macchine in più di 45 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Mariani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mariani.",
+ "evidence": [
+  {
+   "claim": "Mariani dal 1970 costruisce linee di confezionamento secondario e pallettizzazione per latticini, alimenti liquidi e bevande, con oltre 6000 macchine in più di 45 Paesi.",
+   "url": "https://www.mariani-it.com/corporate/",
+   "quote": "Thanks to the experience gained with the supply of an extensive range of plants since 1970, with over 6000 machines installed in more of 45 countries, Mariani S.p.A. can offer a production program which covers all secondary and palletizing operations. || with over 6000 machines installed in more of 45 countries || The Company specializes in the manufacturing & upgrading of Dairy, liquid-food and beverages product handling and secondary packaging lines"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}

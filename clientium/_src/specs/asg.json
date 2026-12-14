@@ -1,0 +1,28 @@
+{
+ "slug": "asg",
+ "company": "ASG",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ASG ha fornito magneti per il CERN, lavora con ITER e ha un nuovo stabilimento di 28.000 metri quadri a La Spezia. Qui trova come lavoriamo e cosa potremmo fare per ASG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ASG.",
+ "evidence": [
+  {
+   "claim": "ASG ha fornito magneti per il CERN, lavora con ITER e ha un nuovo stabilimento di 28.000 metri quadri a La Spezia.",
+   "url": "https://www.asgsuperconductors.com/company",
+   "quote": "We have contributed to the achievement of important goals in scientific research, such as the discovery of the Higgs Boson - ASG has provided magnets for the Large Hadron Collider at CERN - and to the progress of studies in the nuclear fusion sector cooperating with the most important projects in the world like ITER and JT-60SA. || The new 28,000 square meters plant in La Spezia dedicated to the production of maxi coils for the ITER project is ready for operations."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}

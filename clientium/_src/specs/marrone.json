@@ -1,0 +1,28 @@
+{
+ "slug": "marrone",
+ "company": "Marrone",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Marrone progetta cucine su misura dal 1978 a Fiume Veneto per ristoranti, gruppi alberghieri e super yacht con partner in Europa, Asia e Americhe. Qui trova come lavoriamo e cosa potremmo fare per Marrone.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Marrone.",
+ "evidence": [
+  {
+   "claim": "Marrone progetta cucine su misura dal 1978 a Fiume Veneto per ristoranti, gruppi alberghieri e super yacht con partner in Europa, Asia e Americhe.",
+   "url": "https://www.marrone.it/company",
+   "quote": "Marrone was founded in 1978 in Fiume Veneto, in the north of Italy. From its early years, the company focused on the development of fully customised cooking systems || The company operates through an international network of partners, supporting projects across Europe, the Middle East, Asia, Americas and Oceania. || Marrone kitchens are present in award-winning restaurants, leading hospitality groups , high-end residential projects and super yachts"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}

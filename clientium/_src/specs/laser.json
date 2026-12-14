@@ -1,0 +1,28 @@
+{
+ "slug": "laser",
+ "company": "Laser",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Laser costruisce linee di processo automatiche per l'industria dolciaria e dei prodotti da forno con oltre 500 impianti avviati e sede a Santa Maria di Zevio. Qui trova come lavoriamo e cosa potremmo fare per Laser.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Laser.",
+ "evidence": [
+  {
+   "claim": "Laser costruisce linee di processo automatiche per l'industria dolciaria e dei prodotti da forno con oltre 500 impianti avviati e sede a Santa Maria di Zevio.",
+   "url": "https://www.laserbiscuit.com/laser/",
+   "quote": "Our experience in the sector with over 500 plants commissioned, combined with the high production of machines, allows us to offer a personalized choice of solutions for each customer. The Laser production program includes complete automatic process lines || A completely Italian production, with three locations in the Province of Verona (Italy): Santa Maria di Zevio – Verona Headquarters || in the manufacture of machinery and systems for the confectionery and bakery products industry"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}

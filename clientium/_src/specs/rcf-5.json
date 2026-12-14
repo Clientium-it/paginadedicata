@@ -1,0 +1,28 @@
+{
+ "slug": "rcf-5",
+ "company": "RCF",
+ "first_name": "Fernando",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RCF produce in Italia un catalogo che copre tutta la catena audio per musicisti, fonici, noleggiatori, architetti e system integrator. Qui trova come lavoriamo e cosa potremmo fare per RCF.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RCF.",
+ "evidence": [
+  {
+   "claim": "RCF produce in Italia un catalogo che copre tutta la catena audio per musicisti, fonici, noleggiatori, architetti e system integrator.",
+   "url": "https://www.rcf.it/en/about-us",
+   "quote": "Our extensive catalog covers all aspects of the audio chain and meets the needs of musicians, sound engineers, rental companies, architects, and system integrators. || The modern manufacturing facility located in Italy follows the same idea. || meets the needs of musicians, sound engineers, rental companies, architects, and system integrators"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}

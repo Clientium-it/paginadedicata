@@ -1,0 +1,28 @@
+{
+ "slug": "ritmo-4",
+ "company": "Ritmo",
+ "first_name": "Rossella",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ritmo progetta saldatrici per materie plastiche da 47 anni e ha a Teolo la sede e un distaccamento per assistenza e noleggio. Qui trova come lavoriamo e cosa potremmo fare per Ritmo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ritmo.",
+ "evidence": [
+  {
+   "claim": "Ritmo progetta saldatrici per materie plastiche da 47 anni e ha a Teolo la sede e un distaccamento per assistenza e noleggio.",
+   "url": "https://www.ritmo.it/",
+   "quote": "Da 47 anni progettiamo saldatrici per materie plastiche, garantendo precisione, sicurezza e continuità. || SEDE Via A. Volta, 35/37 Z.I. Selve – 35037 Teolo (PADOVA) – ITALY DISTACCAMENTO ASSISTENZA NOLEGGIO Via San Benedetto, 58 Z.I. Selve – 35037 Teolo (PADOVA) – ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}
