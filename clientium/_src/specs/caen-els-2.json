@@ -1,0 +1,28 @@
+{
+ "slug": "caen-els-2",
+ "company": "CAEN ELS",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CAEN ELS progetta alimentatori e sistemi elettronici per acceleratori di particelle, centri di ricerca e industria, con sede a Trieste e filiale tedesca. Qui trova come lavoriamo e cosa potremmo fare per CAEN ELS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CAEN ELS.",
+ "evidence": [
+  {
+   "claim": "CAEN ELS progetta alimentatori e sistemi elettronici per acceleratori di particelle, centri di ricerca e industria, con sede a Trieste e filiale tedesca.",
+   "url": "https://www.els-instruments.com/about-us/company-profile/",
+   "quote": "the design of power supplies and state-of-the-art complete electronic systems, having its main focus on dedicated solutions for the particle accelerator community and high-end industrial applications. || The position will be closely linked to our German Branch Office, established in 2016 with the perspective to take over the responsibility for our sales regions Germany, The Netherlands and Austria in between a time frame of 5 years. The primary workplace will be a home office, with occasional short-term assignments at the company headquarters in Trieste (Italy). || designs and supplies electronic devices as well as complete solutions for several high-tech applications including research centers, particle accelerators and industrial markets all over the world."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q4_clean.json)"
+}
