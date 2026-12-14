@@ -1,0 +1,28 @@
+{
+ "slug": "san-rocco",
+ "company": "San Rocco",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "San Rocco trasforma ogni giorno oltre 400 quintali di latte dei soci in specialità casearie e ha sedi a Tezze sul Brenta, Belvedere e Bassano. Qui trova come lavoriamo e cosa potremmo fare per San Rocco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per San Rocco.",
+ "evidence": [
+  {
+   "claim": "San Rocco trasforma ogni giorno oltre 400 quintali di latte dei soci in specialità casearie e ha sedi a Tezze sul Brenta, Belvedere e Bassano.",
+   "url": "https://www.caseificiosanrocco.it/",
+   "quote": "Il nostro caseificio cooperativo lavora ogni giorno oltre 400 quintali di latte conferito dai nostri soci, trasformandolo in specialità casearie di alta qualità. || Tezze sul Brenta Produzione con spaccio negozio Via Tre Case, 235, 36056 Tezze sul Brenta (VI) Belvedere Via Nazionale, 49, 36056 Belvedere VI Bassano del Grappa Via della Pace, 39, 36061 Bassano del Grappa VI"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q0_clean.json)"
+}

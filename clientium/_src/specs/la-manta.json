@@ -1,0 +1,28 @@
+{
+ "slug": "la-manta",
+ "company": "La Manta",
+ "first_name": "Paola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Manta produce puree di frutta per industrie di baby food, bevande e dolci e nel 2023 ha aperto uno stabilimento in Francia. Qui trova come lavoriamo e cosa potremmo fare per La Manta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Manta.",
+ "evidence": [
+  {
+   "claim": "La Manta produce puree di frutta per industrie di baby food, bevande e dolci e nel 2023 ha aperto uno stabilimento in Francia.",
+   "url": "https://lamantafoods.com/",
+   "quote": "La nostra produzione principale si focalizza sulle PUREE DI FRUTTA, destinate come semilavorato all’industria del Baby Food, delle bevande e del mondo dolciario. L’80% della frutta che trasformiamo oggi è per IL SETTORE BIO || 2023: La Manta Foods inaugura un nuovo stabilimento a Ribiers, in Francia || Le nostre puree sono destinate alle industrie: -del baby food -del beverage -dolciarie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "pernigotti-5",
+ "company": "Pernigotti",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pernigotti, fondata a Novi Ligure nel 1860, produce cioccolato e torrone con 2 stabilimenti e porta i suoi prodotti in 45 paesi. Qui trova come lavoriamo e cosa potremmo fare per Pernigotti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pernigotti.",
+ "evidence": [
+  {
+   "claim": "Pernigotti, fondata a Novi Ligure nel 1860, produce cioccolato e torrone con 2 stabilimenti e porta i suoi prodotti in 45 paesi.",
+   "url": "https://pernigotti.it/chi-siamo/",
+   "quote": "Fondata a Novi Ligure nel 1860, la sede storica rappresenta il fulcro operativo dell’azienda. All’interno del sito si integrano le competenze manifatturiere tradizionali e le moderne linee di confezionamento per la produzione su scala globale di cioccolato e torrone || + 2 Stabilimenti + 45 Paesi con i nostri prodotti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q0_clean.json)"
+}
