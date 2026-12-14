@@ -1,0 +1,28 @@
+{
+ "slug": "eltos-2",
+ "company": "Eltos",
+ "first_name": "Dejan",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eltos opera e produce ad Arezzo dal 1980, per OEM e fornitori EMS in ambiti come automotive, aerospazio, difesa e ricerca, CERN compreso. Qui trova come lavoriamo e cosa potremmo fare per Eltos.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eltos.",
+ "evidence": [
+  {
+   "claim": "Eltos opera e produce ad Arezzo dal 1980, per OEM e fornitori EMS in ambiti come automotive, aerospazio, difesa e ricerca, CERN compreso.",
+   "url": "https://eltos.com/",
+   "quote": "la sicurezza, l’industria automobilistica, il settore aereo-spaziale, quello della difesa e in modo rilevante anche enti europei di ricerca avanzata, primi fra tutti il CERN di Ginevra || ELTOS è stata fondata nel 1980 ed opera e produce ad Arezzo, in Toscana. || Il portafoglio clienti della ELTOS include OEM (original equipment manufacturer) ed i loro fornitori di servizio EMS (electronic manufacturing services)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}

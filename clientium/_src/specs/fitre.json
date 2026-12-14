@@ -1,0 +1,28 @@
+{
+ "slug": "fitre",
+ "company": "Fitre",
+ "first_name": "Romano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fitre progetta hardware e software per ambienti difficili come ferrovie, strade, raffinerie e industrie chimiche, con stabili per 7.500 metri quadrati. Qui trova come lavoriamo e cosa potremmo fare per Fitre.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fitre.",
+ "evidence": [
+  {
+   "claim": "Fitre progetta hardware e software per ambienti difficili come ferrovie, strade, raffinerie e industrie chimiche, con stabili per 7.500 metri quadrati.",
+   "url": "https://www.fitre.it/fitredb02.nsf/Alldocs/88DAD4D69B4FF11AC1256976004B76D4?OpenDocument",
+   "quote": "nascono anche le famiglie di Prodotti Hardware e Software progettati per ambienti difficili, quali le Ferrovie e le Strade, le Raffinerie e le Industrie Chimiche. || Questo insieme di stabili arriva a coprire una superficie di 7.500 metri quadrati. || dalle Aziende per la Produzione e Distribuzione di Energia Elettrica alle Ferrovie ed alle Industrie in genere"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}

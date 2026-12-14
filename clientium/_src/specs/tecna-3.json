@@ -1,0 +1,28 @@
+{
+ "slug": "tecna-3",
+ "company": "Tecna",
+ "first_name": "Barbara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecna produce schede elettroniche su commessa e sviluppa soluzioni LED, con due siti produttivi tra Italia e Croazia e oltre 150 dipendenti. Qui trova come lavoriamo e cosa potremmo fare per Tecna.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecna.",
+ "evidence": [
+  {
+   "claim": "Tecna produce schede elettroniche su commessa e sviluppa soluzioni LED, con due siti produttivi tra Italia e Croazia e oltre 150 dipendenti.",
+   "url": "https://tecna.treviso.it/chi-siamo/",
+   "quote": "Nel 2016 apre il nuovo stabilimento produttivo di Istrana, in provincia di Treviso: un’area dedicata esclusivamente alla progettazione e produzione di soluzioni LED, schede di controllo e automazione. || Negli anni mette a disposizione dei propri clienti due siti produttivi, Italia e Croazia, con oltre 150 dipendenti altamente specializzati nella produzione di schede elettroniche su commessa. || Il reparto tecnico sviluppa soluzioni indoor e outdoor su misura per retail, hospitality, uffici, industria, urbanistica, infrastrutture, agricoltura, residenziale, entertainment e musei"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}
