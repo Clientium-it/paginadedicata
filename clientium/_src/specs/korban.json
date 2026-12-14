@@ -1,0 +1,28 @@
+{
+ "slug": "korban",
+ "company": "Korban",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Korban produce a Pezzolo Valle Uzzone, in provincia di Cuneo, formaggi con latte di capra e di vacca 100% italiano. Qui trova come lavoriamo e cosa potremmo fare per Korban.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Korban.",
+ "evidence": [
+  {
+   "claim": "Korban produce a Pezzolo Valle Uzzone, in provincia di Cuneo, formaggi con latte di capra e di vacca 100% italiano.",
+   "url": "https://www.korban.eu/",
+   "quote": "Scopri i nostri formaggi, prodotti con latte di capra e latte di vacca 100% italiano. || Korban Società Agricola | Reg. Castagnito, 14, fraz. Gorrino, Pezzolo Valle Uzzone, 12070, Cuneo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

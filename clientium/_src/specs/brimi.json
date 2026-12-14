@@ -1,0 +1,28 @@
+{
+ "slug": "brimi",
+ "company": "Brimi",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Brimi è una cooperativa di circa 1000 contadini che ogni giorno trasforma latte fresco di montagna in mozzarella, ricotta e altri latticini. Qui trova come lavoriamo e cosa potremmo fare per Brimi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Brimi.",
+ "evidence": [
+  {
+   "claim": "Brimi è una cooperativa di circa 1000 contadini che ogni giorno trasforma latte fresco di montagna in mozzarella, ricotta e altri latticini.",
+   "url": "https://www.brimi.it/",
+   "quote": "Als Genossenschaft von engagierten Milchbauern verarbeiten wir täglich frische Bergbauernmilch zu hochwertigen Mozzarella-, Ricotta- und weiteren Milchprodukten. || Etwa 1000 Bauern sind Mitglied in unserer Genossenschaft, liefern beste Milch, Tag für Tag."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

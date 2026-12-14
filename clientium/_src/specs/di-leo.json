@@ -1,0 +1,28 @@
+{
+ "slug": "di-leo",
+ "company": "Di Leo",
+ "first_name": "Pietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Di Leo racconta i biscotti artigianali di Pietro Dileo per le feste di paese nel 1935 e la produzione su larga scala a Jesce. Qui trova come lavoriamo e cosa potremmo fare per Di Leo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Di Leo.",
+ "evidence": [
+  {
+   "claim": "Di Leo racconta i biscotti artigianali di Pietro Dileo per le feste di paese nel 1935 e la produzione su larga scala a Jesce.",
+   "url": "https://www.dileo.it/storie-di-leo/storia-di-una-passione-di-famiglia/",
+   "quote": "1935 – arrivano i biscotti Pietro Dileo, figlio di Francesco, inizia a produrre biscotti artigianali in occasione delle feste di paese. || Lo stabilimento si trasferisce a Jesce, nella zona industriale di Matera, dove inizia la produzione su larga scala."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

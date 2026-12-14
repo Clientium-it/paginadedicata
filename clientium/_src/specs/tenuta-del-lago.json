@@ -1,0 +1,28 @@
+{
+ "slug": "tenuta-del-lago",
+ "company": "Tenuta del Lago",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tenuta del Lago segue la filiera dai foraggi al latte e distribuisce mozzarella di bufala DOP nei punti vendita delle province di Napoli e Caserta. Qui trova come lavoriamo e cosa potremmo fare per Tenuta del Lago.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tenuta del Lago.",
+ "evidence": [
+  {
+   "claim": "Tenuta del Lago segue la filiera dai foraggi al latte e distribuisce mozzarella di bufala DOP nei punti vendita delle province di Napoli e Caserta.",
+   "url": "https://www.tenutadellago.com/",
+   "quote": "La filiera è completa, con la produzione dei migliori foraggi, una oculata gestione dell’allevamento per giungere infine alla trasformazione del latte || Tenuta del lago distribuisce mozzarella di bufala dop in tutti i punti vendita nelle province di Napoli e Caserta."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

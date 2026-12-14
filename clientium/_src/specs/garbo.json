@@ -1,0 +1,28 @@
+{
+ "slug": "garbo",
+ "company": "Garbo",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Garbo produce panati e pastellati, anche senza glutine e senza lattosio, per retail e catering, con stabilimenti a Bracciano, Formello e Santa Palomba. Qui trova come lavoriamo e cosa potremmo fare per Garbo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Garbo.",
+ "evidence": [
+  {
+   "claim": "Garbo produce panati e pastellati, anche senza glutine e senza lattosio, per retail e catering, con stabilimenti a Bracciano, Formello e Santa Palomba.",
+   "url": "https://garbosrl.it/storia/",
+   "quote": "Una storia di successo, ma anche di coraggio, passione e impegno, che ha portato la Garbo a posizionarsi tra i leaders nazionali nella produzione di panati e pastellati. || 2009 Inaugurato lo stabilimento principale di Bracciano (RM) 2016 Inaugurato il nuovo stabilimento a Formello per la lavorazione senza glutine e senza lattosio 2018 Inaugurato il secondo stabilimento dedicato al confezionamento, alla logistica e allo stoccaggio 2021 Inaugurato a Bracciano, il nuovo stabilimento dedicato alla lavorazione del baccalà. 2022 Inaugurato il terzo stabilimento dedicato alla nuova linea di produzione presso Santa Palomba || Tutti i Prodotti Retail Catering Senza glutine e senza lattosio"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "perlage",
+ "company": "Perlage",
+ "first_name": "Ivo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Perlage vende i propri vini biologici e vegani per il 35% in Italia e per il 65% all'estero, in Europa e fuori. Qui trova come lavoriamo e cosa potremmo fare per Perlage.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Perlage.",
+ "evidence": [
+  {
+   "claim": "Perlage vende i propri vini biologici e vegani per il 35% in Italia e per il 65% all'estero, in Europa e fuori.",
+   "url": "https://perlagewines.com/mercati/",
+   "quote": "Perlage vende i propri vini biologici e vegani per il 35% nel mercato domestico, mentre il 65% del business avviene con il mercato estero, Europeo ed Extra Europeo. || Via Cal del Muner, 16 31010 Farra di Soligo (TV) - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

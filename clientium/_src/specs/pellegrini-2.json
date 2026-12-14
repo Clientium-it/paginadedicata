@@ -1,0 +1,28 @@
+{
+ "slug": "pellegrini-2",
+ "company": "Pellegrini",
+ "first_name": "Piero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pellegrini seleziona, importa e distribuisce vini e distillati in tutta Italia, dal 1904 nel vino, con oltre 150 agenti e agenzie. Qui trova come lavoriamo e cosa potremmo fare per Pellegrini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pellegrini.",
+ "evidence": [
+  {
+   "claim": "Pellegrini seleziona, importa e distribuisce vini e distillati in tutta Italia, dal 1904 nel vino, con oltre 150 agenti e agenzie.",
+   "url": "https://pellegrinispa.net/azienda.php",
+   "quote": "DAl 1904 il vino Ã¨ il nostro mestiere Siamo specializzati nella selezione, importazione e distribuzione su tutto il territorio italiano di vini e distillati || composta da oltre 150 agenti/agenzie al servizio dei clienti || tra i quali vi sono prestigiosi ristoranti, hotel, enoteche, bar e aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}
