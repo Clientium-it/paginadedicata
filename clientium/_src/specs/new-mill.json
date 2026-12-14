@@ -1,0 +1,28 @@
+{
+ "slug": "new-mill",
+ "company": "New Mill",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "New Mill crea filati solo con fibre nobili ed è guidata dai 4 figli di Giuseppe, con circa 50 dipendenti. Qui trova come lavoriamo e cosa potremmo fare per New Mill.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per New Mill.",
+ "evidence": [
+  {
+   "claim": "New Mill crea filati solo con fibre nobili ed è guidata dai 4 figli di Giuseppe, con circa 50 dipendenti.",
+   "url": "https://newmill.it/it/la-storia",
+   "quote": "Impieghiamo solo fibre nobili per la creazione dei nostri filati || Oggi la New Mill Spa è guidata dai 4 figli di Giuseppe, che portano avanti il lavoro con la stessa passione del padre, aiutati dai circa 50 dipendenti dell’azienda."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q0_clean.json)"
+}
