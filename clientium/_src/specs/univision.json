@@ -1,0 +1,28 @@
+{
+ "slug": "univision",
+ "company": "Univision",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Univision fornisce da 40 anni sistemi di ispezione ottica automatica a costruttori di macchine e utenti finali, con oltre 5.000 installazioni. Qui trova come lavoriamo e cosa potremmo fare per Univision.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Univision.",
+ "evidence": [
+  {
+   "claim": "Univision fornisce da 40 anni sistemi di ispezione ottica automatica a costruttori di macchine e utenti finali, con oltre 5.000 installazioni.",
+   "url": "https://www.univision.it/",
+   "quote": "Da 40 anni sulle linee di produzione di tutto il mondo Univision fornisce sistemi di ispezione ottica automatica a costruttori di macchine ed utenti finali. || con oltre 5.000 sistemi installati in più di 40 nazioni || fornisce sistemi di ispezione ottica automatica a costruttori di macchine ed utenti finali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q8_clean.json)"
+}

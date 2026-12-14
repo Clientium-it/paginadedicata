@@ -1,0 +1,28 @@
+{
+ "slug": "centex-2",
+ "company": "Centex",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Centex produce e distribuisce abbigliamento da uomo, donna e bambino per catene retail, con uffici e fornitori in Cina, Turchia, Italia, Bangladesh e India. Qui trova come lavoriamo e cosa potremmo fare per Centex.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Centex.",
+ "evidence": [
+  {
+   "claim": "Centex produce e distribuisce abbigliamento da uomo, donna e bambino per catene retail, con uffici e fornitori in Cina, Turchia, Italia, Bangladesh e India.",
+   "url": "https://centexspa.com/chi-siamo/",
+   "quote": "Per tutte le catene retail di abbigliamento che vogliono crescere Centex spa è un’azienda specializzata in produzione e distribuzione di abbigliamento per uomo, donna e bambino, attiva a livello internazionale. || Con i nostri uffici e fornitori di produzione in Cina, Turchia, Italia, Bangladesh e India, abbiamo i mezzi per produrre in modo efficiente"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q8_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "dtruck",
+ "company": "Dtruck",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dtruck è concessionaria DAF per Modena, Reggio Emilia, Bologna, Ferrara, Parma e La Spezia, con vendita e noleggio di veicoli. Qui trova come lavoriamo e cosa potremmo fare per Dtruck.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dtruck.",
+ "evidence": [
+  {
+   "claim": "Dtruck è concessionaria DAF per Modena, Reggio Emilia, Bologna, Ferrara, Parma e La Spezia, con vendita e noleggio di veicoli.",
+   "url": "https://www.dtrucksrl.com/chi-siamo/",
+   "quote": "Dtruck rappresenta ad oggi la nuova concessionaria DAF per le province e i comuni di Modena, Reggio Emilia, Bologna, Ferrara, Parma e La Spezia. || I nostri servizi spaziano dalla vendita di trattori stradali, motrici, semirimorchi nuovi e usati, al noleggio di veicoli a breve o lungo termine."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q8_clean.json)"
+}
