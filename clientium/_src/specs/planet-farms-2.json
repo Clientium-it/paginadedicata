@@ -1,0 +1,28 @@
+{
+ "slug": "planet-farms-2",
+ "company": "Planet Farms",
+ "first_name": "Antonis",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Planet Farms coltiva prodotti freschi in verticale, senza pesticidi e usando oltre il 90% di suolo e acqua in meno del campo. Qui trova come lavoriamo e cosa potremmo fare per Planet Farms.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Planet Farms.",
+ "evidence": [
+  {
+   "claim": "Planet Farms coltiva prodotti freschi in verticale, senza pesticidi e usando oltre il 90% di suolo e acqua in meno del campo.",
+   "url": "https://www.planetfarms.ag/it",
+   "quote": "ci permettono di coltivare prodotti freschi, nutrienti e saporiti, con un impatto ambientale ridotto. Grazie alla coltivazione verticale, riduciamo l’uso di suolo e acqua di oltre il 90% rispetto all’agricoltura tradizionale in campo e aboliamo l’utilizzo di pesticidi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfb_q0_clean.json)"
+}

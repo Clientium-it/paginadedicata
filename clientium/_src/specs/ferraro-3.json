@@ -1,0 +1,28 @@
+{
+ "slug": "ferraro-3",
+ "company": "Ferraro",
+ "first_name": "Cosimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ferraro offre pasta e primi piatti pronti a brand, distribuzione e catering in oltre 30 Paesi, con 13 linee produttive, 2 stabilimenti e 250 collaboratori. Qui trova come lavoriamo e cosa potremmo fare per Ferraro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ferraro.",
+ "evidence": [
+  {
+   "claim": "Ferraro offre pasta e primi piatti pronti a brand, distribuzione e catering in oltre 30 Paesi, con 13 linee produttive, 2 stabilimenti e 250 collaboratori.",
+   "url": "https://industriaferraro.com/",
+   "quote": "13 linee produttive, 250 collaboratori, 2 stabilimenti e un qualificato team di R&D contribuiscono alla creazione di un prodotto perfetto. || 30+ Paesi serviti in tutti i continenti || offrire a brand, catene di distribuzione e catering, pasta secca, pasta ripiena, pasta fresca e primi piatti pronti destinati al mercato italiano e internazionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfb_q0_clean.json)"
+}

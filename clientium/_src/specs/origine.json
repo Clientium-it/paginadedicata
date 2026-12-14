@@ -1,0 +1,28 @@
+{
+ "slug": "origine",
+ "company": "Origine",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cioccolateria Origine produce cioccolato a Popoli, in Abruzzo, per i consumatori, le aziende e la Grande Distribuzione. Qui trova come lavoriamo e cosa potremmo fare per Origine.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Origine.",
+ "evidence": [
+  {
+   "claim": "Cioccolateria Origine produce cioccolato a Popoli, in Abruzzo, per i consumatori, le aziende e la Grande Distribuzione.",
+   "url": "https://cioccolateriaorigine.it/azienda/",
+   "quote": "Accanto al canale diretto al consumatore, Origine è oggi un partner strutturato per il mondo B2B e per la Grande Distribuzione Organizzata. || il nostro cioccolato nasce in Abruzzo, nella nostra sede aziendale di Popoli || Origine una realtà in grado di dialogare con aziende, retailer e professionisti, mantenendo intatta la propria identità."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfb_q0_clean.json)"
+}

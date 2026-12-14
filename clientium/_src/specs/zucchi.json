@@ -1,0 +1,28 @@
+{
+ "slug": "zucchi",
+ "company": "Zucchi",
+ "first_name": "Alessia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Zucchi confeziona 1.500.000 litri di olio al giorno su nove linee automatizzate e distribuisce sia nella GDO sia nel canale Ho.Re.Ca. Qui trova come lavoriamo e cosa potremmo fare per Zucchi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Zucchi.",
+ "evidence": [
+  {
+   "claim": "Zucchi confeziona 1.500.000 litri di olio al giorno su nove linee automatizzate e distribuisce sia nella GDO sia nel canale Ho.Re.Ca.",
+   "url": "https://www.zucchi.com/storia/",
+   "quote": "1.500.000 litri/giorno confezionati, nove linee altamente automatizzate, una || a fine anni ’50 avviene l’ingresso nel mercato dei consumi alimentari di massa, sia di semi che di oliva. || distribuzione sia nella GDO, sia nel canale Ho.Re.Ca, sia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfb_q0_clean.json)"
+}

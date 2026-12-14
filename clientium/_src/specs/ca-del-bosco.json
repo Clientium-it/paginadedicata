@@ -1,0 +1,28 @@
+{
+ "slug": "ca-del-bosco",
+ "company": "Ca' del Bosco",
+ "first_name": "Maurizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ca' del Bosco produce vino in Franciacorta, a Erbusco, ed è viticoltore biologico certificato dal 2014. Qui trova come lavoriamo e cosa potremmo fare per Ca' del Bosco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ca' del Bosco.",
+ "evidence": [
+  {
+   "claim": "Ca' del Bosco produce vino in Franciacorta, a Erbusco, ed è viticoltore biologico certificato dal 2014.",
+   "url": "https://www.cadelbosco.com/it/",
+   "quote": "L'ESSENZA DELLA FRANCIACORTA Viticoltori biologici certificati dal 2014 Un grande vino nasce in vigna. In cantina possiamo solo valorizzarlo. || VIA ALBANO ZANELLA, 13 25030 ERBUSCO (BS)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfb_q0_clean.json)"
+}

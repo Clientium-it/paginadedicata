@@ -1,0 +1,28 @@
+{
+ "slug": "veronesi-3",
+ "company": "Veronesi",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Veronesi segue la filiera dai mangimi fino alla distribuzione di uova, carni e salumi, con i marchi AIA, Negroni e Veronesi. Qui trova come lavoriamo e cosa potremmo fare per Veronesi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Veronesi.",
+ "evidence": [
+  {
+   "claim": "Veronesi segue la filiera dai mangimi fino alla distribuzione di uova, carni e salumi, con i marchi AIA, Negroni e Veronesi.",
+   "url": "https://www.gruppoveronesi.it/profilo-aziendale",
+   "quote": "Il Gruppo Veronesi è un gruppo italiano con filiera completa e integrata che parte dalla produzione dei mangimi sino alla trasformazione e distribuzione delle uova, delle carni e dei salumi della tradizione gastronomica italiana. || AIA, Negroni e Veronesi sono i tre marchi di riferimento presenti sul mercato."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfb_q0_clean.json)"
+}
