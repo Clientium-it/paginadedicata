@@ -1,0 +1,28 @@
+{
+ "slug": "vrm-3",
+ "company": "VRM",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "VRM produce alimenti per specie ittiche marine e d'acqua dolce, alleva orate e branzini nel Tirreno e nell'Adriatico e vende pesce fresco in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per VRM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per VRM.",
+ "evidence": [
+  {
+   "claim": "VRM produce alimenti per specie ittiche marine e d'acqua dolce, alleva orate e branzini nel Tirreno e nell'Adriatico e vende pesce fresco in tutta Italia.",
+   "url": "https://www.vrmazzurro.com/",
+   "quote": "Produciamo un’alimentazione ad hoc per ogni specie ittica, marina e d’acqua dolce NaturAlleva ALLEVAMENTo Alleviamo orate e branzini di qualità nel Tirreno e Adriatico, dove sventola la bandiera blu Civita Ittica e Kornat Ittica || Commercializziamo ogni giorno prodotti ittici freschi su tutto il territorio italiano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

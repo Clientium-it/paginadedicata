@@ -1,0 +1,28 @@
+{
+ "slug": "santangiolina",
+ "company": "Santangiolina",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Santangiolina ha un opificio che lavora latte dal 1921 e sforna fino a 240 forme al giorno, con siti produttivi a Pandino e Cereta. Qui trova come lavoriamo e cosa potremmo fare per Santangiolina.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Santangiolina.",
+ "evidence": [
+  {
+   "claim": "Santangiolina ha un opificio che lavora latte dal 1921 e sforna fino a 240 forme al giorno, con siti produttivi a Pandino e Cereta.",
+   "url": "https://santangiolina.com/stabilimenti/",
+   "quote": "L’opificio che lavora il latte fin dal 1921, sforna fino a 240 forme al giorno che diventano il pluripremiato “Mantova 449”. || Una sede principale a San Colombano al Lambro e due siti produttivi, a Pandino, dove avviene anche la raccolta latte e a Cereta Volta Mantovana, patria del Grana Padano."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "masciarelli",
+ "company": "Masciarelli",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Masciarelli produce vino e olio extravergine con 22 etichette in 7 linee, cantina a San Martino sulla Marrucina e vigneti nelle 4 province abruzzesi. Qui trova come lavoriamo e cosa potremmo fare per Masciarelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Masciarelli.",
+ "evidence": [
+  {
+   "claim": "Masciarelli produce vino e olio extravergine con 22 etichette in 7 linee, cantina a San Martino sulla Marrucina e vigneti nelle 4 province abruzzesi.",
+   "url": "https://www.masciarelli.it/azienda/",
+   "quote": "La produzione vitivinicola – cui si affianca anche una piccola produzione di olio extravergine di oliva – conta oggi 22 etichette e 7 linee di prodotti || Cuore pulsante della cantina è San Martino sulla Marrucina, in provincia di Chieti, e conta vigneti e uliveti di proprietà nelle 4 province abruzzesi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

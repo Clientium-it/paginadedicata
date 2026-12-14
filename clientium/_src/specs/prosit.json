@@ -1,0 +1,28 @@
+{
+ "slug": "prosit",
+ "company": "Prosit",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Prosit coltiva 800 ettari in cinque regioni diverse e raggiunge più di sessanta mercati in tutto il mondo, dai più consolidati agli emergenti. Qui trova come lavoriamo e cosa potremmo fare per Prosit.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Prosit.",
+ "evidence": [
+  {
+   "claim": "Prosit coltiva 800 ettari in cinque regioni diverse e raggiunge più di sessanta mercati in tutto il mondo, dai più consolidati agli emergenti.",
+   "url": "https://www.prositgroup.it/about-us/",
+   "quote": "Prosit Group raggiunge più di sessanta mercati in tutto il mondo, dai più consolidati agli emergenti. || 800 ettari coltivati In cinque regioni diverse"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "the-perfect-cocktail",
+ "company": "The Perfect Cocktail",
+ "first_name": "Max",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "The Perfect Cocktail produce in Italia cocktail serviti in più di 16 paesi, in hotel come Four Seasons, Hyatt e Marriott e nei festival. Qui trova come lavoriamo e cosa potremmo fare per The Perfect Cocktail.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per The Perfect Cocktail.",
+ "evidence": [
+  {
+   "claim": "The Perfect Cocktail produce in Italia cocktail serviti in più di 16 paesi, in hotel come Four Seasons, Hyatt e Marriott e nei festival.",
+   "url": "https://theperfectcocktail.com/chi-siamo",
+   "quote": "prodotta interamente in Italia, in stabilimenti certificati secondo gli International Featured Standards. Oggi i nostri cocktail sono serviti in Italia e all'estero: in hotel come Four Seasons, Hyatt e Marriott, nei grandi festival || 16+ 16+ Paesi Paesi || Nelle camere d'hotel, nei ristoranti senza bartender, nei festival con decine di migliaia di persone"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

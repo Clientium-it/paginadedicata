@@ -1,0 +1,28 @@
+{
+ "slug": "saccaria-caffe-2",
+ "company": "Saccaria Caffè",
+ "first_name": "Valerio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Saccaria Caffè seleziona Arabica e Robusta per le sue miscele e ha lo stabilimento di Marina di Montemarciano dal 1962. Qui trova come lavoriamo e cosa potremmo fare per Saccaria Caffè.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Saccaria Caffè.",
+ "evidence": [
+  {
+   "claim": "Saccaria Caffè seleziona Arabica e Robusta per le sue miscele e ha lo stabilimento di Marina di Montemarciano dal 1962.",
+   "url": "https://www.saccaria.it/azienda-saccaria-storia-valori-materie-prime/",
+   "quote": "I nostri esperti selezionano e acquistano le migliori qualità di Arabica e Robusta che crescono tra i due tropici, per garantire miscele raffinate e un eccellente risultato in tazza. || nel 1962 viene inaugurato l’attuale stabilimento di Marina di Montemarciano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}

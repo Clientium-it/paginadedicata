@@ -1,0 +1,28 @@
+{
+ "slug": "monti-trentini",
+ "company": "Monti Trentini",
+ "first_name": "Fiorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Monti Trentini fa oltre 50 formaggi nei propri caseifici, dalla trasformazione del latte al confezionamento, con latte trentino, di Asiago e veneto. Qui trova come lavoriamo e cosa potremmo fare per Monti Trentini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Monti Trentini.",
+ "evidence": [
+  {
+   "claim": "Monti Trentini fa oltre 50 formaggi nei propri caseifici, dalla trasformazione del latte al confezionamento, con latte trentino, di Asiago e veneto.",
+   "url": "https://www.montitrentini.com",
+   "quote": "Oltre 50 formaggi e più di 300 referenze. Ma un punto in comune, facciamo tutto in casa. Trasformazione del latte, affinamento, stagionatura e confezionamento avvengono solo nei nostri caseifici. || Montagne trentine, altopiano di Asiago e pascoli veneti. Il nostro latte viene solo da qui."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q0_clean.json)"
+}
