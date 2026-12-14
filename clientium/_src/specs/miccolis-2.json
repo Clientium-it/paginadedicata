@@ -1,0 +1,28 @@
+{
+ "slug": "miccolis-2",
+ "company": "Miccolis",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Miccolis con oltre 200 autobus di proprietà fa linee di lunga percorrenza, trasporto urbano, extraurbano, scolastico e noleggio con conducente. Qui trova come lavoriamo e cosa potremmo fare per Miccolis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Miccolis.",
+ "evidence": [
+  {
+   "claim": "Miccolis con oltre 200 autobus di proprietà fa linee di lunga percorrenza, trasporto urbano, extraurbano, scolastico e noleggio con conducente.",
+   "url": "https://www.busmiccolis.it/chi-siamo/",
+   "quote": "per linee di lunga percorrenza , trasporto urbano ed extraurbano , scolastico e servizi di noleggio con conducente personalizzati. || Ci avvaliamo di una flotta di oltre 200 autobus di proprietà, rinnovata e aggiornata periodicamente"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q3_clean.json)"
+}

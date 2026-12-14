@@ -1,0 +1,28 @@
+{
+ "slug": "csm",
+ "company": "CSM",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CSM è B Corp dal 2022 e opera con sede legale a Città di Castello e sede operativa a San Giustino. Qui trova come lavoriamo e cosa potremmo fare per CSM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CSM.",
+ "evidence": [
+  {
+   "claim": "CSM è B Corp dal 2022 e opera con sede legale a Città di Castello e sede operativa a San Giustino.",
+   "url": "https://www.csmtrasporti.it/",
+   "quote": "Dal 2022, una logistica che crea valore: il nostro impegno come B Corp Nel 2022 abbiamo fatto una scelta precisa || Sede Legale: Via E.Kant, 29/A zona ind. Cerbara 06011 Città di Castello (PG) Sede Operativa: Via Ospedalicchio snc Zona Industriale Selci San Giustino (PG)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q3_clean.json)"
+}
