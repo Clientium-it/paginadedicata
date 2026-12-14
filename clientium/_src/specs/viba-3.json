@@ -1,0 +1,28 @@
+{
+ "slug": "viba-3",
+ "company": "Viba",
+ "first_name": "Elio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Viba estrude alluminio a disegno e nel 1995 ha aggiunto a quello di San Zeno Naviglio un nuovo stabilimento a Brescia. Qui trova come lavoriamo e cosa potremmo fare per Viba.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Viba.",
+ "evidence": [
+  {
+   "claim": "Viba estrude alluminio a disegno e nel 1995 ha aggiunto a quello di San Zeno Naviglio un nuovo stabilimento a Brescia.",
+   "url": "https://www.viba.it/estrusione_alluminio/",
+   "quote": "Profilati estrusi a disegno di qualsiasi forma per i piu svariati impieghi dove l’alluminio trova applicazione || Già nel 1995 infatti Viba aggiunge a quello di San Zeno Naviglio un nuovo stabilimento nella zona industriale di Brescia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q4_clean.json)"
+}

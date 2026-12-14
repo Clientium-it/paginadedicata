@@ -1,0 +1,28 @@
+{
+ "slug": "basso",
+ "company": "Basso",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Basso progetta e produce da più di 50 anni aerazione e lucernari per l'edilizia industriale e commerciale, con un reparto produttivo di 5000 mq. Qui trova come lavoriamo e cosa potremmo fare per Basso.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Basso.",
+ "evidence": [
+  {
+   "claim": "Basso progetta e produce da più di 50 anni aerazione e lucernari per l'edilizia industriale e commerciale, con un reparto produttivo di 5000 mq.",
+   "url": "https://bassolucearia.com/chi-siamo/",
+   "quote": "Basso opera da più di 50 anni in questa direzione, studiando, progettando e producendo sistemi di aerazione e lucernari specifici per l’edilizia industriale e commerciale. || Il reparto produttivo si sviluppa su una superficie unica di 5000 mq, suddivisa in 5 reparti specializzati || sistemi di aerazione e lucernari specifici per l’edilizia industriale e commerciale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q4_clean.json)"
+}
