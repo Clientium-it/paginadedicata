@@ -174,7 +174,21 @@ def shared_css(page):
     f = os.path.join(ROOT, 'assets', 'css', key + '.css')
     if not os.path.exists(f):
         os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w', encoding='utf-8', newline='\n').write(m.group(1))
-    return page[:m.start()] + f'<link rel="stylesheet" href="../assets/css/{key}.css">' + page[m.end():]
+    return shared_js(page[:m.start()] + f'<link rel="stylesheet" href="../assets/css/{key}.css">' + page[m.end():])
+
+def shared_js(page):
+    """the big inline <script> blocks (navigation, motion, tracking beacon) are the same on every page: write each once to
+    assets/js/<hash>.js and load it in the same place, same order, not async (about 6.6 KB less per page).
+    Small scripts stay inline (the phone class must run before the first paint)."""
+    def sub(m):
+        body = m.group(1)
+        if len(body) < 500 or '{{' in body: return m.group(0)
+        key = hashlib.md5(body.encode()).hexdigest()[:10]
+        f = os.path.join(ROOT, 'assets', 'js', key + '.js')
+        if not os.path.exists(f):
+            os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w', encoding='utf-8', newline='\n').write(body)
+        return f'<script src="../assets/js/{key}.js"></script>'
+    return re.sub(r'<script>([\s\S]*?)</script>', sub, page)
 
 def clarity_attr(sp):
     """Analytics tags never carry a person's name: if the slug contains the lead's first name, /site.js sends the client tag only."""
