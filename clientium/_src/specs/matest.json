@@ -1,0 +1,28 @@
+{
+ "slug": "matest",
+ "company": "Matest",
+ "first_name": "Paola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Matest fornisce da Treviolo tecnologie per testare aggregati, bitume, asfalto, calcestruzzo, acciaio, terreni e rocce a laboratori e università in oltre 150 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Matest.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Matest.",
+ "evidence": [
+  {
+   "claim": "Matest fornisce da Treviolo tecnologie per testare aggregati, bitume, asfalto, calcestruzzo, acciaio, terreni e rocce a laboratori e università in oltre 150 Paesi.",
+   "url": "http://www.matest.com/en/company",
+   "quote": "We provide advanced technologies for testing aggregates, bitumen, asphalt, concrete, cement, mortars, steel, soils and rocks. With over 150 countries served, we work alongside engineers, laboratories, universities and institutions || Via delle Industrie, 25 24048 Treviolo (BG) Italy || we work alongside engineers, laboratories, universities and institutions"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q4_clean.json)"
+}
