@@ -1,0 +1,28 @@
+{
+ "slug": "montegrappa",
+ "company": "Montegrappa",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Montegrappa, sul mercato italiano e internazionale da oltre cinquant'anni, propone anche lavanderie, scarpiere e mobili da bagno e da esterno. Qui trova come lavoriamo e cosa potremmo fare per Montegrappa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Montegrappa.",
+ "evidence": [
+  {
+   "claim": "Montegrappa, sul mercato italiano e internazionale da oltre cinquant'anni, propone anche lavanderie, scarpiere e mobili da bagno e da esterno.",
+   "url": "https://www.montegrappa.it/our-story",
+   "quote": "Nel 1981, Arredamenti Montegrappa amplia ulteriormente la propria gamma di prodotti, includendo nella sua offerta lavanderie, scarpiere e mobili da bagno e da esterno. È in questo contesto che nasce il mobile lavatoio Lavella || con oltre cinquant’anni di presenza consolidata sia sul mercato nazionale che internazionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q6_clean.json)"
+}
