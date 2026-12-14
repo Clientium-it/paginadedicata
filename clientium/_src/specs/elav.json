@@ -1,0 +1,28 @@
+{
+ "slug": "elav",
+ "company": "Elav",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elav dal 1981 progetta, costruisce e ricondiziona sistemi di automazione, soprattutto per film plastici e cavi, con oltre 3500 sistemi installati nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Elav.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elav.",
+ "evidence": [
+  {
+   "claim": "Elav dal 1981 progetta, costruisce e ricondiziona sistemi di automazione, soprattutto per film plastici e cavi, con oltre 3500 sistemi installati nel mondo.",
+   "url": "https://www.elav.it/",
+   "quote": "Since 1981, Elav ® has been designing, manufacturing and reconditioning industrial automation systems, particularly for the production of plastic films and cables. || More than 3500 systems manufactured and installed globally bear witness to Elav ® ’s success || THE WORLD OF AUTOMATION LEADING EXPERIENCE IN PLASTIC EXTRUSION AND WIRE MANUFACTURING"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q8_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "sesto-autoveicoli-3",
+ "company": "Sesto Autoveicoli",
+ "first_name": "Giuliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sesto Autoveicoli è nata nel 1963, ha tre sedi e oltre 140 collaboratori e vende e noleggia auto nuove e usate. Qui trova come lavoriamo e cosa potremmo fare per Sesto Autoveicoli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sesto Autoveicoli.",
+ "evidence": [
+  {
+   "claim": "Sesto Autoveicoli è nata nel 1963, ha tre sedi e oltre 140 collaboratori e vende e noleggia auto nuove e usate.",
+   "url": "https://www.sestoautoveicoli.it/chi-siamo/",
+   "quote": "Fondata nel 1963 da una famiglia di imprenditori lungimiranti || Con tre sedi e oltre 140 collaboratori, l’azienda unisce tradizione e innovazione per offrire servizi completi: vendita e noleggio di auto nuove e usate, assistenza, carrozzeria, vendita di ricambi e servizi fleet."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q8_clean.json)"
+}

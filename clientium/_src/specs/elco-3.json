@@ -1,0 +1,28 @@
+{
+ "slug": "elco-3",
+ "company": "Elco",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elco dal 1986 produce relè statici, alimentatori e termoregolatori, monta circuiti stampati per conto terzi e realizza quadri elettrici per automatizzare le macchine. Qui trova come lavoriamo e cosa potremmo fare per Elco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elco.",
+ "evidence": [
+  {
+   "claim": "Elco dal 1986 produce relè statici, alimentatori e termoregolatori, monta circuiti stampati per conto terzi e realizza quadri elettrici per automatizzare le macchine.",
+   "url": "https://www.elco-italy.com/it/azienda/",
+   "quote": "Dal 1986 , EL.CO. Srl ha avviato la propria attività focalizzandosi sulla produzione di relè statici di diverse potenze, alimentatori lineari e switching, interfacce e termoregolatori analogici e digitali. || l’azienda si occupa del montaggio e collaudo di circuiti stampati per conto terzi, progettando e realizzando quadristica elettrica per l’automazione di macchine operatrici || Soluzioni Food & beverage Injection Moulding Packing Industry"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q8_clean.json)"
+}

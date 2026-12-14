@@ -1,0 +1,28 @@
+{
+ "slug": "sael-6",
+ "company": "Sael",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sael dal 1987 offre automazione e controllo di processo, con oltre 55 dipendenti, per cartiere, siderurgia, filo metallico, plastica e gomma. Qui trova come lavoriamo e cosa potremmo fare per Sael.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sael.",
+ "evidence": [
+  {
+   "claim": "Sael dal 1987 offre automazione e controllo di processo, con oltre 55 dipendenti, per cartiere, siderurgia, filo metallico, plastica e gomma.",
+   "url": "https://www.sael.it/chi-siamo/",
+   "quote": "Dal 1987 SAEL offre soluzioni di sistemi Integrati e Controllo di Processo industriale. || P.M.I. con oltre 55 dipendenti diretti in Italia Team di progettazione Software Automation e Schemi elettrici Team di R&D Drives e Applications || Sael è protagonista nel mercato della produzione di automazione per Cartiera, Cartotecnica, Siderurgico, Lavorazione del filo metallico; Lavorazione di plastica e gomma; Energie rinnovabili, Sollevamento ed Heavy Duty."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q8_clean.json)"
+}
