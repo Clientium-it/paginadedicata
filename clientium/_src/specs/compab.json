@@ -1,0 +1,28 @@
+{
+ "slug": "compab",
+ "company": "Compab",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Compab produce arredo bagno dal 1994, ha sede a Maron di Brugnera e serve un ampio mercato nell'idrosanitario e nell'arredamento. Qui trova come lavoriamo e cosa potremmo fare per Compab.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Compab.",
+ "evidence": [
+  {
+   "claim": "Compab produce arredo bagno dal 1994, ha sede a Maron di Brugnera e serve un ampio mercato nell'idrosanitario e nell'arredamento.",
+   "url": "https://compab.it/it/azienda/storia/",
+   "quote": "COMPAB nasce nel 1994 come azienda produttrice di arredo bagno, ma la sua storia ha origini più lontane. || Compab srl Viale Lino Zanussi 9 33070 Maron di Brugnera (PN) Italia. || Oggi COMPAB è cresciuta, è dotata di una moderna area produttiva e serve un ampio mercato nel settore idrosanitario e nell’arredamento."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q7_clean.json)"
+}

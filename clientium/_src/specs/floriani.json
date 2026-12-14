@@ -1,0 +1,28 @@
+{
+ "slug": "floriani",
+ "company": "Floriani",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Floriani produce accessori per gioielleria fin dal 1920 e realizza a mano astucci ed espositori. Qui trova come lavoriamo e cosa potremmo fare per Floriani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Floriani.",
+ "evidence": [
+  {
+   "claim": "Floriani produce accessori per gioielleria fin dal 1920 e realizza a mano astucci ed espositori.",
+   "url": "https://www.floriani-astucci.it/it/chi-siamo/",
+   "quote": "Produciamo astucci, espositori e accessori per gioielleria orgogliosamente a mano. || Floriani produce accessori per gioielleria fin dal 1920"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q7_clean.json)"
+}
