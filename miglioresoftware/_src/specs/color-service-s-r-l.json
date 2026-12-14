@@ -1,0 +1,18 @@
+{
+ "slug": "color-service-s-r-l",
+ "company": "Color Service",
+ "first": "Fabrizio",
+ "fact": "Color Service produce sistemi di dosaggio automatico",
+ "idea": "Immagino che quando un cliente vuole dosare un prodotto nuovo, ogni parametro da aggiungere nel software del sistema di dosaggio passi sempre dalle stesse poche persone, e che la produzione resti in attesa.",
+ "evidence": [
+  {
+   "url": "https://colorservice.eu/history/",
+   "quote": "With more than 35 years of experience, Color Service is the world leader in the production of automatic dosing systems ."
+  },
+  {
+   "url": "https://colorservice.eu/",
+   "quote": "User - Friendly All our systems are user friendly as well as the software and diagnostic are intuitive."
+  }
+ ],
+ "checked": "2026-12-14 VPS playwright verbatim check (ms_pages_request_dwms7)"
+}
