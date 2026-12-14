@@ -1,0 +1,28 @@
+{
+ "slug": "samp-3",
+ "company": "SAMP",
+ "first_name": "Jimmy",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SAMP realizza e assiste da oltre 85 anni macchine per fili e cavi, con sede a Bologna e siti produttivi in Italia, Cina e Brasile. Qui trova come lavoriamo e cosa potremmo fare per SAMP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SAMP.",
+ "evidence": [
+  {
+   "claim": "SAMP realizza e assiste da oltre 85 anni macchine per fili e cavi, con sede a Bologna e siti produttivi in Italia, Cina e Brasile.",
+   "url": "https://www.sampgroup.com/en/our-group",
+   "quote": "SAMP Group is headquartered in Bologna, Italy, where for more than 85 years we have crafted and maintained the world’s finest wire and cable machines. || SAMP offers global coverage with production sites in Italy, China, and Brazil and a sales and service unit in the USA || We partner with customers worldwide working in energy, infrastructure, construction, data, and transport"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}

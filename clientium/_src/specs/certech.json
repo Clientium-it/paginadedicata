@@ -1,0 +1,28 @@
+{
+ "slug": "certech",
+ "company": "Certech",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Certech realizza, installa e assiste impianti e componenti per la lavorazione della ceramica, con divisioni sia in Italia che all'estero. Qui trova come lavoriamo e cosa potremmo fare per Certech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Certech.",
+ "evidence": [
+  {
+   "claim": "Certech realizza, installa e assiste impianti e componenti per la lavorazione della ceramica, con divisioni sia in Italia che all'estero.",
+   "url": "https://www.certech.it/",
+   "quote": "CERTECH SPA è leader nella realizzazione, installazione e assistenza d’impianti e componenti utili alla lavorazione della ceramica. || CERTECH SPA è un’azienda globale che offre prodotti e servizi per il settore ceramico, con divisioni sia in Italia che all’estero."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}

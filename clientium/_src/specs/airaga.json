@@ -1,0 +1,28 @@
+{
+ "slug": "airaga",
+ "company": "Airaga",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Airaga, nata nel 1956, produce a Gozzano valvole a sfera e componenti idrotermosanitari, con un catalogo per i grossisti e una divisione OEM. Qui trova come lavoriamo e cosa potremmo fare per Airaga.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Airaga.",
+ "evidence": [
+  {
+   "claim": "Airaga, nata nel 1956, produce a Gozzano valvole a sfera e componenti idrotermosanitari, con un catalogo per i grossisti e una divisione OEM.",
+   "url": "https://airaga.com/azienda/",
+   "quote": "Nata nel 1956, Airaga è oggi una realtà internazionale nel settore delle valvole a sfera e dei componenti idrotermosanitari. || ha sede a Gozzano, in provincia di Novara, dove si trova lo stabilimento produttivo. || Con un ampio catalogo dedicato ai grossisti ed una specifica divisione OEM"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "heila",
+ "company": "Heila",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Heila progetta dal 1978 gru marine pieghevoli per l'offshore e conta oltre 4.500 unità consegnate e assistenza in 98 paesi. Qui trova come lavoriamo e cosa potremmo fare per Heila.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Heila.",
+ "evidence": [
+  {
+   "claim": "Heila progetta dal 1978 gru marine pieghevoli per l'offshore e conta oltre 4.500 unità consegnate e assistenza in 98 paesi.",
+   "url": "https://heila.com/",
+   "quote": "Since 1978, Heila has been designing fully foldable and knuckle-telescopic marine cranes engineered to operate reliably in harsh marine and offshore environments. With over 4,500 units delivered worldwide || Headquarters: Italy Branch: The Netherlands Operations and service coverage in 98 countries || our solutions are trusted by shipowners, operators and shipyards across the globe"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}

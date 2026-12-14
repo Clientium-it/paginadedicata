@@ -1,0 +1,28 @@
+{
+ "slug": "hrs",
+ "company": "HRS",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "HRS progetta e produce a Goito macchine automatizzate per il packaging secondario, dai formacartoni ai palettizzatori, per settori come vino, birra e alimentare. Qui trova come lavoriamo e cosa potremmo fare per HRS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per HRS.",
+ "evidence": [
+  {
+   "claim": "HRS progetta e produce a Goito macchine automatizzate per il packaging secondario, dai formacartoni ai palettizzatori, per settori come vino, birra e alimentare.",
+   "url": "https://hrs-italy.it/azienda/",
+   "quote": "HRS progetta e produce macchine automatizzate per il settore del packaging secondario, come depalettizatori, formacartoni, incartonatrici, chiudicartoni e palettizatori. || È un’azienda basata a Goito, in provincia di Mantova, fondata da tre tecnici con più di 35 anni di consolidata esperienza nel settore. || Settori Vino, Birra e Superalcolici Lattiero caseario Alimentare Aerosol Chimico Cura della persona"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}

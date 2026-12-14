@@ -1,0 +1,28 @@
+{
+ "slug": "rotondi-4",
+ "company": "Rotondi",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rotondi Group produce alle porte di Milano macchine da stiro per giacche, pantaloni, jeans, camicie e maglieria, installate in 156 paesi. Qui trova come lavoriamo e cosa potremmo fare per Rotondi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rotondi.",
+ "evidence": [
+  {
+   "claim": "Rotondi Group produce alle porte di Milano macchine da stiro per giacche, pantaloni, jeans, camicie e maglieria, installate in 156 paesi.",
+   "url": "https://www.rotondigroup.com/en/",
+   "quote": "ROTONDI GROUP SRL is a company based in the outskirts of Milan. We produce hi-tech pressing equipment for mens and ladies jackets, trousers, jeans, shirts and knitwear. || The ROTONDI GROUP machines are installed in 156 countries in 5 continents throughout the world. The ROTONDI GROUP products are sold in 82 countries in the world through an efficient network of distributors."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}

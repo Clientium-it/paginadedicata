@@ -1,0 +1,28 @@
+{
+ "slug": "lisam",
+ "company": "Lisam",
+ "first_name": "Raffaele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lisam è un'azienda a conduzione familiare con 25 addetti, il 30% del fatturato dall'export e un'attenzione anche ai piccoli olivicoltori. Qui trova come lavoriamo e cosa potremmo fare per Lisam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lisam.",
+ "evidence": [
+  {
+   "claim": "Lisam è un'azienda a conduzione familiare con 25 addetti, il 30% del fatturato dall'export e un'attenzione anche ai piccoli olivicoltori.",
+   "url": "https://www.lisam.it/azienda/",
+   "quote": "Lo sviluppo di questa azienda a conduzione famigliare, che oggi occupa 25 addetti, con un fatturato medio annuo di circa 7 milioni di euro, il 30% del quale derivante dall’export || In totale occupa una superficie di 3.500 metri quadri, di cui 500 destinati ad uffici, 1.000 a magazzino e 2.000 ad area produttiva. || tanta praticità e comodità per i piccoli olivicoltori non si era mai vista sul mercato"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}

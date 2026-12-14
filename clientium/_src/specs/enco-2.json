@@ -1,0 +1,28 @@
+{
+ "slug": "enco-2",
+ "company": "Enco",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Enco produce e distribuisce a Mordano da più di 25 anni cavi unipolari e multipolari in gomma siliconica resistenti alle alte e basse temperature. Qui trova come lavoriamo e cosa potremmo fare per Enco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Enco.",
+ "evidence": [
+  {
+   "claim": "Enco produce e distribuisce a Mordano da più di 25 anni cavi unipolari e multipolari in gomma siliconica resistenti alle alte e basse temperature.",
+   "url": "https://www.encocavi.it/azienda/",
+   "quote": "La società ENCO srl situata a Mordano (BO) produce e distribuisce da più di 25 anni cavi unipolari e multipolari isolati in gomma siliconica resistenti alle alte e basse temperature (-60°C + 250°C) || ENCO, stabilimento CET ELETRIC Via Cesare Battisti, 34 35010 Limena (PD) - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q5_clean.json)"
+}
