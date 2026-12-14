@@ -1,0 +1,28 @@
+{
+ "slug": "qgs-2",
+ "company": "QGS",
+ "first_name": "Germano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "QGS realizza da Cesena e Firenze progetti gestionali e tecnologici su Microsoft Dynamics 365, con un focus particolare sull'agroindustria. Qui trova come lavoriamo e cosa potremmo fare per QGS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per QGS.",
+ "evidence": [
+  {
+   "claim": "QGS realizza da Cesena e Firenze progetti gestionali e tecnologici su Microsoft Dynamics 365, con un focus particolare sull'agroindustria.",
+   "url": "https://qgs.eu/chi-siamo/",
+   "quote": "Realizziamo progetti in ambito gestionale, applicativo e tecnologico basati su piattaforma Microsoft Dynamics 365. || QGS srl Via V. Borghesi, 21 47522 Cesena (FC) Via Pratese, 167 50145 Firenze || con un focus particolare sull’agroindustria e su progetti customizzati. Con una presenza solida sia tra le grandi imprese che tra le piccole e medie imprese"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

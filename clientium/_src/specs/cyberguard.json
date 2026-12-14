@@ -1,0 +1,28 @@
+{
+ "slug": "cyberguard",
+ "company": "CyberGuard",
+ "first_name": "Maaz",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CyberGuard controlla ogni modifica a codice e configurazioni rispetto a standard come SOC 2, ISO 27001 e GDPR per le aziende software. Qui trova come lavoriamo e cosa potremmo fare per CyberGuard.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CyberGuard.",
+ "evidence": [
+  {
+   "claim": "CyberGuard controlla ogni modifica a codice e configurazioni rispetto a standard come SOC 2, ISO 27001 e GDPR per le aziende software.",
+   "url": "https://cyber-guard.app/",
+   "quote": "CyberGuard GRC · Early access Get compliant fast. Stay compliant on every change. CyberGuard connects your code, cloud and controls. Every pull request, release and config change is checked against your frameworks || Checks against SOC 2 ISO 27001 HIPAA PCI DSS GDPR NIST || Built for SaaS and software companies that sell to businesses, need SOC 2 or ISO 27001"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

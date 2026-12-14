@@ -1,0 +1,28 @@
+{
+ "slug": "compagnia-portuale",
+ "company": "Compagnia Portuale",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Compagnia Portuale si occupa di riparazione e manutenzione di mezzi meccanici e attrezzature e segue i servizi amministrativi delle società controllate. Qui trova come lavoriamo e cosa potremmo fare per Compagnia Portuale.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Compagnia Portuale.",
+ "evidence": [
+  {
+   "claim": "Compagnia Portuale si occupa di riparazione e manutenzione di mezzi meccanici e attrezzature e segue i servizi amministrativi delle società controllate.",
+   "url": "https://www.cpravenna.it/pages/profile/",
+   "quote": "riparazione e manutenzione di mezzi meccanici ed attrezzature || Garantisce i servizi amministrativi di tutte le societÃ controllate nonchÃ© per la Cooperativa Portuale Soc. Coop."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

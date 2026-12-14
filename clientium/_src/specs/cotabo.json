@@ -1,0 +1,28 @@
+{
+ "slug": "cotabo",
+ "company": "Cotabo",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cotabo risponde da Bologna alle esigenze di trasporto di aziende e professionisti con operatori disponibili 24 ore su 24 tutto l'anno. Qui trova come lavoriamo e cosa potremmo fare per Cotabo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cotabo.",
+ "evidence": [
+  {
+   "claim": "Cotabo risponde da Bologna alle esigenze di trasporto di aziende e professionisti con operatori disponibili 24 ore su 24 tutto l'anno.",
+   "url": "https://www.cotabo.it/",
+   "quote": "I nostri operatori sono a tua disposizione 24 ore su 24 per 365 giorni all'anno per rispondere ad ogni esigenza di trasporto || via Stalingrado 61 - 40128 Bologna Italy || garantiscono il controllo sui servizi effettuati sono ideali per le aziende e i professionisti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

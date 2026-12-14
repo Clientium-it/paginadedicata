@@ -1,0 +1,28 @@
+{
+ "slug": "setoa-2",
+ "company": "Setoa",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Setoa organizza trasporti marittimi, aerei e terrestri da e per tutto il mondo ed è presente in Africa Occidentale con 9 uffici propri. Qui trova come lavoriamo e cosa potremmo fare per Setoa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Setoa.",
+ "evidence": [
+  {
+   "claim": "Setoa organizza trasporti marittimi, aerei e terrestri da e per tutto il mondo ed è presente in Africa Occidentale con 9 uffici propri.",
+   "url": "https://www.setoa.it/la-storia/",
+   "quote": "Setoa è in grado di organizzare trasporti internazionali marittimi, aerei e terrestri (camionistici e ferroviari) per qualsiasi tipo di merce per e da tutto il mondo || Setoa è presente nel mercato dell’Africa Occidentale con 9 uffici propri || Specializzazioni Moda Farmaceutica e Cosmesi Automotive Beni deperibili Prodotti chimici e Merci pericolose Vino e Alcolici"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

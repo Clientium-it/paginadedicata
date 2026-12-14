@@ -1,0 +1,28 @@
+{
+ "slug": "italo",
+ "company": "Italo",
+ "first_name": "Gianbattista",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Italo fa viaggiare in tutta Italia sui treni ad alta velocità, con offerte dedicate ad aziende, professionisti e Partite IVA. Qui trova come lavoriamo e cosa potremmo fare per Italo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Italo.",
+ "evidence": [
+  {
+   "claim": "Italo fa viaggiare in tutta Italia sui treni ad alta velocità, con offerte dedicate ad aziende, professionisti e Partite IVA.",
+   "url": "https://www.italotreno.com/it",
+   "quote": "Viaggia in tutta Italia con Italo: scopri offerte esclusive e risparmia sui biglietti dei treni ad alta velocità. || Offerte business: servizi premium e offerte dedicate per aziende, professionisti e Partite IVA. || Offerte business: servizi premium e offerte dedicate per aziende, professionisti e Partite IVA."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

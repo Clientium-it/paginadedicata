@@ -1,0 +1,28 @@
+{
+ "slug": "trans-italia",
+ "company": "Trans Italia",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Trans Italia offre trasporto e logistica puntando sull'intermodalità marittima e ferroviaria, con Business Unit in Italia e all'estero e una flotta. Qui trova come lavoriamo e cosa potremmo fare per Trans Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trans Italia.",
+ "evidence": [
+  {
+   "claim": "Trans Italia offre trasporto e logistica puntando sull'intermodalità marittima e ferroviaria, con Business Unit in Italia e all'estero e una flotta.",
+   "url": "https://www.transitalia.it/azienda/",
+   "quote": "Forniamo servizi di trasporto e di logistica con l’obiettivo di applicare sempre più le soluzioni dell’intermodalità marittima e ferroviaria || 20 Business Unit in Italia 10 Business Unit all'estero 4.100 Unità della flotta"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

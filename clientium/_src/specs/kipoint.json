@@ -1,0 +1,28 @@
+{
+ "slug": "kipoint",
+ "company": "Kipoint",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Kipoint è il canale indiretto di Poste Italiane per spedizioni, imballaggio e confezionamento rivolti a liberi professionisti e piccole e medie aziende. Qui trova come lavoriamo e cosa potremmo fare per Kipoint.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Kipoint.",
+ "evidence": [
+  {
+   "claim": "Kipoint è il canale indiretto di Poste Italiane per spedizioni, imballaggio e confezionamento rivolti a liberi professionisti e piccole e medie aziende.",
+   "url": "https://www.kipoint.it/chi-siamo",
+   "quote": "Kipoint è il canale di vendita indiretto del Gruppo Poste Italiane rivolto ai liberi professionisti ed alle piccole e medie aziende per i servizi di spedizioni nazionali e internazionali, imballaggio e confezionamento. || rivolto ai liberi professionisti ed alle piccole e medie aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

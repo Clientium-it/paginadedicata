@@ -1,0 +1,28 @@
+{
+ "slug": "lorma",
+ "company": "Lorma",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lorma opera nel trasporto container con oltre 100 trattori stradali, uffici a Genova, Padova, La Spezia e Rubiera e il terminal di Marghera. Qui trova come lavoriamo e cosa potremmo fare per Lorma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lorma.",
+ "evidence": [
+  {
+   "claim": "Lorma opera nel trasporto container con oltre 100 trattori stradali, uffici a Genova, Padova, La Spezia e Rubiera e il terminal di Marghera.",
+   "url": "https://lormalogistic.com/",
+   "quote": "This collaboration solidified its presence in container transport, logistics, and tank container markets. || boasting a fleet of over 100 road tractors across offices in Northern Italy (Genoa, Padua, La Spezia, and Rubiera), and the Marghera Container Terminal"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}
