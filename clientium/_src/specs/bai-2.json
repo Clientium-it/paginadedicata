@@ -1,0 +1,28 @@
+{
+ "slug": "bai-2",
+ "company": "BAI",
+ "first_name": "Ramona",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BAI produce veicoli antincendio su 20.000 mq, tra 200 e 250 unità l'anno, per industrie, ministeri e autorità locali in Europa, Africa e Medio Oriente. Qui trova come lavoriamo e cosa potremmo fare per BAI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BAI.",
+ "evidence": [
+  {
+   "claim": "BAI produce veicoli antincendio su 20.000 mq, tra 200 e 250 unità l'anno, per industrie, ministeri e autorità locali in Europa, Africa e Medio Oriente.",
+   "url": "https://www.bai.it/it/societa/chi-siamo",
+   "quote": "La sede della società si sviluppa su una superficie di 20.000 mq - interamente dedicata alla produzione di veicoli antincendio. || La società ha una capacità media di produzione operazionale di circa 200-250 unità all’anno. || fornendo costantemente a varie tipologie di clienti: industrie, autorità locali, ministeri e dipartimenti ministeriali in Europa, Africa, Medio Oriente ed Estremo Oriente."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q1_clean.json)"
+}
