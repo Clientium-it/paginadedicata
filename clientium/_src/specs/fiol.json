@@ -1,0 +1,28 @@
+{
+ "slug": "fiol",
+ "company": "FIOL",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FIOL è un Prosecco prodotto nel cuore dell'area DOC da uve Glera selezionate, con la società che ha sede a Treviso. Qui trova come lavoriamo e cosa potremmo fare per FIOL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FIOL.",
+ "evidence": [
+  {
+   "claim": "FIOL è un Prosecco prodotto nel cuore dell'area DOC da uve Glera selezionate, con la società che ha sede a Treviso.",
+   "url": "https://fiol.it/",
+   "quote": "FIOL è un Prosecco prodotto nel cuore dell’area DOC, da uve Glera selezionate. || FIOL S.p.A. Piazza Filodrammatici, 4 31100 Treviso (Italy)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q1_clean.json)"
+}

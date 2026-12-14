@@ -1,0 +1,28 @@
+{
+ "slug": "food-hub",
+ "company": "Food Hub",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Food Hub fa comunicazione e marketing per l'agrifood, con academy e consulenza, e ha un accordo con il CNR per accedere a oltre 9000 ricercatori. Qui trova come lavoriamo e cosa potremmo fare per Food Hub.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Food Hub.",
+ "evidence": [
+  {
+   "claim": "Food Hub fa comunicazione e marketing per l'agrifood, con academy e consulenza, e ha un accordo con il CNR per accedere a oltre 9000 ricercatori.",
+   "url": "https://www.food-hub.it/",
+   "quote": "agenzia di comunicazione e marketing verticale sull’agrifood. Academy Formiamo operatori aziendali e professionisti grazie al coinvolgimento del nostro network. Sosteniamo giovani talenti nell’inserimento nel mondo del lavoro tramite esperienza formative. Consulting Forniamo servizi di consulenza strategica per grandi corporate || Abbiamo siglato un accordo con il CNR-UVR per valorizzare la ricerca e supportare il trasferimento tecnologico, accedendo alle competenze di oltre 9000 ricercatori. || Formiamo operatori aziendali e professionisti grazie al coinvolgimento del nostro network. Sosteniamo giovani talenti nell’inserimento nel mondo del lavoro tramite esperienza formative. Consulting Forniamo servizi di consulenza strategica per grandi corporate"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q1_clean.json)"
+}

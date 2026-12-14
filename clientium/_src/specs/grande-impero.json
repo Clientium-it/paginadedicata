@@ -1,0 +1,28 @@
+{
+ "slug": "grande-impero",
+ "company": "Grande Impero",
+ "first_name": "Antonella",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Grande Impero sforna pane fresco tutti i giorni, anche a lievitazione naturale con pasta madre, e rifornisce moltissimi punti vendita nel Centro e Nord Italia. Qui trova come lavoriamo e cosa potremmo fare per Grande Impero.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Grande Impero.",
+ "evidence": [
+  {
+   "claim": "Grande Impero sforna pane fresco tutti i giorni, anche a lievitazione naturale con pasta madre, e rifornisce moltissimi punti vendita nel Centro e Nord Italia.",
+   "url": "https://www.grandeimpero.com/azienda/",
+   "quote": "distribuisce i propri prodotti in moltissimi punti vendita disseminati nel Centro e Nord Italia, sfornando ottimo pane fresco tutti i giorni || il primo pane a lievitazione naturale con il bollino, di pasta madre"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q1_clean.json)"
+}

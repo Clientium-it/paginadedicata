@@ -1,0 +1,28 @@
+{
+ "slug": "villa-matilde",
+ "company": "Villa Matilde",
+ "first_name": "Maria Ida",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Villa Matilde fa vino in Campania dal 1965, con vigneti che vanno da Roccamonfina al Sannio e all'Irpinia. Qui trova come lavoriamo e cosa potremmo fare per Villa Matilde.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Villa Matilde.",
+ "evidence": [
+  {
+   "claim": "Villa Matilde fa vino in Campania dal 1965, con vigneti che vanno da Roccamonfina al Sannio e all'Irpinia.",
+   "url": "https://villamatilde.it/",
+   "quote": "Villa Matilde Avallone | Viticultori in Campania dal 1965 || Dai vigneti alle pendici del vulcano di Roccamonfina fino alle colline del Sannio e alle alture dell’Irpinia, ogni vino racconta un territorio"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q1_clean.json)"
+}

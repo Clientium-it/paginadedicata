@@ -1,0 +1,28 @@
+{
+ "slug": "alps-coffee-2",
+ "company": "Alps Coffee",
+ "first_name": "Stefan",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alps Coffee, con sede a Rablà di Parcines, usa la tostatura a tamburo rotante fino a 230 °C per sviluppare il carattere dei chicchi. Qui trova come lavoriamo e cosa potremmo fare per Alps Coffee.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alps Coffee.",
+ "evidence": [
+  {
+   "claim": "Alps Coffee, con sede a Rablà di Parcines, usa la tostatura a tamburo rotante fino a 230 °C per sviluppare il carattere dei chicchi.",
+   "url": "https://www.alps-coffee.it/it/",
+   "quote": "Con un tempo di processo di 14–16 minuti a una temperatura fino a 230 °C, la tostatura a tamburo rotante dà ai chicchi di caffè il modo di sviluppare appieno il proprio carattere unico. || Alps Coffee srl Via Cutraun, 62 – Rablà 39020 Parcines – Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q1_clean.json)"
+}

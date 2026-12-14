@@ -1,0 +1,28 @@
+{
+ "slug": "team-service",
+ "company": "Team Service",
+ "first_name": "Raffaele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Team Service dal 1994 assiste aziende, professionisti e privati negli adempimenti amministrativi e burocratici e ha punti vendita in franchising in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per Team Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Team Service.",
+ "evidence": [
+  {
+   "claim": "Team Service dal 1994 assiste aziende, professionisti e privati negli adempimenti amministrativi e burocratici e ha punti vendita in franchising in tutta Italia.",
+   "url": "https://www.team-service.it/content/4-chi-siamo",
+   "quote": "Team Service è dal 1994 un punto di riferimento per aziende, professionisti e privati che necessitano di assistenza e consulenza nella gestione degli adempimenti di carattere amministrativo e burocratico || nel 2005, la propria formula imprenditoriale in altri contesti territoriali, aprendo numerosi punti vendita in tutta Italia con la formula Franchising || un punto di riferimento per aziende, professionisti e privati che necessitano di assistenza e consulenza"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q1_clean.json)"
+}

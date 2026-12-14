@@ -1,0 +1,28 @@
+{
+ "slug": "gambarotta",
+ "company": "Gambarotta",
+ "first_name": "Elisa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gambarotta, a Novi Ligure, produce e confeziona uova di Pasqua e altri corpi cavi, lavorando per oltre il 98% per conto terzi. Qui trova come lavoriamo e cosa potremmo fare per Gambarotta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gambarotta.",
+ "evidence": [
+  {
+   "claim": "Gambarotta, a Novi Ligure, produce e confeziona uova di Pasqua e altri corpi cavi, lavorando per oltre il 98% per conto terzi.",
+   "url": "https://www.gambarotta.com/azienda/",
+   "quote": "L’attività di produzione e confezione di Uova Pasquali e corpi cavi in generale rappresenta la principale produzione dell’azienda. Gambarotta svolge la sua attività per oltre il 98% per conto terzi. || Strada Serravalle, 99 15067 Novi Ligure (AL) || Le nostre produzioni sono effettuate per alcune delle principali e più rinomate aziende dolciarie italiane, operanti sia in Italia che all’estero."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfa_q1_clean.json)"
+}
