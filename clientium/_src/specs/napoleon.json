@@ -1,0 +1,28 @@
+{
+ "slug": "napoleon",
+ "company": "Napoleon",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Napoleon dal 1952 produce carta e tela abrasiva, film plastici e supporti accoppiati brevettati per legno, metallo, automotive, nautica, tessuti e pelle. Qui trova come lavoriamo e cosa potremmo fare per Napoleon.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Napoleon.",
+ "evidence": [
+  {
+   "claim": "Napoleon dal 1952 produce carta e tela abrasiva, film plastici e supporti accoppiati brevettati per legno, metallo, automotive, nautica, tessuti e pelle.",
+   "url": "https://www.napoleon-abrasives.com/info/about_us",
+   "quote": "The Italian company Napoleon has been specialising in the production of abrasive paper and fabric, plastic film and patented bonded backings since 1952. || production at Napoleon, conversion at Abra On, LBA and Abrasivos DBT, and research and development of new finishing concepts at our newly established Key On. || designed for the following industries: wood, metal, automotive, naval, fabrics and leather."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q3_clean.json)"
+}
