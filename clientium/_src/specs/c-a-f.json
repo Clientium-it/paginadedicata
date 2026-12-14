@@ -1,0 +1,28 @@
+{
+ "slug": "c-a-f",
+ "company": "C.A.F",
+ "first_name": "Samuele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "C.A.F. fa trasporto in conto terzi nei settori petroliferi e container con circa 120 associati e oltre 300 mezzi. Qui trova come lavoriamo e cosa potremmo fare per C.A.F.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per C.A.F.",
+ "evidence": [
+  {
+   "claim": "C.A.F. fa trasporto in conto terzi nei settori petroliferi e container con circa 120 associati e oltre 300 mezzi.",
+   "url": "https://www.autotrasporticaf.it/chi-siamo/",
+   "quote": "C.A.F. è una Cooperativa che offre servizi di trasporto in conto terzi , specializzata nei settori Petroliferi e Containers || Da allora C.A.F. ha intrapreso un progressivo trend di crescita e oggi conta circa 120 associati e un parco mezzi di oltre 300 unità || specializzata nei settori Petroliferi e Containers , abilitata al trasporto ADR e r ifiuti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q9_clean.json)"
+}

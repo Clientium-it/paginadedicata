@@ -1,0 +1,28 @@
+{
+ "slug": "hc",
+ "company": "HC",
+ "first_name": "Denis",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "HC lavora per conto terzi dal magazzino al confezionamento e per molti marchi nell'ecommerce ha gestito oltre 350.000 ordini annui. Qui trova come lavoriamo e cosa potremmo fare per HC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per HC.",
+ "evidence": [
+  {
+   "claim": "HC lavora per conto terzi dal magazzino al confezionamento e per molti marchi nell'ecommerce ha gestito oltre 350.000 ordini annui.",
+   "url": "https://hc-srl.com/",
+   "quote": "Dalla gestione del magazzino al trasporto, dall’assemblaggio al confezionamento conto terzi, i nostri servizi sono pensati per soddisfare le esigenze specifiche della tua azienda. || HC ha acquisito una notevole esperienza nella gestione e-commerce di molti prestigiosi marchi; per questi, sono stati gestiti piÃ¹ di 350.000 ordini annui B2C e/o B2B || abbiamo gestito con successo clienti di diverse categorie merceologiche, tra cui FOOD, HI TECH, AUTOMOTIVE"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q9_clean.json)"
+}

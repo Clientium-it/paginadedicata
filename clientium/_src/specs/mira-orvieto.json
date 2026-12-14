@@ -1,0 +1,28 @@
+{
+ "slug": "mira-orvieto",
+ "company": "Mira Orvieto",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mira Orvieto opera nei trasporti nazionali di inerti, merci sfuse, mezzi, rifiuti solidi e liquidi e materiali d'armamento. Qui trova come lavoriamo e cosa potremmo fare per Mira Orvieto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mira Orvieto.",
+ "evidence": [
+  {
+   "claim": "Mira Orvieto opera nei trasporti nazionali di inerti, merci sfuse, mezzi, rifiuti solidi e liquidi e materiali d'armamento.",
+   "url": "https://www.miraorvieto.it/",
+   "quote": "Operando nel settore trasporti a carattere nazionale, l’offerta è stata diversificata per coprire quante più aree merceologiche possibile. Inerti e merci sfuse – Mezzi – Rifiuti solidi e liquidi – materiali d’armamento e altro || MIRA Orvieto Srl: Via A. Costanzi, 58 - 05018 Orvieto TR"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q9_clean.json)"
+}
