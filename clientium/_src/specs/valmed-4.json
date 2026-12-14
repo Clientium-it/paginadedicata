@@ -1,0 +1,28 @@
+{
+ "slug": "valmed-4",
+ "company": "Valmed",
+ "first_name": "Ricardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Valmed produce dispositivi medici finiti o semilavorati e sacche monouso, e nel 2025 ha lanciato il sistema Valbiopure per Pharma e Biotech. Qui trova come lavoriamo e cosa potremmo fare per Valmed.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Valmed.",
+ "evidence": [
+  {
+   "claim": "Valmed produce dispositivi medici finiti o semilavorati e sacche monouso, e nel 2025 ha lanciato il sistema Valbiopure per Pharma e Biotech.",
+   "url": "https://www.valmedsrl.com/",
+   "quote": "The perfect partner in the production of TPN, blood treatment, drainage and single use bags. Valmed srl is the ideal partner, guaranteeing experience and know-how in the production of finished or semi-finished medical devices. || Valmed in the world 24 Countries Distribution Italia 20% – UE 40% – Extra UE 40% || In 2025 Valmed launch the Valbiopure single use System for the Pharma/Biotech market."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q7_clean.json)"
+}

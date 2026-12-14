@@ -1,0 +1,28 @@
+{
+ "slug": "vamp",
+ "company": "Vamp",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vamp Viola produce minuteria metallica in zama per la moda, dalla progettazione alla distribuzione, con 70 finiture standard per abbigliamento, calzature e pelletteria. Qui trova come lavoriamo e cosa potremmo fare per Vamp.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vamp.",
+ "evidence": [
+  {
+   "claim": "Vamp Viola produce minuteria metallica in zama per la moda, dalla progettazione alla distribuzione, con 70 finiture standard per abbigliamento, calzature e pelletteria.",
+   "url": "https://vampviola.com/company/?lang=it",
+   "quote": "Vamp Viola è specializzata nella produzione di minuteria metallica in zama per il settore moda. || in grado di gestire all’interno del proprio perimetro operativo il completo ciclo produttivo, dalla progettazione alla prototipia, dallo stampaggio alla distribuzione || Vamp Viola offre 70 finiture superficiali standard per abbigliamento, calzature e pelletteria."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q7_clean.json)"
+}

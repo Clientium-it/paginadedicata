@@ -1,0 +1,28 @@
+{
+ "slug": "salin-2",
+ "company": "Salin",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Salin produce componenti in oro per orologi di alta gamma a Longare, in uno stabilimento di 3000 metri quadrati con circa 60 persone. Qui trova come lavoriamo e cosa potremmo fare per Salin.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Salin.",
+ "evidence": [
+  {
+   "claim": "Salin produce componenti in oro per orologi di alta gamma a Longare, in uno stabilimento di 3000 metri quadrati con circa 60 persone.",
+   "url": "https://www.salin1953.com/it/chi-siamo/la-nostra-storia/",
+   "quote": "Salin oggi è un’azienda indipendente che produce componenti in oro per orologi di alta gamma Insediata in uno stabilimento di 3000 mq, la nostra azienda impiega circa 60 persone || È il 1968 quando la Salin si trasferisce nell’attuale stabilimento di Longare, fornito di un’officina meccanica interna."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q7_clean.json)"
+}
