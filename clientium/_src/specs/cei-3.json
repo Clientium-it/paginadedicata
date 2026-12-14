@@ -1,0 +1,28 @@
+{
+ "slug": "cei-3",
+ "company": "CEI",
+ "first_name": "Elisabetta",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CEI produce da oltre 50 anni ricambi per cambi, differenziali, sterzo e freni di camion, autobus e veicoli commerciali. Qui trova come lavoriamo e cosa potremmo fare per CEI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CEI.",
+ "evidence": [
+  {
+   "claim": "CEI produce da oltre 50 anni ricambi per cambi, differenziali, sterzo e freni di camion, autobus e veicoli commerciali.",
+   "url": "https://www.cei.it/",
+   "quote": "For over 50 years we have been producing spare parts for trucks, buses and commercial vehicles . Our products are perfectly interchangeable with genuine parts || CEI’s products range includes a comprehensive choice of spare parts for gearbox and differential repair and a wide choice of components for the chassis as well as for steering systems, braking systems, suspensions and engines. || Every day thousands of spare parts dealers and repair shops choose CEI for vehicle repair and service."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q0_clean.json)"
+}

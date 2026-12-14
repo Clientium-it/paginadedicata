@@ -1,0 +1,28 @@
+{
+ "slug": "madas",
+ "company": "Madas",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Madas produce dal 1974 a Legnago dispositivi di sicurezza e regolazione per gas naturale destinati a reti di distribuzione, industria e residenziale. Qui trova come lavoriamo e cosa potremmo fare per Madas.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Madas.",
+ "evidence": [
+  {
+   "claim": "Madas produce dal 1974 a Legnago dispositivi di sicurezza e regolazione per gas naturale destinati a reti di distribuzione, industria e residenziale.",
+   "url": "https://www.madas.it/profilo-aziendale",
+   "quote": "Madas è un’azienda nota per la produzione di dispositivi e accessori di sicurezza e regolazione per gas naturale principalmente destinati ad essere installati nelle reti di distribuzione, nelle applicazioni industriali, commerciali e residenziali. || Situata nel Veronese (Legnago), ha iniziato la sua attività di produzione nel 1974 || principalmente destinati ad essere installati nelle reti di distribuzione, nelle applicazioni industriali, commerciali e residenziali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q0_clean.json)"
+}
