@@ -1,0 +1,28 @@
+{
+ "slug": "snar",
+ "company": "SNAR",
+ "first_name": "Ludovico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SNAR produce dal 1950 acciai speciali laminati a freddo, a Cellatica dal 1969, per automotive, componenti elettrici, mobili e rondelle. Qui trova come lavoriamo e cosa potremmo fare per SNAR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SNAR.",
+ "evidence": [
+  {
+   "claim": "SNAR produce dal 1950 acciai speciali laminati a freddo, a Cellatica dal 1969, per automotive, componenti elettrici, mobili e rondelle.",
+   "url": "https://www.snar.it/chi-siamo/",
+   "quote": "SNAR viene fondata nel 1950 dall’Ing. Giordani e sin d‘allora si specializza nella produzione di acciai speciali laminati a freddo. || 1969 Trasferimento nella nuovo insediamento di Cellatica 25,000sqm || ha portato alla specializzazione su diverse industries, in particolare automotive, componenti elettrici, componenti per mobili e rondelle."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q3_clean.json)"
+}
