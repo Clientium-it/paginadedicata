@@ -1,0 +1,28 @@
+{
+ "slug": "seba-italia",
+ "company": "Seba Italia",
+ "first_name": "Jacopo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Seba Italia progetta e realizza sedili igienici per il bagno dal 1975, con sede a Monteprandone e una divisione a Coccaglio. Qui trova come lavoriamo e cosa potremmo fare per Seba Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Seba Italia.",
+ "evidence": [
+  {
+   "claim": "Seba Italia progetta e realizza sedili igienici per il bagno dal 1975, con sede a Monteprandone e una divisione a Coccaglio.",
+   "url": "https://www.eurocornicisrl.it/",
+   "quote": "Progettiamo e realizziamo sedili igienici per la sala da bagno dal 1975. || SEBA ITALIA SRL Via dell’Industria 85 63076 Monteprandone (AP) Tel. 0735 719811 Fax 0735 702934 email: info@sebaitalia.it DIVISIONE SANITARY WARE Viale Enrico Mattei 4, 25030 Coccaglio (BS)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q6_clean.json)"
+}
