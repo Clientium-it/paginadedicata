@@ -1,0 +1,28 @@
+{
+ "slug": "mion-2",
+ "company": "Mion",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mion produce etichette tessute nelle sue tessiture con oltre 140 telai a pezza, ago e navetta. Qui trova come lavoriamo e cosa potremmo fare per Mion.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mion.",
+ "evidence": [
+  {
+   "claim": "Mion produce etichette tessute nelle sue tessiture con oltre 140 telai a pezza, ago e navetta.",
+   "url": "https://www.mion.com/labels/",
+   "quote": "Le nostre tessiture dispongono di oltre 140 telai per etichette, suddivisi in tre tipologie: pezza, ago e navetta."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl6b_q0_clean.json)"
+}
