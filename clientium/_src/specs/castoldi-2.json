@@ -1,0 +1,28 @@
+{
+ "slug": "castoldi-2",
+ "company": "Castoldi",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Castoldi, con sede ad Albairate, conta più di 40.000 unità a idrogetto in funzione in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Castoldi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Castoldi.",
+ "evidence": [
+  {
+   "claim": "Castoldi, con sede ad Albairate, conta più di 40.000 unità a idrogetto in funzione in tutto il mondo.",
+   "url": "https://www.castoldijet.it/about-us/history/",
+   "quote": "To-date, more than 40.000 Castoldi water jet units are operating all over the world || Castoldi S.r.L. Strada Provinciale 114, n. 10 20080, Albairate Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q1_clean.json)"
+}

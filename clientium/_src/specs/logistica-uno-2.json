@@ -1,0 +1,28 @@
+{
+ "slug": "logistica-uno-2",
+ "company": "Logistica Uno",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Logistica Uno da più di vent'anni muove merci in tutto il Paese su gomma, treno e nave, anche per food e beverage. Qui trova come lavoriamo e cosa potremmo fare per Logistica Uno.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Logistica Uno.",
+ "evidence": [
+  {
+   "claim": "Logistica Uno da più di vent'anni muove merci in tutto il Paese su gomma, treno e nave, anche per food e beverage.",
+   "url": "https://www.logisticauno.com/chi-siamo/",
+   "quote": "persegue con amore da più di vent’anni, facendo in modo che le merci possano spostarsi da un luogo all’altro nella massima comodità e sicurezza || La nostra presenza sul territorio è capillare e garantisce un servizio efficiente in tutto il Paese. Potendo inoltre disporre di ogni mezzo di trasporto, dalla gomma al treno, fino alla nave || Siamo partner affidabili anche in un settore delicato come quello del food e del beverage."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q1_clean.json)"
+}

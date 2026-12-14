@@ -1,0 +1,28 @@
+{
+ "slug": "ncv-3",
+ "company": "NCV",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "NCV dispone di 4 depositi per 60.000 mq complessivi e di mezzi di tutte le portate, anche a temperatura controllata. Qui trova come lavoriamo e cosa potremmo fare per NCV.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per NCV.",
+ "evidence": [
+  {
+   "claim": "NCV dispone di 4 depositi per 60.000 mq complessivi e di mezzi di tutte le portate, anche a temperatura controllata.",
+   "url": "https://ncv.it/azienda.html",
+   "quote": "+150 MEZZI DI TUTTE LE PORTATE +350 ADDETTI 150+ MEZZI A TEMPERATURA CONTROLLATA || Disponiamo di 4 depositi per un totale di 60.000 mq di superficie."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q1_clean.json)"
+}

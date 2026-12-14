@@ -1,0 +1,28 @@
+{
+ "slug": "business-plane",
+ "company": "Business Plane",
+ "first_name": "Arte",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Business Plane Group gestisce spedizioni urgenti porta a porta con corrieri a bordo e primi voli disponibili, contando su una rete di oltre 3000 corrieri. Qui trova come lavoriamo e cosa potremmo fare per Business Plane.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Business Plane.",
+ "evidence": [
+  {
+   "claim": "Business Plane Group gestisce spedizioni urgenti porta a porta con corrieri a bordo e primi voli disponibili, contando su una rete di oltre 3000 corrieri.",
+   "url": "https://bpg.aero/en",
+   "quote": "Business Plane Group specializes in time-critical logistics, providing onboard courier (OBC), next flight out (NFO), and fully tailored transport solutions. We manage urgent shipments door-to-door || 3000+ COURIERS A global network ready to deliver anywhere, anytime."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q1_clean.json)"
+}

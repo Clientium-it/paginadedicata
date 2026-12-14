@@ -1,0 +1,28 @@
+{
+ "slug": "alphaomega",
+ "company": "AlphaOmega",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AlphaOmega propone oltre 50 corsi su fattori umani, gestione della sicurezza e norme EASA e FAA, dal cliente o online con istruttore. Qui trova come lavoriamo e cosa potremmo fare per AlphaOmega.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AlphaOmega.",
+ "evidence": [
+  {
+   "claim": "AlphaOmega propone oltre 50 corsi su fattori umani, gestione della sicurezza e norme EASA e FAA, dal cliente o online con istruttore.",
+   "url": "https://www.alphaomega.dev/approach-services/academy/",
+   "quote": "With more than 50 training courses on offer, we provide state of the art and ready to implement knowledge on such areas as human factors, safety management system implementation || as well as EASA and FAA aviation safety regulations. All our courses are available for delivery both at the customer’s premises and in the on-line instructor-led mode."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q1_clean.json)"
+}
