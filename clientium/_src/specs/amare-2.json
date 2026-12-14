@@ -1,0 +1,28 @@
+{
+ "slug": "amare-2",
+ "company": "Amare",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Amare Group ha ideato nel 2012 la collezione di oblò NG, il primo prodotto per la nautica, e serve clienti nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Amare.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Amare.",
+ "evidence": [
+  {
+   "claim": "Amare Group ha ideato nel 2012 la collezione di oblò NG, il primo prodotto per la nautica, e serve clienti nel mondo.",
+   "url": "https://www.amare-group.com/about",
+   "quote": "In 2012, Amare Group envisions its first product for the nautical market after years of research and development: the NG Portholes collection || As of 2022, Amare Group proudly employs 49 dedicated professionals and serves over 48 active customers across the globe."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q6_clean.json)"
+}

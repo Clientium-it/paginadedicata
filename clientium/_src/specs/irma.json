@@ -1,0 +1,28 @@
+{
+ "slug": "irma",
+ "company": "IRMA",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IRMA è specializzata nell'allestimento di veicoli industriali e per il trasporto di bestiame vivo, con primi progetti che risalgono agli anni '60. Qui trova come lavoriamo e cosa potremmo fare per IRMA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IRMA.",
+ "evidence": [
+  {
+   "claim": "IRMA è specializzata nell'allestimento di veicoli industriali e per il trasporto di bestiame vivo, con primi progetti che risalgono agli anni '60.",
+   "url": "https://irmasrl.it/index.php?lang=it",
+   "quote": "Specializzati nell'allestimento di veicoli industriali e per il trasporto di bestiame vivo || I primi progetti negli anni '60 venivano ideati e trascritti su fogli di carta volanti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q6_clean.json)"
+}

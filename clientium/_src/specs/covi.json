@@ -1,0 +1,28 @@
+{
+ "slug": "covi",
+ "company": "Covi",
+ "first_name": "Dimitri",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Covi progetta e produce impianti elettrici, PDU e quadri di comando per l'elettrificazione e l'automazione dei veicoli, con stabilimenti a Vigodarzere e Reggio. Qui trova come lavoriamo e cosa potremmo fare per Covi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Covi.",
+ "evidence": [
+  {
+   "claim": "Covi progetta e produce impianti elettrici, PDU e quadri di comando per l'elettrificazione e l'automazione dei veicoli, con stabilimenti a Vigodarzere e Reggio.",
+   "url": "https://www.covi-electric.com/it/",
+   "quote": "COVI progetta e produce soluzioni integrate per l'elettrificazione e l'automazione dei veicoli, offrendo impianti elettrici, PDU e quadri di comando || gestirà l’area relativa alla Produzione per gli stabilimenti di Vigodarzere e Reggio || assemblaggio QUADRI ELETTRICI per il settore dell'automazione industriale e veicolare"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q6_clean.json)"
+}
