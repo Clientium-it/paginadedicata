@@ -1,0 +1,28 @@
+{
+ "slug": "cati",
+ "company": "CATI",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CATI distribuisce ricambi auto in tutta Italia da 10 depositi con 100 marchi e 193.000 codici a stock per ricambisti e produttori dell'aftermarket. Qui trova come lavoriamo e cosa potremmo fare per CATI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CATI.",
+ "evidence": [
+  {
+   "claim": "CATI distribuisce ricambi auto in tutta Italia da 10 depositi con 100 marchi e 193.000 codici a stock per ricambisti e produttori dell'aftermarket.",
+   "url": "https://catispa.com/",
+   "quote": "siamo specializzati nella distribuzione di ricambi auto in tutta Italia. Selezionando con cura solo i migliori marchi italiani e internazionali || 10 depositi Copertura capillare del territorio nazionale 100 marchi Portafoglio prodotti ampio e diversificato 193.000 CODICI Vasta gamma di articoli gestiti a stock || CATI: il partner imprescindibile per produttori e ricambisti nel mondo automotive aftermarket."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q2_clean.json)"
+}

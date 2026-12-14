@@ -1,0 +1,28 @@
+{
+ "slug": "lorandi",
+ "company": "Lorandi",
+ "first_name": "Angiolino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lorandi produce cofani dagli anni '50 a Nuvolera con punti vendita in tutta Italia da Cameri a Messina. Qui trova come lavoriamo e cosa potremmo fare per Lorandi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lorandi.",
+ "evidence": [
+  {
+   "claim": "Lorandi produce cofani dagli anni '50 a Nuvolera con punti vendita in tutta Italia da Cameri a Messina.",
+   "url": "https://www.lorandi.it/chi-siamo/",
+   "quote": "Siamo una realtà aziendale presente sul mercato sin dagli anni ’50 e rappresentiamo una tra le più evolute ed importanti industrie di cofani d’Europa. || I nostri punti vendita in tutta Italia Nuvolera (BS) - Sede principale e sito produttivo Cameri (No) Busca (CN) Cadoneghe (PD) Prato (PO) Porto Sant’Elpidio (FM) Modugno (BA) Messina (ME) Selargius (CA)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7a_q2_clean.json)"
+}
