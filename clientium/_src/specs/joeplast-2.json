@@ -1,0 +1,28 @@
+{
+ "slug": "joeplast-2",
+ "company": "Joeplast",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Joeplast produce imballaggi flessibili per alimenti, film barriera e film riciclati in PE monomateriale. Qui trova come lavoriamo e cosa potremmo fare per Joeplast.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Joeplast.",
+ "evidence": [
+  {
+   "claim": "Joeplast produce imballaggi flessibili per alimenti, film barriera e film riciclati in PE monomateriale.",
+   "url": "https://www.joeplast.com/",
+   "quote": "Film riciclato per imballaggi alimentari compostabili certificati e riciclati PCR (da riciclo meccanico e chimico) per contatto alimentare. Produzione di film riciclati in mono materiale PE,Film barriera e imballaggi flessibili per alimenti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q3_clean.json)"
+}
