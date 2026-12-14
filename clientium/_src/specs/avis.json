@@ -1,0 +1,28 @@
+{
+ "slug": "avis",
+ "company": "Avis",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Avis offre noleggio auto dalla formula oraria al lungo termine senza vincoli contrattuali, con oltre 5.800 sedi in 170 paesi. Qui trova come lavoriamo e cosa potremmo fare per Avis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Avis.",
+ "evidence": [
+  {
+   "claim": "Avis offre noleggio auto dalla formula oraria al lungo termine senza vincoli contrattuali, con oltre 5.800 sedi in 170 paesi.",
+   "url": "https://go.avisautonoleggio.it/aziende/noleggio-auto-aziendali-a-breve-termine",
+   "quote": "Accordi flessibili - dall'accesso al nostro servizio di noleggio orario, al noleggio auto a lungo termine senza vincoli contrattuali || Con oltre 5.800 sedi in 170 paesi, offriamo una soluzione di noleggio auto davvero globale. || I nostri contratti di noleggio nazionali sono rivolti al viaggiatore d'affari abituale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

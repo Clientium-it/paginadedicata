@@ -1,0 +1,28 @@
+{
+ "slug": "saimare",
+ "company": "Saimare",
+ "first_name": "Paola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Saimare opera nei servizi marittimi dal 1924 e con 180 persone assiste merci, navi, equipaggi e passeggeri. Qui trova come lavoriamo e cosa potremmo fare per Saimare.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Saimare.",
+ "evidence": [
+  {
+   "claim": "Saimare opera nei servizi marittimi dal 1924 e con 180 persone assiste merci, navi, equipaggi e passeggeri.",
+   "url": "https://www.saimare.com/",
+   "quote": "nel settore spedizionieristico, prestando una gamma completa di servizi che coprono l’intero ciclo di assistenza a merci, navi, equipaggi e passeggeri. || servizi ausiliari internazionali marittimi dal 1924 la nostra mission 180 persone innamorate del proprio mestiere a tua disposizione"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

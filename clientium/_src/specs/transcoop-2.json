@@ -1,0 +1,28 @@
+{
+ "slug": "transcoop-2",
+ "company": "Transcoop",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Transcoop fa autotrasporto industriale, alimentare e logistica da oltre 40 anni, con oltre 900 mezzi e servizi a temperatura controllata per la grande distribuzione. Qui trova come lavoriamo e cosa potremmo fare per Transcoop.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Transcoop.",
+ "evidence": [
+  {
+   "claim": "Transcoop fa autotrasporto industriale, alimentare e logistica da oltre 40 anni, con oltre 900 mezzi e servizi a temperatura controllata per la grande distribuzione.",
+   "url": "https://transcoop.com/",
+   "quote": "Transcoop da oltre 40 anni, effettua autotrasporti industriali, alimentari e logistica. || Tutti i dettagli della nostra flotta mezzi oltre 900 mezzi || dedicati alla GDO, GD e per tutti i settori o prodotti che prevedono trasporti con temperatura positiva/negativa come, ad esempio, prodotti alimentari, farmaceutici."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

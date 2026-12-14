@@ -1,0 +1,28 @@
+{
+ "slug": "direct-from-italy",
+ "company": "Direct From Italy",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Direct From Italy aiuta cantine e rivenditori a spedire in oltre 45 Paesi, automatizzando dogane, accise, IVA e logistica. Qui trova come lavoriamo e cosa potremmo fare per Direct From Italy.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Direct From Italy.",
+ "evidence": [
+  {
+   "claim": "Direct From Italy aiuta cantine e rivenditori a spedire in oltre 45 Paesi, automatizzando dogane, accise, IVA e logistica.",
+   "url": "https://www.directfromitaly.it/",
+   "quote": "Garantisce automazione delle pratiche doganali, gestione automatizzata delle accise, dell’IVA e della logistica integrata per spedire in oltre 45 Paesi || Viale Fratelli Bandiera 3, 31100 Treviso || digitalizziamo i flussi B2B Horeca e B2C delle cantine e rivenditori eliminando i nodi normativi e doganali dell’export"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}

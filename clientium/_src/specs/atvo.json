@@ -1,0 +1,28 @@
+{
+ "slug": "atvo",
+ "company": "ATVO",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ATVO gestisce linee urbane, extraurbane, scolastiche e noleggio con conducente, con 483 dipendenti e 314 autobus tra San Donà, Jesolo e Portogruaro. Qui trova come lavoriamo e cosa potremmo fare per ATVO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ATVO.",
+ "evidence": [
+  {
+   "claim": "ATVO gestisce linee urbane, extraurbane, scolastiche e noleggio con conducente, con 483 dipendenti e 314 autobus tra San Donà, Jesolo e Portogruaro.",
+   "url": "https://www.atvo.it/azienda/chi-siamo",
+   "quote": "opera nel settore dei servizi programmati, di linea extraurbani, urbani, scolastici, dei servizi autorizzati, atipici su committenza, noleggio di autobus con conducente, commerciali e gran turismo, nella gestione dei parcheggi. || 483 Dipendenti in servizio 314 Autobus in esercizio ATVO S.p.A. è iscritta presso la C.C.I.A.A. di Venezia e nel registro delle ditte autorizzate all'autoriparazione nei settori meccanico, carrozzeria, elettrauto, gommista. La dislocazione delle strutture fisse della società, interessa per lo più le aree di San Donà di Piave, Jesolo e Portogruaro || Trasporto scolastico sicuro e affidabile per studenti di ogni ordine e grado, inclusi alunni con disabilità, per conto dei Comuni del territorio."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cllt_q0_clean.json)"
+}
