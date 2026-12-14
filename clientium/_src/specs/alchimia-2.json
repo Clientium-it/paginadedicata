@@ -1,0 +1,28 @@
+{
+ "slug": "alchimia-2",
+ "company": "Alchimia",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alchimia ha prodotti di sala operatoria per il segmento anteriore e posteriore e una linea certificata per lavorare tessuti e cellule umane destinati al trapianto. Qui trova come lavoriamo e cosa potremmo fare per Alchimia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alchimia.",
+ "evidence": [
+  {
+   "claim": "Alchimia ha prodotti di sala operatoria per il segmento anteriore e posteriore e una linea certificata per lavorare tessuti e cellule umane destinati al trapianto.",
+   "url": "https://alchimiasrl.com/",
+   "quote": "The safest line of products for anterior and posterior segment for operating theaters. || The certified line completely dedicated to the processing of human tissues and cells intended for transplanation."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q2_clean.json)"
+}

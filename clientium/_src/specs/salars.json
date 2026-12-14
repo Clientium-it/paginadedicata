@@ -1,0 +1,28 @@
+{
+ "slug": "salars",
+ "company": "Salars",
+ "first_name": "Duccio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Salars, nata a Milano nel 1932 come prima azienda autorizzata a lavorare oppiacei per l'industria farmaceutica, produce principi attivi per la terapia del dolore. Qui trova come lavoriamo e cosa potremmo fare per Salars.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Salars.",
+ "evidence": [
+  {
+   "claim": "Salars, nata a Milano nel 1932 come prima azienda autorizzata a lavorare oppiacei per l'industria farmaceutica, produce principi attivi per la terapia del dolore.",
+   "url": "https://salars.it/",
+   "quote": "Il nostro obiettivo è produrre principi attivi farmaceutici finalizzati alla terapia del dolore rispettando i più alti standard di qualità. || Fondata nel 1932 a Milano fu la prima azienda autorizzata alla lavorazione degli oppiacei per l’industria farmaceutica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q2_clean.json)"
+}
