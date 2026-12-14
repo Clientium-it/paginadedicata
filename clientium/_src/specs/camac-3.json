@@ -1,0 +1,28 @@
+{
+ "slug": "camac-3",
+ "company": "Camac",
+ "first_name": "Chris",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Camac produce da 45 anni abbigliamento Made in Italy dalla fibra tessile al capo finito e collabora con i brand clienti. Qui trova come lavoriamo e cosa potremmo fare per Camac.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Camac.",
+ "evidence": [
+  {
+   "claim": "Camac produce da 45 anni abbigliamento Made in Italy dalla fibra tessile al capo finito e collabora con i brand clienti.",
+   "url": "https://www.camac.it/",
+   "quote": "45 Anni di CAMAC Industria Moda, azienda di abbigliamento Made in Italy dalla fibra tessile al capo finito. || per produzione ed esportazione di prodotti Made In Italy di altissima qualità || collaborano con i brand ed i line manager delle aziende di moda clienti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q1_clean.json)"
+}
