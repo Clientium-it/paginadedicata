@@ -1,0 +1,28 @@
+{
+ "slug": "febos-2",
+ "company": "Febos",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Febos sviluppa e distribuisce calzature e fa consulenza ai marchi, con più di 50 agenzie o distributori e oltre 1.700 clienti attivi. Qui trova come lavoriamo e cosa potremmo fare per Febos.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Febos.",
+ "evidence": [
+  {
+   "claim": "Febos sviluppa e distribuisce calzature e fa consulenza ai marchi, con più di 50 agenzie o distributori e oltre 1.700 clienti attivi.",
+   "url": "https://www.febos.com/company/",
+   "quote": "Main Business: Footwear collections development, footwear distribution, brand consulting || Warehouses: 10.000 sqm – No. of agencies/distributors: 50+ – No. of active customers: 1.700+ -Bricks and Mortar: • Corporate showroom in Milan • Company store in Venice"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q1_clean.json)"
+}
