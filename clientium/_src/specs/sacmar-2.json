@@ -1,0 +1,28 @@
+{
+ "slug": "sacmar-2",
+ "company": "Sacmar",
+ "first_name": "Ruben",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sacmar sviluppa e produce aromi e ingredienti per l'industria alimentare, soprattutto per prodotti da forno e dolci, e fornisce oli essenziali. Qui trova come lavoriamo e cosa potremmo fare per Sacmar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sacmar.",
+ "evidence": [
+  {
+   "claim": "Sacmar sviluppa e produce aromi e ingredienti per l'industria alimentare, soprattutto per prodotti da forno e dolci, e fornisce oli essenziali.",
+   "url": "https://sacmar.it/about/",
+   "quote": "SACMAR is an independent Italian company specialising in the development and production of flavours and ingredients for the food industry and in the supply of essential oils and aromatic raw materials || +7,350 m² Production area in 2 plants +100 New flavours every year +70 People || we work with food manufacturers, with particular experience in baked goods and confectionery, and we also develop flavour solutions for nutraceuticals and oral care."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q2_clean.json)"
+}

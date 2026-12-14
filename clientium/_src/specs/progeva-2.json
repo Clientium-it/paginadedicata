@@ -1,0 +1,28 @@
+{
+ "slug": "progeva-2",
+ "company": "Progeva",
+ "first_name": "Lella",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Progeva è nata vent'anni fa come impianto di compostaggio e a Laterza tratta frazioni organiche per produrre Ammendante Compostato Misto. Qui trova come lavoriamo e cosa potremmo fare per Progeva.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Progeva.",
+ "evidence": [
+  {
+   "claim": "Progeva è nata vent'anni fa come impianto di compostaggio e a Laterza tratta frazioni organiche per produrre Ammendante Compostato Misto.",
+   "url": "https://www.progeva.it/azienda/",
+   "quote": "trasformandole in nuove risorse come compost e biometano , nel rispetto dell’ambiente e delle normative che ne regolamentano la gestione. L’azienda nasce vent’anni fa come impianto di compostaggio || Lo stabilimento sito a Laterza (TA) è autorizzato al trattamento di frazioni organiche per la produzione di Ammendante Compostato Misto. || servire produttori di rifiuti (Amministrazioni Comunali e Aziende di vari settori merceologici) di provenienza anche extraregionale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl7b_q2_clean.json)"
+}
