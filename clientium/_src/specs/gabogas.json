@@ -1,0 +1,28 @@
+{
+ "slug": "gabogas",
+ "company": "Gabogas",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gabogas distribuisce GPL per imprese e privati e progetta impianti a GNL per industrie di ogni dimensione. Qui trova come lavoriamo e cosa potremmo fare per Gabogas.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gabogas.",
+ "evidence": [
+  {
+   "claim": "Gabogas distribuisce GPL per imprese e privati e progetta impianti a GNL per industrie di ogni dimensione.",
+   "url": "https://gabogas.it/azienda/",
+   "quote": "la distribuzione di GPL. Ma non si ferma qui: nel panorama industriale, l’azienda è già attiva da anni nella progettazione di impianti alimentati a GNL, destinati alle industrie di tutte le dimensioni. || 5 sedi operative 2 despositi stoccaggio 40 automezzi 50+ collaboratori 10.000 clienti || Per le imprese Per i privati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "obitec",
+ "company": "OBITEC",
+ "first_name": "Arthur",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OBITEC sviluppa e produce a Frosinone relè e componenti elettromeccanici per costruttori e fornitori diretti dei settori auto ed elettrico nel mondo. Qui trova come lavoriamo e cosa potremmo fare per OBITEC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OBITEC.",
+ "evidence": [
+  {
+   "claim": "OBITEC sviluppa e produce a Frosinone relè e componenti elettromeccanici per costruttori e fornitori diretti dei settori auto ed elettrico nel mondo.",
+   "url": "https://www.obi-tec.com/en/",
+   "quote": "at OBITEC we develop and produce high-performance relays and electromechanical components for automotive and electric OEMs and Tier-1 suppliers worldwide || 30+ years of relay production 4 relay product families 100% manufactured in Frosinone, Italy || for automotive and electric OEMs and Tier-1 suppliers worldwide"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}

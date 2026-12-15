@@ -1,0 +1,28 @@
+{
+ "slug": "pedol",
+ "company": "Pedol",
+ "first_name": "Gianni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pedol nasce a Conegliano nel 1943 e produce paraurti e marmitte per auto e cabine per macchine agricole, movimento terra e industriali. Qui trova come lavoriamo e cosa potremmo fare per Pedol.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pedol.",
+ "evidence": [
+  {
+   "claim": "Pedol nasce a Conegliano nel 1943 e produce paraurti e marmitte per auto e cabine per macchine agricole, movimento terra e industriali.",
+   "url": "https://www.pedol.com/",
+   "quote": "la produzione di paraurti e marmitte per automobili, cabine per macchine agricole, movimento terra e industriali || Era il 1943 quando tre fratelli, Attilio , Arnaldo e Alberto Pedol , decisero di avviare la loro piccola officina a Conegliano, in provincia di Treviso, non lontano da Venezia. || Cabine per macchine agricole, movimento terra ed industriali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}

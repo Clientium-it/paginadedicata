@@ -1,0 +1,28 @@
+{
+ "slug": "ford-trucks-italia",
+ "company": "Ford Trucks Italia",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ford Trucks Italia ha sede a Milano e dispone di una rete di concessionari e centri assistenza autorizzati in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per Ford Trucks Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ford Trucks Italia.",
+ "evidence": [
+  {
+   "claim": "Ford Trucks Italia ha sede a Milano e dispone di una rete di concessionari e centri assistenza autorizzati in tutta Italia.",
+   "url": "https://fordtrucks.it/find-dealer",
+   "quote": "scopri i concessionari e i centri assistenza autorizzati Ford Trucks presenti su tutto il territorio italiano. || F-Trucks Italia S.p.A Via dei Missaglia 89/A, 20142 - Milano (MI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}
