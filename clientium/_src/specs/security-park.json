@@ -1,0 +1,28 @@
+{
+ "slug": "security-park",
+ "company": "Security Park",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Security Park ha sede a Roma e installa autorimesse e parcheggi presso stazioni, ospedali e centri commerciali, con clienti pubblici e privati. Qui trova come lavoriamo e cosa potremmo fare per Security Park.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Security Park.",
+ "evidence": [
+  {
+   "claim": "Security Park ha sede a Roma e installa autorimesse e parcheggi presso stazioni, ospedali e centri commerciali, con clienti pubblici e privati.",
+   "url": "https://www.securityparksrl.com/",
+   "quote": "L'azienda, all’interno dei servizi di arredo urbano installa autorimesse e parcheggi presso stazioni, ospedali, supermercati, aeroporti, centri commerciali, centri direzionali || L’azienda che ha sede in via di Castel di Leva 288 a Roma || Securitypark Srl è stata scelta negli anni da numerose amministrazioni pubbliche, aziende industriali, società di costruzione strade e concessionarie autostradali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

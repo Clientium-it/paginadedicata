@@ -1,0 +1,28 @@
+{
+ "slug": "proterm",
+ "company": "Proterm",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Proterm ha sette stabilimenti e nel 2020 ha aperto a Bologna un reparto per trattamenti sotto vuoto e nitrurazione ionica. Qui trova come lavoriamo e cosa potremmo fare per Proterm.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Proterm.",
+ "evidence": [
+  {
+   "claim": "Proterm ha sette stabilimenti e nel 2020 ha aperto a Bologna un reparto per trattamenti sotto vuoto e nitrurazione ionica.",
+   "url": "https://www.protermgroup.it/il-gruppo/",
+   "quote": "Nel 2020 Proterm inaugura il nuovo reparto di 1500 metri quadrati dedicato ai trattamenti sotto vuoto e nitrurazione ionica presso lo stabilimento ex SITFA di Bologna || In questo modo il Gruppo vanta una presenza su gran parte del territorio nazionale con sette stabilimenti situati a Bologna, Reggio Emilia, Pesaro e Torino. || degli utensili per lavorazioni a caldo e a freddo, per gli stampi da lavorazione della plastica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}
