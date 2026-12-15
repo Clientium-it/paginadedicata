@@ -1,0 +1,28 @@
+{
+ "slug": "ciemme-liquori",
+ "company": "Ciemme Liquori",
+ "first_name": "Francesca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ciemme Liquori produce distillati, grappe, aperitivi, liquori, sciroppi e polpe di frutta a Gorizia, al confine con la Slovenia. Qui trova come lavoriamo e cosa potremmo fare per Ciemme Liquori.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ciemme Liquori.",
+ "evidence": [
+  {
+   "claim": "Ciemme Liquori produce distillati, grappe, aperitivi, liquori, sciroppi e polpe di frutta a Gorizia, al confine con la Slovenia.",
+   "url": "https://www.ciemmeliquori.com/azienda/",
+   "quote": "Il nostro principale lavoro è la produzione di Distillati, Grappe, Aperitivi, Liquori, Sciroppi e Polpe di Frutta || siamo locati a Gorizia, nel Nord-Est dell’Italia, al confine con la Slovenia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}

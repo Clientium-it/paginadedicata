@@ -1,0 +1,28 @@
+{
+ "slug": "gelmini",
+ "company": "Gelmini",
+ "first_name": "Jessica",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gelmini coltiva soprattutto ortaggi biologici su circa 8 ettari e ha sede a Valle San Felice, nel comune di Mori. Qui trova come lavoriamo e cosa potremmo fare per Gelmini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gelmini.",
+ "evidence": [
+  {
+   "claim": "Gelmini coltiva soprattutto ortaggi biologici su circa 8 ettari e ha sede a Valle San Felice, nel comune di Mori.",
+   "url": "https://www.gelminivaldigresta.com/",
+   "quote": "La superficie su cui opera è di circa 8 ha di coltivazione, rigorosamente biologica, in prevalenza di ortaggi || Piazza San Felice 7, Valle San Felice, 38065, Mori (TN)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}

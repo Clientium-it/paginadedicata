@@ -1,0 +1,28 @@
+{
+ "slug": "caffe-barbaro",
+ "company": "Caffè Barbaro",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Caffè Barbaro produce caffè, solubili, prodotti aromatizzati, tè e tisane in diversi formati e confezioni, con sede operativa a Scafati. Qui trova come lavoriamo e cosa potremmo fare per Caffè Barbaro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Caffè Barbaro.",
+ "evidence": [
+  {
+   "claim": "Caffè Barbaro produce caffè, solubili, prodotti aromatizzati, tè e tisane in diversi formati e confezioni, con sede operativa a Scafati.",
+   "url": "https://caffebarbaro.it/azienda/",
+   "quote": "La nostra azienda è da sempre affermatissima nel settore della produzione di caffè e di una vasta gamma di prodotti solubili, aromatizzati, in foglia (tè e tisane), commercializzati in molteplici formati e confezioni. || Sede legale: Via visitazione 27, Santa maria la carità 80050 Napoli Sede operativa: Via vicinale giardino, Scafati 84018 Salerno"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}
