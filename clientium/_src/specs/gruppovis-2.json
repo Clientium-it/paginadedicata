@@ -1,0 +1,28 @@
+{
+ "slug": "gruppovis-2",
+ "company": "Gruppovis",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gruppovis opera con Ford dal 1961 e con Mazda dal 2000, con concessionarie a Varese, Saronno, Castellanza e Lainate. Qui trova come lavoriamo e cosa potremmo fare per Gruppovis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gruppovis.",
+ "evidence": [
+  {
+   "claim": "Gruppovis opera con Ford dal 1961 e con Mazda dal 2000, con concessionarie a Varese, Saronno, Castellanza e Lainate.",
+   "url": "https://www.gruppovis.it/la-storia/",
+   "quote": "Un gruppo di concessionarie che dal 1961 opera con Ford , e dal 2000 anche con Mazda , nelle aree Alto Milanese e Sempione e precisamente nelle provincie di Varese, Milano e Como. || Ci trovi a Varese, Saronno, Castellanza e Lainate || Tourneo Custom in leasing a 299 € al mese Per PMI e partite IVA"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}

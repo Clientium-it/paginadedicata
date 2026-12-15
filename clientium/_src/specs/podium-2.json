@@ -1,0 +1,28 @@
+{
+ "slug": "podium-2",
+ "company": "Podium",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Podium sviluppa e produce sistemi batteria per il motorsport e ha progettato una vettura che ha corso a Le Mans per Glickenhaus Racing Team. Qui trova come lavoriamo e cosa potremmo fare per Podium.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Podium.",
+ "evidence": [
+  {
+   "claim": "Podium sviluppa e produce sistemi batteria per il motorsport e ha progettato una vettura che ha corso a Le Mans per Glickenhaus Racing Team.",
+   "url": "https://www.podium-tech.com/",
+   "quote": "A pioneering company in the development and manufacturing of high-performance battery systems and automotive solutions for motorsport and niche markets || Podium Advanced Technologies has designed, developed and managed a car that raced in Le Mans for three seasons for the Glickenhaus Racing Team."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}

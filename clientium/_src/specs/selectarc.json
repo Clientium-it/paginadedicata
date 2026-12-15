@@ -1,0 +1,28 @@
+{
+ "slug": "selectarc",
+ "company": "Selectarc",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Selectarc Italia vende in Italia i metalli d’apporto per saldatura e brasatura prodotti in Francia dalla casa madre. Qui trova come lavoriamo e cosa potremmo fare per Selectarc.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Selectarc.",
+ "evidence": [
+  {
+   "claim": "Selectarc Italia vende in Italia i metalli d’apporto per saldatura e brasatura prodotti in Francia dalla casa madre.",
+   "url": "https://selectarc.com/",
+   "quote": "Selectarc Italia commercialise en Italie les métaux d’apport de soudage et de brasage de haute qualité fabriqués en France par la maison mère. || Selectarc Italia commercialise en Italie les métaux d’apport de soudage et de brasage"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}
