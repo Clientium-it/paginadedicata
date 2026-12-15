@@ -1,0 +1,22 @@
+{
+ "slug": "gallery-holding",
+ "company": "Gallery Holding",
+ "full_name": "Gallery Holding S.p.A.",
+ "first": "Gallery",
+ "cover_note": "Gallery Holding ha un network di oltre 170 negozi in tutta Italia e da oltre 30 anni lavora nel retail per brand di apparel e footwear.",
+ "evidence": [
+  {
+   "claim": "Gallery Holding ha un network di oltre 170 negozi in tutta Italia e da oltre 30 anni lavora nel retail per brand di apparel e footwear.",
+   "url": "https://www.galleryholdingspa.com/",
+   "quote": "Entra in un network di oltre 170 negozi presenti in tutta Italia"
+  },
+  {
+   "claim": "Gallery Holding ha un network di oltre 170 negozi in tutta Italia e da oltre 30 anni lavora nel retail per brand di apparel e footwear.",
+   "url": "https://www.galleryholdingspa.com/",
+   "quote": "Da oltre 30 anni offriamo le migliori soluzioni retail per brand internazionali di apparel e footwear"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/gallery-holding/logo.png"
+}

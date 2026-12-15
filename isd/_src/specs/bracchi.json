@@ -1,0 +1,22 @@
+{
+ "slug": "bracchi",
+ "company": "Bracchi",
+ "full_name": "BRACCHI Logistics",
+ "first": "BRACCHI",
+ "cover_note": "Bracchi ha 11 hub logistici tra Italia, Germania, Polonia e Slovacchia e 420 mila m² di stoccaggio.",
+ "evidence": [
+  {
+   "claim": "Bracchi ha 11 hub logistici tra Italia, Germania, Polonia e Slovacchia e 420 mila m² di stoccaggio.",
+   "url": "https://www.bracchi.it/storia-e-valori/",
+   "quote": "Sedi in Italia, Germania, Polonia e Slovacchia 11 LOGISTIC HUBS Poli logistici specializzati e con allestimenti su misura 420 k m² SPAZIO DI STOCCAGGIO Distribuiti nei nostri magazzini in Italia e in Europa."
+  },
+  {
+   "claim": "Bracchi ha 11 hub logistici tra Italia, Germania, Polonia e Slovacchia e 420 mila m² di stoccaggio.",
+   "url": "https://www.bracchi.it/storia-e-valori/",
+   "quote": "Il core business storico dell’azienda è legato alla gestione di trasporti eccezionali fino a oltre 200 tonnellate , per settori altamente specializzati come quello industriale, agricolo e ascensoristico"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/bracchi/logo.png"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "la-doria",
+ "company": "La Doria",
+ "full_name": "La Doria S.p.A.",
+ "first": "La",
+ "cover_note": "La Doria ha dodici stabilimenti in tutta Italia e produce derivati del pomodoro, sughi, legumi, succhi e pasta per le catene.",
+ "evidence": [
+  {
+   "claim": "La Doria ha dodici stabilimenti in tutta Italia e produce derivati del pomodoro, sughi, legumi, succhi e pasta per le catene.",
+   "url": "https://www.gruppoladoria.it/chi-siamo/stabilimenti/",
+   "quote": "Il Gruppo La Doria conta dodici stabilimenti produttivi distribuiti in tutta Italia."
+  },
+  {
+   "claim": "La Doria ha dodici stabilimenti in tutta Italia e produce derivati del pomodoro, sughi, legumi, succhi e pasta per le catene.",
+   "url": "https://www.gruppoladoria.it/",
+   "quote": "Siamo produttori di derivati del pomodoro, sughi pronti, legumi conservati, succhi di frutta e pasta secca a marchio delle catene distributive."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/la-doria/logo.svg"
+}

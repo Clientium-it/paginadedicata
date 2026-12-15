@@ -1,0 +1,22 @@
+{
+ "slug": "due-torri",
+ "company": "Due Torri",
+ "full_name": "Due Torri Spa",
+ "first": "Due",
+ "cover_note": "Due Torri è un'azienda 100% italiana di logistica integrata con sede storica a Minerbio dal 1993 e gestisce magazzino e distribuzione.",
+ "evidence": [
+  {
+   "claim": "Due Torri è un'azienda 100% italiana di logistica integrata con sede storica a Minerbio dal 1993 e gestisce magazzino e distribuzione.",
+   "url": "https://www.duetorrispa.com/azienda/",
+   "quote": "1993 Due Torri \"diventa grande\" e si sposta a Minerbio, in quella che diventerà la sua sede storica"
+  },
+  {
+   "claim": "Due Torri è un'azienda 100% italiana di logistica integrata con sede storica a Minerbio dal 1993 e gestisce magazzino e distribuzione.",
+   "url": "https://www.duetorrispa.com/azienda/",
+   "quote": "Ad oggi Due Torri è un’azienda 100% italiana che opera nel business della logistica integrata e specializzata nella gestione di tutte le attività e i processi di magazzino , nel controllo dei flussi di distribuzione"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/due-torri/logo.svg"
+}

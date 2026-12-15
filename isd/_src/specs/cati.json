@@ -1,0 +1,22 @@
+{
+ "slug": "cati",
+ "company": "CATI",
+ "full_name": "CATI spa",
+ "first": "CATI",
+ "cover_note": "CATI distribuisce ricambi auto in tutta Italia con 10 depositi, 100 marchi e 193.000 codici gestiti a stock.",
+ "evidence": [
+  {
+   "claim": "CATI distribuisce ricambi auto in tutta Italia con 10 depositi, 100 marchi e 193.000 codici gestiti a stock.",
+   "url": "https://catispa.com/",
+   "quote": "10 depositi Copertura capillare del territorio nazionale 100 marchi Portafoglio prodotti ampio e diversificato 193.000 CODICI Vasta gamma di articoli gestiti a stock"
+  },
+  {
+   "claim": "CATI distribuisce ricambi auto in tutta Italia con 10 depositi, 100 marchi e 193.000 codici gestiti a stock.",
+   "url": "https://catispa.com/",
+   "quote": "siamo specializzati nella distribuzione di ricambi auto in tutta Italia. Selezionando con cura solo i migliori marchi italiani e internazionali"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/cati/logo.jpg"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "unifarma",
+ "company": "Unifarma",
+ "full_name": "Unifarma Distribuzione SpA",
+ "first": "Unifarma",
+ "cover_note": "Unifarma ha sette piattaforme logistiche e serve oltre 2700 farmacie tra Piemonte, Valle d'Aosta, Liguria, Lombardia ed Emilia Romagna.",
+ "evidence": [
+  {
+   "claim": "Unifarma ha sette piattaforme logistiche e serve oltre 2700 farmacie tra Piemonte, Valle d'Aosta, Liguria, Lombardia ed Emilia Romagna.",
+   "url": "https://www.unifarma.it/storia-e-mission/",
+   "quote": "Sette piattaforme logistiche all’avanguardia, dislocate strategicamente sul territorio, garantiscono efficienza e consegne plurigiornaliere ai propri clienti."
+  },
+  {
+   "claim": "Unifarma ha sette piattaforme logistiche e serve oltre 2700 farmacie tra Piemonte, Valle d'Aosta, Liguria, Lombardia ed Emilia Romagna.",
+   "url": "https://www.unifarma.it/storia-e-mission/",
+   "quote": "Con oltre 2700 farmacie servite quotidianamente in Piemonte, Valle d’Aosta, Liguria, Lombardia ed Emilia Romagna , Unifarma è la società leader nella distribuzione farmaceutica intermedia nel nord-ovest d’Italia."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B"
+}

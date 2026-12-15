@@ -1,0 +1,22 @@
+{
+ "slug": "berardi",
+ "company": "Berardi",
+ "full_name": "Berardi Bullonerie srl",
+ "first": "Berardi",
+ "cover_note": "Berardi ha 25 filiali in tutta Italia e serve oltre 13.000 clienti con viti, bulloni e servizi logistici.",
+ "evidence": [
+  {
+   "claim": "Berardi ha 25 filiali in tutta Italia e serve oltre 13.000 clienti con viti, bulloni e servizi logistici.",
+   "url": "https://www.gberardi.com/",
+   "quote": "Puoi contare su una rete di 25 filiali in tutta Italia, per garantire soluzioni immediate alle urgenze ed evitare il fermo linea."
+  },
+  {
+   "claim": "Berardi ha 25 filiali in tutta Italia e serve oltre 13.000 clienti con viti, bulloni e servizi logistici.",
+   "url": "https://www.gberardi.com/",
+   "quote": "Viti, bulloni, dadi, componenti per l'industria e servizi logistici per oltre 13.000 clienti in tutta Italia."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/berardi/logo.png"
+}

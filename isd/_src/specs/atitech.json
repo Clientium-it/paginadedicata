@@ -1,0 +1,22 @@
+{
+ "slug": "atitech",
+ "company": "Atitech",
+ "full_name": "Atitech S.p.A.",
+ "first": "Atitech",
+ "cover_note": "Atitech ha 12 hangar, basi a Napoli, Fiumicino e Olbia ed è presente su 29 scali periferici, 20 in Italia e 9 all'estero.",
+ "evidence": [
+  {
+   "claim": "Atitech ha 12 hangar, basi a Napoli, Fiumicino e Olbia ed è presente su 29 scali periferici, 20 in Italia e 9 all'estero.",
+   "url": "https://www.atitech.it/it/chi-siamo/",
+   "quote": "Con un totale di 12 hangar , Atitech vanta un parco clienti di oltre 100 aziende tra compagnie aeree, enti istituzionali e governativi. Oltre agli HUB principali di FCO, NAP ed Olbia Atitech è presente su 29 scali periferici , (20 in Italia e 9 all’estero), dove offre il proprio servizio di manutenzione di linea."
+  },
+  {
+   "claim": "Atitech ha 12 hangar, basi a Napoli, Fiumicino e Olbia ed è presente su 29 scali periferici, 20 in Italia e 9 all'estero.",
+   "url": "https://www.atitech.it/it/chi-siamo/",
+   "quote": "Sulle tre basi di Napoli Capodichino, Roma Fiumicino ed Olbia l’azienda fornisce servizi altamente qualificati di manutenzione di base (heavy e light), riparazione di componenti, servizi di ingegneria e addestramento tecnico."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/atitech/logo.svg"
+}

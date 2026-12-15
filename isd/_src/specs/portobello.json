@@ -1,0 +1,22 @@
+{
+ "slug": "portobello",
+ "company": "Portobello",
+ "full_name": "Portobello S.p.A.",
+ "first": "Portobello",
+ "cover_note": "Portobello, fondata a Roma nel 2016, ha sede operativa e magazzino a Pomezia e rivende prodotti di marca nei suoi negozi.",
+ "evidence": [
+  {
+   "claim": "Portobello, fondata a Roma nel 2016, ha sede operativa e magazzino a Pomezia e rivende prodotti di marca nei suoi negozi.",
+   "url": "https://www.portobellospa.com/chi-siamo2/",
+   "quote": "Dal 2019 la nostra sede operativa e il nostro magazzino si trovano a Pomezia , in una struttura tecnologicamente innovativa volta a ridurre l’impatto ambientale e a garantire la sicurezza di tutto il personale che conta di un centro logistico di 7500 mq"
+  },
+  {
+   "claim": "Portobello, fondata a Roma nel 2016, ha sede operativa e magazzino a Pomezia e rivende prodotti di marca nei suoi negozi.",
+   "url": "https://www.portobellospa.com/chi-siamo2/",
+   "quote": "utilizziamo gli spazi pubblicitari per acquistare prodotti delle migliori marche che rivendiamo nei nostri negozi ai prezzi più bassi sul mercato. La Società, fondata a Roma nel 2016"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/portobello/logo.png"
+}

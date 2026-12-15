@@ -1,0 +1,22 @@
+{
+ "slug": "faiservice",
+ "company": "FAIService",
+ "full_name": "Lumesia by FAIService",
+ "first": "Lumesia",
+ "cover_note": "FAIService ha sede legale a Milano e amministrativa a Cuneo e lavora in Europa con oltre 7.000 aziende clienti.",
+ "evidence": [
+  {
+   "claim": "FAIService ha sede legale a Milano e amministrativa a Cuneo e lavora in Europa con oltre 7.000 aziende clienti.",
+   "url": "https://faiservice.com/chi-siamo/",
+   "quote": "Sede Legale: Viale Cassala, 57 20143 Milano (MI) Sede Amministrativa: Via Renzo Gandolfo, 1 12100 CUNEO"
+  },
+  {
+   "claim": "FAIService ha sede legale a Milano e amministrativa a Cuneo e lavora in Europa con oltre 7.000 aziende clienti.",
+   "url": "https://faiservice.com/chi-siamo/",
+   "quote": "FAIService è una società leader nel mondo dei servizi al trasporto pesante, nata nel 1986 e presente, oggi, in Europa, con oltre 7.000 aziende clienti e più di 100.000 veicoli gestiti."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/faiservice/logo.png"
+}

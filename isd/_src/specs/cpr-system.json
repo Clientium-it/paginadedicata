@@ -1,0 +1,22 @@
+{
+ "slug": "cpr-system",
+ "company": "CPR System",
+ "full_name": "CPR System s.c.",
+ "first": "CPR",
+ "cover_note": "CPR System associa oltre 1.000 imprese e ha un centro di lavaggio e deposito a Cartagena in Spagna.",
+ "evidence": [
+  {
+   "claim": "CPR System associa oltre 1.000 imprese e ha un centro di lavaggio e deposito a Cartagena in Spagna.",
+   "url": "https://www.cprsystem.it/sedi-operative/",
+   "quote": "Cartagena (Murcia) Centro di lavaggio e deposito Avenida del Carbono Pi. Camachos, 54, 30369 Cartagena, Murcia, Spagna"
+  },
+  {
+   "claim": "CPR System associa oltre 1.000 imprese e ha un centro di lavaggio e deposito a Cartagena in Spagna.",
+   "url": "https://www.cprsystem.it/chi-siamo/",
+   "quote": "associa oltre 1.000 imprese della base produttiva agricola, aziende della distribuzione organizzata e del settore servizi e trasporto. Oggi siamo leader in Italia nella produzione, movimentazione, riciclo degli imballaggi in plastica a sponde abbattibili e dei pallet."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/cpr-system/logo.png"
+}

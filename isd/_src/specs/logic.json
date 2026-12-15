@@ -1,0 +1,22 @@
+{
+ "slug": "logic",
+ "company": "Logic",
+ "full_name": "Logic S.p.A. Sistemi Avionici",
+ "first": "Logic",
+ "cover_note": "Logic dal 2004 lavora in una struttura di 7000 metri quadri e serve mercati italiani, europei e d'oltreoceano con prodotti high-tech civili e militari.",
+ "evidence": [
+  {
+   "claim": "Logic dal 2004 lavora in una struttura di 7000 metri quadri e serve mercati italiani, europei e d'oltreoceano con prodotti high-tech civili e militari.",
+   "url": "https://www.logic-spa.com/company/history/",
+   "quote": "In 2004 LOGIC moved to its present 7000 square meter state of the art facility."
+  },
+  {
+   "claim": "Logic dal 2004 lavora in una struttura di 7000 metri quadri e serve mercati italiani, europei e d'oltreoceano con prodotti high-tech civili e militari.",
+   "url": "https://www.logic-spa.com/company/",
+   "quote": "Boasting over fifty years’ experience in its line of business, the company now serves the Italian, European and overseas markets with high-tech products used on both civil and military applications"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/logic/logo.png"
+}

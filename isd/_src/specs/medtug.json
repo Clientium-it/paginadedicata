@@ -1,0 +1,22 @@
+{
+ "slug": "medtug",
+ "company": "MedTug",
+ "full_name": "MedTug SpA",
+ "first": "MedTug",
+ "cover_note": "MedTug impiega oltre 1.100 persone e opera con più di 170 mezzi navali dai porti europei fino al Sud Est asiatico.",
+ "evidence": [
+  {
+   "claim": "MedTug impiega oltre 1.100 persone e opera con più di 170 mezzi navali dai porti europei fino al Sud Est asiatico.",
+   "url": "https://medtug.eu/",
+   "quote": "over the past decade, it has expanded globally, operating from European ports to Southeast Asia."
+  },
+  {
+   "claim": "MedTug impiega oltre 1.100 persone e opera con più di 170 mezzi navali dai porti europei fino al Sud Est asiatico.",
+   "url": "https://medtug.eu/",
+   "quote": "With over 100 years of towage operations, MedTug employs more than 1,100 people and operates a specialized fleet of over 170 vessels."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/medtug/logo.png"
+}

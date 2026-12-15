@@ -1,0 +1,22 @@
+{
+ "slug": "brt",
+ "company": "BRT",
+ "full_name": "BRT Corriere Espresso",
+ "first": "BRT",
+ "cover_note": "BRT ha oltre 200 filiali in tutta Italia e offre distribuzione e logistica integrata in Italia, in Europa e nel mondo.",
+ "evidence": [
+  {
+   "claim": "BRT ha oltre 200 filiali in tutta Italia e offre distribuzione e logistica integrata in Italia, in Europa e nel mondo.",
+   "url": "https://www.brt.it/it/chi-siamo/",
+   "quote": "+ 200 Filiali in tutta Italia"
+  },
+  {
+   "claim": "BRT ha oltre 200 filiali in tutta Italia e offre distribuzione e logistica integrata in Italia, in Europa e nel mondo.",
+   "url": "https://www.brt.it/it/chi-siamo/",
+   "quote": "Un grande player, capillare e flessibile, in grado di soddisfare tutte le esigenze di distribuzione e di logistica integrata in Italia, in Europa e nel Mondo."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/brt/logo.png"
+}

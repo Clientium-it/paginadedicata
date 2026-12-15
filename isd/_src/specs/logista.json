@@ -1,0 +1,22 @@
+{
+ "slug": "logista",
+ "company": "Logista",
+ "full_name": "Logista Italia",
+ "first": "Logista",
+ "cover_note": "Logista rifornisce 60.000 rivendite con 3 hub a Tortona, Anagni e Catania e circa 90 transit point locali.",
+ "evidence": [
+  {
+   "claim": "Logista rifornisce 60.000 rivendite con 3 hub a Tortona, Anagni e Catania e circa 90 transit point locali.",
+   "url": "https://www.logista.it/it/home/chi-siamo/overview.html",
+   "quote": "una rete distributiva composta da 3 Hub (Tortona, Anagni e Catania) e circa 90 Transit Point , piattaforme di servizio locali"
+  },
+  {
+   "claim": "Logista rifornisce 60.000 rivendite con 3 hub a Tortona, Anagni e Catania e circa 90 transit point locali.",
+   "url": "https://www.logista.it/it/home/chi-siamo/overview.html",
+   "quote": "occupandosi della distribuzione dei prodotti da fumo e da inalazione a 60.000 rivendite sul territorio nazionale grazie ad una rete distributiva composta da 3 Hub (Tortona, Anagni e Catania) e circa 90 Transit Point"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/logista/logo.png"
+}

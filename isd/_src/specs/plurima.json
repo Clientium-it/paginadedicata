@@ -1,0 +1,22 @@
+{
+ "slug": "plurima",
+ "company": "Plurima",
+ "full_name": "Plurima S.p.A.",
+ "first": "Plurima",
+ "cover_note": "Plurima ha oltre 30 magazzini economali, farmaceutici e archivi e circa 320 mezzi in tutta Italia, con servizi in outsourcing da oltre 25 anni.",
+ "evidence": [
+  {
+   "claim": "Plurima ha oltre 30 magazzini economali, farmaceutici e archivi e circa 320 mezzi in tutta Italia, con servizi in outsourcing da oltre 25 anni.",
+   "url": "https://www.plurima.info/numeri-e-sedi/",
+   "quote": "+30 Magazzini economali, farmaceutici, e archivi ~320 Mezzi impiegati in tutta Italia"
+  },
+  {
+   "claim": "Plurima ha oltre 30 magazzini economali, farmaceutici e archivi e circa 320 mezzi in tutta Italia, con servizi in outsourcing da oltre 25 anni.",
+   "url": "https://www.plurima.info/numeri-e-sedi/",
+   "quote": "Da oltre 25 anni, Plurima mette in “ordine” la vita delle aziende, proponendo per prima a livello nazionale, servizi in outsourcing su molteplici settori di business."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/plurima/logo.svg"
+}

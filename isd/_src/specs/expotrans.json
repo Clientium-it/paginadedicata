@@ -1,0 +1,22 @@
+{
+ "slug": "expotrans",
+ "company": "Expotrans",
+ "full_name": "Expotrans SpA",
+ "first": "Expotrans",
+ "cover_note": "Expotrans si occupa da oltre 30 anni di spedizioni per fiere, eventi e opere d'arte con un magazzino di oltre 4.000 mq.",
+ "evidence": [
+  {
+   "claim": "Expotrans si occupa da oltre 30 anni di spedizioni per fiere, eventi e opere d'arte con un magazzino di oltre 4.000 mq.",
+   "url": "https://www.expotrans.net/",
+   "quote": "Con oltre 4.000 mq di magazzino, siamo in grado di gestire esigenze specifiche anche per materiale pericoloso e opere d'arte."
+  },
+  {
+   "claim": "Expotrans si occupa da oltre 30 anni di spedizioni per fiere, eventi e opere d'arte con un magazzino di oltre 4.000 mq.",
+   "url": "https://www.expotrans.net/",
+   "quote": "Da oltre 30 anni ci occupiamo di spedizioni: per fiere ed eventi, commerciali, di opere d'arte."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/expotrans/logo.svg"
+}

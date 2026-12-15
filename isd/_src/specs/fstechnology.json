@@ -1,0 +1,21 @@
+{
+ "slug": "fstechnology",
+ "company": "FSTechnology",
+ "full_name": "FSTechnology SpA",
+ "first": "FSTechnology",
+ "cover_note": "FSTechnology ha 620 dipendenti, è presente in 6 paesi tra Italia, Francia, Regno Unito, Germania, Grecia e Olanda e supporta il Gruppo FS.",
+ "evidence": [
+  {
+   "claim": "FSTechnology ha 620 dipendenti, è presente in 6 paesi tra Italia, Francia, Regno Unito, Germania, Grecia e Olanda e supporta il Gruppo FS.",
+   "url": "https://www.fstechnology.it/",
+   "quote": "620 dipendenti Riconosciamo e consolidiamo la qualità di tutte le nostre persone 6 Paesi Siamo presenti in Italia, Francia, Regno Unito, Germania, Grecia, Olanda"
+  },
+  {
+   "claim": "FSTechnology ha 620 dipendenti, è presente in 6 paesi tra Italia, Francia, Regno Unito, Germania, Grecia e Olanda e supporta il Gruppo FS.",
+   "url": "https://www.fstechnology.it/it/chi-siamo.html",
+   "quote": "Attraverso la progettazione, lo sviluppo e la gestione di soluzioni digitali avanzate, supporta l'evoluzione del Gruppo FS"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B"
+}

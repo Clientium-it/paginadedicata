@@ -1,0 +1,22 @@
+{
+ "slug": "tua",
+ "company": "TUA",
+ "full_name": "Società Unica Abruzzese di Trasporto (TUA) S.p.A.",
+ "first": "Società",
+ "cover_note": "TUA gestisce circa il 65% dei servizi in Abruzzo con sedi a Pescara, Chieti, Lanciano, L'Aquila, Avezzano, Sulmona, Teramo e Giulianova.",
+ "evidence": [
+  {
+   "claim": "TUA gestisce circa il 65% dei servizi in Abruzzo con sedi a Pescara, Chieti, Lanciano, L'Aquila, Avezzano, Sulmona, Teramo e Giulianova.",
+   "url": "https://www.tuabruzzo.it/chi-siamo/31.html",
+   "quote": "Divisione Ferroviaria, con sede a Lanciano, con rete di trasporto persone e merci;"
+  },
+  {
+   "claim": "TUA gestisce circa il 65% dei servizi in Abruzzo con sedi a Pescara, Chieti, Lanciano, L'Aquila, Avezzano, Sulmona, Teramo e Giulianova.",
+   "url": "https://www.tuabruzzo.it/chi-siamo/31.html",
+   "quote": "Gestisce il 65 % circa dei servizi in Abruzzo e opera con le seguenti articolazioni: • Divisione Gomma TPL, con sedi a Pescara (servizio urbano e interurbano), Chieti, Lanciano, L’Aquila, Avezzano, Sulmona, Teramo e Giulianova (servizi interurbani);"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/tua/logo.png"
+}

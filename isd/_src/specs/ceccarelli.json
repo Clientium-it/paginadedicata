@@ -1,0 +1,22 @@
+{
+ "slug": "ceccarelli",
+ "company": "Ceccarelli",
+ "full_name": "Ceccarelli Group",
+ "first": "Ceccarelli",
+ "cover_note": "Ceccarelli è nata in Friuli nel 1979 e oggi ha sedi tra Udine, Trieste, Verona, Milano, Padova, Prato e Belluno.",
+ "evidence": [
+  {
+   "claim": "Ceccarelli è nata in Friuli nel 1979 e oggi ha sedi tra Udine, Trieste, Verona, Milano, Padova, Prato e Belluno.",
+   "url": "https://www.ceccarelligroup.it/la-storia",
+   "quote": "Sedi Udine Trieste Verona Milano Tolmezzo Budoia Udine 2 Padova Prato Belluno Pradamano Cervignano"
+  },
+  {
+   "claim": "Ceccarelli è nata in Friuli nel 1979 e oggi ha sedi tra Udine, Trieste, Verona, Milano, Padova, Prato e Belluno.",
+   "url": "https://www.ceccarelligroup.it/la-storia",
+   "quote": "L'azienda friulana Ceccarelli nata come società di servizi corrieristici nazionali nel 1979 su intuizione di Bernardino Ceccarelli, opera sul mercato dell'autotrasporto nazionale e internazionale."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/ceccarelli/logo.png"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "sicuritalia",
+ "company": "Sicuritalia",
+ "full_name": "Sicuritalia S.p.A.",
+ "first": "Sicuritalia",
+ "cover_note": "Sicuritalia ha oltre 18.000 dipendenti nella security ed è presente anche in Germania, Olanda e Belgio.",
+ "evidence": [
+  {
+   "claim": "Sicuritalia ha oltre 18.000 dipendenti nella security ed è presente anche in Germania, Olanda e Belgio.",
+   "url": "https://www.sicuritalia.it/chi-siamo/",
+   "quote": "Presenti anche in Germania, Olanda e Belgio, svolgiamo servizi di sicurezza"
+  },
+  {
+   "claim": "Sicuritalia ha oltre 18.000 dipendenti nella security ed è presente anche in Germania, Olanda e Belgio.",
+   "url": "https://www.sicuritalia.it/chi-siamo/",
+   "quote": "Il Gruppo Sicuritalia, con oltre 18.000 dipendenti, è la più grande azienda italiana ed il secondo player privato europeo in ambito Security. Presenti anche in Germania, Olanda e Belgio, svolgiamo servizi di sicurezza"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/sicuritalia/logo.png"
+}

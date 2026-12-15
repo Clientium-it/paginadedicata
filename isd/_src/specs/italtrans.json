@@ -1,0 +1,22 @@
+{
+ "slug": "italtrans",
+ "company": "Italtrans",
+ "full_name": "Italtrans S.p.A.",
+ "first": "Italtrans",
+ "cover_note": "Italtrans ha la sede amministrativa a Calcinate e un polo di Logistica 4.0 a Calcio, dopo 40 anni nel trasporto e nella logistica.",
+ "evidence": [
+  {
+   "claim": "Italtrans ha la sede amministrativa a Calcinate e un polo di Logistica 4.0 a Calcio, dopo 40 anni nel trasporto e nella logistica.",
+   "url": "https://www.italtrans.com/storia/",
+   "quote": "Si inaugura la sede amministrativa di Calcinate. Una perla di design e tecnologia, che esprime tutta la concezione del business secondo Italtrans: attenzione per il nuovo, il sostenibile e il qualitativamente elevato. 2017 I primi anni duemila vedono la tecnologia crescere a ritmi sempre più veloci. A Calcio si taglia il nastro di un polo di Logistica 4.0"
+  },
+  {
+   "claim": "Italtrans ha la sede amministrativa a Calcinate e un polo di Logistica 4.0 a Calcio, dopo 40 anni nel trasporto e nella logistica.",
+   "url": "https://www.italtrans.com/chi-siamo/",
+   "quote": "Italtrans è trasporto e logistica : due grandi e complessi servizi che, nel corso di 40 anni di attività, abbiamo perfezionato per offrire ai clienti la massima efficienza, flessibilità e possibilità di personalizzazione nella gestione delle merci del settore alimentare e non solo."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/italtrans/logo.svg"
+}
