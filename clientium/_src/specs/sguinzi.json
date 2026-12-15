@@ -1,0 +1,28 @@
+{
+ "slug": "sguinzi",
+ "company": "Sguinzi",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sguinzi è attiva dal 1963 e progetta e produce finestrini apribili per veicoli e cabine, dai mezzi pubblici alle macchine pesanti. Qui trova come lavoriamo e cosa potremmo fare per Sguinzi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sguinzi.",
+ "evidence": [
+  {
+   "claim": "Sguinzi è attiva dal 1963 e progetta e produce finestrini apribili per veicoli e cabine, dai mezzi pubblici alle macchine pesanti.",
+   "url": "https://sguinzi.com/sectors-and-products",
+   "quote": "We design and manufacture opening windows for all types of vehicles and cabins, with aluminium or glass-in-glass frames, with traditional or flush openings || Since 1963, we have been providing our customers with technical know-how, in-depth knowledge of the international market || Public transport vehicles Sliding or vasistas (hopper) side windows Driver’s windows Emergency doors Available with manual or electric opening devices, single or double glazing, heated, laminated or reinforced glass. Heavy machinery and equipment"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}

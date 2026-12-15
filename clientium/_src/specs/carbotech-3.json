@@ -1,0 +1,28 @@
+{
+ "slug": "carbotech-3",
+ "company": "Carbotech",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Carbotech produce spazzole in grafite, metallografite ed elettrografite per applicazioni automobilistiche e di consumo e ha aperto un nuovo sito produttivo in Serbia. Qui trova come lavoriamo e cosa potremmo fare per Carbotech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Carbotech.",
+ "evidence": [
+  {
+   "claim": "Carbotech produce spazzole in grafite, metallografite ed elettrografite per applicazioni automobilistiche e di consumo e ha aperto un nuovo sito produttivo in Serbia.",
+   "url": "https://www.carbotech.it/index.php?id=18",
+   "quote": "dedita alla produzione di spazzole in grafite, metal grafite ed elettro-grafite per diverse applicazioni sia automotive che consumer. || Il processo di internazionalizzazione si è ulteriormente sviluppato con la recente realizzazione di un nuovo sito produttivo in Serbia || per diverse applicazioni sia automotive che consumer"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}

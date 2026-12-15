@@ -1,0 +1,28 @@
+{
+ "slug": "mms",
+ "company": "MMS",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MMS fornisce acciaio e lavorazioni di finitura agli stampisti di plastica e alluminio con 60 collaboratori e sedi a Desio e Abrera. Qui trova come lavoriamo e cosa potremmo fare per MMS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MMS.",
+ "evidence": [
+  {
+   "claim": "MMS fornisce acciaio e lavorazioni di finitura agli stampisti di plastica e alluminio con 60 collaboratori e sedi a Desio e Abrera.",
+   "url": "https://www.mms-moulds.it/",
+   "quote": "grazie alla competenza dei nostri 60 collaboratori esperti. Un supporto completo e costante dalla fornitura di acciai di qualità alla lavorazione meccanica di finitura; un servizio unico e flessibile per gli stampisti dei settori della plastica, alluminio || Sedi Sede legale e operativa Via Filippo Da Desio, 81 b/c 20832 Desio (MB) – IT M.M.S. STEEL IBERICA SL Carretera Olesa a Martorell, 4,5 Km, Nave 3 08630 Abrera Barcellona – ES || Offriamo una fornitura completa di acciaio e servizio agli stampisti del settore materie plastiche, pressofusione alluminio e stampaggio a caldo dei ferrosi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "movidis",
+ "company": "Movidis",
+ "first_name": "Tancredi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Movidis è un distributore indipendente di ricambi per auto e veicoli commerciali con recapiti a Brescia, Padova, Torino e Verona. Qui trova come lavoriamo e cosa potremmo fare per Movidis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Movidis.",
+ "evidence": [
+  {
+   "claim": "Movidis è un distributore indipendente di ricambi per auto e veicoli commerciali con recapiti a Brescia, Padova, Torino e Verona.",
+   "url": "https://movidis.it/",
+   "quote": "per autovetture e veicoli commerciali Movidis Ã¨ un distributore indipendente specializzato nella fornitura di autoricambi || 030 3581867 - Brescia 049 6951541 - Padova 011 2495080 - Torino 045 8204033 - Verona"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}

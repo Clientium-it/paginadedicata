@@ -1,0 +1,28 @@
+{
+ "slug": "maxi",
+ "company": "MAXI",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MAXI offre veicoli elettrici a taxi, NCC e flotte aziendali senza investimenti iniziali, con energia, manutenzione e assicurazione incluse in un canone mensile fisso. Qui trova come lavoriamo e cosa potremmo fare per MAXI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MAXI.",
+ "evidence": [
+  {
+   "claim": "MAXI offre veicoli elettrici a taxi, NCC e flotte aziendali senza investimenti iniziali, con energia, manutenzione e assicurazione incluse in un canone mensile fisso.",
+   "url": "https://www.ma-xi.it/",
+   "quote": "MAXI consente a taxi, NCC e flotte aziendali di operare con veicoli elettrici senza investimenti iniziali e senza complessità di gestione. Riduci i costi operativi Energia, manutenzione, assicurazione e servizi sono inclusi in un unico canone mensile fisso || MAXI è progettata per operatori di mobilità professionale: Taxi (riduzione costi carburante e manutenzione), NCC (servizio premium elettrico senza investimenti), Flotte aziendali (elettrificazione semplice e scalabile)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}

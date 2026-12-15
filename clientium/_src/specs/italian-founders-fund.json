@@ -1,0 +1,28 @@
+{
+ "slug": "italian-founders-fund",
+ "company": "Italian Founders Fund",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Italian Founders Fund investe inizialmente tra 250 mila e 3 milioni di euro in aziende nate in Italia, in espansione qui o fondate da italiani. Qui trova come lavoriamo e cosa potremmo fare per Italian Founders Fund.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Italian Founders Fund.",
+ "evidence": [
+  {
+   "claim": "Italian Founders Fund investe inizialmente tra 250 mila e 3 milioni di euro in aziende nate in Italia, in espansione qui o fondate da italiani.",
+   "url": "https://www.italianfoundersfund.com/",
+   "quote": "We invest from Pre-Seed to Series A in companies with an Italian DNA: born in Italy, expanding here, or founded by Italians anywhere in the world. || €250k to €3m initial investment Active support from our operating team and founders community"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q3_clean.json)"
+}
