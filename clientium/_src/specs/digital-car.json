@@ -1,0 +1,28 @@
+{
+ "slug": "digital-car",
+ "company": "Digital Car",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Digital Car è un’officina multimarche fondata nel 2004 a Campagnola Cremasca che si occupa di manutenzione e riparazione di auto e veicoli commerciali. Qui trova come lavoriamo e cosa potremmo fare per Digital Car.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Digital Car.",
+ "evidence": [
+  {
+   "claim": "Digital Car è un’officina multimarche fondata nel 2004 a Campagnola Cremasca che si occupa di manutenzione e riparazione di auto e veicoli commerciali.",
+   "url": "https://www.digitalcar.biz/chisiamo.php",
+   "quote": "Digital Car è un' officina multimarche fondata nel 2004 che si occupa di manutenzione e riparazione ed assistenza per automezzi e vetture || DOVE SIAMO Digital Car Via Galileo Galilei, 34/36 26010 CAMPAGNOLA CREMASCA (CR) || manutenzione e riparazione auto e veicoli commerciali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

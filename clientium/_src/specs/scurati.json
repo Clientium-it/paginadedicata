@@ -1,0 +1,28 @@
+{
+ "slug": "scurati",
+ "company": "Scurati",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Scurati ha sede a Cusano Milanino e offre lavorazioni e forniture di prodotti siderurgici alle aziende del settore navale. Qui trova come lavoriamo e cosa potremmo fare per Scurati.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Scurati.",
+ "evidence": [
+  {
+   "claim": "Scurati ha sede a Cusano Milanino e offre lavorazioni e forniture di prodotti siderurgici alle aziende del settore navale.",
+   "url": "https://www.scurati.it/it/settori/navale/",
+   "quote": "Scurati si propone come fornitore affidabile per le aziende che operano nel settore navale, e che richiedono particolari lavorazioni e forniture di prodotti siderurgici. || Via Marmolada, 10 - 20095 Cusano Milanino (MI) || Settore Automotive Dettagli Settore Ferroviario"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

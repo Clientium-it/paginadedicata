@@ -1,0 +1,28 @@
+{
+ "slug": "maresca",
+ "company": "Maresca",
+ "first_name": "Marta",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Maresca e Fiorentino è una concessionaria Fiat a Bologna con una sezione auto e una dedicata agli autobus. Qui trova come lavoriamo e cosa potremmo fare per Maresca.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Maresca.",
+ "evidence": [
+  {
+   "claim": "Maresca e Fiorentino è una concessionaria Fiat a Bologna con una sezione auto e una dedicata agli autobus.",
+   "url": "https://www.marescafiorentino.com/",
+   "quote": "Maresca e Fiorentino S.p.A. concessionaria Fiat a Bologna Entra nella sezione auto Entra nella sezione bus || Concessionaria Maresca e Fiorentino S.p.A. Via Marco Emilio Lepido, 6 - 40132 Bologna"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ats-8",
+ "company": "ATS Group",
+ "first_name": "Giulio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ATS Group offre collaudi, ispezioni e omologazioni di veicoli e componenti per costruttori, con sedi in Europa, Asia e Sud America. Qui trova come lavoriamo e cosa potremmo fare per ATS Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ATS Group.",
+ "evidence": [
+  {
+   "claim": "ATS Group offre collaudi, ispezioni e omologazioni di veicoli e componenti per costruttori, con sedi in Europa, Asia e Sud America.",
+   "url": "https://www.ats-group.org/it/",
+   "quote": "ATS Group è un’organizzazione globale che offre servizi di ispezioni, certificazioni, testing e omologazioni di tutte le categorie di Veicoli, componenti e sistemi. || Con sedi strategiche in Europa, Asia e Sud America, ATS Group opera su scala realmente globale, offrendo supporto specializzato in ambito di omologazione, ispezione, certificazione e monitoraggio della conformità. Oltre alle sedi principali situate a San Marino, Italia, India, Cina, Hong Kong e Brasile || I nostri servizi si rivolgono a costruttori e produttori che necessitano la certificazione per veicoli, componenti, sistemi ed entità tecniche"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

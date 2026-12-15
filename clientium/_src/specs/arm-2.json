@@ -1,0 +1,28 @@
+{
+ "slug": "arm-2",
+ "company": "ARM",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ARM seleziona rottami metallici, soprattutto di alluminio, dagli anni Ottanta e ha ampliato la produzione alle leghe primarie e semiprimarie. Qui trova come lavoriamo e cosa potremmo fare per ARM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ARM.",
+ "evidence": [
+  {
+   "claim": "ARM seleziona rottami metallici, soprattutto di alluminio, dagli anni Ottanta e ha ampliato la produzione alle leghe primarie e semiprimarie.",
+   "url": "https://www.assisi-spa.it/chi-siamo/",
+   "quote": "La progressiva specializzazione nella selezione e cernita di rottami metallici, in prevalenza alluminio, diventa il core business della società già a partire dagli anni ’80. || Negli ultimi anni si è invece operato per ampliare la gamma qualitativa, adeguando l’impiantistica esistente, con la produzione di leghe semiprimarie e primarie."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "omcd",
+ "company": "OMCD",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OMCD sinterizza tungsteno da oltre 70 anni e produce componenti in metallo duro, rame e tungsteno e metalli preziosi. Qui trova come lavoriamo e cosa potremmo fare per OMCD.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OMCD.",
+ "evidence": [
+  {
+   "claim": "OMCD sinterizza tungsteno da oltre 70 anni e produce componenti in metallo duro, rame e tungsteno e metalli preziosi.",
+   "url": "https://www.omcd.it/",
+   "quote": "For over 70 years, the OMCD Group, led by the Tedeschi family, has been an international benchmark in tungsten sintering and in the production of hard metal, copper/tungsten, and precious metal components || Structured into four companies – Dimotek Eood, Hardy Metalúrgica Ltd, Scleros SpA, and OMCD TEK HUB SpA with its brands FILMS, Harditalia, Diamil, UGP, Celsia and HI.Lab , the Group controls the entire production process, from raw material refining to micro-finishing."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

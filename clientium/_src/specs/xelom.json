@@ -1,0 +1,28 @@
+{
+ "slug": "xelom",
+ "company": "xelom",
+ "first_name": "Christoph",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Xelom sviluppa e produce a Bolzano veicoli cingolati 100% elettrici per piste da sci alpino, piste da fondo e strutture sciistiche al coperto. Qui trova come lavoriamo e cosa potremmo fare per xelom.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per xelom.",
+ "evidence": [
+  {
+   "claim": "Xelom sviluppa e produce a Bolzano veicoli cingolati 100% elettrici per piste da sci alpino, piste da fondo e strutture sciistiche al coperto.",
+   "url": "https://www.xelom.com/it/azienda/",
+   "quote": "xelom – Veicoli cingolati elettrici per la preparazione delle piste e l’impiego tutto l’anno xelom è un’azienda innovativa con sede a Bolzano, in Alto Adige, specializzata nello sviluppo e nella produzione di veicoli cingolati 100% elettrici ad alte prestazioni. || xelom Srl Via Copernico 6 39100 Bolzano – Italia || su piste da sci alpine, piste da fondo, ski dome"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "meccanica-42",
+ "company": "Meccanica 42",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Meccanica 42 sviluppa dispositivi meccanici a controllo elettronico per lavorare sulla dinamica del veicolo e banchi in tempo reale per prove al simulatore. Qui trova come lavoriamo e cosa potremmo fare per Meccanica 42.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Meccanica 42.",
+ "evidence": [
+  {
+   "claim": "Meccanica 42 sviluppa dispositivi meccanici a controllo elettronico per lavorare sulla dinamica del veicolo e banchi in tempo reale per prove al simulatore.",
+   "url": "https://www.meccanica42.com/",
+   "quote": "Meccanica 42 develops innovative devices as development tools . The electronically controlled mechanical devices are plug-and-play solutions that allow for simple and secure interaction with the functionalities governing the vehicle’s dynamics. || Real-time rigs for making driving simulators a new way for testing"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

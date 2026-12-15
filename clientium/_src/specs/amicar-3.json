@@ -1,0 +1,28 @@
+{
+ "slug": "amicar-3",
+ "company": "AMICAR",
+ "first_name": "Gianfranco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AMICAR offre vendita, noleggio e assistenza per ŠKODA, SEAT e CUPRA, oltre al service Lexus e alla consegna alle officine entro 12 ore. Qui trova come lavoriamo e cosa potremmo fare per AMICAR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AMICAR.",
+ "evidence": [
+  {
+   "claim": "AMICAR offre vendita, noleggio e assistenza per ŠKODA, SEAT e CUPRA, oltre al service Lexus e alla consegna alle officine entro 12 ore.",
+   "url": "https://www.amicar.it/servizi/ricambi",
+   "quote": "Vendita, noleggio e service per ŠKODA, SEAT, CUPRA e Lexus Service. || Per officine, carrozzerie ed elettrauto: consulenza e consegna a domicilio entro 12 ore, con garanzia di 2 anni. || Per officine, carrozzerie ed elettrauto: consulenza e consegna a domicilio entro 12 ore"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

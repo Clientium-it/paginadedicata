@@ -1,0 +1,28 @@
+{
+ "slug": "pontenossa",
+ "company": "Pontenossa",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pontenossa recupera metalli non ferrosi dal 1994 nel Nord Italia e ricava ossido di zinco da residui provenienti soprattutto da acciaierie con forni elettrici. Qui trova come lavoriamo e cosa potremmo fare per Pontenossa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pontenossa.",
+ "evidence": [
+  {
+   "claim": "Pontenossa recupera metalli non ferrosi dal 1994 nel Nord Italia e ricava ossido di zinco da residui provenienti soprattutto da acciaierie con forni elettrici.",
+   "url": "https://www.pontenossa-spa.it/azienda/",
+   "quote": "Dal 1994, Pontenossa S.p.A. è la realtà di riferimento nel Nord Italia per la valorizzazione dei metalli non ferrosi contenuti nei residui provenienti principalmente dalla produzione di acciaio da forni ad arco elettrico (fumi di acciaieria) || Attraverso un impianto a tecnologia complessa, Pontenossa è in grado di recuperare lo zinco sotto forma di ossido"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}
