@@ -1,0 +1,28 @@
+{
+ "slug": "geico-2",
+ "company": "Geico",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Geico progetta e realizza da oltre sessant’anni impianti automatizzati chiavi in mano per verniciare scocche automobilistiche ed è presente in 13 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Geico.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Geico.",
+ "evidence": [
+  {
+   "claim": "Geico progetta e realizza da oltre sessant’anni impianti automatizzati chiavi in mano per verniciare scocche automobilistiche ed è presente in 13 Paesi.",
+   "url": "https://geico-spa.com/it/about-us/",
+   "quote": "Da oltre sessant’anni leader a livello mondiale nella realizzazione e progettazione di impianti automatizzati chiavi in mano per la verniciatura delle scocche automobilistiche || Geico è presente in 13 Paesi con una rete di 13 sedi e partners strategici"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}

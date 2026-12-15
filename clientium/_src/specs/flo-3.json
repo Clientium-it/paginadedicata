@@ -1,0 +1,28 @@
+{
+ "slug": "flo-3",
+ "company": "FLO",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FLO produce stoviglie e contenitori per distributori automatici, largo consumo, mense e industria alimentare, con 4 sedi produttive tra Europa e Regno Unito. Qui trova come lavoriamo e cosa potremmo fare per FLO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FLO.",
+ "evidence": [
+  {
+   "claim": "FLO produce stoviglie e contenitori per distributori automatici, largo consumo, mense e industria alimentare, con 4 sedi produttive tra Europa e Regno Unito.",
+   "url": "https://www.flogroup.eu/",
+   "quote": "FLO è un Gruppo con 4 sedi produttive in Europa e UK specializzato nella produzione di stoviglie e contenitori per alimenti || Produciamo contenitori per alimenti destinati alla distribuzione automatica, al largo consumo, alla ristorazione collettiva e al mondo dell’industria alimentare. || Produciamo contenitori per alimenti destinati alla distribuzione automatica, al largo consumo, alla ristorazione collettiva e al mondo dell’industria alimentare."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "apicom-2",
+ "company": "Apicom",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Apicom fornisce banchi e celle di prova ai costruttori di veicoli, motori e trasmissioni, con sede a Cento e presenze in Regno Unito, Germania e Cina. Qui trova come lavoriamo e cosa potremmo fare per Apicom.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Apicom.",
+ "evidence": [
+  {
+   "claim": "Apicom fornisce banchi e celle di prova ai costruttori di veicoli, motori e trasmissioni, con sede a Cento e presenze in Regno Unito, Germania e Cina.",
+   "url": "https://api-com.group/_about-us/",
+   "quote": "Apicom provides test benches and test cells for motorcycle, car, truck, engine, transmission, gear box manufactures and offers a complete range of product and services || subsequently moved its headquarters to Cento (Ferrara). Since then the Group has expanded with locations including UK, Germany and China. || Apicom provides test benches and test cells for motorcycle, car, truck, engine, transmission, gear box manufactures"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "mista-2",
+ "company": "Mista",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mista sviluppa prodotti e processi in Italia e produce contatti elettrici, particolari tranciati e saldati e manufatti in termoplastico a Cortiglione e Menzel Bouzelfa. Qui trova come lavoriamo e cosa potremmo fare per Mista.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mista.",
+ "evidence": [
+  {
+   "claim": "Mista sviluppa prodotti e processi in Italia e produce contatti elettrici, particolari tranciati e saldati e manufatti in termoplastico a Cortiglione e Menzel Bouzelfa.",
+   "url": "https://www.mista.it/it/storia.html",
+   "quote": "Oggi MISTA produce contatti elettrici , particolari tranciati e saldati , manufatti in termoplastico per i || Tutti i prodotti ed i processi sono sviluppati in Italia e realizzati nei siti produttivi di Cortiglione in Italia e di Menzel Bouzelfa in Tunisia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}

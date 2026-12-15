@@ -1,0 +1,28 @@
+{
+ "slug": "gema-5",
+ "company": "GEMA",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GEMA produce in Italia allestimenti modulari in alluminio e sistemi per l’ultimo miglio, distribuiti dal Belgio tramite rivenditori, installatori e partner di flotta in Europa. Qui trova come lavoriamo e cosa potremmo fare per GEMA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GEMA.",
+ "evidence": [
+  {
+   "claim": "GEMA produce in Italia allestimenti modulari in alluminio e sistemi per l’ultimo miglio, distribuiti dal Belgio tramite rivenditori, installatori e partner di flotta in Europa.",
+   "url": "https://www.gema-systems.com/it",
+   "quote": "Allestimenti modulari in alluminio e sistemi per l’ultimo miglio, dal 40 al 60% più leggeri di un allestimento tradizionale in acciaio e su misura del tuo veicolo || Oggi è sviluppato e prodotto in Italia e commercializzato dal Belgio, con rivenditori, installatori e partner di flotta in Europa occidentale, centrale e settentrionale. || Tecnici, installatori e aziende di assistenza: trova il sistema adatto al tuo veicolo e al tuo lavoro."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}

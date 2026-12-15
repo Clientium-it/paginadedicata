@@ -1,0 +1,28 @@
+{
+ "slug": "noleggiate-it",
+ "company": "Noleggiate.it",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Noleggiate.it offre in Italia noleggi a breve, medio e lungo termine ad aziende, professionisti e privati, con un calcolatore del canone mensile per il lungo termine. Qui trova come lavoriamo e cosa potremmo fare per Noleggiate.it.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Noleggiate.it.",
+ "evidence": [
+  {
+   "claim": "Noleggiate.it offre in Italia noleggi a breve, medio e lungo termine ad aziende, professionisti e privati, con un calcolatore del canone mensile per il lungo termine.",
+   "url": "https://www.noleggiate.it/chi-siamo/",
+   "quote": "Noleggiate.it offre soluzioni per il noleggio a lungo, medio e breve termine per aziende, professionisti e privati in Italia. || un quotatore completo in grado di calcolare dinamicamente il canone mensile in base alle modifiche effettuate sui parametri dell’offerta di noleggio a lungo termine di autovetture e veicoli commerciali || Tante proposte per aziende, liberi professionisti e privati."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}

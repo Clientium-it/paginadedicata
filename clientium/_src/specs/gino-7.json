@@ -1,0 +1,28 @@
+{
+ "slug": "gino-7",
+ "company": "Gino",
+ "first_name": "Ellida",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gino serve privati e aziende, ha oltre 65 anni di storia e rappresenta più di 20 marchi auto in Piemonte, Liguria, Toscana e Lombardia. Qui trova come lavoriamo e cosa potremmo fare per Gino.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gino.",
+ "evidence": [
+  {
+   "claim": "Gino serve privati e aziende, ha oltre 65 anni di storia e rappresenta più di 20 marchi auto in Piemonte, Liguria, Toscana e Lombardia.",
+   "url": "https://www.ginospa.com/pagina/chi-siamo/",
+   "quote": "65+ ANNI DI STORIA con competenza e passione per l’automobile. 20+ BRAND concessionari ufficiali dei migliori marchi automobilistici. || 15+ SEDI in Piemonte, Liguria, Toscana e Lombardia. || È una realtà strutturata, dinamica e multisede , capace di accompagnare privati e aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}

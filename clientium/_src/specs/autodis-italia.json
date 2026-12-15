@@ -1,0 +1,28 @@
+{
+ "slug": "autodis-italia",
+ "company": "Autodis Italia",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Autodis Italia opera con 26 siti distributivi, di cui 19 di proprietà, e una rete di officine. Qui trova come lavoriamo e cosa potremmo fare per Autodis Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Autodis Italia.",
+ "evidence": [
+  {
+   "claim": "Autodis Italia opera con 26 siti distributivi, di cui 19 di proprietà, e una rete di officine.",
+   "url": "https://autodisitalia.it/",
+   "quote": "26 siti distributivi, di cui 19 di proprietà, 284 marchi trattati, oltre 2000 officine a network, 588 collaboratori Autodis e 122 persone operative presso i distributori affiliati || 26 siti distributivi, di cui 19 di proprietà"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q0_clean.json)"
+}
