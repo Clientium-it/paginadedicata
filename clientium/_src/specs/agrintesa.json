@@ -1,0 +1,28 @@
+{
+ "slug": "agrintesa",
+ "company": "Agrintesa",
+ "first_name": "Martino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Agrintesa produce, lavora e commercializza ortofrutta e vino ed esporta oltre metà della produzione in 55 paesi. Qui trova come lavoriamo e cosa potremmo fare per Agrintesa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Agrintesa.",
+ "evidence": [
+  {
+   "claim": "Agrintesa produce, lavora e commercializza ortofrutta e vino ed esporta oltre metà della produzione in 55 paesi.",
+   "url": "https://www.agrintesa.it/chi-siamo/",
+   "quote": "Siamo una società cooperativa agricola tra le principali realtà italiane specializzate nel settore della produzione, lavorazione e commercializzazione di prodotti ortofrutticoli e vino. || oltre il 50% della nostra produzione è esportata in 55 paesi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clltb_q0_clean.json)"
+}

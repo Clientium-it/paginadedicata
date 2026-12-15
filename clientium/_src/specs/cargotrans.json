@@ -1,0 +1,28 @@
+{
+ "slug": "cargotrans",
+ "company": "CargoTrans",
+ "first_name": "Amedeo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CargoTrans mette in contatto spedizionieri, trasportatori e aziende di logistica in Europa attraverso borse di carichi e veicoli. Qui trova come lavoriamo e cosa potremmo fare per CargoTrans.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CargoTrans.",
+ "evidence": [
+  {
+   "claim": "CargoTrans mette in contatto spedizionieri, trasportatori e aziende di logistica in Europa attraverso borse di carichi e veicoli.",
+   "url": "https://www.cargotrans.net/layout1.asp?stran=CargoTransAbout",
+   "quote": "CargoTrans connects freight forwarders, carriers and logistics companies through modern freight and vehicle exchanges across Europe. || freight forwarders, carriers and logistics companies"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clltb_q0_clean.json)"
+}

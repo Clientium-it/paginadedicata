@@ -1,0 +1,28 @@
+{
+ "slug": "incar",
+ "company": "Incar",
+ "first_name": "Anthony",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Incar dal 1993 vende ricambi per veicoli industriali, furgoni e autobus, con oltre 8.000 articoli a catalogo per Iveco e altri marchi europei. Qui trova come lavoriamo e cosa potremmo fare per Incar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Incar.",
+ "evidence": [
+  {
+   "claim": "Incar dal 1993 vende ricambi per veicoli industriali, furgoni e autobus, con oltre 8.000 articoli a catalogo per Iveco e altri marchi europei.",
+   "url": "https://incar.it/",
+   "quote": "Dal 1993 INCAR è specialista in ricambi IVECO per veicoli industriali, furgoni e autobus, con oltre 8.000 articoli a catalogo anche per le altre principali marche europee. || INCAR SRL - Viale delle Industrie 9 - 10078 Venaria Reale (TO) Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clltb_q0_clean.json)"
+}

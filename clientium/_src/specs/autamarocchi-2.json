@@ -1,0 +1,28 @@
+{
+ "slug": "autamarocchi-2",
+ "company": "Autamarocchi",
+ "first_name": "Oscar",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Autamarocchi trasporta container e carichi completi in Italia e in Europa su strada e in intermodale e gestisce depositi per compagnie di navigazione e leasing. Qui trova come lavoriamo e cosa potremmo fare per Autamarocchi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Autamarocchi.",
+ "evidence": [
+  {
+   "claim": "Autamarocchi trasporta container e carichi completi in Italia e in Europa su strada e in intermodale e gestisce depositi per compagnie di navigazione e leasing.",
+   "url": "https://www.autamarocchi.com/",
+   "quote": "Il Core Business è il trasporto di Container e FTL in Italia ed in Europa, su strada ed intermodale. || Siamo presenti in SLO, AT, HR, HU, DE e PL. || Un network di depositi container al servizio delle Linee di Navigazione e delle Leasing Co."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clltb_q0_clean.json)"
+}

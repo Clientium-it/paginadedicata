@@ -1,0 +1,28 @@
+{
+ "slug": "tozzi-service",
+ "company": "Tozzi Service",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tozzi Service offre da Frosinone trasporto a collettame, consegne espresse in 24 ore e trasporto di merci a temperatura controllata, merci pericolose e rifiuti. Qui trova come lavoriamo e cosa potremmo fare per Tozzi Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tozzi Service.",
+ "evidence": [
+  {
+   "claim": "Tozzi Service offre da Frosinone trasporto a collettame, consegne espresse in 24 ore e trasporto di merci a temperatura controllata, merci pericolose e rifiuti.",
+   "url": "https://www.tozziservices.com/",
+   "quote": "La Tozzi Service offre diverse tipologie di servizi: servizio a collettame, express 24h, servizio postale, trasporto merce secca e a temperatura controllata, merci pericolore in regime ADR e rifiuti. || Tozzi Service Srl Via Selvotta, 5 03100 Frosinone (Fr)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clltb_q0_clean.json)"
+}

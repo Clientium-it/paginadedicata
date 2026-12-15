@@ -1,0 +1,28 @@
+{
+ "slug": "sicamb",
+ "company": "Sicamb",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sicamb produce e revisiona a Latina sedili eiettabili Martin Baker e fabbrica grandi sottoassiemi per aerei civili e militari. Qui trova come lavoriamo e cosa potremmo fare per Sicamb.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sicamb.",
+ "evidence": [
+  {
+   "claim": "Sicamb produce e revisiona a Latina sedili eiettabili Martin Baker e fabbrica grandi sottoassiemi per aerei civili e militari.",
+   "url": "http://www.sicamb.com/site/index.php/company",
+   "quote": "the production and overhaul of the Martin Baker ejection seats and major sub-assemblies manufacturing for civil and military aircraft. || The Company is located in Latina, 70 km south of Rome, close to a Military Airport used by the Italian Air Force as a Basic Training School. Two modern buildings for a total floor area of 18.140 sq.mt. accommodate all the workshops, storehouses and offices. || major sub-assemblies manufacturing for civil and military aircraft."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clltb_q0_clean.json)"
+}
