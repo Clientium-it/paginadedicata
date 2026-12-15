@@ -1,0 +1,28 @@
+{
+ "slug": "gepa",
+ "company": "GEPA",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GEPA è iscritta all’OAM con il numero M435 e svolge mediazione creditizia in Italia per imprese dell’artigianato, dell’industria, del commercio, dei servizi, dei trasporti e della logistica. Qui trova come lavoriamo e cosa potremmo fare per GEPA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GEPA.",
+ "evidence": [
+  {
+   "claim": "GEPA è iscritta all’OAM con il numero M435 e svolge mediazione creditizia in Italia per imprese dell’artigianato, dell’industria, del commercio, dei servizi, dei trasporti e della logistica.",
+   "url": "https://www.gepa.srl/",
+   "quote": "risulta essere un operatore abilitato in Italia dall'organismo preposto, l'OAM – Organismo Agenti e Mediatori, allo svolgimento delle attività di mediazione creditizia (iscrizione n. M435) || Artigianato, industria Commercio, servizi, trasporti, logistica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}

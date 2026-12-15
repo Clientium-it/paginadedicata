@@ -1,0 +1,28 @@
+{
+ "slug": "salumificio-valmisa",
+ "company": "Salumificio Valmisa",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Salumificio Valmisa produce e vende carni fresche e salumi tipici marchigiani a Casine di Ostra. Qui trova come lavoriamo e cosa potremmo fare per Salumificio Valmisa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Salumificio Valmisa.",
+ "evidence": [
+  {
+   "claim": "Salumificio Valmisa produce e vende carni fresche e salumi tipici marchigiani a Casine di Ostra.",
+   "url": "https://www.salumificiovalmisa.it/azienda/",
+   "quote": "Il Salumificio Valmisa è specializzato in produzione e vendita di carni fresche e salumi tipici marchigiani. || Salumificio Valmisa Zona Z.I.P.A. Via A. Merloni,5 60010 Casine di Ostra (AN)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}

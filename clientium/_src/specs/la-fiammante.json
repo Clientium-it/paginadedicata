@@ -1,0 +1,28 @@
+{
+ "slug": "la-fiammante",
+ "company": "La Fiammante",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Fiammante è il marchio principale di ICAB, che lavora conserve alimentari nello stabilimento di Buccino, in provincia di Salerno. Qui trova come lavoriamo e cosa potremmo fare per La Fiammante.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Fiammante.",
+ "evidence": [
+  {
+   "claim": "La Fiammante è il marchio principale di ICAB, che lavora conserve alimentari nello stabilimento di Buccino, in provincia di Salerno.",
+   "url": "https://www.lafiammante.it/progetto",
+   "quote": "La Fiammante diviene quindi il marchio di punta dell’azienda ICAB - Industria Conserve Alimentari Buccino, che vanta marchi storici come La Paesana (F.lli PAUDICE) e La Reale || lo stabilimento di lavorazione viene trasferito a Buccino, in provincia di Salerno, alle porte del Cilento"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}

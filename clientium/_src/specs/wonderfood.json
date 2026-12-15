@@ -1,0 +1,28 @@
+{
+ "slug": "wonderfood",
+ "company": "WonderFood",
+ "first_name": "Irene",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "WonderFood Communication offre servizi integrati di comunicazione alle aziende del food, del vino e dell’ospitalità ed è presente in Sicilia, a Milano e a Napoli. Qui trova come lavoriamo e cosa potremmo fare per WonderFood.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per WonderFood.",
+ "evidence": [
+  {
+   "claim": "WonderFood Communication offre servizi integrati di comunicazione alle aziende del food, del vino e dell’ospitalità ed è presente in Sicilia, a Milano e a Napoli.",
+   "url": "https://wonderfoodcommunication.it/",
+   "quote": "professionalità specializzate nell’ambito della comunicazione del food&wine e dell’ hôtellerie , un punto di riferimento per le aziende che desiderano migliorare la propria visibilità e la propria immagine a cui offriamo un servizio integrato || Siamo presenti fisicamente in Sicilia , a Milano e a Napoli || nell’ambito della comunicazione del food&wine e dell’ hôtellerie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "bakery-good",
+ "company": "Bakery Good",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bakery Good prepara nello stabilimento di Roma basi precotte di pinsa romana e panini per hamburger per ristoranti, pizzerie e distributori. Qui trova come lavoriamo e cosa potremmo fare per Bakery Good.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bakery Good.",
+ "evidence": [
+  {
+   "claim": "Bakery Good prepara nello stabilimento di Roma basi precotte di pinsa romana e panini per hamburger per ristoranti, pizzerie e distributori.",
+   "url": "https://bakerygood.com/chi-siamo/",
+   "quote": "Nel nostro stabilimento produttivo di Roma prepariamo basi precotte di pinsa romana e panini per hamburger destinati a ristoranti, pizzerie e distributori. || Il laboratorio Via Nazareth 450 00166 Roma, Italia || Nel nostro stabilimento produttivo di Roma prepariamo basi precotte di pinsa romana e panini per hamburger destinati a ristoranti, pizzerie e distributori."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}

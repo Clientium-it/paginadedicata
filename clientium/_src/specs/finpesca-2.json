@@ -1,0 +1,28 @@
+{
+ "slug": "finpesca-2",
+ "company": "Finpesca",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Finpesca vende prodotti ittici dal 1995 alla grande distribuzione, alle pescherie e agli ambulanti, soprattutto in Italia e dal 2023 anche all’estero. Qui trova come lavoriamo e cosa potremmo fare per Finpesca.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Finpesca.",
+ "evidence": [
+  {
+   "claim": "Finpesca vende prodotti ittici dal 1995 alla grande distribuzione, alle pescherie e agli ambulanti, soprattutto in Italia e dal 2023 anche all’estero.",
+   "url": "https://www.finpesca.it/it",
+   "quote": "Dal 1995 commercializziamo prodotti ittici soprattutto in Italia || Dal 2023 siamo presenti anche in Germania, Austria, Belgio, Olanda, Lussemburgo e Romania || Dalla GDO, alla pescheria e all’ambulante, la nostra offerta è in grado di soddisfare ogni tipologia di cliente"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}

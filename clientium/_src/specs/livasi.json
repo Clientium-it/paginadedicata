@@ -1,0 +1,28 @@
+{
+ "slug": "livasi",
+ "company": "Livasì",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Livasì è un salumificio familiare di Spilinga che produce artigianalmente ’nduja e salumi tipici e ha un negozio a Tropea. Qui trova come lavoriamo e cosa potremmo fare per Livasì.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Livasì.",
+ "evidence": [
+  {
+   "claim": "Livasì è un salumificio familiare di Spilinga che produce artigianalmente ’nduja e salumi tipici e ha un negozio a Tropea.",
+   "url": "https://livasi.com/pages/chi-siamo",
+   "quote": "Siamo una realtà familiare di Spilinga, Calabria, dedita alla produzione artigianale di 'Nduja e salumi tipici. || Salumifico Livasi - Spilinga Loc. Livasì snc 89864 Spilinga (VV), Calabria, Italia. Livasì Store - Tropea Via Umberto I, 2, 89861 Tropea (VV), Calabria, Italia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfab_q0_clean.json)"
+}
