@@ -1,0 +1,28 @@
+{
+ "slug": "upem-2",
+ "company": "UPEM",
+ "first_name": "Corrado",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "UPEM vende ricambi per auto, camion e trattori all’ingrosso e al dettaglio, con oltre 400.000 prodotti a magazzino e un catalogo online per le officine. Qui trova come lavoriamo e cosa potremmo fare per UPEM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per UPEM.",
+ "evidence": [
+  {
+   "claim": "UPEM vende ricambi per auto, camion e trattori all’ingrosso e al dettaglio, con oltre 400.000 prodotti a magazzino e un catalogo online per le officine.",
+   "url": "https://www.upem.it/azienda/",
+   "quote": "Nasce la UPEM SRL, società per la vendita all’ingrosso e al dettaglio di ricambi per auto, camion e trattori. || Oltre 50 collaboratori, due magazzini principali per una superficie di 5.000 m2. Più di 400.000 prodotti dei migliori marchi a stock in magazzino. || Un pratico e fornito E-commerce per consentire alle officine nostre clienti di consultare dal proprio pc tutti i ricambi disponibili."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

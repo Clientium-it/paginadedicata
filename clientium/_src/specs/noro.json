@@ -1,0 +1,28 @@
+{
+ "slug": "noro",
+ "company": "Noro",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Noro offre musica di sottofondo senza royalty con 70 stazioni per bar, ristoranti, hotel, negozi, palestre e spa. Qui trova come lavoriamo e cosa potremmo fare per Noro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Noro.",
+ "evidence": [
+  {
+   "claim": "Noro offre musica di sottofondo senza royalty con 70 stazioni per bar, ristoranti, hotel, negozi, palestre e spa.",
+   "url": "https://www.noromusic.ai/",
+   "quote": "Musica di sottofondo royalty-free per bar, ristoranti, hotel, negozi, palestre, spa e ogni attività aperta al pubblico. || Il player 70 stazioni curate. Sempre in loop. Ascolta come suona il tuo locale || Musica di sottofondo royalty-free per bar, ristoranti, hotel, negozi, palestre, spa e ogni attività aperta al pubblico."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

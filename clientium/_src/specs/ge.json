@@ -1,0 +1,28 @@
+{
+ "slug": "ge",
+ "company": "Gruppo GE",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gruppo GE opera dal 1968, rappresenta 13 marchi per la vendita in Liguria e offre vendita e noleggio a privati e aziende. Qui trova come lavoriamo e cosa potremmo fare per Gruppo GE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gruppo GE.",
+ "evidence": [
+  {
+   "claim": "Gruppo GE opera dal 1968, rappresenta 13 marchi per la vendita in Liguria e offre vendita e noleggio a privati e aziende.",
+   "url": "https://www.gruppoge.it/chi-siamo/",
+   "quote": "Fondata nel 1968, Gruppo GE è diventata una vera e propria icona nel mondo dell’automotive, guidando con passione clienti di veicoli su due e quattro ruote. || rappresentiamo 13 marchi per la vendita e 15 per l’assistenza in Liguria , diffusi in 8 sedi e 17 showroom, di cui uno dedicato interamente ai veicoli commerciali || Il nostro gruppo, non si occupa solamente della vendita e del noleggio per privati, ma presta attenzione anche alle diverse esigenze delle aziende."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

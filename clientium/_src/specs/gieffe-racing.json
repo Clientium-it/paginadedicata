@@ -1,0 +1,28 @@
+{
+ "slug": "gieffe-racing",
+ "company": "Gieffe Racing",
+ "first_name": "Damiano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gieffe Racing fornisce prodotti a scuderie di tutto il mondo dal 1973 e distribuisce CL Brakes in Italia. Qui trova come lavoriamo e cosa potremmo fare per Gieffe Racing.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gieffe Racing.",
+ "evidence": [
+  {
+   "claim": "Gieffe Racing fornisce prodotti a scuderie di tutto il mondo dal 1973 e distribuisce CL Brakes in Italia.",
+   "url": "https://www.giefferacing.com/it/azienda/gieffe-racing-parts.html",
+   "quote": "Dal 1973, con professionalità ed entusiasmo, Gieffe Racing è al fianco di piccoli e grandi racing team in tutto il mondo, con una vasta gamma di prodotti || Gieffe Racing distributore ufficiale CL Brakes per l'Italia || al servizio di migliaia di clienti , fra produttori automotive, preparatori, piloti, scuderie corse, officine meccaniche ed appassionati del mondo dei motori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}

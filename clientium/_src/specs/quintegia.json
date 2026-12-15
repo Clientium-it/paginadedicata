@@ -1,0 +1,28 @@
+{
+ "slug": "quintegia",
+ "company": "Quintegia",
+ "first_name": "Tommaso",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Quintegia ha sede a Treviso e integra ricerca, formazione e servizi in cinque aree per concessionari, case automobilistiche e aziende della filiera. Qui trova come lavoriamo e cosa potremmo fare per Quintegia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Quintegia.",
+ "evidence": [
+  {
+   "claim": "Quintegia ha sede a Treviso e integra ricerca, formazione e servizi in cinque aree per concessionari, case automobilistiche e aziende della filiera.",
+   "url": "https://www.quintegia.it/",
+   "quote": "Una strategia che si sviluppa in 5 aree di business chiave per i professionisti della distribuzione automobilistica, integrando attività di ricerca a percorsi di formazione e servizi || Strada Sant'Angelo 116 - 31100 Treviso (TV) Sede legale e operativa || Il settore della distribuzione automobilistica, che comprende concessionari, case automobilistiche, istituzioni e aziende della filiera."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q1_clean.json)"
+}
