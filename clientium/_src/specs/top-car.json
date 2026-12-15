@@ -1,0 +1,28 @@
+{
+ "slug": "top-car",
+ "company": "Top Car",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Top Car è nata nel 2015 a Lonate Pozzolo e offre a privati e flotte assistenza multimarca, diagnosi elettronica e revisioni in sede. Qui trova come lavoriamo e cosa potremmo fare per Top Car.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Top Car.",
+ "evidence": [
+  {
+   "claim": "Top Car è nata nel 2015 a Lonate Pozzolo e offre a privati e flotte assistenza multimarca, diagnosi elettronica e revisioni in sede.",
+   "url": "https://www.topcarsrl.net/",
+   "quote": "Top Car nasce nel 2015 a Lonate Pozzolo da un’idea di Matteo Marta , che ha trasformato la sua passione per i motori in un progetto concreto, partendo da zero e investendo personalmente in un’officina multimarca moderna e affidabile. || Il tuo meccanico di fiducia a Lonate Pozzolo. || Centro revisioni interno, diagnosi elettronica e assistenza completa per privati e flotte."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

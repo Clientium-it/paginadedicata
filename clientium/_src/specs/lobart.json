@@ -1,0 +1,28 @@
+{
+ "slug": "lobart",
+ "company": "LobArt",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "E.G.S. LobArt produce componenti in fibra di carbonio in serie per il settore auto e realizza parti leggere e strutturali per il motorsport, con due sedi. Qui trova come lavoriamo e cosa potremmo fare per LobArt.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LobArt.",
+ "evidence": [
+  {
+   "claim": "E.G.S. LobArt produce componenti in fibra di carbonio in serie per il settore auto e realizza parti leggere e strutturali per il motorsport, con due sedi.",
+   "url": "https://egs-lobart.com/",
+   "quote": "Specializzata nella produzione seriale di componenti in fibra di carbonio, la E.G.S LobArt lavora anche fibra di vetro, poliestere e kevlar per importanti clienti nel panorama Automotive. || L’azienda si articola in due sedi per un totale di oltre 2300 mq || parti leggere e strutturali ideate specificatamente per l'ambiente Motorsport. Un know-how prezioso, che viene trasferito nella realizzazione di componenti per l'automotive seriale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "varco",
+ "company": "Varco",
+ "first_name": "Gionata",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Varco è concessionaria Ford dal 1965, vende auto e veicoli commerciali e offre assistenza ad aziende, artigiani e flotte con 4 sedi tra Milano e provincia. Qui trova come lavoriamo e cosa potremmo fare per Varco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Varco.",
+ "evidence": [
+  {
+   "claim": "Varco è concessionaria Ford dal 1965, vende auto e veicoli commerciali e offre assistenza ad aziende, artigiani e flotte con 4 sedi tra Milano e provincia.",
+   "url": "https://www.fordvarco.it/chi-siamo/",
+   "quote": "Dal 1965 VARCO è il concessionario ufficiale Ford di riferimento per Milano e provincia. Ci occupiamo di vendita e assistenza di auto nuove Ford , veicoli commerciali Ford Professional e auto usate Ford Approved . || Ford VARCO: 4 sedi a Milano e provincia || Offre servizi su misura per aziende, artigiani e flotte."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

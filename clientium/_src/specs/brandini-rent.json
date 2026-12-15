@@ -1,0 +1,28 @@
+{
+ "slug": "brandini-rent",
+ "company": "Brandini Rent",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Brandini Rent offre noleggio a lungo termine e gestione flotte a PMI, professionisti e privati in tutta Italia con un team attivo da circa 20 anni. Qui trova come lavoriamo e cosa potremmo fare per Brandini Rent.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Brandini Rent.",
+ "evidence": [
+  {
+   "claim": "Brandini Rent offre noleggio a lungo termine e gestione flotte a PMI, professionisti e privati in tutta Italia con un team attivo da circa 20 anni.",
+   "url": "https://brandinirent.it/chi-siamo",
+   "quote": "creando la Brandini Rent, una nuova realtà dedicata al noleggio a lungo termine e alla gestione delle flotte. || Un Team di esperti che, da circa 20 anni è al servizio di PMI, professionisti e privati su tutto il territorio italiano con agenti e consulenti commerciali diretti || è al servizio di PMI, professionisti e privati su tutto il territorio italiano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

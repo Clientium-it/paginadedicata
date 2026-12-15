@@ -1,0 +1,28 @@
+{
+ "slug": "crespi",
+ "company": "Crespi",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Crespi è da 70 anni la concessionaria di Varese, vende Volkswagen e Skoda a Lozza e offre noleggio ad aziende e partite IVA. Qui trova come lavoriamo e cosa potremmo fare per Crespi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Crespi.",
+ "evidence": [
+  {
+   "claim": "Crespi è da 70 anni la concessionaria di Varese, vende Volkswagen e Skoda a Lozza e offre noleggio ad aziende e partite IVA.",
+   "url": "https://www.crespivolkswagen.it/",
+   "quote": "Crespi Volkswagen e Skoda a Lozza Da 70 anni la Concessionaria di Varese || Da Crespi trovi oltre 200 veicoli, sempre disponibili, in Pronta Consegna || Scopri il nostro servizio #CrespiRent, per Aziende e P.IVA"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

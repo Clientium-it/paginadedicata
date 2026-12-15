@@ -1,0 +1,28 @@
+{
+ "slug": "schiavo",
+ "company": "Schiavo",
+ "first_name": "Attilio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Schiavo noleggia autobus da 60 anni per viaggi e trasferimenti di privati, aziende e scuole, con un ufficio a Napoli. Qui trova come lavoriamo e cosa potremmo fare per Schiavo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Schiavo.",
+ "evidence": [
+  {
+   "claim": "Schiavo noleggia autobus da 60 anni per viaggi e trasferimenti di privati, aziende e scuole, con un ufficio a Napoli.",
+   "url": "https://schiavocompany.wordpress.com/",
+   "quote": "Schiavo Coach Company è un azienda di noleggio Autobus operante nel campo da ben 60 anni, specializzata in ogni tipo di trasferimento e viaggio. || Contatti ufficio via Pasquale Ciccarelli, 123-80147 Napoli IT || Il nostro servizio è rivolto a privati, aziende e scuole."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

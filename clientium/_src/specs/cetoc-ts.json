@@ -1,0 +1,28 @@
+{
+ "slug": "cetoc-ts",
+ "company": "CETOC TS",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CETOC TS svolge ispezioni per l’omologazione di veicoli, sistemi e componenti e ha uffici di rappresentanza in Italia, Turchia e Cina. Qui trova come lavoriamo e cosa potremmo fare per CETOC TS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CETOC TS.",
+ "evidence": [
+  {
+   "claim": "CETOC TS svolge ispezioni per l’omologazione di veicoli, sistemi e componenti e ha uffici di rappresentanza in Italia, Turchia e Cina.",
+   "url": "https://www.cetocts.com/",
+   "quote": "CETOC TS Italian Technical Service for inspections for the Type Approvals of vehicles, systems and components || Representative Offices in Italy, Turkey and China"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

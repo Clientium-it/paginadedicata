@@ -1,0 +1,28 @@
+{
+ "slug": "messa",
+ "company": "Messa",
+ "first_name": "Silvia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Messa presenta la gamma Renault e Dacia, i veicoli commerciali e le auto elettriche nei tre showroom di Monza, Vimercate e Merate. Qui trova come lavoriamo e cosa potremmo fare per Messa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Messa.",
+ "evidence": [
+  {
+   "claim": "Messa presenta la gamma Renault e Dacia, i veicoli commerciali e le auto elettriche nei tre showroom di Monza, Vimercate e Merate.",
+   "url": "https://messa.concessionaria.renault.it/chi-siamo/",
+   "quote": "Nei nostri tre eleganti showroom di Monza, Vimercate e Merate è possibile conoscere e visionare l’intera gamma di vetture Renault e Dacia, i veicoli commerciali e le auto elettriche. || Nei nostri tre eleganti showroom di Monza, Vimercate e Merate || promozioni privati aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

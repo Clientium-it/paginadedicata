@@ -1,0 +1,28 @@
+{
+ "slug": "lattes",
+ "company": "Lattes",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lattes ha sede a Torino e propone a docenti ed educatori una nuova collana di saggi su scuola ed educazione. Qui trova come lavoriamo e cosa potremmo fare per Lattes.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lattes.",
+ "evidence": [
+  {
+   "claim": "Lattes ha sede a Torino e propone a docenti ed educatori una nuova collana di saggi su scuola ed educazione.",
+   "url": "https://www.latteseditori.it/saggistica",
+   "quote": "una nuova linea di saggi pensata per approfondire temi di grande rilevanza per la scuola e l’ educazione , con contenuti autorevoli e stimolanti per docenti, educatori || Via Confienza, 6 - 10121 Torino || per docenti, educatori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

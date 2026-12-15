@@ -1,0 +1,28 @@
+{
+ "slug": "auto-giannini",
+ "company": "Auto Giannini",
+ "first_name": "Mino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Auto Giannini opera a Torino dal 1966 con tre sedi specializzate e oltre 100 professionisti ed è carrozzeria fiduciaria di assicurazioni e società di noleggio. Qui trova come lavoriamo e cosa potremmo fare per Auto Giannini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Auto Giannini.",
+ "evidence": [
+  {
+   "claim": "Auto Giannini opera a Torino dal 1966 con tre sedi specializzate e oltre 100 professionisti ed è carrozzeria fiduciaria di assicurazioni e società di noleggio.",
+   "url": "https://www.autogiannini.com/",
+   "quote": "Dal 1966 a Torino tre sedi e oltre 100 professionisti || Tre sedi a Torino, ognuna con la sua specializzazione. || Siamo carrozzeria fiduciaria delle principali compagnie assicurative e delle società di noleggio a lungo termine."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

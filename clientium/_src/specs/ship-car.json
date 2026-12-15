@@ -1,0 +1,28 @@
+{
+ "slug": "ship-car",
+ "company": "Ship Car",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ship Car produce dal 1989 a Gavardo finestrini con telaio in alluminio e vetri temprati e stratificati per macchine operatrici, autobus e veicoli ferroviari. Qui trova come lavoriamo e cosa potremmo fare per Ship Car.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ship Car.",
+ "evidence": [
+  {
+   "claim": "Ship Car produce dal 1989 a Gavardo finestrini con telaio in alluminio e vetri temprati e stratificati per macchine operatrici, autobus e veicoli ferroviari.",
+   "url": "https://www.shipcarfinestrini.it/azienda/",
+   "quote": "produce dal 1989 finestrini con telaio in alluminio , finestrini con foro nel vetro , vetri temprati e stratificati per macchine movimento terra , agricole e operatrici , autobus e minibus , veicoli ferroviari || Via delle Quadre, n. 21 25085 Gavardo, Brescia - Italy || macchine movimento terra , agricole e operatrici , autobus e minibus , veicoli ferroviari"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

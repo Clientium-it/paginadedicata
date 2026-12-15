@@ -1,0 +1,28 @@
+{
+ "slug": "eurostampi-2",
+ "company": "Eurostampi",
+ "first_name": "Emiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurostampi progetta, costruisce e collauda stampi per materie plastiche a Motta di Livenza e serve fornitori di primo e secondo livello dell’automotive. Qui trova come lavoriamo e cosa potremmo fare per Eurostampi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurostampi.",
+ "evidence": [
+  {
+   "claim": "Eurostampi progetta, costruisce e collauda stampi per materie plastiche a Motta di Livenza e serve fornitori di primo e secondo livello dell’automotive.",
+   "url": "https://eurostampi.com/",
+   "quote": "L’attività di progettazione, costruzione e collaudo di stampi per materie plastiche si è specializzata fin da subito nella fornitura di prodotti del settore dell’automotive || Eurostampi S.r.l., ha sede a Motta di Livenza, in provincia di Treviso Italia || Tra i clienti dell'azienda si annoverano alcuni tra i più importanti Tier-1 e Tier-2 del settore dell'automotive"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

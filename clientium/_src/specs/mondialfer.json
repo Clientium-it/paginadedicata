@@ -1,0 +1,28 @@
+{
+ "slug": "mondialfer",
+ "company": "Mondialfer",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mondialfer commercializza lamiere, travi IPE, HEA e HEB, tubi e materiali in acciaio inox per il settore siderurgico. Qui trova come lavoriamo e cosa potremmo fare per Mondialfer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mondialfer.",
+ "evidence": [
+  {
+   "claim": "Mondialfer commercializza lamiere, travi IPE, HEA e HEB, tubi e materiali in acciaio inox per il settore siderurgico.",
+   "url": "https://www.mondialfer.it/azienda",
+   "quote": "MONDIALFER SIDERURGICA SRL , azienda specializzata nella commercializzazione di lamiere, travi IPE HEA HEB, tubi, materiale inox e tutte le tipologie i acciaio necessarie in siderurgica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}
