@@ -1,0 +1,28 @@
+{
+ "slug": "werther-international",
+ "company": "Werther International",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Werther International produce attrezzature per officine e gommisti, compressori per studi dentistici e compressori per hobbisti, con tre stabilimenti in Italia. Qui trova come lavoriamo e cosa potremmo fare per Werther International.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Werther International.",
+ "evidence": [
+  {
+   "claim": "Werther International produce attrezzature per officine e gommisti, compressori per studi dentistici e compressori per hobbisti, con tre stabilimenti in Italia.",
+   "url": "https://www.wertherint.com/about-us/",
+   "quote": "Werther International has different divisions, each responsible for manufacturing a specific line of products: Garage equipment Wheel service equipment Silent and oilfree dental compressors Hobby compressors || 3 factories in Italy with 200 employees and a covered surface of 45.000 m²"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

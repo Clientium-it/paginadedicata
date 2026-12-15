@@ -1,0 +1,28 @@
+{
+ "slug": "vrb",
+ "company": "VRB",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "VRB si occupa di verniciatura industriale conto terzi, ha 40 anni di esperienza e opera con tre impianti di verniciatura. Qui trova come lavoriamo e cosa potremmo fare per VRB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per VRB.",
+ "evidence": [
+  {
+   "claim": "VRB si occupa di verniciatura industriale conto terzi, ha 40 anni di esperienza e opera con tre impianti di verniciatura.",
+   "url": "https://www.vrb.it/",
+   "quote": "VRB è la società che si occupa di verniciatura industriale conto terzi con 40 anni di esperienza sul campo. || Attualmente, operiamo con tre impianti di verniciatura e abbiamo introdotto numerosi nuovi macchinari nel reparto di sabbiatura e nel service."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

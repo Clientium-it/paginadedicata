@@ -1,0 +1,28 @@
+{
+ "slug": "picchio",
+ "company": "Picchio",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Picchio costruisce da oltre 30 anni auto da corsa e prototipi stradali, applicando alle vetture sviluppate per sé e per i clienti soluzioni provate in gara. Qui trova come lavoriamo e cosa potremmo fare per Picchio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Picchio.",
+ "evidence": [
+  {
+   "claim": "Picchio costruisce da oltre 30 anni auto da corsa e prototipi stradali, applicando alle vetture sviluppate per sé e per i clienti soluzioni provate in gara.",
+   "url": "https://picchio.com/history/",
+   "quote": "We have been building race cars and prototype road cars for more than 30 years. || Technical experiments tested on competition cars are transferred to the road cars, which we design and develop for ourselves and our customers."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

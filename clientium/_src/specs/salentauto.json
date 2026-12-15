@@ -1,0 +1,28 @@
+{
+ "slug": "salentauto",
+ "company": "Salentauto",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Salentauto De Nuzzo vende auto nuove Renault e Dacia a privati e aziende con 3 showroom a Lecce, Casarano e Maglie. Qui trova come lavoriamo e cosa potremmo fare per Salentauto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Salentauto.",
+ "evidence": [
+  {
+   "claim": "Salentauto De Nuzzo vende auto nuove Renault e Dacia a privati e aziende con 3 showroom a Lecce, Casarano e Maglie.",
+   "url": "https://salentauto-denuzzo.concessionaria.renault.it/chi-siamo/",
+   "quote": "concessionaria di auto Renault e Dacia con 3 showroom per veicoli nuovi a Lecce, Casarano e Maglie || 3 showroom per veicoli nuovi a Lecce, Casarano e Maglie || promozioni privati aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}

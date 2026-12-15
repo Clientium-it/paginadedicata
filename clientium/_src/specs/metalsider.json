@@ -1,0 +1,28 @@
+{
+ "slug": "metalsider",
+ "company": "Metalsider",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Metalsider lavora laminati e lamiere in acciaio al carbonio, è stata fondata nel 1961 e ha sede vicino alle banchine del porto industriale di Ravenna. Qui trova come lavoriamo e cosa potremmo fare per Metalsider.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Metalsider.",
+ "evidence": [
+  {
+   "claim": "Metalsider lavora laminati e lamiere in acciaio al carbonio, è stata fondata nel 1961 e ha sede vicino alle banchine del porto industriale di Ravenna.",
+   "url": "https://metalsider.it/it/metalsider-s.p.a._ChiSiamo.htm",
+   "quote": "lavorazione dei prodotti siderurgici piani di acciaio al carbonio Laminati a Caldo Neri, Decapati, Laminati a Freddo e Lamiere da Treno. || Fondata nel 1961, Metalsider ha la propria sede a ridosso delle banchine del Porto industriale di Ravenna"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clmb_q2_clean.json)"
+}
