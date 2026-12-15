@@ -1,0 +1,22 @@
+{
+ "slug": "intermodaltrasporti",
+ "company": "Intermodaltrasporti",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Intermodaltrasporti ha aperto un terminal di proprietà nell'area logistica di Novara su oltre 300.000 mq, unendo intermodale, stoccaggio e logistica.",
+ "evidence": [
+  {
+   "claim": "Intermodaltrasporti ha aperto un terminal di proprietà nell'area logistica di Novara su oltre 300.000 mq, unendo intermodale, stoccaggio e logistica.",
+   "url": "https://intermodaltrasporti.it/storia.php",
+   "quote": "il trasporto intermodale è stato integrato con i servizi di stoccaggio e logistica : è di recente apertura un terminal di proprietà , annesso a una superficie di oltre 300.000 mq, situato situato all’interno dell’area logistica di Novara"
+  },
+  {
+   "claim": "Intermodaltrasporti ha aperto un terminal di proprietà nell'area logistica di Novara su oltre 300.000 mq, unendo intermodale, stoccaggio e logistica.",
+   "url": "https://intermodaltrasporti.it/storia.php",
+   "quote": "un'impresa di famiglia che nel corso degli anni ha investito in mezzi, strutture e sviluppo per migliorare costantemente i servizi di trasporto multimodale, via mare, via treno e strada."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/intermodaltrasporti/logo.png"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "markas",
+ "company": "Markas",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Markas è nata a Bolzano nel 1985 e oggi opera in Italia, Austria e Germania con pulizia, ristorazione, housekeeping e facility.",
+ "evidence": [
+  {
+   "claim": "Markas è nata a Bolzano nel 1985 e oggi opera in Italia, Austria e Germania con pulizia, ristorazione, housekeeping e facility.",
+   "url": "https://www.markas.com/it/chi-siamo",
+   "quote": "Nata a Bolzano nel 1985 dall'iniziativa della famiglia Kasslatter, Markas è cresciuta restando fedele a un modo di lavorare fatto di presenza, responsabilità e relazioni di lungo periodo. Oggi è un Gruppo internazionale guidato dalla seconda generazione, con attività in Italia, Austria e Germania."
+  },
+  {
+   "claim": "Markas è nata a Bolzano nel 1985 e oggi opera in Italia, Austria e Germania con pulizia, ristorazione, housekeeping e facility.",
+   "url": "https://www.markas.com/it",
+   "quote": "Clean Pulizia professionale e sanificazione per spazi sicuri e sempre accoglienti. Food Ristorazione collettiva sana e bilanciata, con materie prime di qualità. Housekeeping Cura degli ambienti alberghieri per valorizzare l’esperienza di ogni ospite. Facility Manutenzione impianti"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/markas/logo.svg"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "d-b-group",
+ "company": "D.B. Group",
+ "full_name": "",
+ "first": "",
+ "cover_note": "D.B. Group ha 80 filiali e 1500 dipendenti ed è nato negli anni '80 dai fratelli De Bortoli nelle spedizioni internazionali.",
+ "evidence": [
+  {
+   "claim": "D.B. Group ha 80 filiali e 1500 dipendenti ed è nato negli anni '80 dai fratelli De Bortoli nelle spedizioni internazionali.",
+   "url": "https://www.dbgroup.net/en/about-us",
+   "quote": "Employees 1500 Our personnel has been growing constantly since the year of our foundation. We seek and cultivate the enthusiasm for integrated logistics worldwide. Branch offices 80"
+  },
+  {
+   "claim": "D.B. Group ha 80 filiali e 1500 dipendenti ed è nato negli anni '80 dai fratelli De Bortoli nelle spedizioni internazionali.",
+   "url": "https://www.dbgroup.net/en/about-us",
+   "quote": "D.B Group was founded in the 1980s, when the brothers Valter and Vittorino De Bortoli teamed up to provide international forwarding services."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/d-b-group/logo.png"
+}

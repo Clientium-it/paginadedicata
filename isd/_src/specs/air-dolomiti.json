@@ -1,0 +1,22 @@
+{
+ "slug": "air-dolomiti",
+ "company": "Air Dolomiti",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Air Dolomiti ha sede a Dossobuono di Villafranca e opera circa 550 voli settimanali verso Monaco e Francoforte come filiale italiana di Lufthansa.",
+ "evidence": [
+  {
+   "claim": "Air Dolomiti ha sede a Dossobuono di Villafranca e opera circa 550 voli settimanali verso Monaco e Francoforte come filiale italiana di Lufthansa.",
+   "url": "https://www.airdolomiti.eu/corporate/history",
+   "quote": "Via Paolo Bembo, 70 37062 Dossobuono di Villafranca (VR) Italy"
+  },
+  {
+   "claim": "Air Dolomiti ha sede a Dossobuono di Villafranca e opera circa 550 voli settimanali verso Monaco e Francoforte come filiale italiana di Lufthansa.",
+   "url": "https://www.airdolomiti.eu/corporate/history",
+   "quote": "Today Air Dolomiti represents the Italian branch of Lufthansa, flying out of the main Italian and European airports to Germany, with about 550 weekly flights to Munich and Frankfurt airports."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/air-dolomiti/logo.png"
+}

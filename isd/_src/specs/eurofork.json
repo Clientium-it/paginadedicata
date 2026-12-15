@@ -1,0 +1,22 @@
+{
+ "slug": "eurofork",
+ "company": "Eurofork",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Eurofork ha sede a Roletto e conta oltre 130.000 applicazioni installate in più di 93 paesi.",
+ "evidence": [
+  {
+   "claim": "Eurofork ha sede a Roletto e conta oltre 130.000 applicazioni installate in più di 93 paesi.",
+   "url": "https://eurofork.com/",
+   "quote": "Eurofork S.p.A. Via Roma 93, 10060 Roletto (TO) – Italy"
+  },
+  {
+   "claim": "Eurofork ha sede a Roletto e conta oltre 130.000 applicazioni installate in più di 93 paesi.",
+   "url": "https://eurofork.com/",
+   "quote": "Con oltre 130.000 applicazioni installate in più di 93 Paesi, i nostri sistemi di movimentazione automatica sono considerati"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/eurofork/logo.png"
+}

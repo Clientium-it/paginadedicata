@@ -1,0 +1,22 @@
+{
+ "slug": "cereal-docks",
+ "company": "Cereal Docks",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Cereal Docks ha 6 stabilimenti produttivi, 4 hub logistici e un Centro Qualità e Innovazione e lavora oltre 3 milioni di tonnellate l'anno.",
+ "evidence": [
+  {
+   "claim": "Cereal Docks ha 6 stabilimenti produttivi, 4 hub logistici e un Centro Qualità e Innovazione e lavora oltre 3 milioni di tonnellate l'anno.",
+   "url": "https://cerealdocks.it/it/il-gruppo/chi-siamo",
+   "quote": "Con 6 stabilimenti produttivi, 1 Headquarters, 4 hub logistici, 1 Centro Qualità e Innovazione, Cereal Docks lavora ogni anno oltre 3 milioni di tonnellate di cereali e semi oleosi"
+  },
+  {
+   "claim": "Cereal Docks ha 6 stabilimenti produttivi, 4 hub logistici e un Centro Qualità e Innovazione e lavora oltre 3 milioni di tonnellate l'anno.",
+   "url": "https://cerealdocks.it/it/",
+   "quote": "Cereal Docks è un Gruppo industriale italiano attivo nella prima trasformazione agroalimentare, per la produzione di ingredienti come farine, oli e lecitine, derivati dai semi oleosi e cereali destinati ad applicazioni nei settori alimentare, farmaceutico, cosmetico, nutrizione animale, tecnico ed energetico"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/cereal-docks/logo.svg"
+}

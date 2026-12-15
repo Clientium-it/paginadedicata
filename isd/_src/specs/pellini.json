@@ -1,0 +1,22 @@
+{
+ "slug": "pellini",
+ "company": "Pellini",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Pellini, con sede a Codogno, si occupa da oltre 50 anni di schermature solari per vetrate isolanti, ambienti interni e nautica.",
+ "evidence": [
+  {
+   "claim": "Pellini, con sede a Codogno, si occupa da oltre 50 anni di schermature solari per vetrate isolanti, ambienti interni e nautica.",
+   "url": "https://www.pellini.net/",
+   "quote": "Pellini SpA Via Fusari, 19, 26845 Codogno (LO) Italy"
+  },
+  {
+   "claim": "Pellini, con sede a Codogno, si occupa da oltre 50 anni di schermature solari per vetrate isolanti, ambienti interni e nautica.",
+   "url": "https://www.pellini.net/",
+   "quote": "Da oltre 50 anni, Pellini è una presenza leader a livello mondiale nell'ambito delle schermature solari integrate nella vetrata isolante (ScreenLine®), applicate all'interno degli ambienti (Tende e Sistemi) e presenti su yacht e imbarcazioni di prestigio (Nautica)"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/pellini/logo.svg"
+}

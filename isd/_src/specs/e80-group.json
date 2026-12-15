@@ -1,0 +1,22 @@
+{
+ "slug": "e80-group",
+ "company": "E80 Group",
+ "full_name": "",
+ "first": "",
+ "cover_note": "E80 Group fornisce soluzioni di intralogistica complete che trasformano fabbriche e centri di distribuzione in impianti connessi, efficienti e sostenibili.",
+ "evidence": [
+  {
+   "claim": "E80 Group fornisce soluzioni di intralogistica complete che trasformano fabbriche e centri di distribuzione in impianti connessi, efficienti e sostenibili.",
+   "url": "https://www.e80group.com/en/",
+   "quote": "More than 10000 LGVs/AGVs More than 2900 Robotic Systems More than 55 High-Density AS/RS More than 550 Integrated Plants"
+  },
+  {
+   "claim": "E80 Group fornisce soluzioni di intralogistica complete che trasformano fabbriche e centri di distribuzione in impianti connessi, efficienti e sostenibili.",
+   "url": "https://www.e80group.com/en/our-group",
+   "quote": "We meet each customer's requests by providing end-to-end intralogistics solutions which transform factories and distribution centers into connected efficient, safe and sustainable plants."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/e80-group/logo.svg"
+}

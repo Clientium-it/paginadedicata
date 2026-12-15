@@ -1,0 +1,22 @@
+{
+ "slug": "eurodifarm",
+ "company": "Eurodifarm",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Eurodifarm ha una rete capillare in tutta Italia per il trasporto a temperatura controllata del farmaco e dal 2011 fa parte del Gruppo DHL.",
+ "evidence": [
+  {
+   "claim": "Eurodifarm ha una rete capillare in tutta Italia per il trasporto a temperatura controllata del farmaco e dal 2011 fa parte del Gruppo DHL.",
+   "url": "https://eurodifarm.com/",
+   "quote": "Una rete capillare in tutta Italia per il trasporto del farmaco SCOPRI Servizi Scopri i servizi per la distribuzione farmaceutica in base alle tue esigenze SCOPRI Dal 2011 Eurodifarm è parte del Gruppo DHL"
+  },
+  {
+   "claim": "Eurodifarm ha una rete capillare in tutta Italia per il trasporto a temperatura controllata del farmaco e dal 2011 fa parte del Gruppo DHL.",
+   "url": "https://eurodifarm.com/",
+   "quote": "Eurodifarm è lo specialista italiano per la distribuzione a temperatura controllata di prodotti farmaceutici, diagnostici e biomedicali destinati a farmacie, ospedali, distribuzione intermedia, case di cura e pazienti."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/eurodifarm/logo.png"
+}

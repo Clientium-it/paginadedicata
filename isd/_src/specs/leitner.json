@@ -1,0 +1,22 @@
+{
+ "slug": "leitner",
+ "company": "LEITNER",
+ "full_name": "",
+ "first": "",
+ "cover_note": "LEITNER da oltre 130 anni realizza sistemi di trasporto per persone e materiali, con impianti in tutto il mondo tra comprensori sciistici e città.",
+ "evidence": [
+  {
+   "claim": "LEITNER da oltre 130 anni realizza sistemi di trasporto per persone e materiali, con impianti in tutto il mondo tra comprensori sciistici e città.",
+   "url": "https://www.leitner.com/it/azienda/chi-siamo-leitner",
+   "quote": "Gli impianti sono utilizzati in tutto il mondo in diversi ambiti di applicazione, tra cui comprensori per sport invernali, destinazioni turistiche e soluzioni di trasporto urbano."
+  },
+  {
+   "claim": "LEITNER da oltre 130 anni realizza sistemi di trasporto per persone e materiali, con impianti in tutto il mondo tra comprensori sciistici e città.",
+   "url": "https://www.leitner.com/it/azienda/chi-siamo-leitner",
+   "quote": "Da oltre 130 anni LEITNER sviluppa e realizza sistemi per il trasporto di persone e materiali."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/leitner/logo.svg"
+}

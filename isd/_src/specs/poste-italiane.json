@@ -1,0 +1,22 @@
+{
+ "slug": "poste-italiane",
+ "company": "Poste Italiane",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Poste Italiane ha 12.659 uffici postali, 120.000 dipendenti e 46 milioni di clienti.",
+ "evidence": [
+  {
+   "claim": "Poste Italiane ha 12.659 uffici postali, 120.000 dipendenti e 46 milioni di clienti.",
+   "url": "https://www.posteitaliane.it/it/azienda/chi-siamo",
+   "quote": "Con oltre 160 anni di storia, 120.000 dipendenti, 12.659 uffici postali, 600 miliardi di euro di masse gestite e amministrate e 46 milioni di clienti"
+  },
+  {
+   "claim": "Poste Italiane ha 12.659 uffici postali, 120.000 dipendenti e 46 milioni di clienti.",
+   "url": "https://www.posteitaliane.it/it/azienda/chi-siamo",
+   "quote": "Siamo attivi nei settori: Logistica. Corrispondenza e pacchi. Servizi finanziari e assicurativi. Sistemi di pagamento. Telefonia."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/poste-italiane/logo.png"
+}

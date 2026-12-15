@@ -1,0 +1,22 @@
+{
+ "slug": "bus-company",
+ "company": "Bus Company",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Bus Company trasporta ogni anno oltre 15 milioni di viaggiatori nelle province di Cuneo, Torino, Asti e Alessandria.",
+ "evidence": [
+  {
+   "claim": "Bus Company trasporta ogni anno oltre 15 milioni di viaggiatori nelle province di Cuneo, Torino, Asti e Alessandria.",
+   "url": "https://www.buscompany.it/",
+   "quote": "delle Province di Cuneo, Torino, Asti e Alessandria."
+  },
+  {
+   "claim": "Bus Company trasporta ogni anno oltre 15 milioni di viaggiatori nelle province di Cuneo, Torino, Asti e Alessandria.",
+   "url": "https://www.buscompany.it/",
+   "quote": "Trasportiamo ogni anno oltre 15 milioni di viaggiatori garantendo i collegamenti"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/bus-company/logo.png"
+}

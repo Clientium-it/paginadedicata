@@ -1,0 +1,22 @@
+{
+ "slug": "movimoda",
+ "company": "Movimoda",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Movimoda ha 16 impianti in Italia ed è presente in 19 nazioni, con controllo qualità, ricondizionamento, stiro e logistica.",
+ "evidence": [
+  {
+   "claim": "Movimoda ha 16 impianti in Italia ed è presente in 19 nazioni, con controllo qualità, ricondizionamento, stiro e logistica.",
+   "url": "https://movimoda.it/servizi/",
+   "quote": "Siamo presenti con 16 impianti sul territorio nazionale e in 19 nazioni nel mondo."
+  },
+  {
+   "claim": "Movimoda ha 16 impianti in Italia ed è presente in 19 nazioni, con controllo qualità, ricondizionamento, stiro e logistica.",
+   "url": "https://movimoda.it/servizi/",
+   "quote": "nella gestione integrata e verticalizzata di tutte le attività di controllo qualità, ricondizionamento, stiro e logistica/magazzino."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/movimoda/logo.png"
+}

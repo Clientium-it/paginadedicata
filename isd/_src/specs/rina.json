@@ -1,0 +1,22 @@
+{
+ "slug": "rina",
+ "company": "RINA",
+ "full_name": "",
+ "first": "",
+ "cover_note": "RINA opera in 70 paesi con 7.000 esperti tra ispezioni, certificazioni, ingegneria e servizi digitali.",
+ "evidence": [
+  {
+   "claim": "RINA opera in 70 paesi con 7.000 esperti tra ispezioni, certificazioni, ingegneria e servizi digitali.",
+   "url": "https://www.rina.org/en",
+   "quote": "We provide inspection and certification services, engineering and digital solutions 70 Countries 7,000 Experts"
+  },
+  {
+   "claim": "RINA opera in 70 paesi con 7.000 esperti tra ispezioni, certificazioni, ingegneria e servizi digitali.",
+   "url": "https://www.rina.org/en",
+   "quote": "RINA is a knowledge-based company which provides engineering solutions, testing, certification and digital services worldwide."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/rina/logo.svg"
+}

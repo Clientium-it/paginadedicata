@@ -1,0 +1,22 @@
+{
+ "slug": "groupama-assicurazioni",
+ "company": "Groupama Assicurazioni",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Groupama Assicurazioni ha oltre 780 dipendenti e una rete di circa 1000 agenti in tutta Italia, da quasi 150 anni.",
+ "evidence": [
+  {
+   "claim": "Groupama Assicurazioni ha oltre 780 dipendenti e una rete di circa 1000 agenti in tutta Italia, da quasi 150 anni.",
+   "url": "https://www.groupama.it/chi-siamo/",
+   "quote": "Operiamo ogni giorno in Italia con lo sguardo rivolto al territorio e alle sue specificità, insieme a oltre 780 dipendenti e una rete di circa 1000 agenti attivi su tutto il Paese."
+  },
+  {
+   "claim": "Groupama Assicurazioni ha oltre 780 dipendenti e una rete di circa 1000 agenti in tutta Italia, da quasi 150 anni.",
+   "url": "https://www.groupama.it/chi-siamo/",
+   "quote": "Da quasi 150 anni accompagniamo famiglie e imprese con soluzioni assicurative innovative e vicine a tutte le esigenze"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/groupama-assicurazioni/logo.svg"
+}

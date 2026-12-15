@@ -1,0 +1,22 @@
+{
+ "slug": "trenord",
+ "company": "Trenord",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Trenord collega 460 stazioni su una rete di 2000 chilometri con oltre 2400 corse al giorno tra Lombardia e otto province vicine.",
+ "evidence": [
+  {
+   "claim": "Trenord collega 460 stazioni su una rete di 2000 chilometri con oltre 2400 corse al giorno tra Lombardia e otto province vicine.",
+   "url": "https://www.trenord.it/chi-siamo/",
+   "quote": "che raggiungono la Lombardia, otto province delle regioni vicine (Alessandria, Asti, Novara, Parma, Piacenza, Verbano-Cusio-Ossola, Vercelli, Verona)"
+  },
+  {
+   "claim": "Trenord collega 460 stazioni su una rete di 2000 chilometri con oltre 2400 corse al giorno tra Lombardia e otto province vicine.",
+   "url": "https://www.trenord.it/chi-siamo/",
+   "quote": "Ogni giorno su una rete di 2000 chilometri che collega 460 stazioni Trenord effettua oltre 2400 corse , che raggiungono la Lombardia, otto province delle regioni vicine"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/trenord/logo.png"
+}

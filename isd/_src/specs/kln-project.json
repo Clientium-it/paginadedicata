@@ -1,0 +1,21 @@
+{
+ "slug": "kln-project",
+ "company": "KLN Project",
+ "full_name": "",
+ "first": "",
+ "cover_note": "KLN Project ha sede a Milano ed è presente in 58 paesi, dove gestisce progetti logistici complessi.",
+ "evidence": [
+  {
+   "claim": "KLN Project ha sede a Milano ed è presente in 58 paesi, dove gestisce progetti logistici complessi.",
+   "url": "https://project.kln.com/about-us/",
+   "quote": "Global footprint across 58 countries headquartered in Milan"
+  },
+  {
+   "claim": "KLN Project ha sede a Milano ed è presente in 58 paesi, dove gestisce progetti logistici complessi.",
+   "url": "https://project.kln.com/about-us/",
+   "quote": "we have expanded our logistics capabilities by integrating engineering and project management expertise. As a result, we manage complex projects at scale"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B"
+}

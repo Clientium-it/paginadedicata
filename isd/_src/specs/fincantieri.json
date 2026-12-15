@@ -1,0 +1,22 @@
+{
+ "slug": "fincantieri",
+ "company": "Fincantieri",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Fincantieri ha venti cantieri in quattro continenti e realizza anche strutture in acciaio per grandi progetti come ponti, stadi e porti.",
+ "evidence": [
+  {
+   "claim": "Fincantieri ha venti cantieri in quattro continenti e realizza anche strutture in acciaio per grandi progetti come ponti, stadi e porti.",
+   "url": "https://www.fincantieri.com/it/gruppo/societa/controllate-e-collegate/Fincantieri-Infrastructure",
+   "quote": "distribuzione mondiale di venti cantieri in quattro continenti"
+  },
+  {
+   "claim": "Fincantieri ha venti cantieri in quattro continenti e realizza anche strutture in acciaio per grandi progetti come ponti, stadi e porti.",
+   "url": "https://www.fincantieri.com/it/gruppo/societa/controllate-e-collegate/Fincantieri-Infrastructure",
+   "quote": "è specializzata nella progettazione, realizzazione e montaggio di strutture in acciaio su progetti di grande dimensione quali ponti, stadi, porti"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/fincantieri/logo.png"
+}

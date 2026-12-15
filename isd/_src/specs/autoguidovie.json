@@ -1,0 +1,22 @@
+{
+ "slug": "autoguidovie",
+ "company": "Autoguidovie",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Autoguidovie fa trasporto pubblico urbano ed extraurbano in Lombardia, Emilia Romagna, Veneto e Piemonte, anche tramite società controllate, e la sua storia parte dal 1908.",
+ "evidence": [
+  {
+   "claim": "Autoguidovie fa trasporto pubblico urbano ed extraurbano in Lombardia, Emilia Romagna, Veneto e Piemonte, anche tramite società controllate, e la sua storia parte dal 1908.",
+   "url": "https://autoguidovie.it/it/profilo",
+   "quote": "La storia di AUTOGUIDOVIE inizia nel 1908 ed è legata alla visione del suo fondatore, l’ingegner Alberto Laviosa."
+  },
+  {
+   "claim": "Autoguidovie fa trasporto pubblico urbano ed extraurbano in Lombardia, Emilia Romagna, Veneto e Piemonte, anche tramite società controllate, e la sua storia parte dal 1908.",
+   "url": "https://autoguidovie.it/it/profilo",
+   "quote": "Attiva nei numerosi servizi dedicati al trasporto pubblico urbano e extraurbano, oggi è presente direttamente o tramite Società controllate, gestite, partecipate, o in ATI, in Lombardia, Emilia Romagna, Veneto e Piemonte."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/autoguidovie/logo.png"
+}

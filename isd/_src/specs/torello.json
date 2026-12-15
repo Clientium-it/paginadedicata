@@ -1,0 +1,22 @@
+{
+ "slug": "torello",
+ "company": "Torello",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Torello ha sedi in Europa, 40 piattaforme logistiche su oltre 363.000 mq e una flotta propria di oltre 4.000 veicoli.",
+ "evidence": [
+  {
+   "claim": "Torello ha sedi in Europa, 40 piattaforme logistiche su oltre 363.000 mq e una flotta propria di oltre 4.000 veicoli.",
+   "url": "https://tntorello.com/chi-siamo/",
+   "quote": "Sedi in Europa 40 Piattaforme Logistiche +363.000 mq"
+  },
+  {
+   "claim": "Torello ha sedi in Europa, 40 piattaforme logistiche su oltre 363.000 mq e una flotta propria di oltre 4.000 veicoli.",
+   "url": "https://tntorello.com/",
+   "quote": "I servizi di trasporto e distribuzione last-mile – nazionali e internazionali – sono garantiti da una flotta proprietaria di oltre 4.000 veicoli per spedizioni a temperatura controllata e general cargo."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/torello/logo.svg"
+}

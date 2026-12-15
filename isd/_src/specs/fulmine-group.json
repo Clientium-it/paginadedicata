@@ -1,0 +1,22 @@
+{
+ "slug": "fulmine-group",
+ "company": "Fulmine Group",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Fulmine Group è presente in 20 regioni con 400 agenzie partner, 10 hub e oltre 2.000 postini.",
+ "evidence": [
+  {
+   "claim": "Fulmine Group è presente in 20 regioni con 400 agenzie partner, 10 hub e oltre 2.000 postini.",
+   "url": "https://fulminegroup.it/storia/",
+   "quote": "Siamo presenti in 20 regioni con le agenzie del Network"
+  },
+  {
+   "claim": "Fulmine Group è presente in 20 regioni con 400 agenzie partner, 10 hub e oltre 2.000 postini.",
+   "url": "https://fulminegroup.it/storia/",
+   "quote": "400 agenzie partner e 10 hub. Il lavoro professionale e la conoscenza del territorio di oltre 2.000 postini garantiscono nel recapito tracciato la puntualità della corrispondenza, coprendo circa il 70% della popolazione italiana"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/fulmine-group/logo.png"
+}

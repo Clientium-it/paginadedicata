@@ -1,0 +1,22 @@
+{
+ "slug": "trieste-trasporti",
+ "company": "Trieste Trasporti",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Trieste Trasporti è una delle quattro società consorziate di Tpl Fvg, che dal 2020 gestisce il trasporto pubblico locale in Friuli Venezia Giulia.",
+ "evidence": [
+  {
+   "claim": "Trieste Trasporti è una delle quattro società consorziate di Tpl Fvg, che dal 2020 gestisce il trasporto pubblico locale in Friuli Venezia Giulia.",
+   "url": "https://www.triestetrasporti.it/it/chi-siamo",
+   "quote": "Oggi Trieste Trasporti è una delle quattro società consorziate di Tpl Fvg, che gestisce dal 2020 il servizio di trasporto pubblico locale in Friuli Venezia Giulia."
+  },
+  {
+   "claim": "Trieste Trasporti è una delle quattro società consorziate di Tpl Fvg, che dal 2020 gestisce il trasporto pubblico locale in Friuli Venezia Giulia.",
+   "url": "https://www.triestetrasporti.it/it/chi-siamo",
+   "quote": "Con più di 13 milioni di chilometri all'anno, 60 milioni di passeggeri trasportati, più di 5.500 corse al giorno"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/trieste-trasporti/logo.png"
+}

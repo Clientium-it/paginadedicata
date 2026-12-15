@@ -1,0 +1,22 @@
+{
+ "slug": "pelliconi",
+ "company": "Pelliconi",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Pelliconi ha 8 sedi e produce 32 miliardi di chiusure all'anno.",
+ "evidence": [
+  {
+   "claim": "Pelliconi ha 8 sedi e produce 32 miliardi di chiusure all'anno.",
+   "url": "https://www.pelliconi.com/",
+   "quote": "32 billion closures per year. 8 locations."
+  },
+  {
+   "claim": "Pelliconi ha 8 sedi e produce 32 miliardi di chiusure all'anno.",
+   "url": "https://www.pelliconi.com/",
+   "quote": "32 billion closures per year. 8 locations. 700 people working in Pelliconi and feeling \"Pelliconi\"."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/pelliconi/logo.svg"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "locauto",
+ "company": "Locauto",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Locauto ha oltre 100 uffici di noleggio tra aeroporti, stazioni ferroviarie e principali centri cittadini ed è attiva dal 1979.",
+ "evidence": [
+  {
+   "claim": "Locauto ha oltre 100 uffici di noleggio tra aeroporti, stazioni ferroviarie e principali centri cittadini ed è attiva dal 1979.",
+   "url": "https://www.locautorent.com/it/gruppo-locauto/chi-siamo/",
+   "quote": "oggi Locauto con oltre 100 uffici di noleggio a copertura degli aeroporti, delle stazioni ferroviarie e dei principali centri cittadini"
+  },
+  {
+   "claim": "Locauto ha oltre 100 uffici di noleggio tra aeroporti, stazioni ferroviarie e principali centri cittadini ed è attiva dal 1979.",
+   "url": "https://www.locautorent.com/it/gruppo-locauto/chi-siamo/",
+   "quote": "Specialisti del noleggio, dal 1979 Da più di quarant’anni siamo all’avanguardia per le formule di noleggio a breve, medio e lungo termine."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/locauto/logo.png"
+}

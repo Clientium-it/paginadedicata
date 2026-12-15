@@ -1,0 +1,22 @@
+{
+ "slug": "cab-log",
+ "company": "Cab Log",
+ "full_name": "",
+ "first": "",
+ "cover_note": "Cab Log ha sede a Noale in provincia di Venezia e nasce nel 1983 come azienda di trasporti industriali.",
+ "evidence": [
+  {
+   "claim": "Cab Log ha sede a Noale in provincia di Venezia e nasce nel 1983 come azienda di trasporti industriali.",
+   "url": "https://www.cab-log.it/azienda/storia/",
+   "quote": "Cab Log srl Via Torricelli, 17 30033 Noale (VE)"
+  },
+  {
+   "claim": "Cab Log ha sede a Noale in provincia di Venezia e nasce nel 1983 come azienda di trasporti industriali.",
+   "url": "https://www.cab-log.it/azienda/storia/",
+   "quote": "Cab Log , inizialmente conosciuta come Cab, nasce nel 1983 come azienda di trasporti industriali."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/cab-log/logo.png"
+}

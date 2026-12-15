@@ -1,0 +1,22 @@
+{
+ "slug": "isb-industries",
+ "company": "ISB Industries",
+ "full_name": "",
+ "first": "",
+ "cover_note": "ISB Industries è nata in Italia nel 1981, lavora nella componentistica industriale ed è presente in oltre 90 paesi nel mondo.",
+ "evidence": [
+  {
+   "claim": "ISB Industries è nata in Italia nel 1981, lavora nella componentistica industriale ed è presente in oltre 90 paesi nel mondo.",
+   "url": "https://www.isb-industries.com/isb-world/",
+   "quote": "La fama consolidata a livello internazionale e la presenza in oltre 90 paesi nel mondo nascono qui"
+  },
+  {
+   "claim": "ISB Industries è nata in Italia nel 1981, lavora nella componentistica industriale ed è presente in oltre 90 paesi nel mondo.",
+   "url": "https://www.isb-industries.com/isb-world/",
+   "quote": "Fondata nel 1981 in Italia, ISB Industries è diventata un’importante realtà nel mondo della componentistica industriale."
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/isb-industries/logo.png"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "atm",
+ "company": "ATM",
+ "full_name": "",
+ "first": "",
+ "cover_note": "ATM gestisce il trasporto pubblico in oltre 90 comuni italiani, le metro driverless di Copenaghen e Salonicco e 18 linee bus a sudovest di Parigi.",
+ "evidence": [
+  {
+   "claim": "ATM gestisce il trasporto pubblico in oltre 90 comuni italiani, le metro driverless di Copenaghen e Salonicco e 18 linee bus a sudovest di Parigi.",
+   "url": "https://atminternational.com/",
+   "quote": "Through Metro Service A/S, we have been managing since 2008 the driverless metro network in Copenhagen and the new light rail inaugurated in October 2025. In Thessaloniki , through THEMA SA, we run since 2024 the first driverless metro line in Greece. Since March 2026 ATM manages 18 important bus lines in the southwest of Paris ."
+  },
+  {
+   "claim": "ATM gestisce il trasporto pubblico in oltre 90 comuni italiani, le metro driverless di Copenaghen e Salonicco e 18 linee bus a sudovest di Parigi.",
+   "url": "https://atminternational.com/",
+   "quote": "manages the operations and maintenance of urban and suburban public transport in more than 90 municipalities in Italy"
+  }
+ ],
+ "checked": "VPS playwright verbatim check (req.json)",
+ "case": "B",
+ "logo": "../assets/leads/atm/logo.svg"
+}
