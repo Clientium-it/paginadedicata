@@ -1,0 +1,28 @@
+{
+ "slug": "agricola-giacu",
+ "company": "Agricola Giacu",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Agricola Giacu ha sede a Sorgono e concentra gran parte della produzione sul Mandrolisai DOC. Qui trova come lavoriamo e cosa potremmo fare per Agricola Giacu.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Agricola Giacu.",
+ "evidence": [
+  {
+   "claim": "Agricola Giacu ha sede a Sorgono e concentra gran parte della produzione sul Mandrolisai DOC.",
+   "url": "https://www.agricolagiacu.it/",
+   "quote": "La produzione dell’azienda si incentra oggi per la maggior parte sul Mandrolisai DOC, i vini classici || Via Veneto, 20/A, 08038 Sorgono NU"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfbb_q0_clean.json)"
+}

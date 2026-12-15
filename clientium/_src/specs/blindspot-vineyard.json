@@ -1,0 +1,28 @@
+{
+ "slug": "blindspot-vineyard",
+ "company": "Blindspot Vineyard",
+ "first_name": "Matt",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Blindspot Vineyard coltiva un vigneto della DOC Etna a Linguaglossa, tra 850 e 900 metri sul versante nordorientale del vulcano. Qui trova come lavoriamo e cosa potremmo fare per Blindspot Vineyard.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Blindspot Vineyard.",
+ "evidence": [
+  {
+   "claim": "Blindspot Vineyard coltiva un vigneto della DOC Etna a Linguaglossa, tra 850 e 900 metri sul versante nordorientale del vulcano.",
+   "url": "https://www.blindspotvineyard.com/",
+   "quote": "Our sustainable vineyard is located at an elevation of 850-900 meters amsl on the northeast slope of Mount Etna || Mt. Etna DOC Vineyard Product Info Contrada Panella Petto Dragone Linguaglossa, Sicily 95015"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfbb_q0_clean.json)"
+}

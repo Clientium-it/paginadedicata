@@ -1,0 +1,28 @@
+{
+ "slug": "valle-erro",
+ "company": "Valle Erro",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Valle Erro ha sede a Cartosio e dedica al fondatore la linea Malfatti Lorenzo con Barolo, Nebbiolo e Barbaresco. Qui trova come lavoriamo e cosa potremmo fare per Valle Erro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Valle Erro.",
+ "evidence": [
+  {
+   "claim": "Valle Erro ha sede a Cartosio e dedica al fondatore la linea Malfatti Lorenzo con Barolo, Nebbiolo e Barbaresco.",
+   "url": "https://valleerro.it/it/home",
+   "quote": "la nuova linea di vini Malfatti Lorenzo, un tributo al fondatore della nostra azienda di famiglia, Valle Erro. Questa selezione esclusiva comprende tre eccellenze piemontesi: Barolo, Nebbiolo e Barbaresco || Via stradale, 8 - Cartosio (AL)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfbb_q0_clean.json)"
+}

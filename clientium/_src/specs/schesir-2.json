@@ -1,0 +1,28 @@
+{
+ "slug": "schesir-2",
+ "company": "Schesir",
+ "first_name": "Pierluigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Schesir propone alimenti per cani e gatti con ingredienti 100% naturali in ricette formulate da veterinari nutrizionisti. Qui trova come lavoriamo e cosa potremmo fare per Schesir.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Schesir.",
+ "evidence": [
+  {
+   "claim": "Schesir propone alimenti per cani e gatti con ingredienti 100% naturali in ricette formulate da veterinari nutrizionisti.",
+   "url": "https://www.schesir.com/",
+   "quote": "I nostri alimenti sono pensati per rispondere ai bisogni naturali di cani e gatti: solo vere proteine animali, taurina, vitamine e minerali. Ricette formulate da veterinari nutrizionisti con ingredienti 100% naturali || Schesir S.p.A. - Sede Legale: 20123 Milano - Via Santa Maria Segreta 6 | Sede Amministrativa: 16122 Genova – Via M.Piaggio 13A"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfbb_q0_clean.json)"
+}

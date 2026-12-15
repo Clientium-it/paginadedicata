@@ -1,0 +1,28 @@
+{
+ "slug": "masari",
+ "company": "Masari",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Masari ha ripreso nel 1998 la viticoltura nella Valle d’Agno recuperando vecchi vigneti e coltivando varietà locali. Qui trova come lavoriamo e cosa potremmo fare per Masari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Masari.",
+ "evidence": [
+  {
+   "claim": "Masari ha ripreso nel 1998 la viticoltura nella Valle d’Agno recuperando vecchi vigneti e coltivando varietà locali.",
+   "url": "https://www.masari.it/famiglia/",
+   "quote": "MASARI nasce nel 1998 quando Massimo Dal Lago e Arianna Tessari, unendo la loro passione e le loro esperienze, riprendono la viticoltura nella Valle d’Agno ricercando i vecchi vigneti e le varietà locali per coltivarli con grande attenzione e rispetto. || MASARI Via Spesse, 5 36070 Brogliano (VI) Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfbb_q0_clean.json)"
+}

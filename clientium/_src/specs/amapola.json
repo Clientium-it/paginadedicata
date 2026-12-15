@@ -1,0 +1,28 @@
+{
+ "slug": "amapola",
+ "company": "Amapola",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Amapola è nata nel 2009 e affianca imprese e organizzazioni nelle strategie di sostenibilità con sedi a Milano, Torino e Alessandria. Qui trova come lavoriamo e cosa potremmo fare per Amapola.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Amapola.",
+ "evidence": [
+  {
+   "claim": "Amapola è nata nel 2009 e affianca imprese e organizzazioni nelle strategie di sostenibilità con sedi a Milano, Torino e Alessandria.",
+   "url": "https://amapola.it/chi-siamo/",
+   "quote": "Fondata nel 2009, accompagna imprese e organizzazioni nello sviluppo di strategie e iniziative di sostenibilità complete || Oggi ha sedi a Milano, Torino, Alessandria e un network di partner e collaboratori in tutta Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfbb_q0_clean.json)"
+}

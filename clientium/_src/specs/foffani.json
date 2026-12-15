@@ -1,0 +1,28 @@
+{
+ "slug": "foffani",
+ "company": "Foffani",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Foffani produce meno di 100.000 bottiglie di vini per il mercato italiano ed estero, dai tradizionali friulani al Merlot Bianco. Qui trova come lavoriamo e cosa potremmo fare per Foffani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Foffani.",
+ "evidence": [
+  {
+   "claim": "Foffani produce meno di 100.000 bottiglie di vini per il mercato italiano ed estero, dai tradizionali friulani al Merlot Bianco.",
+   "url": "https://foffani.it/azienda-vinicola/",
+   "quote": "quelli tradizionali del Friuli, gli internazionali tipici delle nostre zone e le nostre creazioni originali, come il Merlot Bianco o il Pinot Grigio Ramato , ben apprezzate nei mercati nazionali e internazionali || Con una produzione totale di bottiglie inferiore a 100.000 , le attrezzature vengono utilizzate in piccola scala di lavorazione"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfbb_q0_clean.json)"
+}

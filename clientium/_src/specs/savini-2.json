@@ -1,0 +1,28 @@
+{
+ "slug": "savini-2",
+ "company": "Savini",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Savini ha sede a Offida e fornisce il necessario per riparare trattori agricoli, escavatori, pale gommate e altre macchine movimento terra. Qui trova come lavoriamo e cosa potremmo fare per Savini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Savini.",
+ "evidence": [
+  {
+   "claim": "Savini ha sede a Offida e fornisce il necessario per riparare trattori agricoli, escavatori, pale gommate e altre macchine movimento terra.",
+   "url": "https://www.savini.it/",
+   "quote": "Noi forniamo tutto quanto necessario per la riparazione dei vostri trattori agricoli, movimento terra, escavatori, pale gommate e grader. || Sede legale: via Tesino 165 m - 63073 Offida (AP) - Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clfbb_q0_clean.json)"
+}
