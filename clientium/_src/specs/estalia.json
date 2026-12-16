@@ -1,0 +1,28 @@
+{
+ "slug": "estalia",
+ "company": "Estalia",
+ "first_name": "Alessandra",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Estalia offre vernici ad acqua e a solvente, DTM, 1K e 2K, per carrozzeria industriale e carpenteria leggera e pesante. Qui trova come lavoriamo e cosa potremmo fare per Estalia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Estalia.",
+ "evidence": [
+  {
+   "claim": "Estalia offre vernici ad acqua e a solvente, DTM, 1K e 2K, per carrozzeria industriale e carpenteria leggera e pesante.",
+   "url": "https://www.franchi-kim.com/it/azienda/la_storia/il_gruppo_estalia",
+   "quote": "prodotti vernicianti ad acqua e solvente DTM, 1K e 2K || Carrozzeria industriale, Carpenteria Leggera e Pesante"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

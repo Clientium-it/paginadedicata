@@ -1,0 +1,28 @@
+{
+ "slug": "sipcam-oxon-2",
+ "company": "Sipcam Oxon",
+ "first_name": "Marc",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sipcam Oxon nasce a Milano nel 1946, affianca gli agricoltori da oltre 80 anni e conta 24 uffici e 9 stabilimenti produttivi nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Sipcam Oxon.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sipcam Oxon.",
+ "evidence": [
+  {
+   "claim": "Sipcam Oxon nasce a Milano nel 1946, affianca gli agricoltori da oltre 80 anni e conta 24 uffici e 9 stabilimenti produttivi nel mondo.",
+   "url": "https://www.sipcam-oxon.com/en/company",
+   "quote": "Our company was founded in 1946 in Milan, by Emilio Gagliardini and Baldo Ciocca. Today, it is still under the same family ownership. || Sites around the world: 24 offices and 9 production plants || We have been working side by side with farmers for over 80 years to help them address the challenges of the future."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

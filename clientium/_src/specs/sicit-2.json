@@ -1,0 +1,28 @@
+{
+ "slug": "sicit-2",
+ "company": "SICIT",
+ "first_name": "Sergi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SICIT è nata a Chiampo nel 1960, ha due stabilimenti e lavora soprattutto direttamente con produttori industriali di gesso e cartongesso. Qui trova come lavoriamo e cosa potremmo fare per SICIT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SICIT.",
+ "evidence": [
+  {
+   "claim": "SICIT è nata a Chiampo nel 1960, ha due stabilimenti e lavora soprattutto direttamente con produttori industriali di gesso e cartongesso.",
+   "url": "https://www.sicitgroup.com/it/azienda",
+   "quote": "Nata nel 1960 a Chiampo, nel cuore del distretto conciario vicentino della Valle del Chiampo, SICIT ha saputo nel tempo evolversi e anticipare le esigenze di mercato, diventando oggi leader mondiale nel suo settore. || I due stabilimenti di SICIT, altamente automatizzati e tecnologici, sono il cuore produttivo dell’azienda. || Le relazioni d’affari sono prevalentemente dirette, indirizzate ai produttori industriali di gesso e cartongesso, ma anche attraverso distributori in determinati Paesi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

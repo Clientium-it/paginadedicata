@@ -1,0 +1,28 @@
+{
+ "slug": "nuova-bienne-2",
+ "company": "Nuova Bienne",
+ "first_name": "Milena",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nuova Bienne produce scatole da tre generazioni e dispone di 9.000 metri quadrati coperti a Briga Novarese. Qui trova come lavoriamo e cosa potremmo fare per Nuova Bienne.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nuova Bienne.",
+ "evidence": [
+  {
+   "claim": "Nuova Bienne produce scatole da tre generazioni e dispone di 9.000 metri quadrati coperti a Briga Novarese.",
+   "url": "https://www.nuovabienne.com/chi-siamo/",
+   "quote": "Nel territorio Novarese, a un passo dal Lago d’Orta, Nuova Bienne tramanda da tre generazioni l’arte del produrre scatole. || La sede di Briga Novarese raddoppia la superficie dedicata a produzione e logistica con un ampliamento che porta a 9000 mq l’area coperta degli stabilimenti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

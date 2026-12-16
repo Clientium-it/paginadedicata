@@ -1,0 +1,28 @@
+{
+ "slug": "agn-energia-2",
+ "company": "AGN Energia",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AGN Energia ha sede direzionale a Genova e da oltre 65 anni fornisce energia per riscaldamento, industria e agricoltura. Qui trova come lavoriamo e cosa potremmo fare per AGN Energia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AGN Energia.",
+ "evidence": [
+  {
+   "claim": "AGN Energia ha sede direzionale a Genova e da oltre 65 anni fornisce energia per riscaldamento, industria e agricoltura.",
+   "url": "https://www.agnenergia.com/it",
+   "quote": "Da oltre 65 anni portiamo energia anche nei luoghi più lontani. Riscaldamento, industria, agricoltura: soluzioni affidabili e proiettate verso il futuro del Bio GPL. || Sede Direzionale Via D'Annunzio 2/75 16121 Genova GE – Italia Sede Legale Via Amalfi 6 10088 Volpiano TO – Italia || La soluzione energetica ideale per aziende, negozi e ristoranti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

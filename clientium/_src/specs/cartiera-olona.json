@@ -1,0 +1,28 @@
+{
+ "slug": "cartiera-olona",
+ "company": "Cartiera Olona",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cartiera Olona produce a Gorla Minore bobine di cartoncino grigio da 2,60 metri di larghezza utile, con una capacità annua di circa 50 mila tonnellate. Qui trova come lavoriamo e cosa potremmo fare per Cartiera Olona.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cartiera Olona.",
+ "evidence": [
+  {
+   "claim": "Cartiera Olona produce a Gorla Minore bobine di cartoncino grigio da 2,60 metri di larghezza utile, con una capacità annua di circa 50 mila tonnellate.",
+   "url": "https://cartieraolona.it/",
+   "quote": "Cartiera Olona dispone di una linea continua per la produzione di bobine di cartoncino grigio della larghezza utile di 2,60 mt con una capacità produttiva di 50 mila tonnellate all’anno circa || Cartiera Olona S.r.l. Via G.Galilei, 6 21055 Gorla Minore (VA), Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

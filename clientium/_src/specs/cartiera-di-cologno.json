@@ -1,0 +1,28 @@
+{
+ "slug": "cartiera-di-cologno",
+ "company": "Cartiera di Cologno",
+ "first_name": "Aldo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cartiera di Cologno produce 60.000 tonnellate di carta per ondulatori con la sua macchina continua a Cologno Monzese. Qui trova come lavoriamo e cosa potremmo fare per Cartiera di Cologno.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cartiera di Cologno.",
+ "evidence": [
+  {
+   "claim": "Cartiera di Cologno produce 60.000 tonnellate di carta per ondulatori con la sua macchina continua a Cologno Monzese.",
+   "url": "https://www.cartieradicologno.com/",
+   "quote": "La nostra Macchina Continua produce 60.000 Tonnellate di Carta per Ondulatori. || Via Guzzina 135 (20093) - Cologno Monzese (Mi)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}
