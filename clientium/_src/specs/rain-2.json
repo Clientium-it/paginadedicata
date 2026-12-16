@@ -1,0 +1,28 @@
+{
+ "slug": "rain-2",
+ "company": "Rain",
+ "first_name": "Anna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rain ha sede operativa a Cerro Maggiore e produce una gamma completa di prodotti per l’irrigazione per distributori e installatori in più mercati. Qui trova come lavoriamo e cosa potremmo fare per Rain.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rain.",
+ "evidence": [
+  {
+   "claim": "Rain ha sede operativa a Cerro Maggiore e produce una gamma completa di prodotti per l’irrigazione per distributori e installatori in più mercati.",
+   "url": "https://www.rain.it/azienda-leader-per-impianti-irrigazione/",
+   "quote": "Rain è infatti una delle pochissime aziende europee che produce una gamma completa di prodotti per l’irrigazione. Stiamo realizzando la nostra visione attraverso canali professionali e al dettaglio nel settore dei prodotti per il giardinaggio in molti mercati. || Sede operativa e amministrativa: Via J.F. Kennedy 38/40 20023 Cerro Maggiore MI - Italy Sede legale: Via Carlo Osma 2 - 20151 Milano - Italy || La nostra filosofia è quella di essere vicini ai nostri distributori e agli installatori che utilizzano i nostri prodotti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

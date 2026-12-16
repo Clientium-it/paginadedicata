@@ -1,0 +1,28 @@
+{
+ "slug": "gr-tech-2",
+ "company": "GR Tech",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GR Tech ha sede a Montebelluna e realizza prodotti e servizi per calzature, abbigliamento, valigeria e accessori per cani e gatti. Qui trova come lavoriamo e cosa potremmo fare per GR Tech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GR Tech.",
+ "evidence": [
+  {
+   "claim": "GR Tech ha sede a Montebelluna e realizza prodotti e servizi per calzature, abbigliamento, valigeria e accessori per cani e gatti.",
+   "url": "https://grtechsrl.it/azienda/",
+   "quote": "L’azienda realizza prodotti e servizi per il calzaturiero, l’abbigliamento, la valigeria e il mondo degli accessori per cani e gatti. || GR-TECH srl Via Galileo Ferraris, 56 31044 Montebelluna || GR-TECH annovera fra i suoi clienti molti dei più importanti marchi presenti sul mercato della calzatura, dell’abbigliamento, della valigeria e del tempo libero."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

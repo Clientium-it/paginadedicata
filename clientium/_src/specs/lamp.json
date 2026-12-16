@@ -1,0 +1,28 @@
+{
+ "slug": "lamp",
+ "company": "LAMP",
+ "first_name": "Elena",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LAMP è nata nel 1943, ha sede a Suello e produce manici, maniglie, pomoli in bachelite e accessori per pentole. Qui trova come lavoriamo e cosa potremmo fare per LAMP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LAMP.",
+ "evidence": [
+  {
+   "claim": "LAMP è nata nel 1943, ha sede a Suello e produce manici, maniglie, pomoli in bachelite e accessori per pentole.",
+   "url": "https://lampsrl.it/",
+   "quote": "LAMP srl, fondata nel 1943, è una delle aziende leader nel mondo per la produzione di manici, maniglie, pomoli in bakelite e accessori per pentole antiaderenti, in alluminio e smalto. || LAMP srl Via per Annone, 9 – 23867 Suello LC – Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

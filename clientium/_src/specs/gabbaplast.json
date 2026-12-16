@@ -1,0 +1,28 @@
+{
+ "slug": "gabbaplast",
+ "company": "Gabbaplast",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gabbaplast ha sede a Perignano e produce sistemi di scarico in polipropilene da oltre 40 anni. Qui trova come lavoriamo e cosa potremmo fare per Gabbaplast.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gabbaplast.",
+ "evidence": [
+  {
+   "claim": "Gabbaplast ha sede a Perignano e produce sistemi di scarico in polipropilene da oltre 40 anni.",
+   "url": "https://www.gabbaplast.com/",
+   "quote": "Da oltre 40 anni, GABBAPLAST SRL si distingue per la produzione di sistemi di scarico in polipropilene di alta precisione. || Via Livornese est 197/a 56035 Perignano - Pisa (PI) Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

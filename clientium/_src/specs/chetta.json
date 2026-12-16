@@ -1,0 +1,28 @@
+{
+ "slug": "chetta",
+ "company": "Chetta",
+ "first_name": "Aldo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Chetta produce dal 2000 suole in TR, TPU, EVA e PU per marchi del lusso e ha uno stabilimento a Melissano. Qui trova come lavoriamo e cosa potremmo fare per Chetta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Chetta.",
+ "evidence": [
+  {
+   "claim": "Chetta produce dal 2000 suole in TR, TPU, EVA e PU per marchi del lusso e ha uno stabilimento a Melissano.",
+   "url": "https://www.chetta.it/la-storia/",
+   "quote": "2000 Inizio della produzione di suole in TR, TPU, EVA e PU per i grandi marchi del lusso, introducendo nuove tecnologie produttive e servizi per i clienti. || con un ampio stabilimento a Melissano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

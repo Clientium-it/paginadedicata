@@ -1,0 +1,28 @@
+{
+ "slug": "tecniplast-2",
+ "company": "Tecniplast",
+ "first_name": "Vesna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecniplast opera dal 1949 nel settore degli animali da laboratorio e progetta, produce e distribuisce attrezzature per stabulari con quasi 70 rappresentanti nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Tecniplast.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecniplast.",
+ "evidence": [
+  {
+   "claim": "Tecniplast opera dal 1949 nel settore degli animali da laboratorio e progetta, produce e distribuisce attrezzature per stabulari con quasi 70 rappresentanti nel mondo.",
+   "url": "https://www.tecniplast.it/en/company-profile.html",
+   "quote": "Tecniplast Group, leading company in the lab animal industry since 1949, designs, manufactures and distributes equipment for vivaria. || Tecniplast Group has facilities in UK, France, Germany, Austria, Switzerland, USA, Canada, China, Australia and Japan. Our global presence is based on a network of nearly 70 international representatives"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}
