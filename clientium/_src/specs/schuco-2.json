@@ -1,0 +1,28 @@
+{
+ "slug": "schuco-2",
+ "company": "Schüco",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Schüco ha sede a Padova, sviluppa sistemi in alluminio per finestre, porte e facciate da oltre 45 anni e conta oltre 800 partner. Qui trova come lavoriamo e cosa potremmo fare per Schüco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Schüco.",
+ "evidence": [
+  {
+   "claim": "Schüco ha sede a Padova, sviluppa sistemi in alluminio per finestre, porte e facciate da oltre 45 anni e conta oltre 800 partner.",
+   "url": "https://www.schueco.com/it",
+   "quote": "sviluppo e distribuzione di sistemi in Alluminio per Finestre, Porte e Facciate di alta qualità: presente da più di 45 anni in questo settore, vanta una rete di oltre 800 Partner || l'azienda, con sede a Padova, ha introdotto in Italia un nuovo modo di progettare gli edifici || sviluppati per soddisfare le specifiche necessità di Partner Serramentisti, Progettisti, Designer e Investitori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clbg_q0_clean.json)"
+}

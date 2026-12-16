@@ -1,0 +1,28 @@
+{
+ "slug": "bagnara-2",
+ "company": "Bagnara",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bagnara ha cave di proprietà in Zimbabwe, Spagna e Stati Uniti e si rivolge a privati, artigiani, architetti, designer e progettisti edili. Qui trova come lavoriamo e cosa potremmo fare per Bagnara.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bagnara.",
+ "evidence": [
+  {
+   "claim": "Bagnara ha cave di proprietà in Zimbabwe, Spagna e Stati Uniti e si rivolge a privati, artigiani, architetti, designer e progettisti edili.",
+   "url": "https://www.bagnara.net/it/",
+   "quote": "Possiamo contare su cave di proprietà dell’azienda nello Zimbabwe (Africa), in Spagna e negli Stati Uniti. || 700000 metri quadrati/anno 950 Tipi di pietra naturale 210 Collaboratori nel mondo 70 Paesi export 16 Sedi 13 Cave || dal privato all’artigiano, dall’architetto al designer, fino al grande progettista edile"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clbg_q0_clean.json)"
+}

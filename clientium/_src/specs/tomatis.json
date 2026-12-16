@@ -1,0 +1,28 @@
+{
+ "slug": "tomatis",
+ "company": "Tomatis",
+ "first_name": "Edoardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tomatis Giacomo ha sede a Caraglio, estrae inerti, produce aggregati, conglomerato bituminoso e calcestruzzo preconfezionato e realizza pavimentazioni e opere stradali. Qui trova come lavoriamo e cosa potremmo fare per Tomatis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tomatis.",
+ "evidence": [
+  {
+   "claim": "Tomatis Giacomo ha sede a Caraglio, estrae inerti, produce aggregati, conglomerato bituminoso e calcestruzzo preconfezionato e realizza pavimentazioni e opere stradali.",
+   "url": "https://tomatisgiacomo.it/contenuto",
+   "quote": "estrazione inerti e produzione aggregati; produzione conglomerato bituminoso; produzione calcestruzzo preconfezionato; realizzazione pavimentazioni e costruzioni stradali in genere. || La sede TOMATIS GIACOMO S.R.L. VIA BERNEZZO, 82 · 12023 CARAGLIO (CN)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clbg_q0_clean.json)"
+}

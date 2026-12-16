@@ -1,0 +1,28 @@
+{
+ "slug": "mondo-6",
+ "company": "Mondo",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mondo offre pavimentazioni e attrezzature per piste di atletica, campi da calcio in erba sintetica e palazzetti e ascolta atleti, allenatori e gestori di impianti sportivi. Qui trova come lavoriamo e cosa potremmo fare per Mondo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mondo.",
+ "evidence": [
+  {
+   "claim": "Mondo offre pavimentazioni e attrezzature per piste di atletica, campi da calcio in erba sintetica e palazzetti e ascolta atleti, allenatori e gestori di impianti sportivi.",
+   "url": "https://www.mondoworldwide.com/emea/es/",
+   "quote": "Ya sea para una pista de atletismo, un campo de fútbol de césped artificial o un pabellón polideportivo, MONDO cuenta con pavimentos y equipamientos deportivos || Escuchamos a los principales protagonistas de las competiciones y en entrenamientos de atletismo, como atletas, entrenadores, gestores de instalaciones deportivas y por supuesto a World Athletics."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clbg_q0_clean.json)"
+}

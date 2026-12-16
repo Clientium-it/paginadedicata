@@ -1,0 +1,28 @@
+{
+ "slug": "bonato",
+ "company": "Bonato",
+ "first_name": "Ulisse",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bonato opera da 75 anni e offre materiali, consulenza e supporto tecnico a professionisti e privati da tre sedi tra Treviso e Padova. Qui trova come lavoriamo e cosa potremmo fare per Bonato.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bonato.",
+ "evidence": [
+  {
+   "claim": "Bonato opera da 75 anni e offre materiali, consulenza e supporto tecnico a professionisti e privati da tre sedi tra Treviso e Padova.",
+   "url": "https://www.bonatonline.com/chi-siamo/",
+   "quote": "In 75 anni l’azienda si è evoluta, ampliando competenze, servizi e spazi, senza perdere ciò che da sempre la contraddistingue: il rapporto diretto con le persone. || Siamo presenti con tre sedi tra Treviso e Padova per offrirti materiali, consulenza e supporto tecnico vicino alla tua zona. || trasformando esperienza, competenza e passione in un punto di riferimento per professionisti e privati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clbg_q0_clean.json)"
+}
