@@ -1,0 +1,28 @@
+{
+ "slug": "lorenzi-5",
+ "company": "Lorenzi",
+ "first_name": "Endrio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lorenzi progetta e produce calzature in materiali naturali nel suo stabilimento italiano di 1000 metri quadrati, con oltre 40 collaboratori. Qui trova come lavoriamo e cosa potremmo fare per Lorenzi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lorenzi.",
+ "evidence": [
+  {
+   "claim": "Lorenzi progetta e produce calzature in materiali naturali nel suo stabilimento italiano di 1000 metri quadrati, con oltre 40 collaboratori.",
+   "url": "https://www.lorenzishoes.it/pages/about-us",
+   "quote": "Le nostre calzature sono progettate e prodotte interamente in Italia con le più moderne tecnologie senza dimenticare le tradizionali lavorazioni artigianali; utilizziamo esclusivamente materiali naturali || Produciamo interamente nella nostra sede, in uno stabilimento di 1000 mq con un team di oltre 40 preziosi collaboratori che seguono con la massima cura ogni fase produttiva."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}
