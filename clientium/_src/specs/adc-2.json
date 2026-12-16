@@ -1,0 +1,28 @@
+{
+ "slug": "adc-2",
+ "company": "ADC",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ADC consegna pesce fresco e congelato a ristoranti, catene e operatori professionali con mezzi refrigerati e lo prepara su richiesta nel proprio laboratorio. Qui trova come lavoriamo e cosa potremmo fare per ADC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ADC.",
+ "evidence": [
+  {
+   "claim": "ADC consegna pesce fresco e congelato a ristoranti, catene e operatori professionali con mezzi refrigerati e lo prepara su richiesta nel proprio laboratorio.",
+   "url": "https://adcsrl.com/chi-siamo",
+   "quote": "Abbiamo un laboratorio interno dove lavoriamo e prepariamo il pesce secondo le tue specifiche. || Via G. Segantini 33/B, Cinisello Balsamo (MI) || Prodotti ittici freschi e congelati, selezionati e consegnati con mezzi refrigerati a ristoranti, catene e operatori professionali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

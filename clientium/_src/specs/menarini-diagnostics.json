@@ -1,0 +1,28 @@
+{
+ "slug": "menarini-diagnostics",
+ "company": "Menarini Diagnostics",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Menarini Diagnostics si occupa di test per il diabete, anche in farmacia, e di diagnostica di laboratorio per ospedali e cliniche private. Qui trova come lavoriamo e cosa potremmo fare per Menarini Diagnostics.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Menarini Diagnostics.",
+ "evidence": [
+  {
+   "claim": "Menarini Diagnostics si occupa di test per il diabete, anche in farmacia, e di diagnostica di laboratorio per ospedali e cliniche private.",
+   "url": "https://menarinidiagnostics.com/en/about-us/organization.html",
+   "quote": "We focus our daily work on well-defined and selected diagnostics areas, with two business units: the Diabetes Care Business Unit dedicated to Self-testing, Point of care and Pharmacies and the Laboratory Unit dedicated to Hospitals and Private clinics || Via Sette Santi, 3 - 50131 Firenze (FI), ITALY || Pharmacies and the Laboratory Unit dedicated to Hospitals and Private clinics"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "europam-3",
+ "company": "Europam",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Europam vende benzina, gasolio, lubrificanti e metano al consumo e all’ingrosso soprattutto nel Nord Italia, servendo anche aziende di trasporto e agricole. Qui trova come lavoriamo e cosa potremmo fare per Europam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Europam.",
+ "evidence": [
+  {
+   "claim": "Europam vende benzina, gasolio, lubrificanti e metano al consumo e all’ingrosso soprattutto nel Nord Italia, servendo anche aziende di trasporto e agricole.",
+   "url": "https://europam.it/chi-siamo/",
+   "quote": "punto di riferimento soprattutto nel Nord Italia per fornitura e commercializzazione di prodotti energetici al consumo e all’ingrosso ( benzina , gasolio , oli lubrificanti e metano ) || 250 impianti di proprietà 500 persone (dipendenti, agenti e collaboratori) 12 depositi nel Nord Italia || dai condomini-residenziali alle aziende , dai trasporti alle industrie , al settore agricolo sino ad arrivare al cliente finale domestico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

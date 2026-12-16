@@ -1,0 +1,28 @@
+{
+ "slug": "athena",
+ "company": "Athena",
+ "first_name": "Monica",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Athena sviluppa soluzioni informatiche per gestire i processi digitali di privati e pubbliche amministrazioni e ha aperto una sede a Modena nel 2023. Qui trova come lavoriamo e cosa potremmo fare per Athena.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Athena.",
+ "evidence": [
+  {
+   "claim": "Athena sviluppa soluzioni informatiche per gestire i processi digitali di privati e pubbliche amministrazioni e ha aperto una sede a Modena nel 2023.",
+   "url": "https://www.athena.it/about-us/company",
+   "quote": "Athena progetta, sviluppa e fornisce soluzioni informatiche e servizi per la gestione dei processi digitali || Le sedi operative sono presenti a Sassari, Cagliari, Olbia e Nuoro. Inoltre, nel 2023, è stata inaugurata una sede operativa a Modena, in Emilia Romagna. || Forniamo soluzioni ICT per i Privati e le Pubbliche Amministrazioni"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

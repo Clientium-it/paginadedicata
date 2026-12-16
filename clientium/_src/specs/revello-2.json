@@ -1,0 +1,28 @@
+{
+ "slug": "revello-2",
+ "company": "Revello",
+ "first_name": "Gian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Revello ha sede a Verona, si rivolge a dentisti e odontotecnici e distribuisce MIS Implants e AON Implants. Qui trova come lavoriamo e cosa potremmo fare per Revello.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Revello.",
+ "evidence": [
+  {
+   "claim": "Revello ha sede a Verona, si rivolge a dentisti e odontotecnici e distribuisce MIS Implants e AON Implants.",
+   "url": "https://www.revello.net/",
+   "quote": "L’oculata scelta dei migliori partner commerciali ci ha consentito di diventare distributore di MIS Implants e AON Implants || Via Enrico Fermi, 20 37135 - Verona || Revello concentra tutta la sua competenza nella capacità di trasmettere a dentisti ed odontotecnici l' enorme potenziale racchiuso nelle proprie forniture"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

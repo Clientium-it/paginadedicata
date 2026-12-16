@@ -1,0 +1,28 @@
+{
+ "slug": "mandelli-2",
+ "company": "Mandelli",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mandelli nasce nel 1945 come officina per ciclomotori, dagli anni Ottanta distribuisce all’ingrosso prodotti per bici e moto e oggi ha 5 marchi propri. Qui trova come lavoriamo e cosa potremmo fare per Mandelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mandelli.",
+ "evidence": [
+  {
+   "claim": "Mandelli nasce nel 1945 come officina per ciclomotori, dagli anni Ottanta distribuisce all’ingrosso prodotti per bici e moto e oggi ha 5 marchi propri.",
+   "url": "https://www.mandelli.net/chisiamo/",
+   "quote": "Siamo partiti da un’ officina per ciclomotori nel 1945. Con il tempo e tanta dedizione, siamo diventati negli anni 80 pionieri della distribuzione all’ingrosso di prodotti Ciclo e Moto || Oggi con i nostri 5 Premium Brand di proprietà, Tucano Urbano , T.ur , TAAC , Eleveit e Brera Cicli"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}
