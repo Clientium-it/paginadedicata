@@ -1,0 +1,28 @@
+{
+ "slug": "omet-2",
+ "company": "OMET",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OMET ha inaugurato nel 2021 la nuova sede produttiva della divisione stampa per imballaggi a Molteno, vicino a Lecco. Qui trova come lavoriamo e cosa potremmo fare per OMET.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OMET.",
+ "evidence": [
+  {
+   "claim": "OMET ha inaugurato nel 2021 la nuova sede produttiva della divisione stampa per imballaggi a Molteno, vicino a Lecco.",
+   "url": "https://printing.omet.com/en/corporate-info/printing-presses-and-tissue-converting/",
+   "quote": "In 2021, OMET inaugurated the new production headquarters for the Packaging Printing Business Division in Molteno, just a few kilometers from Lecco. || Via Caduti Lecchesi a Fossoli, 22 - 23900 LECCO - ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

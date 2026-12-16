@@ -1,0 +1,28 @@
+{
+ "slug": "emak-8",
+ "company": "Emak",
+ "first_name": "Ivano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Emak ha sede a Bagnolo in Piano e progetta soluzioni per il giardinaggio, l’attività forestale, l’agricoltura, il lavaggio e l’industria. Qui trova come lavoriamo e cosa potremmo fare per Emak.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Emak.",
+ "evidence": [
+  {
+   "claim": "Emak ha sede a Bagnolo in Piano e progetta soluzioni per il giardinaggio, l’attività forestale, l’agricoltura, il lavaggio e l’industria.",
+   "url": "https://www.emakgroup.it/it-it/",
+   "quote": "nella progettazione di soluzioni innovative per il giardinaggio, l’attività forestale, l’agricoltura, il lavaggio e l’industria || Emak S.p.A. Via E. Fermi, 4 - 42011 Bagnolo in Piano (Reggio Emilia) ITALY || per il giardinaggio, l’attività forestale, l’agricoltura, il lavaggio e l’industria"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

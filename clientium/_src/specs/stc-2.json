@@ -1,0 +1,28 @@
+{
+ "slug": "stc-2",
+ "company": "STC",
+ "first_name": "Gaetano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "STC opera come società EPCM italiana nel riciclo di batterie e alluminio, nella produzione di piombo e nel trattamento delle acque. Qui trova come lavoriamo e cosa potremmo fare per STC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per STC.",
+ "evidence": [
+  {
+   "claim": "STC opera come società EPCM italiana nel riciclo di batterie e alluminio, nella produzione di piombo e nel trattamento delle acque.",
+   "url": "https://stcitaly.com/",
+   "quote": "STC is an Italian EPCM (Engineering Procurement & Construction Management) Company operating in the field of batteries recycling and lead production as well as in other sectors such as a luminium recycling, water treatment || operating in the field of batteries recycling and lead production as well as in other sectors such as a luminium recycling, water treatment and food & beverage processing"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

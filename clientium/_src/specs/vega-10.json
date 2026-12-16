@@ -1,0 +1,28 @@
+{
+ "slug": "vega-10",
+ "company": "Vega",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vega dal 1947 costruisce piegaincollatrici per scatolifici che lavorano cartone teso o ondulato e le assembla nello stabilimento di Paderno Dugnano. Qui trova come lavoriamo e cosa potremmo fare per Vega.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vega.",
+ "evidence": [
+  {
+   "claim": "Vega dal 1947 costruisce piegaincollatrici per scatolifici che lavorano cartone teso o ondulato e le assembla nello stabilimento di Paderno Dugnano.",
+   "url": "https://www.vegagroup.it/",
+   "quote": "Vega is an Italian company specialised in designing and manufacturing folder gluer machines for solid and corrugated board boxes. Since 1947 we have built folder gluers || every machine is designed, built and assembled at our plant in Paderno Dugnano (Milan) and customised to the customer’s needs. || For box makers and carton converters Are you a corrugated board factory? You process corrugated board"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

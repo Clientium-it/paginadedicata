@@ -1,0 +1,28 @@
+{
+ "slug": "didiesse",
+ "company": "Didiesse",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Didiesse è nata nel 2001 e produce macchine da caffè espresso nella zona industriale di Caivano. Qui trova come lavoriamo e cosa potremmo fare per Didiesse.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Didiesse.",
+ "evidence": [
+  {
+   "claim": "Didiesse è nata nel 2001 e produce macchine da caffè espresso nella zona industriale di Caivano.",
+   "url": "https://didiessesrl.eu/",
+   "quote": "Didiesse è una società specializzata nella produzione di macchine da caffè espresso. Nata nel 2001, l’azienda collabora con partner accuratamente selezionati || Zona Industriale ASI – Pascarola 80023 Caivano (NA)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

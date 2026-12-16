@@ -1,0 +1,28 @@
+{
+ "slug": "tlgb",
+ "company": "TLGB",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TLGB è nata in provincia di Brescia, ha installato macchine e impianti in più continenti e serve anche produttori di riduttori per GPL. Qui trova come lavoriamo e cosa potremmo fare per TLGB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TLGB.",
+ "evidence": [
+  {
+   "claim": "TLGB è nata in provincia di Brescia, ha installato macchine e impianti in più continenti e serve anche produttori di riduttori per GPL.",
+   "url": "https://www.tlgb.it/azienda/",
+   "quote": "TLGB ha installato in questi 30 anni di attività più di 1000 macchine ed impianti in più di 20 nazioni nel mondo ed in 4 continenti. || L’azienda nasce in provincia di Brescia e grazie all’affidabilità ed alla importante esperienza riconosciuta dai propri clienti || dalla realizzazione di impianti frenanti alla produzione di riduttori gas e gpl, dal settore riscaldamento domestico a quello aftermarket automotive si affidano a TLGB"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

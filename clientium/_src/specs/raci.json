@@ -1,0 +1,28 @@
+{
+ "slug": "raci",
+ "company": "RACI",
+ "first_name": "Dario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RACI produce e collauda valvole e idranti a Casaletto Vaprio su 4 linee dedicate e realizza sistemi per acquedotti, reti gas e antincendio. Qui trova come lavoriamo e cosa potremmo fare per RACI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RACI.",
+ "evidence": [
+  {
+   "claim": "RACI produce e collauda valvole e idranti a Casaletto Vaprio su 4 linee dedicate e realizza sistemi per acquedotti, reti gas e antincendio.",
+   "url": "https://raci.it/azienda/qualita.html",
+   "quote": "Le valvole e i collari di presa, gli idranti e gli sfiati a marchio raci sono prodotti e collaudati nel nostro stabilimento di Casaletto Vaprio, dove disponiamo di 4 linee di assemblaggio e collaudo dedicate per tipologia di prodotto. || RACI ha la sua sede amministrativa ed uffici a MILANO , mentre l’anima dell’azienda dove si concentra la produzione è a CASALETTO VAPRIO || sistemi di giunzione, collegamento e riparazione per tubazioni di acquedotto, distribuzione gas e reti antincendio"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}
