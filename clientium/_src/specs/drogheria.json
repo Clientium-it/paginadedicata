@@ -1,0 +1,28 @@
+{
+ "slug": "drogheria",
+ "company": "Drogheria",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Drogheria & Alimentari si occupa di spezie, erbe aromatiche, insaporitori e sali speciali e ha uno stabilimento a San Piero a Sieve. Qui trova come lavoriamo e cosa potremmo fare per Drogheria.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Drogheria.",
+ "evidence": [
+  {
+   "claim": "Drogheria & Alimentari si occupa di spezie, erbe aromatiche, insaporitori e sali speciali e ha uno stabilimento a San Piero a Sieve.",
+   "url": "https://www.drogheria.com/novita/drogheria/chi-siamo",
+   "quote": "Drogheria & Alimentari è un’azienda che opera nel settore delle spezie, erbe aromatiche, insaporitori e sali speciali. || prosegue, sotto la guida delle famiglie Carapelli e Barbagli, a San Piero a Sieve (Firenze) dove l’attuale stabilimento, ora fortemente tecnologico, è ancora localizzato."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "stringhetto",
+ "company": "Stringhetto",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Stringhetto ha sede a Legnago e segue dalle piante della propria azienda agricola al prodotto finito le composte di fichi, more, zucche e peperoncini. Qui trova come lavoriamo e cosa potremmo fare per Stringhetto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Stringhetto.",
+ "evidence": [
+  {
+   "claim": "Stringhetto ha sede a Legnago e segue dalle piante della propria azienda agricola al prodotto finito le composte di fichi, more, zucche e peperoncini.",
+   "url": "https://www.stringhetto.com/it/azienda",
+   "quote": "Meritano una menzione particolare le nostre composte di Fichi, More, Zucche e Peperoncini che seguiamo letteralmente a partire dalle piante della nostra azienda agricola sino al prodotto finito. || STRINGHETTO SRL Via Maestri del Lavoro, 9 37045 Legnago (VR) Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

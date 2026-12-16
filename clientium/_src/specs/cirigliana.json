@@ -1,0 +1,28 @@
+{
+ "slug": "cirigliana",
+ "company": "Cirigliana",
+ "first_name": "Vito",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cirigliana produce mozzarella di bufala dagli anni Ottanta, con sede legale ad Aversa e sede operativa a Riardo. Qui trova come lavoriamo e cosa potremmo fare per Cirigliana.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cirigliana.",
+ "evidence": [
+  {
+   "claim": "Cirigliana produce mozzarella di bufala dagli anni Ottanta, con sede legale ad Aversa e sede operativa a Riardo.",
+   "url": "https://mozzarelladibufala.it/chi-siamo/mozzarella-dop/",
+   "quote": "L’Industria Casearia Cirigliana produce mozzarella di bufala dagli anni ‘80 || Sede Legale in Via Vito di Jasi 18, Aversa (CE), P.IVA 01449030616 | Sede Operativa in Via S. Lucia 81053 - Riardo (CE)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "morato-pane",
+ "company": "Morato Pane",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Morato Pane ha sede ad Altavilla Vicentina e propone panini soffici da burger con zucca e semi di papavero. Qui trova come lavoriamo e cosa potremmo fare per Morato Pane.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Morato Pane.",
+ "evidence": [
+  {
+   "claim": "Morato Pane ha sede ad Altavilla Vicentina e propone panini soffici da burger con zucca e semi di papavero.",
+   "url": "https://www.moratopane.com/it",
+   "quote": "American Pumpkin Burger Soffici burger con zucca e semi di papavero || Morato Pane S.p.a. • Via D’Azeglio 49 36077 Altavilla Vicentina"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

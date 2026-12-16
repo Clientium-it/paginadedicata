@@ -1,0 +1,28 @@
+{
+ "slug": "ignalat",
+ "company": "Ignalat",
+ "first_name": "Domenica",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ignalat trasforma ogni giorno il latte della Murgia barese in formaggi e specialità casearie e ha uno stabilimento a Noci. Qui trova come lavoriamo e cosa potremmo fare per Ignalat.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ignalat.",
+ "evidence": [
+  {
+   "claim": "Ignalat trasforma ogni giorno il latte della Murgia barese in formaggi e specialità casearie e ha uno stabilimento a Noci.",
+   "url": "https://www.ignalat.com/",
+   "quote": "Ogni giorno trasformiamo il latte della Murgia barese in formaggi e specialità casearie || Sede operativa e Stabilimento Via Giuseppe di Vittorio, 13 - Noci (Ba) + 39 080 497 2478 · + 39 080 497 2658 Punti vendita · Largo Garibaldi, 8/9 - Noci (Ba) · Via Giuseppe di Vittorio, 13 - Noci (Ba)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "delicius-3",
+ "company": "Delicius",
+ "first_name": "Irene",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Delicius è nata a Parma nel 1974, si occupa di conserve ittiche di specialità e opera vicino alle zone di pesca del Mediterraneo. Qui trova come lavoriamo e cosa potremmo fare per Delicius.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Delicius.",
+ "evidence": [
+  {
+   "claim": "Delicius è nata a Parma nel 1974, si occupa di conserve ittiche di specialità e opera vicino alle zone di pesca del Mediterraneo.",
+   "url": "https://www.delicius.it/chi-siamo/",
+   "quote": "Delicius nasce nel 1974 a Parma , cuore della cultura gastronomica italiana e Città Creativa UNESCO per la Gastronomia . Siamo un’azienda esperta in conserve ittiche di specialità || La nostra presenza diretta in diversi Paesi del Mediterraneo ci consente di operare in prossimità delle aree di pesca"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}
