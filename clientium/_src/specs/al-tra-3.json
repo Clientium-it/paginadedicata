@@ -1,0 +1,28 @@
+{
+ "slug": "al-tra-3",
+ "company": "Al Tra",
+ "first_name": "Altra",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Al Tra produce in provincia di Brescia estrusi in alluminio ad alta precisione dimensionale per clienti internazionali, adatti anche ad arredamento e robotica industriale. Qui trova come lavoriamo e cosa potremmo fare per Al Tra.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Al Tra.",
+ "evidence": [
+  {
+   "claim": "Al Tra produce in provincia di Brescia estrusi in alluminio ad alta precisione dimensionale per clienti internazionali, adatti anche ad arredamento e robotica industriale.",
+   "url": "https://al-tra.it/azienda/",
+   "quote": "In provincia di Brescia, distretto industriale di primaria rilevanza per la lavorazione dei metalli, AL-TRA produce estrusi in alluminio ad alta precisione dimensionale, destinati ad una clientela internazionale || Via Trento, 87/89 - 25024 Porzano di Leno (BS) || ideali per essere utilizzati in settori quali automotive, arredamento, bricolage, illuminazione, elettrodomestici, robotica industriale, ecc."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}
