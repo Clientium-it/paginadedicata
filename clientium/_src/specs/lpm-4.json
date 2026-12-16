@@ -1,0 +1,28 @@
+{
+ "slug": "lpm-4",
+ "company": "LPM",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LPM produce a Bovolenta macchine e attrezzature per la colata a bassa pressione e a gravità di alluminio e magnesio. Qui trova come lavoriamo e cosa potremmo fare per LPM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LPM.",
+ "evidence": [
+  {
+   "claim": "LPM produce a Bovolenta macchine e attrezzature per la colata a bassa pressione e a gravità di alluminio e magnesio.",
+   "url": "https://www.lpm-it.com/en/",
+   "quote": "the company has attained a record of impressive and consistent growth in the production of machines and equipments for aluminum and magnesium low pressure and gravity die casting. || LPM Spa - Via Egidio Berto, 24 - 35024 Bovolenta (PD) - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

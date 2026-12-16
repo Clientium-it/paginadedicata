@@ -1,0 +1,28 @@
+{
+ "slug": "silmac",
+ "company": "Silmac",
+ "first_name": "Orlando",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Silmac costruisce componenti a disegno, gruppi e macchine automatiche per il packaging, la carta tissue, il tessuto non tessuto e il farmaceutico. Qui trova come lavoriamo e cosa potremmo fare per Silmac.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Silmac.",
+ "evidence": [
+  {
+   "claim": "Silmac costruisce componenti a disegno, gruppi e macchine automatiche per il packaging, la carta tissue, il tessuto non tessuto e il farmaceutico.",
+   "url": "https://silmac.it/",
+   "quote": "Silmac costruisce componenti a disegno, gruppi e macchine automatiche per i seguenti settori d'impiego: Packaging Tissue Nonwoven Pharm || settori d'impiego: Packaging Tissue Nonwoven Pharm"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

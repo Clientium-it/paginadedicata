@@ -1,0 +1,28 @@
+{
+ "slug": "tecnocar",
+ "company": "Tecnocar",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecnocar produce sovrastrutture e allestimenti per veicoli industriali e commerciali, fornisce kit di montaggio agli allestitori e ha sede legale a Latina. Qui trova come lavoriamo e cosa potremmo fare per Tecnocar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecnocar.",
+ "evidence": [
+  {
+   "claim": "Tecnocar produce sovrastrutture e allestimenti per veicoli industriali e commerciali, fornisce kit di montaggio agli allestitori e ha sede legale a Latina.",
+   "url": "https://www.tecnocaritalia.it/",
+   "quote": "produzione di sovrastrutture ed allestimenti per veicoli industriali e commerciali, mezzi speciali su richiesta, forniture in kit di montaggio per allestitori, produzione di furgonature in lega di alluminio e sponde caricatrici. || Sede Legale Via Pietro Verri IV Trav. Destra - Latina (LT) - (loc. Frazione Tor Tre Ponti ) CAP: 04013 Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

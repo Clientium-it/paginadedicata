@@ -1,0 +1,28 @@
+{
+ "slug": "soteco",
+ "company": "Soteco",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Soteco distribuisce ricambi per il settore navale internazionale dalla fine degli anni Novanta, ha sede a Ceranesi e raggiunge anche operatori dell’energia. Qui trova come lavoriamo e cosa potremmo fare per Soteco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Soteco.",
+ "evidence": [
+  {
+   "claim": "Soteco distribuisce ricambi per il settore navale internazionale dalla fine degli anni Novanta, ha sede a Ceranesi e raggiunge anche operatori dell’energia.",
+   "url": "https://www.sotecointernational.com/about-us/",
+   "quote": "Since the late ’90s, Soteco, headquartered in Genoa, Italy, has been pioneering the global distribution of high-quality spare parts to the international marine industry || SOTECO INTERNATIONAL SRL Via B. Parodi 146 16014 Ceranesi Genoa (Italy) || a sales branch pushing Soteco products into new markets and reaching maritime and energy operators worldwide"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

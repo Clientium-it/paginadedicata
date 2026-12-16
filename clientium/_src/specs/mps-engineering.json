@@ -1,0 +1,28 @@
+{
+ "slug": "mps-engineering",
+ "company": "MPS Engineering",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MPS Engineering ha sede a Salerno e dal 2015 fornisce impianti meccanici chiavi in mano per l’intralogistica nei settori navale e aerospaziale. Qui trova come lavoriamo e cosa potremmo fare per MPS Engineering.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MPS Engineering.",
+ "evidence": [
+  {
+   "claim": "MPS Engineering ha sede a Salerno e dal 2015 fornisce impianti meccanici chiavi in mano per l’intralogistica nei settori navale e aerospaziale.",
+   "url": "https://www.mpsengineering.it/chi-siamo/",
+   "quote": "Dal 2015, la MPS Engineering ha esteso il proprio campo di azione includendo la fornitura “chiavi in mano” di impianti meccanici ad alta tecnologia, come soluzioni complete per la intralogistica industriale nei settori navale ed aerospaziale. || SEDE LEGALE ED OPERATIVA Via Fangarielli, 1 84131 Salerno (SA) || soluzioni complete per la intralogistica industriale nei settori navale ed aerospaziale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

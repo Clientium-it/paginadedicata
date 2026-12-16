@@ -1,0 +1,28 @@
+{
+ "slug": "sella-2",
+ "company": "Sella",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sella sviluppa da oltre 40 anni sistemi di termoregolazione e regolatori di flusso per chi lavora plastica, gomma e legno, con stabilimento a Settimo Torinese. Qui trova come lavoriamo e cosa potremmo fare per Sella.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sella.",
+ "evidence": [
+  {
+   "claim": "Sella sviluppa da oltre 40 anni sistemi di termoregolazione e regolatori di flusso per chi lavora plastica, gomma e legno, con stabilimento a Settimo Torinese.",
+   "url": "https://sella-srl.it/azienda/",
+   "quote": "La forza della SELLA è quella di un’azienda che da oltre 40 anni si è specializzata nella progettazione e produzione di sistemi di termoregolazione e di regolatori di flusso. || 2008 Nuova sede produttiva a Settimo Torinese di oltre 3000 m² || Gli OEM o gli End User li utilizzano per la trasformazione e produzione delle materie plastiche , della gomma , del legno"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

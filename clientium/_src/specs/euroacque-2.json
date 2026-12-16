@@ -1,0 +1,28 @@
+{
+ "slug": "euroacque-2",
+ "company": "Euroacque",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Euroacque progetta, produce e ripara componenti e impianti per il trattamento delle acque e offre assistenza. Qui trova come lavoriamo e cosa potremmo fare per Euroacque.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Euroacque.",
+ "evidence": [
+  {
+   "claim": "Euroacque progetta, produce e ripara componenti e impianti per il trattamento delle acque e offre assistenza.",
+   "url": "https://www.euroacque.it/certificazioni/",
+   "quote": "progettazione, produzione, assistenza e riparazione di componenti ed impianti per il trattamento delle acque"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

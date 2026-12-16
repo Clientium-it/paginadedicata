@@ -1,0 +1,28 @@
+{
+ "slug": "eurochiller-3",
+ "company": "Eurochiller",
+ "first_name": "Ugo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurochiller ha sede in Italia e progetta, produce e assiste sistemi di raffreddamento e termoregolatori per processi industriali. Qui trova come lavoriamo e cosa potremmo fare per Eurochiller.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurochiller.",
+ "evidence": [
+  {
+   "claim": "Eurochiller ha sede in Italia e progetta, produce e assiste sistemi di raffreddamento e termoregolatori per processi industriali.",
+   "url": "https://www.eurochiller.com/en/about-us",
+   "quote": "we are a company with headquarters in Italy specialized in the design, production, and service of industrial cooling systems and temperature controllers for industrial processes. || We produce approximately 4,000 units annually, with a presence in over 20 countries and more than 120 employees between Italy and Slovakia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

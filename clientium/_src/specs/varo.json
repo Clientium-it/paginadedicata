@@ -1,0 +1,28 @@
+{
+ "slug": "varo",
+ "company": "Varo",
+ "first_name": "Ezio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Varo conta 115 lavoratori in 13 reparti e offre automazione per la lavorazione del filo metallico a produttori di reti e accessori per elettrodomestici. Qui trova come lavoriamo e cosa potremmo fare per Varo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Varo.",
+ "evidence": [
+  {
+   "claim": "Varo conta 115 lavoratori in 13 reparti e offre automazione per la lavorazione del filo metallico a produttori di reti e accessori per elettrodomestici.",
+   "url": "https://varo.it/azienda/",
+   "quote": "Oggi VARO conta 115 lavoratori, un’area di 15.000 metri quadrati, 13 reparti ed una conoscenza unica nell’ambito dell’automazione nella lavorazione del filo metallico. || specialmente utilizzate da produttori di materiali nel campo dell’armatura del cemento, gabbie avicole e per allevamenti, accessori per cucine e per elettrodomestici, accessori e complementi di arredamento, reti metalliche per recinzioni e protezioni antinfortunistiche."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

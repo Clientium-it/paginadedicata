@@ -1,0 +1,28 @@
+{
+ "slug": "fimic",
+ "company": "Fimic",
+ "first_name": "Rosanna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fimic sviluppa da oltre 30 anni tecnologie per chi ricicla la plastica. Qui trova come lavoriamo e cosa potremmo fare per Fimic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fimic.",
+ "evidence": [
+  {
+   "claim": "Fimic sviluppa da oltre 30 anni tecnologie per chi ricicla la plastica.",
+   "url": "https://www.fimic.it/",
+   "quote": "Da oltre 30 anni, siamo al fianco dei riciclatori mettendo a punto tecnologie che aumentano l’efficienza e riducono i costi || Molti riciclatori e trasformatori si trovano ad affrontare problemi di punti neri e gel nelle loro plastiche riciclate"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}
