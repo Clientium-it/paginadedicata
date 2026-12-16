@@ -1,0 +1,28 @@
+{
+ "slug": "gm-automotive",
+ "company": "GM Automotive",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GM Automotive ha sede operativa ad Alpignano e nel 1960 ha scelto di concentrarsi sulla produzione di innesti e pignoni. Qui trova come lavoriamo e cosa potremmo fare per GM Automotive.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GM Automotive.",
+ "evidence": [
+  {
+   "claim": "GM Automotive ha sede operativa ad Alpignano e nel 1960 ha scelto di concentrarsi sulla produzione di innesti e pignoni.",
+   "url": "https://ghibaudi.it/index.php?option=com_content&view=article&id=3&Itemid=103&lang=it",
+   "quote": "1960: scelta strategica di sola produzione innesti e pignoni || GM Automotive S.r.l. Sede Operativa : Via Val della Torre n. 273 (Km 2,700) 10091 Alpignano (TO) ITALY - Sede Legale : Via Galliano 15 - 10129 Torino"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

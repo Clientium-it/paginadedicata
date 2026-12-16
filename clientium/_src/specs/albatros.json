@@ -1,0 +1,28 @@
+{
+ "slug": "albatros",
+ "company": "Albatros",
+ "first_name": "Piero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Albatros ha sede a Torino e si occupa esclusivamente di golf, ideando e organizzando eventi su misura per le aziende. Qui trova come lavoriamo e cosa potremmo fare per Albatros.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Albatros.",
+ "evidence": [
+  {
+   "claim": "Albatros ha sede a Torino e si occupa esclusivamente di golf, ideando e organizzando eventi su misura per le aziende.",
+   "url": "https://albatros-golf.it/about",
+   "quote": "Albatros è un’agenzia specializzata che si dedica esclusivamente al golf, ideando e organizzando per aziende leader eventi intitolati su misura, unici e di successo. || via Leonardo da Vinci, 7 • 10126 Torino"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

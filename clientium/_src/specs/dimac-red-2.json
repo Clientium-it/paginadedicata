@@ -1,0 +1,28 @@
+{
+ "slug": "dimac-red-2",
+ "company": "Dimac Red",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dimac Red dal 1979 fornisce componenti elettronici ad alta affidabilità al mercato europeo e aiuta i progettisti a integrarli in applicazioni aerospaziali, militari e ferroviarie. Qui trova come lavoriamo e cosa potremmo fare per Dimac Red.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dimac Red.",
+ "evidence": [
+  {
+   "claim": "Dimac Red dal 1979 fornisce componenti elettronici ad alta affidabilità al mercato europeo e aiuta i progettisti a integrarli in applicazioni aerospaziali, militari e ferroviarie.",
+   "url": "https://www.dimacred.com/about-dimac-red/",
+   "quote": "Dimac Red Spa is a professional sales organization , established in 1979, dedicated to serving the European market with High Reliability electronic products . || A network of offices throughout Europe provide comprehensive coverage to all European customers. || Focused mainly on the aerospace, military, railway markets (but also on automotive,telecom and medical markets), our experienced technical engineers provide Design-In and Added Value in order to help professionals and designers use High Reliability electronic components and sub-systems."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

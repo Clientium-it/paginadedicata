@@ -1,0 +1,28 @@
+{
+ "slug": "ged",
+ "company": "GeD",
+ "first_name": "Rosamary",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GeD si occupa da oltre 20 anni di carpenteria meccanica per l’industria e ha sede a Palazzolo sull’Oglio. Qui trova come lavoriamo e cosa potremmo fare per GeD.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GeD.",
+ "evidence": [
+  {
+   "claim": "GeD si occupa da oltre 20 anni di carpenteria meccanica per l’industria e ha sede a Palazzolo sull’Oglio.",
+   "url": "https://www.carpenteriagdsrl.it/chi-siamo.html",
+   "quote": "Più di 20 anni di esperienza nella carpenteria meccanica al servizio dell'industria. || Con sede a Palazzolo Sull'Oglio, in provincia di Brescia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

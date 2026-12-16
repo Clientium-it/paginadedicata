@@ -1,0 +1,28 @@
+{
+ "slug": "dlc-consulting",
+ "company": "DLC Consulting",
+ "first_name": "Dario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DLC Consulting ha sede a Milano e progetta interventi di adeguamento sismico su edifici industriali e commerciali, con un team attivo da 50 anni nella prefabbricazione. Qui trova come lavoriamo e cosa potremmo fare per DLC Consulting.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DLC Consulting.",
+ "evidence": [
+  {
+   "claim": "DLC Consulting ha sede a Milano e progetta interventi di adeguamento sismico su edifici industriali e commerciali, con un team attivo da 50 anni nella prefabbricazione.",
+   "url": "http://dlc-consulting.it/",
+   "quote": "DLC consulting is a consultant of engineering and building design whose associates form a team of international experts in the field of prefabrication in concrete having 50 years of activity || Company About Us Press Contact Have a Questions? Viale Monza, 265 - 20126 Milano || DLC consulting offers the wide expertise of the engineering team for the seismic refurbishment/retrofit of existing buildings and takes care of the structural checks and the design of retrofit interventions on: Industrial buildings Commercial buildings"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

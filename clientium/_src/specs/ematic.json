@@ -1,0 +1,28 @@
+{
+ "slug": "ematic",
+ "company": "Ematic",
+ "first_name": "Amerigo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ematic dal 2003 progetta e realizza a Isola delle Femmine soluzioni elettroniche per aziende ascensoriste. Qui trova come lavoriamo e cosa potremmo fare per Ematic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ematic.",
+ "evidence": [
+  {
+   "claim": "Ematic dal 2003 progetta e realizza a Isola delle Femmine soluzioni elettroniche per aziende ascensoriste.",
+   "url": "https://ematic.it/about-us/",
+   "quote": "dal 2003 progetta e realizza soluzioni elettroniche avanzate per ascensori || Palermo Isola delle Femmine (PA), Sicilia, Italia || raccomandati e utilizzati dalle più importanti aziende ascensoriste"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "giuvi",
+ "company": "Giuvi",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Giuvi opera a Pozzuolo Martesana dal 2012 e progetta e installa impianti elettrici su misura per privati e aziende, in edifici residenziali e industriali. Qui trova come lavoriamo e cosa potremmo fare per Giuvi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Giuvi.",
+ "evidence": [
+  {
+   "claim": "Giuvi opera a Pozzuolo Martesana dal 2012 e progetta e installa impianti elettrici su misura per privati e aziende, in edifici residenziali e industriali.",
+   "url": "https://www.giuvi.it/",
+   "quote": "Progettiamo e installiamo impianti elettrici su misura per ogni tipologia di edificio, sia residenziale che industriale. || Dal 2012, operiamo a Pozzuolo Martesana, in provincia di Milano, offrendo soluzioni professionali e personalizzate a clienti privati e aziende. || offrendo soluzioni professionali e personalizzate a clienti privati e aziende."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

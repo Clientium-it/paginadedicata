@@ -1,0 +1,28 @@
+{
+ "slug": "masi",
+ "company": "Masi",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Masi è una rete italiana specializzata nella comunicazione per aziende della logistica, della movimentazione, del sollevamento e del cleaning professionale. Qui trova come lavoriamo e cosa potremmo fare per Masi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Masi.",
+ "evidence": [
+  {
+   "claim": "Masi è una rete italiana specializzata nella comunicazione per aziende della logistica, della movimentazione, del sollevamento e del cleaning professionale.",
+   "url": "https://agenziamasi.it/",
+   "quote": "L’unica rete italiana di specialisti nella comunicazione per le aziende operanti nei settori della logistica, movimentazione, sollevamento e cleaning professionale || Con un’esperienza consolidata nei settori logistica , sollevamento e cleaning professionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

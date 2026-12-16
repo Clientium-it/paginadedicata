@@ -1,0 +1,28 @@
+{
+ "slug": "nsp",
+ "company": "NSP",
+ "first_name": "Corrado",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "NSP progetta, realizza e manutiene impianti di continuità elettrica per ambienti industriali e civili, con sede operativa a Roma. Qui trova come lavoriamo e cosa potremmo fare per NSP.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per NSP.",
+ "evidence": [
+  {
+   "claim": "NSP progetta, realizza e manutiene impianti di continuità elettrica per ambienti industriali e civili, con sede operativa a Roma.",
+   "url": "https://www.nspsrl.it/prodotti/ups/",
+   "quote": "NSP progetta, fornisce, realizza e manutiene ottimi impianti di continuità elettrica “mission critical”, dedicati ad ambienti industriali e civili. || Sede legale: Via di Santa Teresa, 23 00198 Roma Sede Operativa: Via Giovanni Battista Molinelli, 31 00166 Roma (RM) || dedicati ad ambienti industriali e civili"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

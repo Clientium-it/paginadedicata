@@ -1,0 +1,28 @@
+{
+ "slug": "coiec",
+ "company": "Coiec",
+ "first_name": "Beniamino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coiec fornisce servizi tecnici a concessionari delle reti elettriche e aziende di telecomunicazioni, con sedi a Cesena, Rimini, Bologna, Lucca e Pisa. Qui trova come lavoriamo e cosa potremmo fare per Coiec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coiec.",
+ "evidence": [
+  {
+   "claim": "Coiec fornisce servizi tecnici a concessionari delle reti elettriche e aziende di telecomunicazioni, con sedi a Cesena, Rimini, Bologna, Lucca e Pisa.",
+   "url": "https://coiec.it/",
+   "quote": "Forniamo servizi tecnici di alta qualità volti a garantire la funzionalità e la sicurezza delle comunità || Siamo orgogliosamente presenti in Emilia Romagna e Toscana, con sedi strategicamente posizionate a Cesena, Rimini, Bologna, Lucca e Pisa || per conto di Aziende pubbliche, Privati Concessionari del trasporto e della distribuzione di energia elettrica, aziende specializzate che operano nel campo delle telecomunicazioni"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

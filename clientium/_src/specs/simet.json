@@ -1,0 +1,28 @@
+{
+ "slug": "simet",
+ "company": "Simet",
+ "first_name": "Ezio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Simet produce ascensori per aziende locali e internazionali. Qui trova come lavoriamo e cosa potremmo fare per Simet.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Simet.",
+ "evidence": [
+  {
+   "claim": "Simet produce ascensori per aziende locali e internazionali.",
+   "url": "https://www.grupposimetsrl.com/",
+   "quote": "Vantiamo una lunga esperienza come Azienda produttrice di ascensori || Offriamo ad aziende locali e globali prodotti innovativi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

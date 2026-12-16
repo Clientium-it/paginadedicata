@@ -1,0 +1,28 @@
+{
+ "slug": "eletec-2",
+ "company": "Eletec",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eletec è nata a Rezzato nel 1994 e progetta e produce quadri elettrici e sistemi di automazione industriale nel Bresciano. Qui trova come lavoriamo e cosa potremmo fare per Eletec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eletec.",
+ "evidence": [
+  {
+   "claim": "Eletec è nata a Rezzato nel 1994 e progetta e produce quadri elettrici e sistemi di automazione industriale nel Bresciano.",
+   "url": "https://eletec.com/about/",
+   "quote": "Oggi Eletec è una realtà consolidata nella provincia di Brescia nella progettazione e produzione di quadri elettrici e sistemi di automazione industriale. || Eletec nasce a Rezzato nel 1994 dall’esperienza di Francesco Taddeolini e Paolo Romaioli"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

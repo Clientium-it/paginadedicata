@@ -1,0 +1,28 @@
+{
+ "slug": "sarco",
+ "company": "Sarco",
+ "first_name": "Renato",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sarco progetta impianti di illuminazione a Brescia con un ufficio tecnico di 3 persone per installatori e studi di progettazione lombardi. Qui trova come lavoriamo e cosa potremmo fare per Sarco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sarco.",
+ "evidence": [
+  {
+   "claim": "Sarco progetta impianti di illuminazione a Brescia con un ufficio tecnico di 3 persone per installatori e studi di progettazione lombardi.",
+   "url": "https://www.sarcosnc.it/chi-siamo/",
+   "quote": "L’ufficio tecnico interno composto da 3 persone mette a disposizione dei clienti le proprie competenze per la progettazione di impianti di illuminazione || Via G. Asti 12 – 25124 Brescia || agli installatori ed agli studi di progettazione di tutto il territorio lombardo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "lince",
+ "company": "Lince",
+ "first_name": "Alessandrino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lince ha una sede di 7.000 m² ad Ariccia e produce in Italia sistemi di allarme per abitazioni, negozi, uffici e spazi pubblici. Qui trova come lavoriamo e cosa potremmo fare per Lince.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lince.",
+ "evidence": [
+  {
+   "claim": "Lince ha una sede di 7.000 m² ad Ariccia e produce in Italia sistemi di allarme per abitazioni, negozi, uffici e spazi pubblici.",
+   "url": "https://www.lince.net/",
+   "quote": "LINCE progetta e produce in Italia sistemi di allarme e li completa con videosorveglianza, antincendio e illuminazione di emergenza, installati da professionisti in tutta Italia. || 7.000 m² di sede ad Ariccia || Dalla casa al negozio, dall'ufficio agli spazi pubblici: ecco cosa trovi in ogni catalogo e come si usa."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}
