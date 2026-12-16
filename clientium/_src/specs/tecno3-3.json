@@ -1,0 +1,28 @@
+{
+ "slug": "tecno3-3",
+ "company": "TECNO3",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TECNO3 ha sede tra Pordenone e Udine e offre soluzioni per l’automazione d’ufficio, la sicurezza informatica, la scuola e le casse per negozi e ristorazione. Qui trova come lavoriamo e cosa potremmo fare per TECNO3.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TECNO3.",
+ "evidence": [
+  {
+   "claim": "TECNO3 ha sede tra Pordenone e Udine e offre soluzioni per l’automazione d’ufficio, la sicurezza informatica, la scuola e le casse per negozi e ristorazione.",
+   "url": "https://www.tecno3.it/",
+   "quote": "TECNO 3 IT, da sempre presente in Friuli Venezia Giulia con sede tra Pordenone e Udine, offre soluzioni avanzate per l’automazione d’ufficio, la sicurezza informatica, il punto cassa e la scuola || con sede tra Pordenone e Udine || REGISTRATORI E SISTEMI FISCALI PER IL FOOD E IL RETAIL"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

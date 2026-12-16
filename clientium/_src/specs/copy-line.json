@@ -1,0 +1,28 @@
+{
+ "slug": "copy-line",
+ "company": "Copy Line",
+ "first_name": "Giovanna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Copy Line ha sede a Sansepolcro, vende e noleggia hardware e offre consulenza e assistenza a PMI, grandi aziende e studi professionali. Qui trova come lavoriamo e cosa potremmo fare per Copy Line.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Copy Line.",
+ "evidence": [
+  {
+   "claim": "Copy Line ha sede a Sansepolcro, vende e noleggia hardware e offre consulenza e assistenza a PMI, grandi aziende e studi professionali.",
+   "url": "https://copy-line.it/servizi.html",
+   "quote": "Vendiamo o noleggiamo hardware, offriamo consulenza e assistenza ai nostri clienti,le nostre soluzioni per PMI, grandi aziende e studi professionali. || Via Divisione Garibaldi, 46, Zona Ind.le Santa Fiora 52037 Sansepolcro (AR) || le nostre soluzioni per PMI, grandi aziende e studi professionali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

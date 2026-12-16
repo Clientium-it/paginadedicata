@@ -1,0 +1,28 @@
+{
+ "slug": "idstudio",
+ "company": "idstudio",
+ "first_name": "Eugenio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Idstudio ha sede a Barberino di Mugello e segue strategia, grafica e produzione per mantenere coerenti i materiali di catene, negozi e franchising. Qui trova come lavoriamo e cosa potremmo fare per idstudio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per idstudio.",
+ "evidence": [
+  {
+   "claim": "Idstudio ha sede a Barberino di Mugello e segue strategia, grafica e produzione per mantenere coerenti i materiali di catene, negozi e franchising.",
+   "url": "https://www.idstudio.org/",
+   "quote": "idstudio tiene insieme strategia, grafica, produzione, tecnologia e operatività per evitare frammentazione e incoerenze. || Studio Via del Pian della Fonda, 29 50031 Barberino di Mugello Firenze - Italia || Nei progetti per catene, negozi e franchising il punto non è produrre singoli materiali: è mantenerli coerenti, completi e pronti per ogni sede, canale o momento della campagna."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

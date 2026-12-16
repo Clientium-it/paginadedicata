@@ -1,0 +1,28 @@
+{
+ "slug": "atec",
+ "company": "ATEC",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ATEC produce, trasforma e commercializza carte per la stampa digitale, comprese carte sublimatiche e di protezione per calandre e presse nell’industria tessile. Qui trova come lavoriamo e cosa potremmo fare per ATEC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ATEC.",
+ "evidence": [
+  {
+   "claim": "ATEC produce, trasforma e commercializza carte per la stampa digitale, comprese carte sublimatiche e di protezione per calandre e presse nell’industria tessile.",
+   "url": "https://www.atecgroup.it/azienda/",
+   "quote": "produce, trasforma e commercializza carta nel settore della stampa digitale, offrendo le migliori carte sublimatiche e di protezione per calandre e presse || Possediamo più magazzini dislocati sul territorio e macchinari di ultima generazione || Forte dell’esperienza maturata nel corso degli anni ATEC è in grado di fornire una serie di prodotti per l’industria tessile"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

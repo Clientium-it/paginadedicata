@@ -1,0 +1,28 @@
+{
+ "slug": "mf-2",
+ "company": "MF Group",
+ "first_name": "Sandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MF Group ha due sedi produttive in Italia e una filiale negli Stati Uniti e con CIM offre soluzioni per personalizzare e imbustare card. Qui trova come lavoriamo e cosa potremmo fare per MF Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MF Group.",
+ "evidence": [
+  {
+   "claim": "MF Group ha due sedi produttive in Italia e una filiale negli Stati Uniti e con CIM offre soluzioni per personalizzare e imbustare card.",
+   "url": "https://www.mfgroup.it/",
+   "quote": "ha con una capacità produttiva di oltre trecento milioni di card all’anno. CIM, specializzata nella produzione e nella commercializzazione di soluzioni per la personalizzazione ed imbustamento di card e di sistemi per la marcatura di targhette metalliche || L’azienda conta oggi oltre 150 dipendenti, ha due sedi produttive in Italia ( PUBLICENTER e CIM ) dalla complessiva superficie di oltre 15,000 mq ed una filiale diretta negli Stati Uniti d'America."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

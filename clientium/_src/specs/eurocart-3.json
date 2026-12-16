@@ -1,0 +1,28 @@
+{
+ "slug": "eurocart-3",
+ "company": "Eurocart",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurocart produce dal 1986 imballaggi per l’asporto e la conservazione degli alimenti e serve dettaglianti e grande distribuzione anche nelle province di Bologna e Ferrara. Qui trova come lavoriamo e cosa potremmo fare per Eurocart.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurocart.",
+ "evidence": [
+  {
+   "claim": "Eurocart produce dal 1986 imballaggi per l’asporto e la conservazione degli alimenti e serve dettaglianti e grande distribuzione anche nelle province di Bologna e Ferrara.",
+   "url": "https://eurocart.srl/chi-siamo/",
+   "quote": "Produttori di soluzioni per l’imballaggio, l’asporto ed il mantenimento dei prodotti alimentari dal 1986 || Eurocart distribuisce i proprio prodotti nelle provincie di Bologna – Ferrara – Rovigo Ravenna – Forlì – Rimini – Pesaro. || I clienti spaziano dal piccolo dettagliante alla grande distribuzione organizzata, dagli enti pubblici a scuole e istituti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

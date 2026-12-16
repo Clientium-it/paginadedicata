@@ -1,0 +1,28 @@
+{
+ "slug": "daina",
+ "company": "Daina",
+ "first_name": "Diego",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Daina produce dal 1970 rotoli di carta, carta igienica e bobine e dalla sede di Montirone si rivolge a grossisti e aziende. Qui trova come lavoriamo e cosa potremmo fare per Daina.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Daina.",
+ "evidence": [
+  {
+   "claim": "Daina produce dal 1970 rotoli di carta, carta igienica e bobine e dalla sede di Montirone si rivolge a grossisti e aziende.",
+   "url": "https://www.rotolidaina.it/",
+   "quote": "Dal 1970 daina è specializzata nella produzione di rotoli di carta, carta igienica e bobine, sia in ambito industriale che domestico. || Daina s.r.l. via Borgosatollo, 70 25010 Montirone (BS) Italy || i nostri rotoli di carta tissue sono proposti a grossisti e aziende e destinati a soddisfare le esigenze di una molteplicità di segmenti, quali industrie, uffici, hotel, ristoranti, ospedali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

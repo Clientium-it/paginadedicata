@@ -1,0 +1,28 @@
+{
+ "slug": "copy-net",
+ "company": "Copy Net",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Copy Net offre servizi di grafica e stampa a studenti, aziende, professionisti e pubbliche amministrazioni vicino alla Sapienza di Roma. Qui trova come lavoriamo e cosa potremmo fare per Copy Net.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Copy Net.",
+ "evidence": [
+  {
+   "claim": "Copy Net offre servizi di grafica e stampa a studenti, aziende, professionisti e pubbliche amministrazioni vicino alla Sapienza di Roma.",
+   "url": "https://www.copynetshop.it/chi-siamo",
+   "quote": "Copy Net è un laboratorio di arti grafiche ed un centro stampa preciso e veloce con sede a Roma adiacente all'università \"La Sapienza\" || Offriamo servizi per studenti - aziende - professionisti - pubblica amministrazione"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

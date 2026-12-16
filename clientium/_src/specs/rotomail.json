@@ -1,0 +1,28 @@
+{
+ "slug": "rotomail",
+ "company": "Rotomail",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rotomail ha una sede a Vignate e da oltre 25 anni realizza e gestisce documenti, comunicazioni, libri e booklet su richiesta per banche, assicurazioni ed editori. Qui trova come lavoriamo e cosa potremmo fare per Rotomail.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rotomail.",
+ "evidence": [
+  {
+   "claim": "Rotomail ha una sede a Vignate e da oltre 25 anni realizza e gestisce documenti, comunicazioni, libri e booklet su richiesta per banche, assicurazioni ed editori.",
+   "url": "https://www.rotomail.it/rotomail-italia-chi-siamo/",
+   "quote": "Forniamo soluzioni ad alto valore aggiunto per la realizzazione e gestione di documenti , comunicazioni , libri e booklet on demand . In oltre 25 anni di attività || Nella sede di Vignate, Rotomail Italia è beta tester e primo utilizzatore || Gli interlocutori principali delle nostre soluzioni sono le aziende dei settori Bancario e assicurativo , Editoria , Travel e No profit ."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

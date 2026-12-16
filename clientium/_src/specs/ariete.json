@@ -1,0 +1,28 @@
+{
+ "slug": "ariete",
+ "company": "Ariete",
+ "first_name": "Salvatore",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ariete ha sede a Scarperia e costruisce immobili residenziali, commerciali e industriali per privati ed enti pubblici, dalle villette alle scuole. Qui trova come lavoriamo e cosa potremmo fare per Ariete.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ariete.",
+ "evidence": [
+  {
+   "claim": "Ariete ha sede a Scarperia e costruisce immobili residenziali, commerciali e industriali per privati ed enti pubblici, dalle villette alle scuole.",
+   "url": "https://arietefirenze.it/",
+   "quote": "Realizziamo immobili ad uso residenziale, commerciale ed industriale, villette ed edifici di qualsiasi tipo come palazzine o scuole, lavoriamo sia per privati che per enti pubblici || Via Pian della Donna, 14a 50038 Sant'Agata, Scarperia (FI) || lavoriamo sia per privati che per enti pubblici"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

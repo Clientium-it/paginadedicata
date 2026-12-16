@@ -1,0 +1,28 @@
+{
+ "slug": "battiston",
+ "company": "Battiston",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Battiston collabora con gruppi cartari in tutta Italia per migliorare il funzionamento e la produttività delle macchine da carta e ridurne i consumi energetici. Qui trova come lavoriamo e cosa potremmo fare per Battiston.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Battiston.",
+ "evidence": [
+  {
+   "claim": "Battiston collabora con gruppi cartari in tutta Italia per migliorare il funzionamento e la produttività delle macchine da carta e ridurne i consumi energetici.",
+   "url": "https://www.battistonsrl.com/",
+   "quote": "La nostra ditta è specializzata nel migliorare la macchinabilità, la produttività ed il risparmio di energia delle macchine da carta. || Siamo presenti su tutto il territorio nazionale. La nostra ditta è specializzata nel migliorare la macchinabilità, la produttività ed il risparmio di energia delle macchine da carta. || Assieme alle nostre rappresentate collaboriamo con i più grandi gruppi cartari a livello nazionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

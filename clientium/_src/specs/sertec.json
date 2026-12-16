@@ -1,0 +1,28 @@
+{
+ "slug": "sertec",
+ "company": "Sertec",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sertec progetta e produce macchine serigrafiche e stampanti digitali per tessile, vetro e altri settori industriali, con oltre 30 anni di esperienza e distributori nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Sertec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sertec.",
+ "evidence": [
+  {
+   "claim": "Sertec progetta e produce macchine serigrafiche e stampanti digitali per tessile, vetro e altri settori industriali, con oltre 30 anni di esperienza e distributori nel mondo.",
+   "url": "https://ser-tec.org/azienda/",
+   "quote": "SER.TEC. è un’azienda con oltre 30 anni di esperienza , specializzata nella progettazione e produzione di macchine serigrafiche , stampanti digitali e attrezzature per il settore industriale. || Abbiamo creato una rete globale di distributori, concessionari e tecnici, selezionati per soddisfare i più alti standard di competenza nei rispettivi settori direttamente in contatto con la sede centrale || SER.TEC, 30 anni di esperienza in macchine serigrafiche e stampanti digitali per tessile, grafica, vetro, ceramica, plastica, auto e elettrodomestici."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

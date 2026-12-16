@@ -1,0 +1,28 @@
+{
+ "slug": "so-sel",
+ "company": "So.sel",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "So.sel ha sede a Modena e si occupa con tecnici abilitati di configurazione, manutenzione, verifica e gestione di apparati di misura tradizionali e telegestiti. Qui trova come lavoriamo e cosa potremmo fare per So.sel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per So.sel.",
+ "evidence": [
+  {
+   "claim": "So.sel ha sede a Modena e si occupa con tecnici abilitati di configurazione, manutenzione, verifica e gestione di apparati di misura tradizionali e telegestiti.",
+   "url": "https://www.sosel.it/servizi/processo-della-misura/",
+   "quote": "Con i propri tecnici abilitati esegue tutte le attività di configurazione , movimentazione , manutenzione , verificazione e gestione degli apparati di misura – sia tradizionali che telegestiti || Via Bellinzona, 37/F 41124 Modena"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}

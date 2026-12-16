@@ -1,0 +1,28 @@
+{
+ "slug": "viappiani-2",
+ "company": "Viappiani",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Viappiani è nata nel 1929, ha sede a Segrate e si occupa di stampa di etichette IML a livello internazionale. Qui trova come lavoriamo e cosa potremmo fare per Viappiani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Viappiani.",
+ "evidence": [
+  {
+   "claim": "Viappiani è nata nel 1929, ha sede a Segrate e si occupa di stampa di etichette IML a livello internazionale.",
+   "url": "https://viappiani.it/it/",
+   "quote": "specialista internazionale nella stampa di etichette In-Mould (IML), fondata nel 1929 con sede a Segrate (Milano), Italia. || Viappiani Printing S.r.l. Via Cassanese, 206 20054 Segrate – Milano Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clpp_q0_clean.json)"
+}
