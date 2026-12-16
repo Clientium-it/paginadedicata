@@ -1,0 +1,28 @@
+{
+ "slug": "sei-2",
+ "company": "SEI",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SEI Rota produce articoli per archiviare documenti in ufficio, a scuola e a casa e offre oltre 1.000 articoli personalizzabili a Liscate. Qui trova come lavoriamo e cosa potremmo fare per SEI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SEI.",
+ "evidence": [
+  {
+   "claim": "SEI Rota produce articoli per archiviare documenti in ufficio, a scuola e a casa e offre oltre 1.000 articoli personalizzabili a Liscate.",
+   "url": "https://www.seirota.it/chi-siamo",
+   "quote": "1953, con una vocazione alla creatività che cresce e si consolida per tre generazioni. Oggi, SEI porta tutta l'eccellenza e lo stile del Made in Italy nella produzione di articoli per l'archiviazione per ufficio, scuola e casa. || Nei moderni stabilimenti e magazzini di Liscate (MI), concepiti nel segno della sostenibilità e dell’autoproduzione energetica, SEI coniuga ricerca tecnologica e qualità italiana con oltre 1.000 articoli personalizzabili"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

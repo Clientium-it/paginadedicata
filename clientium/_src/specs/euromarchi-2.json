@@ -1,0 +1,28 @@
+{
+ "slug": "euromarchi-2",
+ "company": "Euromarchi",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Euromarchi ha sede a Bagni di Lucca e porta presepi, statue sacre e oggetti decorativi nelle case di tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Euromarchi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Euromarchi.",
+ "evidence": [
+  {
+   "claim": "Euromarchi ha sede a Bagni di Lucca e porta presepi, statue sacre e oggetti decorativi nelle case di tutto il mondo.",
+   "url": "https://www.euromarchi.it/",
+   "quote": "portando nelle case di tutto il mondo la bellezza dei presepi, delle statue sacre e degli oggetti di home decor || Euromarchi srl – Via Letizia 45/c 55022 Bagni di Lucca (LU)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

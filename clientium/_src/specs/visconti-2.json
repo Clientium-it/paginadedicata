@@ -1,0 +1,28 @@
+{
+ "slug": "visconti-2",
+ "company": "Visconti",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Visconti nasce a Firenze sul finire degli anni Ottanta e propone collezioni di penne e accessori presso rivenditori in Italia e nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Visconti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Visconti.",
+ "evidence": [
+  {
+   "claim": "Visconti nasce a Firenze sul finire degli anni Ottanta e propone collezioni di penne e accessori presso rivenditori in Italia e nel mondo.",
+   "url": "https://www.visconti.it/it/chi-siamo.html",
+   "quote": "Visconti nasce sul finire degli anni ‘80 a Firenze, culla del Rinascimento e luogo simbolo della cultura artigianale italiana. Forti di queste radici e con una grande spinta all’innovazione, le prime stilografiche prodotte || Cerca il rivenditore Visconti più vicino a te e scopri dove conoscere dal vivo le nostre collezioni di penne e accessori, in Italia e nel mondo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}
