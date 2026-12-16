@@ -1,0 +1,28 @@
+{
+ "slug": "fiamm-4",
+ "company": "FIAMM",
+ "first_name": "Fujio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FIAMM produce e distribuisce accumulatori per l’avviamento di autoveicoli e per uso industriale, lavora con costruttori, distributori e fornitori di servizi e ha sedi anche in Italia. Qui trova come lavoriamo e cosa potremmo fare per FIAMM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FIAMM.",
+ "evidence": [
+  {
+   "claim": "FIAMM produce e distribuisce accumulatori per l’avviamento di autoveicoli e per uso industriale, lavora con costruttori, distributori e fornitori di servizi e ha sedi anche in Italia.",
+   "url": "https://www.fiammnetwork.com/chi-siamo",
+   "quote": "attiva nella produzione e distribuzione di accumulatori per l'avviamento di autoveicoli e per uso industriale || dispone di numerose sedi commerciali e tecniche (tra cui Italia, Germania, Gran Bretagna, Slovacchia, Francia, Spagna, Singapore e Cina) || Lavoriamo a stretto contatto con i principali produttori OE, distributori e service provider"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}
