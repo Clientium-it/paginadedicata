@@ -1,0 +1,28 @@
+{
+ "slug": "giustacchini-2",
+ "company": "Giustacchini",
+ "first_name": "Paola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Giustacchini serve ogni anno oltre 26.000 clienti professionali con più di 61.000 referenze e ha sedi nel nord Italia. Qui trova come lavoriamo e cosa potremmo fare per Giustacchini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Giustacchini.",
+ "evidence": [
+  {
+   "claim": "Giustacchini serve ogni anno oltre 26.000 clienti professionali con più di 61.000 referenze e ha sedi nel nord Italia.",
+   "url": "https://www.giustacchini.it/chi-siamo/",
+   "quote": "Ogni anno ci affidano la propria fiducia più di 26.000 clienti professionisti , serviti attraverso un portafoglio prodotti di oltre 61.000 referenze || Giustacchini presidia il nord Italia con sedi a Brescia, Milano, Settimo Torninese, Verona e Alba. || Offrire soluzioni integrate e personalizzate per semplificare il lavoro quotidiano di imprese, professionisti e consumatori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}
