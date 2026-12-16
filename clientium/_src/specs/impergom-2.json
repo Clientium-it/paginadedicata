@@ -1,0 +1,28 @@
+{
+ "slug": "impergom-2",
+ "company": "Impergom",
+ "first_name": "Umberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Impergom distribuisce oltre 30.000 prodotti per auto in gomma e gomma metallo e dispone di 8 magazzini verticali automatici. Qui trova come lavoriamo e cosa potremmo fare per Impergom.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Impergom.",
+ "evidence": [
+  {
+   "claim": "Impergom distribuisce oltre 30.000 prodotti per auto in gomma e gomma metallo e dispone di 8 magazzini verticali automatici.",
+   "url": "https://www.impergom.it/",
+   "quote": "Distribuiamo oltre 30.000 prodotti per auto in Gomma e Gomma/Metallo. || 5.000 mq – 8 magazzini verticali automatici – Servizi di Logistica avanzata"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

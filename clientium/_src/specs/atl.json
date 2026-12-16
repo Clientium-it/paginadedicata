@@ -1,0 +1,28 @@
+{
+ "slug": "atl",
+ "company": "ATL",
+ "first_name": "Patrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ATL ripara veicoli IVECO in tutta la Lombardia, ha uno showroom a Colico e offre assistenza e ricambi ad aziende e privati. Qui trova come lavoriamo e cosa potremmo fare per ATL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ATL.",
+ "evidence": [
+  {
+   "claim": "ATL ripara veicoli IVECO in tutta la Lombardia, ha uno showroom a Colico e offre assistenza e ricambi ad aziende e privati.",
+   "url": "https://www.lombardiatruck.com/it-it/chi-siamo/atl/",
+   "quote": "ATL è specializzata nella riparazione dei veicoli IVECO, brand commerciale FIAT, per tutta la Lombardia. || A Colico, nella sede storica di ATL, accogliamo i visitatori in un vasto e luminoso show room e li accompagniamo nel mondo delle novità IVECO E FIAT PROFESSIONAL. || garantiamo i servizi di assistenza e distribuzione dei ricambi alle aziende e ai privati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

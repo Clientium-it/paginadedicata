@@ -1,0 +1,28 @@
+{
+ "slug": "messa-2",
+ "company": "Messa",
+ "first_name": "Yuri",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Messa propone a Monza auto nuove, usate e a km 0, ha sedi anche a Merate e Vimercate e dedica offerte a privati, aziende e professionisti. Qui trova come lavoriamo e cosa potremmo fare per Messa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Messa.",
+ "evidence": [
+  {
+   "claim": "Messa propone a Monza auto nuove, usate e a km 0, ha sedi anche a Merate e Vimercate e dedica offerte a privati, aziende e professionisti.",
+   "url": "https://www.messa.it/it-it/azienda/concessionaria-auto-nuove-e-usate-a-monza/",
+   "quote": "La Concessionaria Messa di Monza ti offre un’ampia selezione di auto nuove, usate e KM 0 || Sede Messa T. di Monza Sede Messa T. di Merate Sede Messa T. di Vimercate || offerte esclusive dedicate a privati, aziende e professionisti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

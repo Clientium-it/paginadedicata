@@ -1,0 +1,28 @@
+{
+ "slug": "fratelli-pedol-2",
+ "company": "Fratelli Pedol",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fratelli Pedol nasce a Conegliano nel 1943 e produce paraurti e marmitte per auto e cabine per macchine agricole, industriali e movimento terra. Qui trova come lavoriamo e cosa potremmo fare per Fratelli Pedol.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fratelli Pedol.",
+ "evidence": [
+  {
+   "claim": "Fratelli Pedol nasce a Conegliano nel 1943 e produce paraurti e marmitte per auto e cabine per macchine agricole, industriali e movimento terra.",
+   "url": "https://www.pedol.com/",
+   "quote": "la produzione di paraurti e marmitte per automobili, cabine per macchine agricole, movimento terra e industriali || Era il 1943 quando tre fratelli, Attilio , Arnaldo e Alberto Pedol , decisero di avviare la loro piccola officina a Conegliano, in provincia di Treviso, non lontano da Venezia. || Cabine per macchine agricole, movimento terra ed industriali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

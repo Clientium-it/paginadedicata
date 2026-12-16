@@ -1,0 +1,28 @@
+{
+ "slug": "samauto",
+ "company": "Samauto",
+ "first_name": "Piero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Samauto detiene la licenza mondiale del marchio Magneti Marelli BK e dispone di un magazzino di 5.000 mq diviso tra auto e motocicli. Qui trova come lavoriamo e cosa potremmo fare per Samauto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Samauto.",
+ "evidence": [
+  {
+   "claim": "Samauto detiene la licenza mondiale del marchio Magneti Marelli BK e dispone di un magazzino di 5.000 mq diviso tra auto e motocicli.",
+   "url": "https://www.samauto.it/azienda/",
+   "quote": "Samauto è licenziataria in tutto il mondo del marchio Magneti Marelli BK || La nuova sede si sviluppa su una superficie di circa 12.500 mq e con un magazzino di 5.000 mq suddiviso in settori AUTO E MOTOCICLO."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

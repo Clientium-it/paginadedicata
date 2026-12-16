@@ -1,0 +1,28 @@
+{
+ "slug": "due-emme-13",
+ "company": "Due Emme",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Due Emme fornisce ricambi a flotte di autonoleggio e opera con 55 persone in otto aree operative tra centro e nord Italia. Qui trova come lavoriamo e cosa potremmo fare per Due Emme.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Due Emme.",
+ "evidence": [
+  {
+   "claim": "Due Emme fornisce ricambi a flotte di autonoleggio e opera con 55 persone in otto aree operative tra centro e nord Italia.",
+   "url": "https://www.dueemmericambi.it/chi-siamo/",
+   "quote": "un TEAM di 55 operatori suddivisi in otto aree operative tra centro e nord Italia, che realizzano le principali funzioni aziendali consentendo alla Due Emme di operare su una SUPERFICIE totale di 4000 mq || ci consente oggi di avere rapporti commerciali di fornitura ricambi con importanti flotte per il noleggio delle auto"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "repetti",
+ "company": "Repetti",
+ "first_name": "Edoardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Repetti produce a Casale Monferrato auto blindate per privati, vigilanze e servizi di scorta e veicoli per il trasporto valori in uno stabilimento di 24.000 m². Qui trova come lavoriamo e cosa potremmo fare per Repetti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Repetti.",
+ "evidence": [
+  {
+   "claim": "Repetti produce a Casale Monferrato auto blindate per privati, vigilanze e servizi di scorta e veicoli per il trasporto valori in uno stabilimento di 24.000 m².",
+   "url": "https://www.repetti.it/",
+   "quote": "La produzione varia da auto blindate per privati, vigilanze e servizi di scorta, a veicoli trasporto valori con diverse portate e layout || Nell’area industriale di Casale Monferrato, la Repetti Spa si estende su una superficie di 24.000 metri quadrati, 12.500 dei quali coperti. || auto blindate per privati, vigilanze e servizi di scorta"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}
