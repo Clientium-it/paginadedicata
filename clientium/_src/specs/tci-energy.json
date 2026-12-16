@@ -1,0 +1,28 @@
+{
+ "slug": "tci-energy",
+ "company": "TCI Energy",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TCI Energy ha sede a Saronno, progetta e installa impianti energetici e di illuminazione e si rivolge a multiutility e specialisti del fotovoltaico. Qui trova come lavoriamo e cosa potremmo fare per TCI Energy.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TCI Energy.",
+ "evidence": [
+  {
+   "claim": "TCI Energy ha sede a Saronno, progetta e installa impianti energetici e di illuminazione e si rivolge a multiutility e specialisti del fotovoltaico.",
+   "url": "https://www.tcienergy.it/",
+   "quote": "specializzata nella progettazione e installazione di impianti energetici e di illuminazione || 21047 Saronno (VA) Italy – Via Parma, 14 || l’azienda si propone come partner ideale per multi-utilities e specialisti nel settore fotovoltaico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q2_clean.json)"
+}

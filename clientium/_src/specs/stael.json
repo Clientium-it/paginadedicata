@@ -1,0 +1,28 @@
+{
+ "slug": "stael",
+ "company": "Stael",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Stael offre consulenza, formazione e progettazione a clienti pubblici e privati dalla sede di Rosignano Marittimo. Qui trova come lavoriamo e cosa potremmo fare per Stael.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Stael.",
+ "evidence": [
+  {
+   "claim": "Stael offre consulenza, formazione e progettazione a clienti pubblici e privati dalla sede di Rosignano Marittimo.",
+   "url": "https://www.studiostael.it/chi-siamo/",
+   "quote": "per fornire consulenza, formazione e progettazione in ambito privato e pubblico || Via Le Spianate, 31 (int.45) 57016 – Rosignano M.mo (LI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q2_clean.json)"
+}

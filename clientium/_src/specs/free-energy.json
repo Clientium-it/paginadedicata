@@ -1,0 +1,28 @@
+{
+ "slug": "free-energy",
+ "company": "Free Energy",
+ "first_name": "Pierluigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Free Energy vende gas naturale ed energia elettrica a famiglie, condomini e imprese, con sedi a Corsano e Tricase. Qui trova come lavoriamo e cosa potremmo fare per Free Energy.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Free Energy.",
+ "evidence": [
+  {
+   "claim": "Free Energy vende gas naturale ed energia elettrica a famiglie, condomini e imprese, con sedi a Corsano e Tricase.",
+   "url": "https://freenergy.it/",
+   "quote": "Free Energy è una società che opera nel settore della vendita di gas naturale ed energia elettrica || Sede di Corsano Piazza Umberto I, 5 73033 Corsano (LE) Sede di Tricase Via Dei Pellai, 33 73039 Tricase (LE) || è così in grado di rispondere alle esigenze di consumo di Clienti Domestici, Condomini, Grandi Aziende, P.M.I."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q2_clean.json)"
+}

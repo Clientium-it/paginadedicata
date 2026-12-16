@@ -1,0 +1,28 @@
+{
+ "slug": "kenergia",
+ "company": "Kenergia",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Kenergia ha sede a Roma e lavora dal 2006 sul fotovoltaico in Italia per investitori, utility, imprese agricole e amministrazioni locali. Qui trova come lavoriamo e cosa potremmo fare per Kenergia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Kenergia.",
+ "evidence": [
+  {
+   "claim": "Kenergia ha sede a Roma e lavora dal 2006 sul fotovoltaico in Italia per investitori, utility, imprese agricole e amministrazioni locali.",
+   "url": "https://www.kenergia.it/chi-siamo/",
+   "quote": "Kenergia nasce nel 2006 e da allora lavora sul fotovoltaico in Italia con un approccio tecnico e industriale. || Via di Settebagni, 390, Roma || un interlocutore unico per investitori, utility, imprese agricole e amministrazioni locali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q2_clean.json)"
+}

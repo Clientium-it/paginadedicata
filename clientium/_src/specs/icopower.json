@@ -1,0 +1,28 @@
+{
+ "slug": "icopower",
+ "company": "Icopower",
+ "first_name": "Luigi filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Icopower ha sede a Bresso, è presente in 24 Paesi e propone sistemi per industria, commercio e terziario, dalle PMI alle grandi imprese energivore. Qui trova come lavoriamo e cosa potremmo fare per Icopower.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Icopower.",
+ "evidence": [
+  {
+   "claim": "Icopower ha sede a Bresso, è presente in 24 Paesi e propone sistemi per industria, commercio e terziario, dalle PMI alle grandi imprese energivore.",
+   "url": "https://www.icopower.com/chi-siamo",
+   "quote": "Con sede a Bresso, in provincia di Milano e una presenza in 24 Paesi nel Mondo || Con sede a Bresso, in provincia di Milano e una presenza in 24 Paesi nel Mondo || Dalla Piccola e Media Impresa alla grande realtà energivora: i sistemi Icopower sono stati creati appositamente per essere applicati in qualsiasi contesto Industriale, Commerciale o Terziario"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q2_clean.json)"
+}

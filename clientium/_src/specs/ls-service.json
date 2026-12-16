@@ -1,0 +1,28 @@
+{
+ "slug": "ls-service",
+ "company": "LS Service",
+ "first_name": "Alfredo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LS Service noleggia dal 2011 veicoli ecologici per la pulizia delle città e ha almeno 3 sedi operative. Qui trova come lavoriamo e cosa potremmo fare per LS Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LS Service.",
+ "evidence": [
+  {
+   "claim": "LS Service noleggia dal 2011 veicoli ecologici per la pulizia delle città e ha almeno 3 sedi operative.",
+   "url": "https://www.lsservicesrl.com/store/about-seven/",
+   "quote": "dal 2011 si impegna a fornire soluzioni di noleggio veicoli ecologici per mantenere le città pulite e vivibili || 3 + sedi operative"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q2_clean.json)"
+}

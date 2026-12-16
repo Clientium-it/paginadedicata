@@ -1,0 +1,28 @@
+{
+ "slug": "safenti",
+ "company": "Safenti",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Safenti ha sede a Trieste e offre agli utilizzatori finali hardtop per pickup e dispositivi di segnalazione e illuminazione portatile. Qui trova come lavoriamo e cosa potremmo fare per Safenti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Safenti.",
+ "evidence": [
+  {
+   "claim": "Safenti ha sede a Trieste e offre agli utilizzatori finali hardtop per pickup e dispositivi di segnalazione e illuminazione portatile.",
+   "url": "https://www.safenti.it/azienda/",
+   "quote": "Safenti mette a disposizione dell’utilizzatore finale gli hardtop per pickup e i dispositivi di segnalazione e di illuminazione portatile || Via Niccolò Machiavelli, 26 34132 Trieste – Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q2_clean.json)"
+}
