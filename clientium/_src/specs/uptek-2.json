@@ -1,0 +1,28 @@
+{
+ "slug": "uptek-2",
+ "company": "UPtek",
+ "first_name": "Omar",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "UPtek, nata nel 2008 a Reggio Emilia, distribuisce hardware, software e accessori di oltre 40 marchi a rivenditori IT, aziende e professionisti in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per UPtek.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per UPtek.",
+ "evidence": [
+  {
+   "claim": "UPtek, nata nel 2008 a Reggio Emilia, distribuisce hardware, software e accessori di oltre 40 marchi a rivenditori IT, aziende e professionisti in tutta Italia.",
+   "url": "https://www.uptek.it/azienda/",
+   "quote": "UPtek SpA è un distributore IT B2B fondato nel 2008 a Reggio Emilia. Fornisce hardware, software e accessori di oltre 40 brand a rivenditori IT, aziende e professionisti in tutta Italia. || Sede Via Agnoletti 6/5, 42124 Reggio Emilia || a rivenditori IT, aziende e professionisti in tutta Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "lumeitalia",
+ "company": "Lumeitalia",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lumeitalia unisce elettronica, ottica, firmware e produzione interna, affianca progettisti e imprese nei calcoli illuminotecnici e ha sede e laboratorio a Trezzano sul Naviglio. Qui trova come lavoriamo e cosa potremmo fare per Lumeitalia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lumeitalia.",
+ "evidence": [
+  {
+   "claim": "Lumeitalia unisce elettronica, ottica, firmware e produzione interna, affianca progettisti e imprese nei calcoli illuminotecnici e ha sede e laboratorio a Trezzano sul Naviglio.",
+   "url": "https://lumeitalia.it/chi-siamo",
+   "quote": "Lumeitalia unisce ingegneria elettronica, ottica, firmware e Produzione interna. || La sede e il laboratorio R&D sono in via Fratelli Rosselli 74, Trezzano sul Naviglio (MI). || Calcoli illuminotecnici secondo EN 13201 e affiancamento a progettisti e imprese."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q0_clean.json)"
+}

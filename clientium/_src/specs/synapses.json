@@ -1,0 +1,28 @@
+{
+ "slug": "synapses",
+ "company": "Synapses",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Synapses sviluppa, vende e supporta BlueGPS dagli uffici di Milano e Catania e collabora con aziende, ospedali e integratori di sistemi per adottarlo su larga scala. Qui trova come lavoriamo e cosa potremmo fare per Synapses.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Synapses.",
+ "evidence": [
+  {
+   "claim": "Synapses sviluppa, vende e supporta BlueGPS dagli uffici di Milano e Catania e collabora con aziende, ospedali e integratori di sistemi per adottarlo su larga scala.",
+   "url": "https://www.bluegps.it/company/",
+   "quote": "From two offices in Milan and Catania we build, sell and support the platform ourselves, working with enterprises, hospitals and system integrators to deploy BlueGPS at scale || From two offices in Milan and Catania we build, sell and support the platform ourselves || working with enterprises, hospitals and system integrators to deploy BlueGPS at scale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q0_clean.json)"
+}

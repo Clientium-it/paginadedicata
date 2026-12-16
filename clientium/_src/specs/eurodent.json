@@ -1,0 +1,28 @@
+{
+ "slug": "eurodent",
+ "company": "Eurodent",
+ "first_name": "Giovanna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eurodent progetta riuniti per il lavoro dei team odontoiatrici e ha sede a Villanova di Castenaso. Qui trova come lavoriamo e cosa potremmo fare per Eurodent.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eurodent.",
+ "evidence": [
+  {
+   "claim": "Eurodent progetta riuniti per il lavoro dei team odontoiatrici e ha sede a Villanova di Castenaso.",
+   "url": "https://www.eurodent.it/",
+   "quote": "I riuniti odontoiatrici Eurodent sono progettati per salvaguardare la vostra salute e semplificare il lavoro del team odontoiatrico. || Via Rossini, 26 40055 Villanova di Castenaso Bologna - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q0_clean.json)"
+}

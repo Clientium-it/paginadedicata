@@ -1,0 +1,28 @@
+{
+ "slug": "karnel",
+ "company": "Karnel",
+ "first_name": "Mattia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Karnel progetta, produce in serie e assembla schede elettroniche dal 1999, anche per conto terzi, e ha sede a Tolmezzo. Qui trova come lavoriamo e cosa potremmo fare per Karnel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Karnel.",
+ "evidence": [
+  {
+   "claim": "Karnel progetta, produce in serie e assembla schede elettroniche dal 1999, anche per conto terzi, e ha sede a Tolmezzo.",
+   "url": "https://www.karnel.it/azienda-schede-elettroniche/",
+   "quote": "Dal 1999 siamo specializzati nella produzione in serie di schede elettroniche, proponendo un servizio di progettazione, produzione e assemblaggio (per conto proprio e per conto terzi) || Contact Us 33028 Tolmezzo (UD) Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q0_clean.json)"
+}

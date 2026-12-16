@@ -1,0 +1,28 @@
+{
+ "slug": "nobile",
+ "company": "Nobile",
+ "first_name": "Fulvio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nobile Italia progetta e sviluppa soluzioni di illuminazione professionale da oltre 60 anni. Qui trova come lavoriamo e cosa potremmo fare per Nobile.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nobile.",
+ "evidence": [
+  {
+   "claim": "Nobile Italia progetta e sviluppa soluzioni di illuminazione professionale da oltre 60 anni.",
+   "url": "https://www.nobile.it/chi-siamo",
+   "quote": "da oltre 60 anni, progetta e sviluppa soluzioni di illuminazione professionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q0_clean.json)"
+}
