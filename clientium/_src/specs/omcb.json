@@ -1,0 +1,28 @@
+{
+ "slug": "omcb",
+ "company": "OMCB",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OMCB esegue lavorazioni meccaniche conto terzi a Collio e Bovegno con 40 torni operativi e 18 centri di lavoro, anche per idraulica e automotive. Qui trova come lavoriamo e cosa potremmo fare per OMCB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OMCB.",
+ "evidence": [
+  {
+   "claim": "OMCB esegue lavorazioni meccaniche conto terzi a Collio e Bovegno con 40 torni operativi e 18 centri di lavoro, anche per idraulica e automotive.",
+   "url": "https://www.omcb.it/",
+   "quote": "OMCB offre lavorazioni meccaniche conto terzi per il settore armiero, idraulico, pneumatico, elettromedicale, automotive, movimento terra, valvolame e petrolchimico. Scopri di più 40 Torni operativi 18 Centri di lavoro || Sede amministrativa e produzione Via Scaletti, 4 25060 Collio V.T. BS Unità produttiva Località Vendoze, 107 25061 Bovegno BS || destinate a diversi settori industriali: Armiero Idraulico Elettromedicale Automotive"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

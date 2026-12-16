@@ -1,0 +1,28 @@
+{
+ "slug": "inox-fondi",
+ "company": "Inox Fondi",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Inox Fondi produce fondi e tubi in acciaio inox su misura anche per alimentare e farmaceutico e ha aperto una sede ad Arquà Polesine nel 2013. Qui trova come lavoriamo e cosa potremmo fare per Inox Fondi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Inox Fondi.",
+ "evidence": [
+  {
+   "claim": "Inox Fondi produce fondi e tubi in acciaio inox su misura anche per alimentare e farmaceutico e ha aperto una sede ad Arquà Polesine nel 2013.",
+   "url": "https://inoxfondi.com/company/",
+   "quote": "We design and manufacture customised semi-finished products in stainless steel, without ferrous contamination, such as dished heads, tank bottoms, conical reducers, hemispherical domes, pipes and customised 3D shapes. || 2013 New production site in Arquà Polesine, expansion of the production area and creation of a Pipe division || to meet the needs of many companies in – among others – the pharmaceutical and food sectors"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

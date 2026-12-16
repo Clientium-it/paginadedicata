@@ -1,0 +1,28 @@
+{
+ "slug": "gatta-2",
+ "company": "Gatta",
+ "first_name": "Silvia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gatta lavora dal 1978 a Colleretto Giacosa in 10.000 mq di capannoni e produce carpenteria e lamieristica di precisione per costruttori di macchinari e impianti. Qui trova come lavoriamo e cosa potremmo fare per Gatta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gatta.",
+ "evidence": [
+  {
+   "claim": "Gatta lavora dal 1978 a Colleretto Giacosa in 10.000 mq di capannoni e produce carpenteria e lamieristica di precisione per costruttori di macchinari e impianti.",
+   "url": "https://www.gattasrl.com/chi-siamo/",
+   "quote": "Oggi l’azienda è specializzata nella produzione di carpenteria meccanica e lamieristica meccanica di precisione. || Dal 1978 l’attività si svolge nell’attuale stabilimento di Colleretto Giacosa, in capannoni di 10.000 mq. || In seguito, l’attività si è spostata verso i costruttori di macchinari e di impianti in genere, industriali e non"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

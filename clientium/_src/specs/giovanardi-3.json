@@ -1,0 +1,28 @@
+{
+ "slug": "giovanardi-3",
+ "company": "Giovanardi",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Giovanardi lavora con le aziende dal 1919 e sviluppa a Concorezzo progetti e idee d’arredo per architetti, hotel e ristoranti. Qui trova come lavoriamo e cosa potremmo fare per Giovanardi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Giovanardi.",
+ "evidence": [
+  {
+   "claim": "Giovanardi lavora con le aziende dal 1919 e sviluppa a Concorezzo progetti e idee d’arredo per architetti, hotel e ristoranti.",
+   "url": "https://www.letterag.it/azienda/",
+   "quote": "della Giovanardi spa, azienda attiva nel BTB dal 1919 || Via Federico Ozanam, 35 - 20863 Concorezzo (MB) Italy || progetti e concept d’arredo per architetti, hotel, ristoranti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

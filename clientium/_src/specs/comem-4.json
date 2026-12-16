@@ -1,0 +1,28 @@
+{
+ "slug": "comem-4",
+ "company": "COMEM",
+ "first_name": "Mike",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "COMEM ha 60 anni di storia e produce componenti per costruttori di trasformatori, aziende di assistenza e utilizzatori finali. Qui trova come lavoriamo e cosa potremmo fare per COMEM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per COMEM.",
+ "evidence": [
+  {
+   "claim": "COMEM ha 60 anni di storia e produce componenti per costruttori di trasformatori, aziende di assistenza e utilizzatori finali.",
+   "url": "https://comem.com/en/about/",
+   "quote": "With a history of 60 years on the market, COMEM Group is connecting experience from manufacturing and supply of different types of transformer components to Transformer manufacturers, Service organizations, and End-users || COMEM S.p.A., Località Signolo, 22 – SR 11, Montebello Vicentino (VI), 36054, Italy || to Transformer manufacturers, Service organizations, and End-users"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

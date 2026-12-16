@@ -1,0 +1,28 @@
+{
+ "slug": "matika-2",
+ "company": "Matika",
+ "first_name": "Oscar",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Matika ha sede a Camposampiero e dal 1979 progetta e costruisce ventole industriali per la movimentazione dell’aria. Qui trova come lavoriamo e cosa potremmo fare per Matika.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Matika.",
+ "evidence": [
+  {
+   "claim": "Matika ha sede a Camposampiero e dal 1979 progetta e costruisce ventole industriali per la movimentazione dell’aria.",
+   "url": "https://www.matikasrl.it/it/azienda/",
+   "quote": "Dal 1979 progettiamo e costruiamo ventole industriali per la movimentazione dell’aria || Headquarter Via Martiri della Libertà, 8/10 35012 - Camposampiero (PD) ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}
