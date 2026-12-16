@@ -1,0 +1,28 @@
+{
+ "slug": "sgaravatti",
+ "company": "Sgaravatti",
+ "first_name": "Sebastiano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sgaravatti produce e vende sementi per l’agricoltura e la coltivazione professionale e si è trasferita a Pergine Valdarno nel 1972. Qui trova come lavoriamo e cosa potremmo fare per Sgaravatti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sgaravatti.",
+ "evidence": [
+  {
+   "claim": "Sgaravatti produce e vende sementi per l’agricoltura e la coltivazione professionale e si è trasferita a Pergine Valdarno nel 1972.",
+   "url": "https://sgaravatti.net/pages/lazienda",
+   "quote": "Oggi l'azienda incentra la propria attività sulla produzione ed il commercio di sementi per l'agricoltura e la coltivazione professionale. || la N. Sgaravatti & C. S.p.A si è trasferita successivamente nel 1954 a Montevarchi (AR) e poi a Pergine Valdarno (AR) nel 1972. || professionisti del verde - vivaisti, garden center, rivenditori autorizzati -"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

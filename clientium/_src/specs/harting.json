@@ -1,0 +1,28 @@
+{
+ "slug": "harting",
+ "company": "Harting",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Harting offre connettori circolari nelle misure e codifiche più comuni e conta 13 stabilimenti di produzione e 42 società di vendita nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Harting.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Harting.",
+ "evidence": [
+  {
+   "claim": "Harting offre connettori circolari nelle misure e codifiche più comuni e conta 13 stabilimenti di produzione e 42 società di vendita nel mondo.",
+   "url": "https://www.harting.com/it-IT",
+   "quote": "offre una gamma completa di connettori circolari in tutte le più comuni misure e codifiche. || 13 stabilimenti di produzione e 42 società di vendita in tutto il mondo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

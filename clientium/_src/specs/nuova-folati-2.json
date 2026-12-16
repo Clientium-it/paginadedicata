@@ -1,0 +1,28 @@
+{
+ "slug": "nuova-folati-2",
+ "company": "Nuova Folati",
+ "first_name": "Laura",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nuova Folati è nata nel 1948, opera nella lavanderia industriale, nella sanità e nella cura della casa e della persona e produce a Fiano Romano. Qui trova come lavoriamo e cosa potremmo fare per Nuova Folati.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nuova Folati.",
+ "evidence": [
+  {
+   "claim": "Nuova Folati è nata nel 1948, opera nella lavanderia industriale, nella sanità e nella cura della casa e della persona e produce a Fiano Romano.",
+   "url": "https://nuovafolati.it/chi-siamo/la-nostra-azienda/",
+   "quote": "Nuova Folati nasce nel 1948 e oggi opera su tre mercati: la lavanderia industriale, la sanità pubblica e privata, la cura della casa e della persona. || La sede di Fiano Romano ospita uffici, logistica e produzione su 4.000 mq || Lavanderie industriali, ospedali, case di riposo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

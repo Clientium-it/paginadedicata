@@ -1,0 +1,28 @@
+{
+ "slug": "blue-distribution",
+ "company": "Blue Distribution",
+ "first_name": "Labis",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Blue Distribution ha sede a Bussolengo e ha iniziato distribuendo marchi di scarpe e abbigliamento. Qui trova come lavoriamo e cosa potremmo fare per Blue Distribution.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Blue Distribution.",
+ "evidence": [
+  {
+   "claim": "Blue Distribution ha sede a Bussolengo e ha iniziato distribuendo marchi di scarpe e abbigliamento.",
+   "url": "https://www.bluedistribution.com/about",
+   "quote": "Abbiamo mosso i primi passi nella distribuzione di brand di scarpe e abbigliamento || Via Pietro Vassanelli 52, Bussolengo (Verona), Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

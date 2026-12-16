@@ -1,0 +1,28 @@
+{
+ "slug": "negri-3",
+ "company": "Negri",
+ "first_name": "Nicola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Negri fornisce da Valmadrera prodotti siderurgici in acciaio comune in pronta consegna per costruzioni, cantieristica e industria. Qui trova come lavoriamo e cosa potremmo fare per Negri.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Negri.",
+ "evidence": [
+  {
+   "claim": "Negri fornisce da Valmadrera prodotti siderurgici in acciaio comune in pronta consegna per costruzioni, cantieristica e industria.",
+   "url": "https://sidernegri.it/it/",
+   "quote": "NEGRI S.p.a. fornisce, dal pronto, una gamma completa di prodotti siderurgici in acciaio comune destinata alle costruzioni , alla cantieristica e all'industria in generale. || Negri Spa – Via Roma 102 – Valmadrera (LC) || destinata alle costruzioni , alla cantieristica e all'industria in generale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

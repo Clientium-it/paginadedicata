@@ -1,0 +1,28 @@
+{
+ "slug": "garden-frutta-2",
+ "company": "Garden Frutta",
+ "first_name": "Matteo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Garden Frutta ha sede a Verona, coltiva piccoli frutti da oltre trent’anni e seleziona prodotti da tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Garden Frutta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Garden Frutta.",
+ "evidence": [
+  {
+   "claim": "Garden Frutta ha sede a Verona, coltiva piccoli frutti da oltre trent’anni e seleziona prodotti da tutto il mondo.",
+   "url": "https://www.gardenfrutta.it/azienda/",
+   "quote": "Da oltre trent’anni coltiviamo con passione i nostri piccoli frutti e selezioniamo con cura un’ampia varietà di prodotti provenienti da tutto il mondo. || Via sommacampagna, 63F 37137 Verona VR"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

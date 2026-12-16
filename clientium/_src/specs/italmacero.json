@@ -1,0 +1,28 @@
+{
+ "slug": "italmacero",
+ "company": "Italmacero",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Italmacero, fondata nel 1963 e con sede amministrativa a Modena, recupera carta, ricicla plastica, legno e metalli e gestisce rifiuti anche pericolosi. Qui trova come lavoriamo e cosa potremmo fare per Italmacero.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Italmacero.",
+ "evidence": [
+  {
+   "claim": "Italmacero, fondata nel 1963 e con sede amministrativa a Modena, recupera carta, ricicla plastica, legno e metalli e gestisce rifiuti anche pericolosi.",
+   "url": "https://www.italmacero.it/",
+   "quote": "Fondata nel 1963 ha iniziato ad occuparsi di recupero di carta da macero, sviluppandosi nel tempo anche nel riciclaggio di plastica, legno e metalli, nonché nella gestione globale di tutte le tipologie di rifiuti pericolosi e non pericolosi. || Sede Amm. Via Raimondo dalla Costa 48/50 41122 Modena"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

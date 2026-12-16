@@ -1,0 +1,28 @@
+{
+ "slug": "medel",
+ "company": "Medel",
+ "first_name": "Domenico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Medel fa parte della rete di punti vendita con cui ACMEI presidia la Puglia ed è presente a Casarano, Modugno, Taranto e Lecce. Qui trova come lavoriamo e cosa potremmo fare per Medel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Medel.",
+ "evidence": [
+  {
+   "claim": "Medel fa parte della rete di punti vendita con cui ACMEI presidia la Puglia ed è presente a Casarano, Modugno, Taranto e Lecce.",
+   "url": "https://www.acmei.it/azienda/",
+   "quote": "Con il punto vendita di Foggia l’azienda esce dai confini di Bari. Seguono MEDEL a Casarano, Modugno e Taranto: in pochi anni ACMEI presidia la Puglia da nord a sud. || Negli anni successivi arrivano Andria, MEDEL a Lecce e, con Calabrese Gruppo Acmei, Isernia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

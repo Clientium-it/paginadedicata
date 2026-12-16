@@ -1,0 +1,28 @@
+{
+ "slug": "terasoft",
+ "company": "Terasoft",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Terasoft ha sede a Roma e semplifica i processi HR e organizzativi delle aziende con software, servizi e hardware integrati. Qui trova come lavoriamo e cosa potremmo fare per Terasoft.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Terasoft.",
+ "evidence": [
+  {
+   "claim": "Terasoft ha sede a Roma e semplifica i processi HR e organizzativi delle aziende con software, servizi e hardware integrati.",
+   "url": "https://www.terasoft.it/",
+   "quote": "Terasoft aiuta le aziende a rendere più semplici i processi HR e organizzativi attraverso software, servizi e hardware pensati per lavorare insieme. || Viale dei Caduti nella Guerra di Liberazione, 116 - 00128 Roma (RM)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}
