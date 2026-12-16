@@ -1,0 +1,28 @@
+{
+ "slug": "de-vecchi",
+ "company": "De Vecchi",
+ "first_name": "Angelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "De Vecchi produce addolcitori dal 1974 e ha sede a Colnago di Cornate d’Adda. Qui trova come lavoriamo e cosa potremmo fare per De Vecchi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per De Vecchi.",
+ "evidence": [
+  {
+   "claim": "De Vecchi produce addolcitori dal 1974 e ha sede a Colnago di Cornate d’Adda.",
+   "url": "https://www.devecchigaetano.com/chi-siamo/",
+   "quote": "De Vecchi S.r.l. La nostra Società produce addolcitori dal 1974. || Via Vittorio Alfieri, 15 Colnago di Cornate d’Adda (MB) 20872 · ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

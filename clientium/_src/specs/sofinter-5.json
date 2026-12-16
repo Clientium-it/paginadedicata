@@ -1,0 +1,28 @@
+{
+ "slug": "sofinter-5",
+ "company": "Sofinter",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sofinter fornisce impianti per produrre vapore ed energia, trattare acqua e rifiuti e caldaie a recupero per grandi complessi di raffinazione e petrolchimici. Qui trova come lavoriamo e cosa potremmo fare per Sofinter.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sofinter.",
+ "evidence": [
+  {
+   "claim": "Sofinter fornisce impianti per produrre vapore ed energia, trattare acqua e rifiuti e caldaie a recupero per grandi complessi di raffinazione e petrolchimici.",
+   "url": "https://www.sofinter.it/il-gruppo/chi-siamo/",
+   "quote": "opera fornendo impianti e componenti per la produzione di vapore per uso industriale e per la produzione di energia elettrica, per il trattamento e l’incenerimento dei rifiuti, per il trattamento dell’acqua || caldaie a recupero per cicli cogenerativi destinate a grandi complessi industriali di raffinazione/processo gas e petrolchimici"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

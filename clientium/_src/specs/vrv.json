@@ -1,0 +1,28 @@
+{
+ "slug": "vrv",
+ "company": "VRV",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "VRV progetta apparecchi su misura per raffinerie e impianti petrolchimici e di fertilizzanti e produce in Italia e India attrezzature per gas liquidi. Qui trova come lavoriamo e cosa potremmo fare per VRV.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per VRV.",
+ "evidence": [
+  {
+   "claim": "VRV progetta apparecchi su misura per raffinerie e impianti petrolchimici e di fertilizzanti e produce in Italia e India attrezzature per gas liquidi.",
+   "url": "https://www.chartindustries.com/Businesses-Brands/VRV",
+   "quote": "Custom engineered specialty heat transfer and pressure containing products including reactors, drums, separators and shell and tube heat exchangers serving the refining, petrochemical and fertilizer industries. || Engineering and manufacturing in Italy and India for the complete range of products for the storage, distribution and vaporization of liquid gases || serving the refining, petrochemical and fertilizer industries."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

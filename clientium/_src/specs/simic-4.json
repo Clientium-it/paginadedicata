@@ -1,0 +1,28 @@
+{
+ "slug": "simic-4",
+ "company": "Simic",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Simic progetta e costruisce reattori e scambiatori per l’industria chimica, petrolchimica e dei fertilizzanti, con capacità fino a 2.000 tonnellate in pezzo unico a Marghera. Qui trova come lavoriamo e cosa potremmo fare per Simic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Simic.",
+ "evidence": [
+  {
+   "claim": "Simic progetta e costruisce reattori e scambiatori per l’industria chimica, petrolchimica e dei fertilizzanti, con capacità fino a 2.000 tonnellate in pezzo unico a Marghera.",
+   "url": "https://simic.it/products/",
+   "quote": "SIMIC operates in different fields offering the client a complete series of products in the design, fabrication, testing and assembly of complex products such as: pressure vessels, reactors, heat exchangers, vacuum vessels, cryogenic equipment || All major activities are carried out in-house in our factories, with capacity to handle up to 2,000 tons in one piece from our workshop in Marghera , on the Adriatic Sea. || SIMIC design and manufacture a wide range of critical process equipment for Chemical, Petrochemical & Fertilizers industries"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

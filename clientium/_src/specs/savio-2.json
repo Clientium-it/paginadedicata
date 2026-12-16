@@ -1,0 +1,28 @@
+{
+ "slug": "savio-2",
+ "company": "Savio",
+ "first_name": "Cristina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Savio nasce nel 1889 a Chiusa San Michele, progetta e produce accessori per serramenti in alluminio e multimateriali e opera in oltre 50 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Savio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Savio.",
+ "evidence": [
+  {
+   "claim": "Savio nasce nel 1889 a Chiusa San Michele, progetta e produce accessori per serramenti in alluminio e multimateriali e opera in oltre 50 Paesi.",
+   "url": "https://savio.it/azienda/",
+   "quote": "Fondata nel 1889 da Luigi Savio a Chiusa San Michele, Savio Group è un’industria italiana oggi leader mondiale nella progettazione, sviluppo e produzione di accessori per serramenti in alluminio e multimateriali. || Savio è presente in oltre 50 Paesi, con una rete consolidata di siti commerciali, produttivi e distributivi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

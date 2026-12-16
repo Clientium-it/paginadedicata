@@ -1,0 +1,28 @@
+{
+ "slug": "regina-2",
+ "company": "Regina",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Regina produce catene, nastri e componenti per trasportatori nei settori bevande, imballaggio, vetro e alimentare e catene di trasmissione per moto. Qui trova come lavoriamo e cosa potremmo fare per Regina.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Regina.",
+ "evidence": [
+  {
+   "claim": "Regina produce catene, nastri e componenti per trasportatori nei settori bevande, imballaggio, vetro e alimentare e catene di trasmissione per moto.",
+   "url": "https://www.reginachain.net/about-us/",
+   "quote": "Conveyor Chains, Belts and Components : stainless steel and plastic chains, belts and components for the beverage, packaging, glass, food industries and for many more applications; Motorcycle Chains : primary and secondary transmission chains || Regina Group operates worldwide through fully owned commercial and manufacturing subsidiaries with strong a local technical knowledge and a large stock and a capillary network of local distributors and agents. || belts and components for the beverage, packaging, glass, food industries and for many more applications"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}
