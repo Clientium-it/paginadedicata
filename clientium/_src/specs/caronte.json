@@ -1,0 +1,28 @@
+{
+ "slug": "caronte",
+ "company": "Caronte",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Caronte è nata nel 1979 e offre ad aziende e privati trasporti su linee regionali, internazionali e aeroportuali e noleggio di autobus Gran Turismo. Qui trova come lavoriamo e cosa potremmo fare per Caronte.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Caronte.",
+ "evidence": [
+  {
+   "claim": "Caronte è nata nel 1979 e offre ad aziende e privati trasporti su linee regionali, internazionali e aeroportuali e noleggio di autobus Gran Turismo.",
+   "url": "https://www.caronte.eu/viaggiate-con-noi/chi-siamo/",
+   "quote": "riunisce quattro aziende sotto il marchio Conbus, fornendo lavoro a oltre 80 dipendenti, e rinnovando la disponibilità di una gamma completa di servizi che comprende i trasporti su linee regionali, internazionali e aeroportuali, il noleggio di autobus Gran Turismo || Caronte nasce nel 1979 con l’obiettivo di fornire un servizio di trasporto || I nostri servizi si rivolgono sia alle aziende sia ai privati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

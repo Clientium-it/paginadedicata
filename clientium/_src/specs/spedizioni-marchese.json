@@ -1,0 +1,28 @@
+{
+ "slug": "spedizioni-marchese",
+ "company": "Spedizioni Marchese",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Spedizioni Marchese ha sede a Gorgo al Monticano e trasporta liquidi alimentari e merci per la filiera agroalimentare. Qui trova come lavoriamo e cosa potremmo fare per Spedizioni Marchese.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Spedizioni Marchese.",
+ "evidence": [
+  {
+   "claim": "Spedizioni Marchese ha sede a Gorgo al Monticano e trasporta liquidi alimentari e merci per la filiera agroalimentare.",
+   "url": "https://www.spedizionimarchese.com/azienda/",
+   "quote": "l’attività si integra perfettamente nella filiera produttiva e commerciale dell’agroalimentare diventando una componente essenziale sia nel trasporto di liquidi alimentari, sia nel trasporto merci. || Via E. Fermi, 12/1 31040 Gorgo al Monticano (TV)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

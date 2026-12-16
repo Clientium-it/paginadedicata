@@ -1,0 +1,28 @@
+{
+ "slug": "beducci-travel-bus",
+ "company": "Beducci Travel Bus",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Beducci Travel Bus ha sede a Ercolano, noleggia autobus con conducente e collega i principali punti di interesse turistico della Campania. Qui trova come lavoriamo e cosa potremmo fare per Beducci Travel Bus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Beducci Travel Bus.",
+ "evidence": [
+  {
+   "claim": "Beducci Travel Bus ha sede a Ercolano, noleggia autobus con conducente e collega i principali punti di interesse turistico della Campania.",
+   "url": "https://tramvianapoli.it/about-us/",
+   "quote": "Now a solid reality in bus rental with driver, Beducci Travel Bus has established itself in public tourist transport, connecting the major points of tourist interest in Campania || Via Arena San Vito, 57/A 80056 – Ercolano (NA)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

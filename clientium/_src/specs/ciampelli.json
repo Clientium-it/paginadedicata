@@ -1,0 +1,28 @@
+{
+ "slug": "ciampelli",
+ "company": "Ciampelli",
+ "first_name": "Italo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ciampelli ha sede a Loreggia, lavora per i settori metalmeccanico e siderurgico e dal 2014 esegue trasporti con buca coils. Qui trova come lavoriamo e cosa potremmo fare per Ciampelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ciampelli.",
+ "evidence": [
+  {
+   "claim": "Ciampelli ha sede a Loreggia, lavora per i settori metalmeccanico e siderurgico e dal 2014 esegue trasporti con buca coils.",
+   "url": "https://www.ciampelli.it/about/",
+   "quote": "Specializzatasi nel trasporto industriale per il settore metalmeccanico e siderurgico , dal 2014 esegue trasporti con buca coils || Via del Santo 7 Loreggia PD 35010 || trasporto industriale per il settore metalmeccanico e siderurgico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

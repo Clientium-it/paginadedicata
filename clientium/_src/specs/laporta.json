@@ -1,0 +1,28 @@
+{
+ "slug": "laporta",
+ "company": "Laporta",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Laporta gestisce in Italia il trasporto multimodale per grande distribuzione, edilizia e automotive con 3 raccordi ferroviari per 750 metri complessivi e banchina coperta. Qui trova come lavoriamo e cosa potremmo fare per Laporta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Laporta.",
+ "evidence": [
+  {
+   "claim": "Laporta gestisce in Italia il trasporto multimodale per grande distribuzione, edilizia e automotive con 3 raccordi ferroviari per 750 metri complessivi e banchina coperta.",
+   "url": "https://laportatrasporti.com/servizi/",
+   "quote": "la nostra piattaforma con raccordo ferroviario per gestire il trasporto merci con modalità multimodale (mezzi di trasporto differenti senza manipolare la merce). Infatti possiamo vantare in esclusiva di 3 raccordi per un totale di 750 mt con banchina coperta || Serviamo l’Italia || GDO EDILIZIA AUTOMOTIVE"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

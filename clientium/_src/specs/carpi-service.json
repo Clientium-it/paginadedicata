@@ -1,0 +1,28 @@
+{
+ "slug": "carpi-service",
+ "company": "Carpi Service",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Carpi Service ha sede a Carpi e si occupa di deposito, imballaggio e spedizione di abbigliamento appeso e steso in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per Carpi Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Carpi Service.",
+ "evidence": [
+  {
+   "claim": "Carpi Service ha sede a Carpi e si occupa di deposito, imballaggio e spedizione di abbigliamento appeso e steso in tutta Italia.",
+   "url": "https://www.carpiservice.com/",
+   "quote": "Deposito, imballo e spedizione di abbigliamento appeso e steso in tutta Italia || Carpi Service srl - Via dei Maniscalchi 22, 41012 Carpi (Mo)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "sangritana",
+ "company": "Sangritana",
+ "first_name": "Benito",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sangritana ha sede a Lanciano e offre trasporto ferroviario merci convenzionale e intermodale su tratte nazionali e internazionali. Qui trova come lavoriamo e cosa potremmo fare per Sangritana.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sangritana.",
+ "evidence": [
+  {
+   "claim": "Sangritana ha sede a Lanciano e offre trasporto ferroviario merci convenzionale e intermodale su tratte nazionali e internazionali.",
+   "url": "https://sangritana.it/azienda/",
+   "quote": "La Sangritana è un’impresa ferroviaria con Certificato di Sicurezza Unico Nazionale, operante su tutto il territorio nazionale nonché su relazioni internazionali con servizi ferroviari merci convenzionali ed intermodali || con sede a Lanciano, in Abruzzo, composta da 3 business unit principali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

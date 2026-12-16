@@ -1,0 +1,28 @@
+{
+ "slug": "di-ciero-3",
+ "company": "Di Ciero",
+ "first_name": "Marinella",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Di Ciero ha sede a Bojano e offre trasporto refrigerato in Italia, Francia e Svizzera, oltre al servizio di deposito. Qui trova come lavoriamo e cosa potremmo fare per Di Ciero.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Di Ciero.",
+ "evidence": [
+  {
+   "claim": "Di Ciero ha sede a Bojano e offre trasporto refrigerato in Italia, Francia e Svizzera, oltre al servizio di deposito.",
+   "url": "https://www.diciero.it/servizi/",
+   "quote": "Soluzioni per il trasporto refrigerato in tutto il territorio Nazionale, Francia e Svizzera, oltre al deposito e alle attività ausiliari al trasporto in genere || Località Verticara, Via S.Antonio Abate 50 86021 BOJANO (CB)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

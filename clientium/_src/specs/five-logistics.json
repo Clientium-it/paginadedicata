@@ -1,0 +1,28 @@
+{
+ "slug": "five-logistics",
+ "company": "Five Logistics",
+ "first_name": "Silvana",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Five Logistics promuove da oltre 30 anni il trasporto intermodale e offre trasporto ferroviario di container, casse mobili e cisterne, con presenza a Melzo e Bari. Qui trova come lavoriamo e cosa potremmo fare per Five Logistics.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Five Logistics.",
+ "evidence": [
+  {
+   "claim": "Five Logistics promuove da oltre 30 anni il trasporto intermodale e offre trasporto ferroviario di container, casse mobili e cisterne, con presenza a Melzo e Bari.",
+   "url": "https://www.fivelogistics.it/",
+   "quote": "Da anni, siamo in grado di offrire diverse soluzioni per il trasporto ferroviario di containers, casse mobili, cisterne ADR e non. Promuoviamo nuove soluzioni di trasporto intermodale da oltre 30 anni. || Siamo presenti sia nell’area di Milano(Melzo) che all’interno del terminal ferroviario di Bari – Scalo Ferruccio"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

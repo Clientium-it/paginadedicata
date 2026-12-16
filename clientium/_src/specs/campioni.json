@@ -1,0 +1,28 @@
+{
+ "slug": "campioni",
+ "company": "Campioni",
+ "first_name": "Renzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Campioni movimenta prodotti liquidi in Italia e all’estero combinando strada, treno e nave e ha sede a Patrica. Qui trova come lavoriamo e cosa potremmo fare per Campioni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Campioni.",
+ "evidence": [
+  {
+   "claim": "Campioni movimenta prodotti liquidi in Italia e all’estero combinando strada, treno e nave e ha sede a Patrica.",
+   "url": "https://campioni.com/",
+   "quote": "La nostra specializzazione è nella movimentazione multimodale (strada + treno + nave) di prodotti liquidi in ambito nazionale ed internazionale || Via Ferruccia, 14 03010 Patrica FR - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

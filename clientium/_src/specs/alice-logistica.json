@@ -1,0 +1,28 @@
+{
+ "slug": "alice-logistica",
+ "company": "Alice Logistica",
+ "first_name": "Krizia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alice Logistica gestisce trasporto, magazzino, ordini in entrata e in uscita e scorte per aziende di abbigliamento, cosmetici, merchandising ed elettronica. Qui trova come lavoriamo e cosa potremmo fare per Alice Logistica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alice Logistica.",
+ "evidence": [
+  {
+   "claim": "Alice Logistica gestisce trasporto, magazzino, ordini in entrata e in uscita e scorte per aziende di abbigliamento, cosmetici, merchandising ed elettronica.",
+   "url": "https://alicelogistica.it/servizi/",
+   "quote": "Tra i nostri servizi chiave, offriamo: trasporti & magazzini terziarizzati gestione certificata di ordini in entrata e in uscita pianificazione del fabbisogno, gestione delle scorte || Abbigliamento Cosmetici Merchandising Elettronica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

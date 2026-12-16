@@ -1,0 +1,28 @@
+{
+ "slug": "dafarra-seves",
+ "company": "Dafarra & Seves",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dafarra & Seves segue imbarco, sbarco, movimentazione e sdoganamento dei container e ha filiali nei principali porti italiani. Qui trova come lavoriamo e cosa potremmo fare per Dafarra & Seves.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dafarra & Seves.",
+ "evidence": [
+  {
+   "claim": "Dafarra & Seves segue imbarco, sbarco, movimentazione e sdoganamento dei container e ha filiali nei principali porti italiani.",
+   "url": "https://dafarra.com/services/ocean/",
+   "quote": "Every aspect of maritime transport is carefully managed and monitored to ensure maximum accuracy . From container boarding and disembarkation to handling, from customs clearance procedures to transit phases, we take care of the most meticulous details, || our presence is in all the main Italian ports thanks to our branches"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

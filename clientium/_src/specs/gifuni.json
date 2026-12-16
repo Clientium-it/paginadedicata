@@ -1,0 +1,28 @@
+{
+ "slug": "gifuni",
+ "company": "Gifuni",
+ "first_name": "Salvatore",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gifuni ha sede a Sant’Anastasia e organizza ogni giorno trasporti su strada per aziende e privati in Campania, in Italia e in Europa. Qui trova come lavoriamo e cosa potremmo fare per Gifuni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gifuni.",
+ "evidence": [
+  {
+   "claim": "Gifuni ha sede a Sant’Anastasia e organizza ogni giorno trasporti su strada per aziende e privati in Campania, in Italia e in Europa.",
+   "url": "https://www.gifuni.it/chi-siamo/",
+   "quote": "Viaggi brevi in Campania, tratte nazionali, rotte europee: ogni giorno organizziamo trasporti su strada per aziende e privati. || Sede Via Pomigliano, 65 80048 Sant'Anastasia (NA) || ogni giorno organizziamo trasporti su strada per aziende e privati."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}
