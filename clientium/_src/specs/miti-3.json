@@ -1,0 +1,28 @@
+{
+ "slug": "miti-3",
+ "company": "MiTi",
+ "first_name": "Angela",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MiTi distribuisce farmaci e prodotti per la cura della persona in tutta Italia e ha la sede operativa a Piovene Rocchette. Qui trova come lavoriamo e cosa potremmo fare per MiTi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MiTi.",
+ "evidence": [
+  {
+   "claim": "MiTi distribuisce farmaci e prodotti per la cura della persona in tutta Italia e ha la sede operativa a Piovene Rocchette.",
+   "url": "https://www.mitigd.com/",
+   "quote": "MiTi è specializzata nella distribuzione e commercializzazione di prodotti per la cura della persona e di farmaci La distribuzione è capillare su tutto il territorio nazionale || SEDE OPERATIVA MiTi SpA Via Thiene, 104 36013 Piovene Rocchette (VI) (+)39 0445 581582 info@mitigd.com SEDE LEGALE Corso Italia, 22 20122 Milano (MI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

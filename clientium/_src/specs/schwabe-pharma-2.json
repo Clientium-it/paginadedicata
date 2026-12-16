@@ -1,0 +1,28 @@
+{
+ "slug": "schwabe-pharma-2",
+ "company": "Schwabe Pharma",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Schwabe Pharma ha sede a Verona e offre farmaci vegetali, dispositivi medici, prodotti omeopatici, integratori alimentari e cosmetici. Qui trova come lavoriamo e cosa potremmo fare per Schwabe Pharma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Schwabe Pharma.",
+ "evidence": [
+  {
+   "claim": "Schwabe Pharma ha sede a Verona e offre farmaci vegetali, dispositivi medici, prodotti omeopatici, integratori alimentari e cosmetici.",
+   "url": "https://www.schwabe.it/chi-siamo/",
+   "quote": "quali farmaci vegetali, dispositivi medici, omeopatici, integratori alimentari e cosmetici. || Schwabe Pharma Italia Srl Piazzale Europa, 12 - 37135 Verona (VR)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

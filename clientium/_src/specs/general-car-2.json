@@ -1,0 +1,28 @@
+{
+ "slug": "general-car-2",
+ "company": "General Car",
+ "first_name": "Adriano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "General Car noleggia e vende carrelli elevatori e macchine per movimento terra dal 2000 e ha sedi a Besnate, Cassano Magnago e Legnano. Qui trova come lavoriamo e cosa potremmo fare per General Car.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per General Car.",
+ "evidence": [
+  {
+   "claim": "General Car noleggia e vende carrelli elevatori e macchine per movimento terra dal 2000 e ha sedi a Besnate, Cassano Magnago e Legnano.",
+   "url": "https://www.generalcar.eu/la-nostra-storia/",
+   "quote": "Nell’anno 2000 viene inaugurata l’attuale sede situata a Besnate (VA) dando inizio alla nuova attività di noleggio e vendita di Carrelli Elevatori e Movimento Terra. || SEDE BESNATE Via Gallarate, 50 21010 – Besnate (VA) TEL: +39 0331 275700 SEDE CASSANO MAGNAGO Via Carabelli, 20 21012 – Cassano Magnago (VA) TEL: +39 0331 253226 SEDE LEGNANO Via Prealpi, 2 20025 – Legnano (MI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

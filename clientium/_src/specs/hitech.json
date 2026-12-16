@@ -1,0 +1,28 @@
+{
+ "slug": "hitech",
+ "company": "Hitech",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Hitech ha sede a Roma e fornisce software specializzati per la sicurezza e la gestione dei dati e per i processi operativi e produttivi. Qui trova come lavoriamo e cosa potremmo fare per Hitech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Hitech.",
+ "evidence": [
+  {
+   "claim": "Hitech ha sede a Roma e fornisce software specializzati per la sicurezza e la gestione dei dati e per i processi operativi e produttivi.",
+   "url": "https://www.htdi.it/",
+   "quote": "Forniamo Soluzioni Software Verticali per la Sicurezza e la Gestione dei Dati e per la Gestione di Processi Operativi e Produttivi. || Via Tempio del Cielo, 3 ​ ​00144 Roma (RM)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

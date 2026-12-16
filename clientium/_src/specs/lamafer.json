@@ -1,0 +1,28 @@
+{
+ "slug": "lamafer",
+ "company": "Lamafer",
+ "first_name": "Giancarlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lamafer acquista rottami ferrosi e non ferrosi, ha centri di raccolta in via Keplero e via Agruzzo e vende il materiale lavorato ad acciaierie e fonderie. Qui trova come lavoriamo e cosa potremmo fare per Lamafer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lamafer.",
+ "evidence": [
+  {
+   "claim": "Lamafer acquista rottami ferrosi e non ferrosi, ha centri di raccolta in via Keplero e via Agruzzo e vende il materiale lavorato ad acciaierie e fonderie.",
+   "url": "https://lamafer.com/",
+   "quote": "Acquista rottami ferrosi e non ferrosi provenienti da scarti industriali, attività artigianali e raccolte differenziate. || Centri di raccolta VIA KEPLERO VIA AGRUZZO || I materiali trasformati vengono commercializzati verso acciaierie e fonderie qualificate, che li utilizzano come materie prime secondarie nei propri processi produttivi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

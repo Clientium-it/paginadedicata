@@ -1,0 +1,28 @@
+{
+ "slug": "vaporusa",
+ "company": "Vaporusa",
+ "first_name": "Elisa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vaporusa vende materiale industriale per impianti sanitari, di riscaldamento e climatizzazione e ha punti vendita e showroom di arredo bagno nel Centro e Nord Italia. Qui trova come lavoriamo e cosa potremmo fare per Vaporusa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vaporusa.",
+ "evidence": [
+  {
+   "claim": "Vaporusa vende materiale industriale per impianti sanitari, di riscaldamento e climatizzazione e ha punti vendita e showroom di arredo bagno nel Centro e Nord Italia.",
+   "url": "https://www.comini.eu/vaporusa",
+   "quote": "Vendiamo materiale industriale per impianti sanitari, di riscaldamento e climatizzazione || conta ben 9 Società, 71 punti vendita, 26 showroom arredo bagno dislocati in 11 Regioni del centro-nord Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

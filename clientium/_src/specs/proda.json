@@ -1,0 +1,28 @@
+{
+ "slug": "proda",
+ "company": "Proda",
+ "first_name": "Ercole",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Proda seleziona prodotti da tutto il mondo e li distribuisce in Italia a grossisti, ristorazione collettiva, grande distribuzione e industrie, con consegne giornaliere. Qui trova come lavoriamo e cosa potremmo fare per Proda.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Proda.",
+ "evidence": [
+  {
+   "claim": "Proda seleziona prodotti da tutto il mondo e li distribuisce in Italia a grossisti, ristorazione collettiva, grande distribuzione e industrie, con consegne giornaliere.",
+   "url": "https://www.proda.it/servizi/",
+   "quote": "Proda Spa seleziona i migliori prodotti provenienti da ogni parte del mondo e li distribuisce in tutta Italia || Piattaforme distributive in Piemonte, Lombardia, Emilia Romagna, Veneto e Lazio con consegne giornaliere || Clienti Grossisti Ristorazione Collettiva G.D.O. Industrie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

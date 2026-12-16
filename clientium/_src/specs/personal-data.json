@@ -1,0 +1,28 @@
+{
+ "slug": "personal-data",
+ "company": "Personal Data",
+ "first_name": "Giuliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Personal Data nasce a Brescia nel 1981, ha una sede a Vicenza e offre soluzioni su misura per gestione, virtualizzazione e continuità dei sistemi IT. Qui trova come lavoriamo e cosa potremmo fare per Personal Data.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Personal Data.",
+ "evidence": [
+  {
+   "claim": "Personal Data nasce a Brescia nel 1981, ha una sede a Vicenza e offre soluzioni su misura per gestione, virtualizzazione e continuità dei sistemi IT.",
+   "url": "https://personaldata.it/chi-siamo/",
+   "quote": "Nati nel 1981 a Brescia con una specializzazione in soluzioni infrastrutturali personalizzate per la gestione, virtualizzazione e business continuity dei sistemi IT || Sede Principale: Via Orzinuovi, 20 - 25125 Brescia Magazzino: Via Orzinuovi, 53/B - 25125 Brescia Sede Area Nord-Est: Vicenza"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}
