@@ -152,6 +152,9 @@ html.phone .ph.ph0 span{font-size:58px}
 .dot{display:inline-block;width:.42em;height:.42em;border-radius:50%;background:#ec008c;margin-left:.08em}
 .priv{font-size:13.5px;color:var(--mute);text-decoration:underline}
 html.phone .priv{font-size:12px}
+.talk .who{display:flex;align-items:center;gap:14px}
+.talk .who .av{flex:0 0 80px;width:80px;height:80px;border-radius:50%;object-fit:cover;object-position:50% 40%}
+html.phone .talk .who .av{flex-basis:72px;width:72px;height:72px}
 </style>
 </head>
 <body>
@@ -215,12 +218,11 @@ html.phone .priv{font-size:12px}
 
 <section data-i="5" aria-label="Let's talk"><div class="s talk">
   <div class="l">
-    <div class="pic"><img src="../assets/giusi-cobuzzi.webp" alt="Giusi Cobuzzi"></div>
     <div class="in">
       <img class="logo" src="../assets/zakeke-logo.png" alt="Zakeke">
       <h2>Let's talk about Minto</h2>
       <p class="alt">Rather than a slide deck, a short call where we show how it works on a product similar to yours, along with the dashboard you'd use to run it yourselves.</p>
-      <div class="who"><b>Giusi Cobuzzi</b><span>Head of Sales &amp; Partnerships EMEA, Zakeke</span></div>
+      <div class="who"><img class="av" src="../assets/giusi-cobuzzi.webp" alt="Giusi Cobuzzi" width="80" height="80"><div><b>Giusi Cobuzzi</b><span>Head of Sales &amp; Partnerships EMEA, Zakeke</span></div></div>
       <p class="site">zakeke.com</p>
     </div>
   </div>
