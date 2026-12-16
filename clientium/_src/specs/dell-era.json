@@ -1,0 +1,28 @@
+{
+ "slug": "dell-era",
+ "company": "Dell'Era",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dell’Era produce viteria stampata in serie e nel 1962 ha aperto uno stabilimento a Valmadrera, dove ha sede oggi. Qui trova come lavoriamo e cosa potremmo fare per Dell'Era.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dell'Era.",
+ "evidence": [
+  {
+   "claim": "Dell’Era produce viteria stampata in serie e nel 1962 ha aperto uno stabilimento a Valmadrera, dove ha sede oggi.",
+   "url": "https://delleraviterie.com/it/profilo",
+   "quote": "e contemporaneamente si incrementa la produzione in serie di viteria stampata || Nel 1962 la ditta apre un nuovo stabilimento a Valmadrera , luogo dell’attuale sede."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

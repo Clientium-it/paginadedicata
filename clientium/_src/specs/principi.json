@@ -1,0 +1,28 @@
+{
+ "slug": "principi",
+ "company": "Principi",
+ "first_name": "Ottorino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Principi ha sede a Borgone Susa e costruisce dal 1970 macchine e componenti metallici conto terzi, dal medicale all’aerospaziale. Qui trova come lavoriamo e cosa potremmo fare per Principi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Principi.",
+ "evidence": [
+  {
+   "claim": "Principi ha sede a Borgone Susa e costruisce dal 1970 macchine e componenti metallici conto terzi, dal medicale all’aerospaziale.",
+   "url": "https://www.principi-srl.it/",
+   "quote": "Dal 1970, l’azienda si occupa generalmente della costruzione di macchine e/o componenti metallici per conto terzi, spaziando in diversi ambiti, dal medicale all’ aerospaziale || Via A. Abegg, 45, Borgone Susa TO || spaziando in diversi ambiti, dal medicale all’ aerospaziale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

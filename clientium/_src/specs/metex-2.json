@@ -1,0 +1,28 @@
+{
+ "slug": "metex-2",
+ "company": "Metex",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Metex realizza semilavorati e prodotti finiti in acciaio inox a partire da lamiera, tubo o assiemi di entrambi. Qui trova come lavoriamo e cosa potremmo fare per Metex.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Metex.",
+ "evidence": [
+  {
+   "claim": "Metex realizza semilavorati e prodotti finiti in acciaio inox a partire da lamiera, tubo o assiemi di entrambi.",
+   "url": "https://metex.it/",
+   "quote": "Realizziamo semilavorati e prodotti finiti in acciaio inox, costruiti con lamiera, tubo o assiemi di entrambi fornendo diverse lavorazioni."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

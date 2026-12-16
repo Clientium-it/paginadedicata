@@ -1,0 +1,28 @@
+{
+ "slug": "povelato",
+ "company": "Povelato",
+ "first_name": "Damiano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Povelato ha sede a Spinea e produce e vende lame da mulino per macinare gli scarti della lavorazione della plastica. Qui trova come lavoriamo e cosa potremmo fare per Povelato.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Povelato.",
+ "evidence": [
+  {
+   "claim": "Povelato ha sede a Spinea e produce e vende lame da mulino per macinare gli scarti della lavorazione della plastica.",
+   "url": "https://www.povelato.it/",
+   "quote": "Oggi per Povelato la costruzione e vendita di lame da mulino rappresenta il core business dell’azienda; queste lame vengono utilizzate nei processi di macinazione degli scarti di produzione provenienti dalla lavorazione della plastica || Via delle Macchine, 17, Spinea VE || Questi utensili sono destinati a svariati settori: dall’industria siderurgica a quella aeronautica, dal settore automotive a quello energetico."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

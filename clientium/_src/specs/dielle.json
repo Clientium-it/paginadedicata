@@ -1,0 +1,28 @@
+{
+ "slug": "dielle",
+ "company": "Dielle",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dielle ha uffici e stabilimenti a Cisterna di Latina e sviluppa soluzioni per riscaldamento, raffrescamento e produzione di acqua calda sanitaria. Qui trova come lavoriamo e cosa potremmo fare per Dielle.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dielle.",
+ "evidence": [
+  {
+   "claim": "Dielle ha uffici e stabilimenti a Cisterna di Latina e sviluppa soluzioni per riscaldamento, raffrescamento e produzione di acqua calda sanitaria.",
+   "url": "https://www.diellespa.it/azienda/",
+   "quote": "abbiamo messo a punto alcune tra le più innovative ed efficaci soluzioni ecologiche per il riscaldamento, il raffrescamento e la produzione di acqua calda sanitaria. || Uffici e Stabilimenti: Via Grotte di Nottola, sn 04012 Cisterna di Latina (LT) – Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

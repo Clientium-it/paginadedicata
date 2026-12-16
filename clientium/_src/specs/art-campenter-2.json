@@ -1,0 +1,28 @@
+{
+ "slug": "art-campenter-2",
+ "company": "Art Campenter",
+ "first_name": "Oriano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Art Campenter produce carpenteria lavorata a macchina utensile e componenti per macchine di sollevamento, con sede principale a Rocca San Casciano. Qui trova come lavoriamo e cosa potremmo fare per Art Campenter.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Art Campenter.",
+ "evidence": [
+  {
+   "claim": "Art Campenter produce carpenteria lavorata a macchina utensile e componenti per macchine di sollevamento, con sede principale a Rocca San Casciano.",
+   "url": "https://artcampenter.com/",
+   "quote": "Art Campenter si occupa di produzione di carpenteria meccanica lavorata di macchina utensile, componenti di macchine per sollevamento, telai, basamenti, torrette girevoli, bracci telescopici || nella sede principale di Rocca San Casciano (1000 + 2000 mq di coperto + 4000 piazzale)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}

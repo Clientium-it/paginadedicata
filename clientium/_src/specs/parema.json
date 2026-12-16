@@ -1,0 +1,28 @@
+{
+ "slug": "parema",
+ "company": "Parema",
+ "first_name": "Paola",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Parema progetta e realizza componenti per la nautica a Ponte San Marco, nel comune di Calcinato. Qui trova come lavoriamo e cosa potremmo fare per Parema.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Parema.",
+ "evidence": [
+  {
+   "claim": "Parema progetta e realizza componenti per la nautica a Ponte San Marco, nel comune di Calcinato.",
+   "url": "https://www.parema.it/",
+   "quote": "Siamo un partner responsabile per la progettazione e la realizzazione di componenti per la nautica || Via Cavicchione di Sopra 84/86 loc. Ponte San Marco 25011 Calcinato (BS) - Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q3_clean.json)"
+}
