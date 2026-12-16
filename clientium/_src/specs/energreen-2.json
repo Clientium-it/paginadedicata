@@ -1,0 +1,28 @@
+{
+ "slug": "energreen-2",
+ "company": "Energreen",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Energreen ha sede a Poiana Maggiore e offre 4 portattrezzi radiocomandati e 5 macchine semoventi idrostatiche per agricoltura, bonifica e manutenzione stradale. Qui trova come lavoriamo e cosa potremmo fare per Energreen.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Energreen.",
+ "evidence": [
+  {
+   "claim": "Energreen ha sede a Poiana Maggiore e offre 4 portattrezzi radiocomandati e 5 macchine semoventi idrostatiche per agricoltura, bonifica e manutenzione stradale.",
+   "url": "https://www.energreen.it/",
+   "quote": "composta da 4 macchine porta attrezzi radiocomandate, 5 macchine semoventi idrostatiche || Energreen S.P.A. Via Sabbioni, 16 – 36026 Poiana Maggiore VI – ITALY || l’agricoltura, le attività di bonifica, la manutenzione stradale e ferroviaria, la viabilità invernale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

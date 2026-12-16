@@ -1,0 +1,28 @@
+{
+ "slug": "elca",
+ "company": "ELCA",
+ "first_name": "Erminio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ELCA è nata nel 1962 per l’automazione industriale e a Brescia progetta e produce convertitori di corrente per galvanica, anodizzazione ed elettrocolorazione dell’alluminio. Qui trova come lavoriamo e cosa potremmo fare per ELCA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ELCA.",
+ "evidence": [
+  {
+   "claim": "ELCA è nata nel 1962 per l’automazione industriale e a Brescia progetta e produce convertitori di corrente per galvanica, anodizzazione ed elettrocolorazione dell’alluminio.",
+   "url": "https://www.elcasrl.com/",
+   "quote": "Born in 1962 to design and manufacture electrical and electronic equipment for industrial automation, ELCA has progressively concentrated its activity on current converters design and manufacture; in particular for plating, anodizing, aluminium electrocolouring and coating (cataphoanaphoresis). || ELCA SRL 25131 BRESCIA - ITALY - VIA DEL MELLA, 11/V"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

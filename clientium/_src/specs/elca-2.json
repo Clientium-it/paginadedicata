@@ -1,0 +1,28 @@
+{
+ "slug": "elca-2",
+ "company": "ELCA",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ELCA progetta e realizza in Italia dal 1991 radiocomandi su misura per macchine agricole e forestali. Qui trova come lavoriamo e cosa potremmo fare per ELCA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ELCA.",
+ "evidence": [
+  {
+   "claim": "ELCA progetta e realizza in Italia dal 1991 radiocomandi su misura per macchine agricole e forestali.",
+   "url": "https://www.elcaradio.com/it/",
+   "quote": "Dal 1991 ELCA progetta e realizza in Italia radiocomandi sviluppati su misura per rispondere a diverse esigenze applicative. || Via del Commercio, 7/b 36065 Mussolente (VI) || Macchine agricole MACCHINE AGRICOLE, POMPE ENOLOGICHE, IRRIGATORI, CARRI BESTIAME E ATTREZZATURE... Macchine forestali VERRICELLI FORESTALI, MACCHINE PER LA RACCOLTA DEL LEGNO, TELEFERICHE, TAGLIAER-BA, ESBOSCATRICI..."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

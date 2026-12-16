@@ -1,0 +1,28 @@
+{
+ "slug": "moretti-2",
+ "company": "Moretti",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Moretti produce stufe e camini dal 1960 per il mercato internazionale e svolge l’intero ciclo produttivo in provincia di Ascoli Piceno. Qui trova come lavoriamo e cosa potremmo fare per Moretti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Moretti.",
+ "evidence": [
+  {
+   "claim": "Moretti produce stufe e camini dal 1960 per il mercato internazionale e svolge l’intero ciclo produttivo in provincia di Ascoli Piceno.",
+   "url": "https://morettidesign.it/atelier/",
+   "quote": "Dal 1960 l’ azienda Moretti è presente nel panorama internazionale, dove è emblema del Made in Italy nel campo della produzione di stufe e camini. || Tutto il ciclo produttivo avviene, da sempre, esclusivamente nel QUARTIER GENERALE in provincia di Ascoli Piceno."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}

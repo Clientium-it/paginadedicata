@@ -1,0 +1,28 @@
+{
+ "slug": "faeber-2",
+ "company": "Faeber",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Faeber progetta e realizza dal 1962 sistemi di illuminazione per strade, gallerie e impianti sportivi e ha una sede di 20.000 metri quadrati a Uboldo. Qui trova come lavoriamo e cosa potremmo fare per Faeber.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Faeber.",
+ "evidence": [
+  {
+   "claim": "Faeber progetta e realizza dal 1962 sistemi di illuminazione per strade, gallerie e impianti sportivi e ha una sede di 20.000 metri quadrati a Uboldo.",
+   "url": "https://faeber.com/azienda/",
+   "quote": "Progettiamo e realizziamo sistemi di illuminazione dal 1962 con soluzioni innovative e personalizzate per infrastrutture stradali, urbane, gallerie, impianti sportivi, valorizzazione del patrimonio culturale e impianti industriali e strategici. || La nostra sede situata a Uboldo (Varese) occupa un'area di 20.000 mq || per infrastrutture stradali, urbane, gallerie, impianti sportivi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}
