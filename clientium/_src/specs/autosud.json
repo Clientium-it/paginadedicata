@@ -1,0 +1,28 @@
+{
+ "slug": "autosud",
+ "company": "Autosud",
+ "first_name": "Jose",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Autosud è concessionaria Opel dal 1981 nel sud milanese, con sedi a Peschiera Borromeo e Melegnano, e serve anche aziende con grandi flotte. Qui trova come lavoriamo e cosa potremmo fare per Autosud.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Autosud.",
+ "evidence": [
+  {
+   "claim": "Autosud è concessionaria Opel dal 1981 nel sud milanese, con sedi a Peschiera Borromeo e Melegnano, e serve anche aziende con grandi flotte.",
+   "url": "https://www.autosudmilano.com/chi-siamo/",
+   "quote": "Siamo presenti dal 1981 come concessionaria Opel per la zona sud e dell’hinterland milanese || una delle sedi della nostra concessionaria autorizzata Opel a Peschiera Borromeo o Melegnano || grosse Aziende con parco auto di considerevoli dimensioni, noleggiatori specializzati e taxisti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

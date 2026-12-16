@@ -1,0 +1,28 @@
+{
+ "slug": "santucci-3",
+ "company": "Santucci",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fratelli Santucci opera dal 1967 come officina per veicoli industriali, assiste rimorchi e semirimorchi, interviene 24 ore su 24 e fa revisioni a Stagno. Qui trova come lavoriamo e cosa potremmo fare per Santucci.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Santucci.",
+ "evidence": [
+  {
+   "claim": "Fratelli Santucci opera dal 1967 come officina per veicoli industriali, assiste rimorchi e semirimorchi, interviene 24 ore su 24 e fa revisioni a Stagno.",
+   "url": "https://www.fratellisantucci.it/dove-siamo.htm",
+   "quote": "è officina meccanica veicoli industriali dal 1967, prima con FIAT-LANCIA, poi con IVECO. Certificata ISO 9001:2015, è centro tecnico per rimorchi e semirimorchi di varie tipologie, offre il servizio di intervento 24H || Le revisioni verranno effettuate nella nostra nuova struttura di STAGNO (LI), VIA STATALE ARNACCIO 77/B. || Le Aziende e i privati in possesso di veicoli sopra i 35 q.li"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

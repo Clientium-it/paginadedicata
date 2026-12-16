@@ -1,0 +1,28 @@
+{
+ "slug": "troiani",
+ "company": "Troiani",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Troiani distribuisce in Italia dal 2012 minibus, midibus e scuolabus da 9 a 40 posti su telai Mercedes e Iveco dal magazzino di Terni. Qui trova come lavoriamo e cosa potremmo fare per Troiani.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Troiani.",
+ "evidence": [
+  {
+   "claim": "Troiani distribuisce in Italia dal 2012 minibus, midibus e scuolabus da 9 a 40 posti su telai Mercedes e Iveco dal magazzino di Terni.",
+   "url": "https://troianibus.eu/troiani-srl",
+   "quote": "Dal 2012 la Troiani S.r.l. è distributore ufficiale per l’Italia di case costruttrici di Minibus , Midibus e Scuolabus con telaio Mercedes e Iveco , coprendo il segmento che va dai 9 ai 40 posti. || La distribuzione avviene attraverso il magazzino centrale sito in Terni"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "bottari-4",
+ "company": "Bottari",
+ "first_name": "Guido",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bottari distribuisce accessori per auto, moto, bici e veicoli commerciali a punti vendita in Italia e in più di 60 paesi nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Bottari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bottari.",
+ "evidence": [
+  {
+   "claim": "Bottari distribuisce accessori per auto, moto, bici e veicoli commerciali a punti vendita in Italia e in più di 60 paesi nel mondo.",
+   "url": "https://www.bottarishop.it/it/content/4-azienda",
+   "quote": "la Bottari spa è attualmente uno dei principali rivenditori e distributori di accessori auto, moto, bici e veicoli commerciali in Italia e nel mondo. || distribuiti nei punti vendita più esigenti, in Italia e in più di 60 paesi nel mondo. || è in grado di soddisfare le richieste degli utenti, privati e business che desiderino rifornirsi di articoli per la cura , la sicurezza e la manutenzione di veicoli."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}

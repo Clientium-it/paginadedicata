@@ -1,0 +1,28 @@
+{
+ "slug": "sagam-2",
+ "company": "Sagam",
+ "first_name": "Augusto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sagam vende e assiste Audi e Volkswagen a Milano, propone leasing alle aziende e ha consegnato oltre 200.000 auto in cinquant’anni. Qui trova come lavoriamo e cosa potremmo fare per Sagam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sagam.",
+ "evidence": [
+  {
+   "claim": "Sagam vende e assiste Audi e Volkswagen a Milano, propone leasing alle aziende e ha consegnato oltre 200.000 auto in cinquant’anni.",
+   "url": "https://www.sagam.it/chi-siamo/",
+   "quote": "In cinquant’anni abbiamo consegnato oltre 200.000 autovetture e servito oltre 300.000 persone diventando un punto di riferimento storico per i clienti dei prodotti Audi || VIALE FULVIO TESTI vendita assistenza audi e volkswagen ricambi Viale Fulvio Testi, 260, 20126 Milano (MI) || Noleggio per Privati Noleggio PIVA Leasing Service Sagam per le aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q6_clean.json)"
+}
