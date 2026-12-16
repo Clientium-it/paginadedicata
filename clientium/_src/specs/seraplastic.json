@@ -1,0 +1,28 @@
+{
+ "slug": "seraplastic",
+ "company": "Seraplastic",
+ "first_name": "Danilo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Seraplastic produce e vende sistemi oscuranti, filtranti e termoisolanti per il settore dei serramenti in Italia e ha 3 poli produttivi. Qui trova come lavoriamo e cosa potremmo fare per Seraplastic.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Seraplastic.",
+ "evidence": [
+  {
+   "claim": "Seraplastic produce e vende sistemi oscuranti, filtranti e termoisolanti per il settore dei serramenti in Italia e ha 3 poli produttivi.",
+   "url": "https://www.seraplastic.it/azienda/chi-siamo/",
+   "quote": "nella produzione e vendita di sistemi oscuranti, filtranti e termoisolanti per il settore serramentistico in Italia. || Ad oggi possiamo contare su 3 poli produttivi strategici || Nasce Serbloc, la nuova realtà di Seraplastic e Citea dedicata alla gestione integrata del vano finestra, al fianco di progettisti e imprese edili in ogni fase del processo progettuale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clbg_q0_clean.json)"
+}

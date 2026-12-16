@@ -1,0 +1,28 @@
+{
+ "slug": "vitrum-2",
+ "company": "Vitrum",
+ "first_name": "Lucia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vitrum è la fiera internazionale delle tecnologie di lavorazione del vetro per produttori e trasformatori del settore, con sede a Cinisello Balsamo. Qui trova come lavoriamo e cosa potremmo fare per Vitrum.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vitrum.",
+ "evidence": [
+  {
+   "claim": "Vitrum è la fiera internazionale delle tecnologie di lavorazione del vetro per produttori e trasformatori del settore, con sede a Cinisello Balsamo.",
+   "url": "https://vitrumexpo.com/about-vitrum/",
+   "quote": "VITRUM is the international trade show dedicated to glass processing technologies and processes || Headquarter: Viale Fulvio Testi, 128 20092, Cinisello Balsamo (MI) || Glass manufacturers and processors"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clbg_q0_clean.json)"
+}

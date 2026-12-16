@@ -1,0 +1,28 @@
+{
+ "slug": "arcadia",
+ "company": "Arcadia",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arcadia ha sede a Conegliano e con il software ADA collega fabbrica, punto vendita e consumatore finale, automatizzando i programmi per macchine a controllo numerico. Qui trova come lavoriamo e cosa potremmo fare per Arcadia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Arcadia.",
+ "evidence": [
+  {
+   "claim": "Arcadia ha sede a Conegliano e con il software ADA collega fabbrica, punto vendita e consumatore finale, automatizzando i programmi per macchine a controllo numerico.",
+   "url": "https://www.arcadiasrl.com/it/",
+   "quote": "Il cuore di questa evoluzione è ADA, un ecosistema software modulare e cloud-based concepito per connettere in modo fluido la fabbrica, il punto vendita e il consumatore finale. || ARCADIA SRL VIA D. MANIN, 64 31015 CONEGLIANO TV || ottimizzando le attività dei produttori tramite l’integrazione con gli ERP aziendali e l’automazione dei programmi per macchine a controllo numerico, semplificando al contempo il lavoro dei rivenditori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clbg_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "vetreco",
+ "company": "Vetreco",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vetreco recupera a Supino il vetro della raccolta differenziata di circa 700 comuni e rifornisce stabilimenti vetrari del Centro e Sud Italia. Qui trova come lavoriamo e cosa potremmo fare per Vetreco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vetreco.",
+ "evidence": [
+  {
+   "claim": "Vetreco recupera a Supino il vetro della raccolta differenziata di circa 700 comuni e rifornisce stabilimenti vetrari del Centro e Sud Italia.",
+   "url": "https://vetreco.it/chi-siamo/",
+   "quote": "riceve e recupera il materiale proveniente dalla raccolta differenziata del vetro di circa 700 comuni || Lo stabilimento Vetreco di Supino, in provincia di Frosinone || dagli stabilimenti delle tre multinazionali che hanno originato Vetreco, ma anche ad altri stabilimenti vetrari siti nel centro-sud Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clbg_q0_clean.json)"
+}
