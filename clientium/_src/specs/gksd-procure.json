@@ -1,0 +1,28 @@
+{
+ "slug": "gksd-procure",
+ "company": "GKSD ProCure",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GKSD ProCure ha sede a Milano e dal 2022 affianca strutture sanitarie in Italia e all’estero. Qui trova come lavoriamo e cosa potremmo fare per GKSD ProCure.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GKSD ProCure.",
+ "evidence": [
+  {
+   "claim": "GKSD ProCure ha sede a Milano e dal 2022 affianca strutture sanitarie in Italia e all’estero.",
+   "url": "https://gksdprocure.com/",
+   "quote": "GKSD ProCure is a GKSD Investment Holding Group company and has been operating since 2022 to support healthcare facilities both nationally and internationally. || Via Senato, 12 - 20121 Milan (Italy)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "aneco",
+ "company": "Aneco",
+ "first_name": "Samantha",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Aneco smaltisce rifiuti sanitari per ospedali, ASL e case di riposo e ha impianti in via Darwin e via Mercalli a Settimo Milanese. Qui trova come lavoriamo e cosa potremmo fare per Aneco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Aneco.",
+ "evidence": [
+  {
+   "claim": "Aneco smaltisce rifiuti sanitari per ospedali, ASL e case di riposo e ha impianti in via Darwin e via Mercalli a Settimo Milanese.",
+   "url": "https://www.anecorifiuti.it/settori/",
+   "quote": "Forniamo soluzioni avanzate per lo smaltimento dei rifiuti sanitari, garantendo la massima sicurezza e conformità alle normative in vigore. || Sede degli uffici ed impianto Via Darwin, 11 20019 - Settimo Milanese (MI) Sede Legale ed impianto Via Mercalli, 27 20019 - Settimo Milanese (MI) || Ospedali ASL Case di riposo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

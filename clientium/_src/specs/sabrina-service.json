@@ -1,0 +1,28 @@
+{
+ "slug": "sabrina-service",
+ "company": "Sabrina Service",
+ "first_name": "Sabrina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sabrina Service ha sede a Cassino e offre autobus sostitutivi per le Ferrovie dello Stato e trasporto per studenti, aziende ed eventi. Qui trova come lavoriamo e cosa potremmo fare per Sabrina Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sabrina Service.",
+ "evidence": [
+  {
+   "claim": "Sabrina Service ha sede a Cassino e offre autobus sostitutivi per le Ferrovie dello Stato e trasporto per studenti, aziende ed eventi.",
+   "url": "https://www.sabrinaservice.it/servizi-sostitutivi-per-le-ferrovie-dello-stato/",
+   "quote": "Sabrinaservice è un’azienda di trasporti con sede a Cassino, Frosinone, Italia. Offriamo un servizio di autobus sostitutivo per le ferrovie dello stato || Via Sferracavalli, 27 03043 Cassino FR - Italy || Servizio dedicato al trasporto degli studenti, assicurando sicurezza e affidabilità.  Trasporto per Eventi Servizio di autobus per eventi speciali, garantendo organizzazione e puntualità.  Trasporto per Aziende Servizio di autobus per aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

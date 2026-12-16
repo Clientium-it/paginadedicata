@@ -1,0 +1,28 @@
+{
+ "slug": "arco-2",
+ "company": "Arco",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arco dispone di oltre 5.000 metri quadrati di deposito merci e gestisce trasporti internazionali soprattutto verso Germania e Spagna. Qui trova come lavoriamo e cosa potremmo fare per Arco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Arco.",
+ "evidence": [
+  {
+   "claim": "Arco dispone di oltre 5.000 metri quadrati di deposito merci e gestisce trasporti internazionali soprattutto verso Germania e Spagna.",
+   "url": "https://www.coop-arco.it/servizi/",
+   "quote": "La Cooperativa Autotrasportatori dispone di oltre 5.000 mq di spazi destinati a deposito merci per venire incontro alle esigenze di movimentazione ed alla personalizzazione degli abbinamenti dei carichi. || Trasporti internazionali, in particolare Germania e Spagna"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

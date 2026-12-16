@@ -1,0 +1,28 @@
+{
+ "slug": "tradi",
+ "company": "Tradi",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tradi consegna e installa elettrodomestici a domicilio e ha sedi a Carini e nel Catanese. Qui trova come lavoriamo e cosa potremmo fare per Tradi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tradi.",
+ "evidence": [
+  {
+   "claim": "Tradi consegna e installa elettrodomestici a domicilio e ha sedi a Carini e nel Catanese.",
+   "url": "https://tradisrl.it/la-nostra-azienda/",
+   "quote": "Oltre al servizio di consegna a domicilio, offriamo anche servizi di installazione, assicurando che gli elettrodomestici siano installati correttamente e pronti per l’uso. || Strada Statale 113 Est, 38 90044 CARINI (PA) Contrada scagliola S.P. 4/II, 10 Strada da Belpasso per Santa Maria di Licodia, 95032 CATANIA CT"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

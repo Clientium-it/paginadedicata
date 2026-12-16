@@ -1,0 +1,28 @@
+{
+ "slug": "couriex",
+ "company": "CouriEx",
+ "first_name": "Ambra",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CouriEx è nata nel 2004 e si occupa di logistica in Italia e all’estero con una sede a Roma. Qui trova come lavoriamo e cosa potremmo fare per CouriEx.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CouriEx.",
+ "evidence": [
+  {
+   "claim": "CouriEx è nata nel 2004 e si occupa di logistica in Italia e all’estero con una sede a Roma.",
+   "url": "https://www.couriex.it/chi-siamo/",
+   "quote": "La CouriEx srl nasce nel 2004 ed opera nel settore della Logistica sul mercato nazionale ed internazionale. || ROMA Via Sarsina, 176"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

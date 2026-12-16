@@ -1,0 +1,28 @@
+{
+ "slug": "sisea",
+ "company": "Sisea",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sisea ha sede a Sommariva Bosco, raccoglie, trasporta e smaltisce rifiuti speciali pericolosi e non e offre servizi ad aziende, privati ed enti pubblici. Qui trova come lavoriamo e cosa potremmo fare per Sisea.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sisea.",
+ "evidence": [
+  {
+   "claim": "Sisea ha sede a Sommariva Bosco, raccoglie, trasporta e smaltisce rifiuti speciali pericolosi e non e offre servizi ad aziende, privati ed enti pubblici.",
+   "url": "https://siseasrl.com/",
+   "quote": "Sisea svolge servizi di raccolta, trasporto e smaltimento Rifiuti speciali non pericolosi solidi, liquidi e fangosi Rifiuti speciali pericolosi solidi, liquidi e fangosi || Str. Comunale della Maniga 21/23, Sommariva Bosco || Offre servizi per: AZIENDE Servizi ambientali a 360Â° gradi per la gestione di rifiuti pericolosi e non, Due diligence ambientale, demolizioni industriali, consulenza. PRIVATI Spurghi civili, bonifica e risanamento serbatoi gasolio, rimozione amianto. ENTI PUBBLICI"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}
