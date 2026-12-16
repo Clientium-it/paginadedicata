@@ -1,0 +1,28 @@
+{
+ "slug": "pilone",
+ "company": "Pilone",
+ "first_name": "Chiara",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pilone trasforma l’argilla in laterizi da quasi 80 anni e ha sede a Mondovì. Qui trova come lavoriamo e cosa potremmo fare per Pilone.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pilone.",
+ "evidence": [
+  {
+   "claim": "Pilone trasforma l’argilla in laterizi da quasi 80 anni e ha sede a Mondovì.",
+   "url": "https://pilone.it/",
+   "quote": "Ancora oggi, come quasi 80 anni fa, iniziamo dall’argilla per trasformarla in laterizi ad alto contenuto tecnologico. || 12084 Mondovì (Cuneo) Piemonte - Via Vecchia di Pianfei 2b"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "coster-5",
+ "company": "Coster",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coster è nata in Italia nel 1963 e fornisce imballaggi spray e attrezzature per il riempimento di aerosol a clienti in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Coster.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coster.",
+ "evidence": [
+  {
+   "claim": "Coster è nata in Italia nel 1963 e fornisce imballaggi spray e attrezzature per il riempimento di aerosol a clienti in tutto il mondo.",
+   "url": "https://www.coster.com/about-us/",
+   "quote": "Coster Group is a family-owned multinational company founded in Italy in 1963, providing spray packaging solutions and aerosol filling equipment to customers worldwide. The Group employs around 1,700 people || ≈ 1,700 Employees worldwide 26 Plants 16 Countries +1000 Customers worldwide || Explore Components by Market Personal Care Fragrance Household Technical Healthcare Food"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "bvr-2",
+ "company": "BVR",
+ "first_name": "Bram",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BVR realizza bordature e rivestimenti dal 1967 e ha sede dagli anni Settanta nello stabilimento di Lurago d’Erba. Qui trova come lavoriamo e cosa potremmo fare per BVR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BVR.",
+ "evidence": [
+  {
+   "claim": "BVR realizza bordature e rivestimenti dal 1967 e ha sede dagli anni Settanta nello stabilimento di Lurago d’Erba.",
+   "url": "https://www.bvr.it/azienda/",
+   "quote": "Chi siamo - BVR realizza bordature e rivestimenti dal 1967 || Dagli anni ’70 del secolo scorso, BVR ha sede nello stabilimento di Lurago d’Erba, in provincia di Como."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

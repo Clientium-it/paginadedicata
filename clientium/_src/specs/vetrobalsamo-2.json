@@ -1,0 +1,28 @@
+{
+ "slug": "vetrobalsamo-2",
+ "company": "Vetrobalsamo",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vetrobalsamo produce 800.000 bottiglie al giorno e le stiva nei suoi magazzini coperti. Qui trova come lavoriamo e cosa potremmo fare per Vetrobalsamo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vetrobalsamo.",
+ "evidence": [
+  {
+   "claim": "Vetrobalsamo produce 800.000 bottiglie al giorno e le stiva nei suoi magazzini coperti.",
+   "url": "https://www.vetrobalsamo.com/it/content/5-azienda",
+   "quote": "Ad oggi Vetrobalsamo si estende su di una superficie di circa 300.000 metri quadrati, produce 800.000 bottiglie al giorno che vengono stivate nei suoi ampi magazzini coperti ed occupa c.ca 300 addetti || Via Granelli, 115 20099 Sesto San Giovanni (MI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

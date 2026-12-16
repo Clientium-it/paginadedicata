@@ -1,0 +1,28 @@
+{
+ "slug": "alice-ceramica",
+ "company": "Alice Ceramica",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Alice Ceramica propone 16 collezioni per l’arredo bagno in 20 finiture e ha aperto uno showroom monomarca a Milano in Brera. Qui trova come lavoriamo e cosa potremmo fare per Alice Ceramica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Alice Ceramica.",
+ "evidence": [
+  {
+   "claim": "Alice Ceramica propone 16 collezioni per l’arredo bagno in 20 finiture e ha aperto uno showroom monomarca a Milano in Brera.",
+   "url": "https://www.aliceceramica.com/azienda/",
+   "quote": "Con una vasta gamma di 20 finiture e 16 collezioni a catalogo, Alice Ceramica offre soluzioni eleganti per l’arredo bagno . || Alice Ceramica ha aperto il suo showroom monomarca nel cuore di Milano , nel quartiere Brera ."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

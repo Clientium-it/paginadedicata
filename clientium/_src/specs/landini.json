@@ -1,0 +1,28 @@
+{
+ "slug": "landini",
+ "company": "Landini",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Landini concentra la sua attività sulle lastre in fibrocemento e dispone di tre linee produttive. Qui trova come lavoriamo e cosa potremmo fare per Landini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Landini.",
+ "evidence": [
+  {
+   "claim": "Landini concentra la sua attività sulle lastre in fibrocemento e dispone di tre linee produttive.",
+   "url": "https://www.landinispa.com/",
+   "quote": "Il comparto delle lastre in fibrocemento rappresenta il core business dell’azienda e dispone di tre linee produttive con un potenziale di 10.000.000 m/q annui"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

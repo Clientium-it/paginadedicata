@@ -1,0 +1,28 @@
+{
+ "slug": "gresmalt-3",
+ "company": "Gresmalt",
+ "first_name": "Alessandra",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gresmalt produce gres porcellanato per pavimenti e rivestimenti e conta 7 sedi e circa 500 dipendenti. Qui trova come lavoriamo e cosa potremmo fare per Gresmalt.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gresmalt.",
+ "evidence": [
+  {
+   "claim": "Gresmalt produce gres porcellanato per pavimenti e rivestimenti e conta 7 sedi e circa 500 dipendenti.",
+   "url": "https://www.gresmalt.it/il-gruppo/storia/",
+   "quote": "Negli stabilimenti produttivi, il Gruppo Ceramiche Gresmalt produce gres porcellanato per pavimento e rivestimento || con 7 sedi e circa 500 dipendenti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

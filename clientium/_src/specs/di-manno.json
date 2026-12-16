@@ -1,0 +1,28 @@
+{
+ "slug": "di-manno",
+ "company": "Di Manno",
+ "first_name": "Vincenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Di Manno ha sede a Fondi, produce e distribuisce calcestruzzo preconfezionato soprattutto in provincia di Latina e produce manufatti in cemento per il Lazio. Qui trova come lavoriamo e cosa potremmo fare per Di Manno.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Di Manno.",
+ "evidence": [
+  {
+   "claim": "Di Manno ha sede a Fondi, produce e distribuisce calcestruzzo preconfezionato soprattutto in provincia di Latina e produce manufatti in cemento per il Lazio.",
+   "url": "https://www.dimanno.it/chi-siamo/",
+   "quote": "Opera prevalentemente nella provincia di Latina per quanto concerne la produzione e distribuzione del calcestruzzo preconfezionato, nel Lazio per i manufatti in cemento e localmente per la produzione di premiscelati per l’edilizia || Via Rinchiusa, 28 - 04022 Fondi (LT) Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

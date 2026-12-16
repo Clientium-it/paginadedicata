@@ -1,0 +1,28 @@
+{
+ "slug": "bama-2",
+ "company": "Bama",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bama progetta e produce ad Altopascio articoli in plastica per casa, giardino e animali domestici e serve la grande distribuzione e i negozi al dettaglio. Qui trova come lavoriamo e cosa potremmo fare per Bama.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bama.",
+ "evidence": [
+  {
+   "claim": "Bama progetta e produce ad Altopascio articoli in plastica per casa, giardino e animali domestici e serve la grande distribuzione e i negozi al dettaglio.",
+   "url": "https://www.bamagroup.com/",
+   "quote": "Bama progetta e produce articoli in plastica per la casa, il giardinaggio e la cura degli animali domestici. || Realizziamo l’intera gamma dei nostri oggetti di plastica nello stabilimento Bama di Altopascio. || Tra i nostri clienti abbiamo rivenditori GDO e GDS, ma anche punti vendita al dettaglio."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

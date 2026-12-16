@@ -1,0 +1,28 @@
+{
+ "slug": "arte-2",
+ "company": "Arte",
+ "first_name": "Omar",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arte progetta e produce dal 1983 a Corciano contenitori in plastica termoformata destinati soprattutto all’industria alimentare. Qui trova come lavoriamo e cosa potremmo fare per Arte.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Arte.",
+ "evidence": [
+  {
+   "claim": "Arte progetta e produce dal 1983 a Corciano contenitori in plastica termoformata destinati soprattutto all’industria alimentare.",
+   "url": "https://www.artepg.it/company",
+   "quote": "Progetta e produce contenitori di plastica termoformati, fornendo una gamma completa di imballaggi destinati prevalentemente all’industria alimentare, dal 1983. || Via Firenze 45 Loc. Taverne 06073 Corciano (PG) - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

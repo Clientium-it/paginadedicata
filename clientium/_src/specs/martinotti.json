@@ -1,0 +1,28 @@
+{
+ "slug": "martinotti",
+ "company": "Martinotti",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Martinotti ha una sede di 18.000 metri quadrati a Mantova, produce e posa prefabbricati per industria e agricoltura e realizza le opere edili complementari. Qui trova come lavoriamo e cosa potremmo fare per Martinotti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Martinotti.",
+ "evidence": [
+  {
+   "claim": "Martinotti ha una sede di 18.000 metri quadrati a Mantova, produce e posa prefabbricati per industria e agricoltura e realizza le opere edili complementari.",
+   "url": "https://www.martinotti.it/storia/",
+   "quote": "produzione e posa in opera di strutture prefabbricate per l’ ambiente , l’ industria e l’ agricoltura con esecuzione diretta delle opere edili complementari || La sede si trova a Mantova e si sviluppa su un’area di mq 18.000 || L’azienda si rivolge ad una clientela eterogenea in quanto le applicazioni dei prodotti prefabbricati sono molteplici sia in ambito agricolo che industriale e terziario."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}
