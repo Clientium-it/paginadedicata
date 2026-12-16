@@ -188,10 +188,12 @@ html.phone .cover .ph.bk0 .book{width:110px;height:158px;padding:12px 10px 10px 
 .talk .who .av0{flex:0 0 80px;width:80px;height:80px;border-radius:50%;background:var(--vi);color:#fff;font-family:"Lora",serif;font-weight:600;font-size:30px;display:flex;align-items:center;justify-content:center}
 .calph{border:2px dashed var(--line);border-radius:12px;padding:40px;text-align:center;color:var(--mute);font-size:16px}
 .calw{padding:0;align-items:stretch}
-html.phone .calw{padding:16px 18px;align-items:center}
-html.phone .calw #calf{display:none}
-html.phone .cta .bx.ph-only{display:flex}
-html:not(.phone) .cta .bx.ph-only{display:none}
+.cta .bx.ph-only{display:none!important}
+html.phone .calw{padding:0;flex:1;min-height:0;display:flex;align-items:stretch}
+html.phone .calw #calf{display:block;flex:1;width:100%;height:auto;min-height:0}
+html.phone .talk .in{padding:12px 18px;gap:6px}
+html.phone .talk .alt{display:none}
+html.phone .talk .who .av{flex-basis:44px;width:44px;height:44px}
 </style>
 </head>
 <body>
