@@ -1,0 +1,28 @@
+{
+ "slug": "imex",
+ "company": "IMEX",
+ "first_name": "Ali",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMEX è nata nel 1940, si è specializzata nel 1975 nelle aste per cornici e ha uffici e stabilimenti a Lenna. Qui trova come lavoriamo e cosa potremmo fare per IMEX.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMEX.",
+ "evidence": [
+  {
+   "claim": "IMEX è nata nel 1940, si è specializzata nel 1975 nelle aste per cornici e ha uffici e stabilimenti a Lenna.",
+   "url": "https://www.imex.it/azienda/",
+   "quote": "IMEX S.r.l., nata nel 1940 da un’azienda che produceva mobili e serramenti, si è specializzata nel 1975 nel settore delle aste per cornici || Gli uffici e gli stabilimenti produttivi della IMEX sono ubicati a Lenna, in provincia di Bergamo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

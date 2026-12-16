@@ -1,0 +1,28 @@
+{
+ "slug": "cespo",
+ "company": "Cespo",
+ "first_name": "Ciro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cespo produce calzature da donna per marchi del lusso attivi sul mercato internazionale e ha sede operativa ad Arzano. Qui trova come lavoriamo e cosa potremmo fare per Cespo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cespo.",
+ "evidence": [
+  {
+   "claim": "Cespo produce calzature da donna per marchi del lusso attivi sul mercato internazionale e ha sede operativa ad Arzano.",
+   "url": "https://www.calzaturificiocespo.com/",
+   "quote": "si presenta come uno dei principali produttori di calzature da donna dei brand di lusso operanti nel mercato internazionale. || Sede Amministrativa Operativa - Corrispondenza: Corso D'Amato, 100 1° Trav. 80022 Arzano (NA) Tel. 081 7585427 - Tel. 081 5735467 Fax 0817570220 info@calzaturificiocespo.com Sede legale: Via F. Del Carretto, 26 80133 Napoli"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

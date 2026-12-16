@@ -1,0 +1,28 @@
+{
+ "slug": "buccioni",
+ "company": "Buccioni",
+ "first_name": "Raffaello",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Buccioni ha sede a Firenze e produce calzature da donna eleganti e in stile elegante sportivo con tomaie in pelle o tessuto. Qui trova come lavoriamo e cosa potremmo fare per Buccioni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Buccioni.",
+ "evidence": [
+  {
+   "claim": "Buccioni ha sede a Firenze e produce calzature da donna eleganti e in stile elegante sportivo con tomaie in pelle o tessuto.",
+   "url": "https://www.calzaturificiobuccioni.it/",
+   "quote": "Siamo specializzati in calzature da donna eleganti ed eleganti-sportive, con tomaie in pelle o in tessuto. || Sede attuale Via Aretina 403/D 50136 Firenze Â· Italia Dal 2027 Nuovo polo produttivo Antella Â· Bagno a Ripoli"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "novalegno-2",
+ "company": "Novalegno",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Novalegno produce dal 1982 semilavorati in legno giuntato per chi fabbrica porte, finestre, cornici e profili. Qui trova come lavoriamo e cosa potremmo fare per Novalegno.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Novalegno.",
+ "evidence": [
+  {
+   "claim": "Novalegno produce dal 1982 semilavorati in legno giuntato per chi fabbrica porte, finestre, cornici e profili.",
+   "url": "https://novalegno.it/",
+   "quote": "Since 1982 we have been producing semi-finished jointed wood products for the production of doors, picture and profile frames, windows, various uses."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

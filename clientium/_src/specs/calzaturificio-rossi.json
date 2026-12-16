@@ -1,0 +1,28 @@
+{
+ "slug": "calzaturificio-rossi",
+ "company": "Calzaturificio Rossi",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Calzaturificio Rossi ha sede a Montegranaro e propone una collezione di scarpe classiche e sportive da uomo. Qui trova come lavoriamo e cosa potremmo fare per Calzaturificio Rossi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Calzaturificio Rossi.",
+ "evidence": [
+  {
+   "claim": "Calzaturificio Rossi ha sede a Montegranaro e propone una collezione di scarpe classiche e sportive da uomo.",
+   "url": "https://www.rossisrl.it/",
+   "quote": "Calzaturificio Rossi – Collezione calzature uomo scarpe classiche e sportive || Via Dolomiti, snc 63812 Montegranaro (FM)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

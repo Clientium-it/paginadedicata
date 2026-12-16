@@ -1,0 +1,28 @@
+{
+ "slug": "step",
+ "company": "Step",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Step esegue a Parabiago lavorazioni conto terzi per grandi marchi calzaturieri, dalle tomaie alla ricopertura dei tacchi, fino all’assemblaggio e alle lavorazioni laser. Qui trova come lavoriamo e cosa potremmo fare per Step.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Step.",
+ "evidence": [
+  {
+   "claim": "Step esegue a Parabiago lavorazioni conto terzi per grandi marchi calzaturieri, dalle tomaie alla ricopertura dei tacchi, fino all’assemblaggio e alle lavorazioni laser.",
+   "url": "https://www.nextstepcalzature.it/",
+   "quote": "Siamo un'azienda specializzata in lavorazioni conto terzi nel mercato calzaturiero. Il nostro personale qualificato esegue lavorazioni su sottopiedi, tomaie, ricopertura di tacchi, assemblaggio e lavorazioni laser per grandi brand del settore. || SEDE LEGALE: Via Domenichino, 40 - Milano (MI) SEDE OPERATIVA: Via Giulini, 27 - Parabiago (MI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

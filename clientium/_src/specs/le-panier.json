@@ -1,0 +1,28 @@
+{
+ "slug": "le-panier",
+ "company": "Le Panier",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Le Panier riunisce oltre 150 artigiani tra Sicilia e Toscana con laboratori che aggiungono capacità annua per 30.000 borse e 20.000 articoli di piccola pelletteria. Qui trova come lavoriamo e cosa potremmo fare per Le Panier.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Le Panier.",
+ "evidence": [
+  {
+   "claim": "Le Panier riunisce oltre 150 artigiani tra Sicilia e Toscana con laboratori che aggiungono capacità annua per 30.000 borse e 20.000 articoli di piccola pelletteria.",
+   "url": "https://www.lepanierbags.com/",
+   "quote": "considering our satellite labs (1 dedicated to small leathergoods) we add a capacity of 30.000 bags and 20.000 small leathergoods per years. || Le Panier is composed by a group of direct and satellite laboratories between Sicily and Tuscany for a total of more than 150 artisans. Our laboratory in Acireale (Sicily)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

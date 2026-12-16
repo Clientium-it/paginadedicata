@@ -1,0 +1,28 @@
+{
+ "slug": "legnopack",
+ "company": "Legnopack",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Legnopack ha uno stabilimento a Frassineto Po e una capacità produttiva annua di circa 1.500.000 pallet e 15.000 metri cubi di imballi industriali. Qui trova come lavoriamo e cosa potremmo fare per Legnopack.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Legnopack.",
+ "evidence": [
+  {
+   "claim": "Legnopack ha uno stabilimento a Frassineto Po e una capacità produttiva annua di circa 1.500.000 pallet e 15.000 metri cubi di imballi industriali.",
+   "url": "https://www.legnopack.it/",
+   "quote": "Produciamo una vastissima serie di imballaggi, con una capacità produttiva di circa 1.500.000 pallets e 15.000 metri cubi di imballi industriali all’anno. || SEDE LEGALE Via Mameli, 5 15033 Casale Monferrato (AL) SEDE AMMINISTRATIVA E STABILIMENTO Viale Casale, 1 15040 Frassineto Po (AL)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

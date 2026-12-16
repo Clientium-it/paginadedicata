@@ -1,0 +1,28 @@
+{
+ "slug": "la-san-maurizio-2",
+ "company": "La San Maurizio",
+ "first_name": "Marzia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La San Maurizio produce cassetti, blocchi cassetti, comodini e componenti per mobili. Qui trova come lavoriamo e cosa potremmo fare per La San Maurizio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La San Maurizio.",
+ "evidence": [
+  {
+   "claim": "La San Maurizio produce cassetti, blocchi cassetti, comodini e componenti per mobili.",
+   "url": "https://lasanmauriziosrl.it/",
+   "quote": "La San Maurizio Srl è specializzata nella produzione di cassetti, blocchi cassetti, comodini e componenti per mobili."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

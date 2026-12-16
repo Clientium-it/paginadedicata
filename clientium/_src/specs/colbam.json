@@ -1,0 +1,28 @@
+{
+ "slug": "colbam",
+ "company": "Colbam",
+ "first_name": "Miguel",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Colbam produce copriwater dal 1972, ha sede a Fabrica di Roma ed è un riferimento per le aziende ceramiche. Qui trova come lavoriamo e cosa potremmo fare per Colbam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Colbam.",
+ "evidence": [
+  {
+   "claim": "Colbam produce copriwater dal 1972, ha sede a Fabrica di Roma ed è un riferimento per le aziende ceramiche.",
+   "url": "https://colbam.it/chi-siamo",
+   "quote": "Produciamo copriwater dal 1972 , oggi siamo uno dei più importanti produttori italiani di copriwater, un punto di riferimento per le aziende ceramiche. || Loc. Quartaccio, 01034, Fabrica di Roma (VT)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}
