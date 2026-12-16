@@ -1,0 +1,28 @@
+{
+ "slug": "arte-veneziana",
+ "company": "Arte Veneziana",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arte Veneziana produce specchi artistici e mobili da oltre 40 anni e ha sede a Olmo di Martellago. Qui trova come lavoriamo e cosa potremmo fare per Arte Veneziana.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Arte Veneziana.",
+ "evidence": [
+  {
+   "claim": "Arte Veneziana produce specchi artistici e mobili da oltre 40 anni e ha sede a Olmo di Martellago.",
+   "url": "https://www.arteveneziana.com/company/",
+   "quote": "Since over 40 years Arte Veneziana is a Made in Italy atelier known for its high end production of artistic mirrors and furniture for three generations. || Via Cattaneo 7, 30030 Olmo di Martellago, Venice, Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

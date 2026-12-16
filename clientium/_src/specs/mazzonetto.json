@@ -1,0 +1,28 @@
+{
+ "slug": "mazzonetto",
+ "company": "Mazzonetto",
+ "first_name": "Anna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mazzonetto serve progettisti e installatori in Europa con linee metalliche per coperture e scarico delle acque piovane e ha filiali in Germania. Qui trova come lavoriamo e cosa potremmo fare per Mazzonetto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mazzonetto.",
+ "evidence": [
+  {
+   "claim": "Mazzonetto serve progettisti e installatori in Europa con linee metalliche per coperture e scarico delle acque piovane e ha filiali in Germania.",
+   "url": "https://www.mazzonettometals.com/company.html",
+   "quote": "so were born Vestis and Mavis, complete product lines for roofing and rainwater drainage system, both guaranteed and with aesthetic appeal || Nowadays Mazzonetto is a growing group with branches in Germany, and can offer to the European market complete lines in all metals || in order to meet the needs of both designer and installer"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

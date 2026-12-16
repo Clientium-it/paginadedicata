@@ -1,0 +1,28 @@
+{
+ "slug": "solfa-2",
+ "company": "Solfa",
+ "first_name": "Solfagroup Italy",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Solfa produce e vende in Italia e all’estero semilavorati e prodotti finiti in pietra naturale, tra cui marmo, granito e travertino. Qui trova come lavoriamo e cosa potremmo fare per Solfa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Solfa.",
+ "evidence": [
+  {
+   "claim": "Solfa produce e vende in Italia e all’estero semilavorati e prodotti finiti in pietra naturale, tra cui marmo, granito e travertino.",
+   "url": "https://www.solfagroup.com/",
+   "quote": "opera con successo a livello nazionale e internazionale nel settore della pietra naturale nella produzione e vendita di semilavorati e prodotti finiti in marmo, granito, travertino, quarzite, onice e altre pietre."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "officina-grafica",
+ "company": "Officina Grafica",
+ "first_name": "Simone",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Officina Grafica ha sede a Sant’Antonino di Casalgrande e fornisce e posa sistemi espositivi per aziende ceramiche italiane e straniere. Qui trova come lavoriamo e cosa potremmo fare per Officina Grafica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Officina Grafica.",
+ "evidence": [
+  {
+   "claim": "Officina Grafica ha sede a Sant’Antonino di Casalgrande e fornisce e posa sistemi espositivi per aziende ceramiche italiane e straniere.",
+   "url": "https://o-grafica.com/chi-siamo/",
+   "quote": "Fornitura e posa di tutte le tipologie di sistemi espositivi per ceramica || Strada Statale 467, nr 126 42013 Sant’Antonino di Casalgrande || le più importanti ceramiche italiane ed estere"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "mega",
+ "company": "MEGA",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MEGA fabbrica componenti speciali per impianti energetici, anche eolici e nucleari, e opera in Italia, Svizzera e Stati Uniti. Qui trova come lavoriamo e cosa potremmo fare per MEGA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MEGA.",
+ "evidence": [
+  {
+   "claim": "MEGA fabbrica componenti speciali per impianti energetici, anche eolici e nucleari, e opera in Italia, Svizzera e Stati Uniti.",
+   "url": "https://www.mega-spa.com/it/chi-siamo/",
+   "quote": "M.E.G.A. S.p.A. è riuscita a guadagnarsi un posto come protagonista nello scenario internazionale per la fabbricazione di componenti speciali per impianti energetici. || M.E.G.A. S.p.A. conta più sedi operanti nel mercato internazionale e situate in differenti paesi, tra cui Italia, Svizzera e Stati Uniti. || Oil and gas Impianti Eolici Impianti elettrici convenzionali Impianti nucleari Installazioni sottomarine e offshore Impianti chimici"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

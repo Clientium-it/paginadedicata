@@ -1,0 +1,28 @@
+{
+ "slug": "stai",
+ "company": "STAI",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "STAI progetta e realizza edifici prefabbricati da oltre cinquant’anni e può produrre 400.000 metri quadrati all’anno negli stabilimenti di Acquanegra sul Chiese. Qui trova come lavoriamo e cosa potremmo fare per STAI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per STAI.",
+ "evidence": [
+  {
+   "claim": "STAI progetta e realizza edifici prefabbricati da oltre cinquant’anni e può produrre 400.000 metri quadrati all’anno negli stabilimenti di Acquanegra sul Chiese.",
+   "url": "https://www.staiprefabbricati.it/chi-siamo",
+   "quote": "In oltre cinquant'anni di attività, STAI si è affermata nel centro-nord Italia come una realtà di assoluta affidabilità, raggiungendo una capacità produttiva annua di 400.000 mq. || Dalla sede e dagli stabilimenti di Acquanegra sul Chiese (MN), l'azienda ha saputo trasformare l'efficienza produttiva in arte costruttiva, progettando e realizzando edifici prefabbricati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

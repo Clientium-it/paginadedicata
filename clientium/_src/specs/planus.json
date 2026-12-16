@@ -1,0 +1,28 @@
+{
+ "slug": "planus",
+ "company": "Planus",
+ "first_name": "Alessio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Planus produce a Civita Castellana WC in ceramica, cassette trituratrici e sistemi per la condensa e offre soluzioni per il settore nautico e residenziale. Qui trova come lavoriamo e cosa potremmo fare per Planus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Planus.",
+ "evidence": [
+  {
+   "claim": "Planus produce a Civita Castellana WC in ceramica, cassette trituratrici e sistemi per la condensa e offre soluzioni per il settore nautico e residenziale.",
+   "url": "https://planus.eu/it/azienda",
+   "quote": "Nel sito produttivo e logistico di Civita Castellana , storico cuore della produzione sanitaria, vengono realizzati tutti i prodotti Planus, dai WC in ceramica alle cassette trituratrici, fino ai sistemi per la gestione della condensa. || La sede di Planus, su una superficie di 800 m², si trova a Roma in una posizione strategica per i visitatori || è un’azienda italiana che offre soluzioni innovative per la gestione di acque e condense, nel settore nautico e residenziale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

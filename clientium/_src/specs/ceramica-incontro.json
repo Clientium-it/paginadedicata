@@ -1,0 +1,28 @@
+{
+ "slug": "ceramica-incontro",
+ "company": "Ceramica Incontro",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ceramica Incontro produce battiscopa in ceramica a Corato dal 1976 e ha un deposito a Salvaterra, nel distretto di Sassuolo, dal 1995. Qui trova come lavoriamo e cosa potremmo fare per Ceramica Incontro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ceramica Incontro.",
+ "evidence": [
+  {
+   "claim": "Ceramica Incontro produce battiscopa in ceramica a Corato dal 1976 e ha un deposito a Salvaterra, nel distretto di Sassuolo, dal 1995.",
+   "url": "https://ceramicaincontro.it/chi-siamo",
+   "quote": "Dal 1976 Ceramica Incontro produce battiscopa in ceramica a Corato || Dal 1976 Ceramica Incontro produce battiscopa in ceramica a Corato; dal 1995 il deposito di Salvaterra, nel distretto di Sassuolo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

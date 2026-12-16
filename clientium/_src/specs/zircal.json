@@ -1,0 +1,28 @@
+{
+ "slug": "zircal",
+ "company": "Zircal",
+ "first_name": "Gian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Zircal ha sede a Fontaneto d’Agogna e produce da oltre vent’anni refrattari per l’industria siderurgica e dei metalli non ferrosi. Qui trova come lavoriamo e cosa potremmo fare per Zircal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Zircal.",
+ "evidence": [
+  {
+   "claim": "Zircal ha sede a Fontaneto d’Agogna e produce da oltre vent’anni refrattari per l’industria siderurgica e dei metalli non ferrosi.",
+   "url": "https://www.zircal.it/chi-siamo/",
+   "quote": "con più di vent’anni d’esperienza nel settore della produzione di refrattari per l’industria siderurgica e dei metalli non ferrosi. || Via Piemonte, 2 – 28010 Fontaneto d’Agogna – Novara – Italy || per l’industria siderurgica e dei metalli non ferrosi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

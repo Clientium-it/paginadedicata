@@ -1,0 +1,28 @@
+{
+ "slug": "manetti",
+ "company": "Manetti",
+ "first_name": "Ginevra",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Manetti produce da otto generazioni pavimenti, rivestimenti e oggetti in cotto imprunetino nella fornace di Greve in Chianti, attiva dal 1780. Qui trova come lavoriamo e cosa potremmo fare per Manetti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Manetti.",
+ "evidence": [
+  {
+   "claim": "Manetti produce da otto generazioni pavimenti, rivestimenti e oggetti in cotto imprunetino nella fornace di Greve in Chianti, attiva dal 1780.",
+   "url": "https://www.cottomanetti.com/chi-siamo/",
+   "quote": "Da otto generazioni, i Manetti si dedicano alla produzione del cotto imprunetino dando vita a pavimenti, rivestimenti, terrecotte e oggetti || Manetti Gusmano & Figli, storica fornace di Greve in Chianti attiva dal 1780"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}

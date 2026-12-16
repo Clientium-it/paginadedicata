@@ -1,0 +1,28 @@
+{
+ "slug": "framar",
+ "company": "Framar",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Framar ha due insediamenti industriali per produrre elementi prefabbricati in cemento armato vibrato e può fabbricare fino a 750 cabine all’anno. Qui trova come lavoriamo e cosa potremmo fare per Framar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Framar.",
+ "evidence": [
+  {
+   "claim": "Framar ha due insediamenti industriali per produrre elementi prefabbricati in cemento armato vibrato e può fabbricare fino a 750 cabine all’anno.",
+   "url": "https://framarcabine.it/chi-siamo/",
+   "quote": "Nel tempo lo sviluppo della realtà industriale progredisce fino alla potenzialità attuale di 750 cabine/anno. || Due insediamenti industriali nati e sviluppati per la produzione di elementi prefabbricati in C.A.V."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q2_clean.json)"
+}
