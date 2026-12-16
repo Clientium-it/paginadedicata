@@ -1,0 +1,28 @@
+{
+ "slug": "technodal-2",
+ "company": "Technodal",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Technodal progetta, costruisce e gestisce impianti per il trattamento dell’acqua per dialisi e nel 2020 ha aperto a Monterotondo una sede operativa di 3000 mq. Qui trova come lavoriamo e cosa potremmo fare per Technodal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Technodal.",
+ "evidence": [
+  {
+   "claim": "Technodal progetta, costruisce e gestisce impianti per il trattamento dell’acqua per dialisi e nel 2020 ha aperto a Monterotondo una sede operativa di 3000 mq.",
+   "url": "https://www.technodal.it/home-page/storia/",
+   "quote": "Costruzione, progettazione e conduzione impianti per il trattamento dell’acqua utilizzata nelle apparecchiature per dialisi || 2020 – Apertura nuova sede operativa 3000 mq (Monterotondo Rm)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

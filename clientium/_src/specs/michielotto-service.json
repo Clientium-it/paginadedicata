@@ -1,0 +1,28 @@
+{
+ "slug": "michielotto-service",
+ "company": "Michielotto Service",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Michielotto Service ha sede a Querceta di Seravezza e produce e vende in tutto il mondo gru a ponte, gru a portale e dockarm. Qui trova come lavoriamo e cosa potremmo fare per Michielotto Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Michielotto Service.",
+ "evidence": [
+  {
+   "claim": "Michielotto Service ha sede a Querceta di Seravezza e produce e vende in tutto il mondo gru a ponte, gru a portale e dockarm.",
+   "url": "https://michielottogroup.it/",
+   "quote": "The company produces and sells the overhead cranes, gantry cranes and dockarm, worldwide. || via Ciocche, 334 55047 Querceta di Seravezza (LU) ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

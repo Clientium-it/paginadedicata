@@ -1,0 +1,28 @@
+{
+ "slug": "promofer-2",
+ "company": "Promofer",
+ "first_name": "Michele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Promofer opera da oltre 20 anni nel settore ferroviario italiano, con più di 300 cantieri avviati e conclusi e riferimenti a Bologna, Roma e Reggio Emilia. Qui trova come lavoriamo e cosa potremmo fare per Promofer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Promofer.",
+ "evidence": [
+  {
+   "claim": "Promofer opera da oltre 20 anni nel settore ferroviario italiano, con più di 300 cantieri avviati e conclusi e riferimenti a Bologna, Roma e Reggio Emilia.",
+   "url": "https://promofer.it/",
+   "quote": "La Promofer S.R.L. è attiva da oltre 20 anni nel settore ferroviario italiano, e contabilizza ad oggi oltre 300 cantieri avviati e conclusi. || Bologna · Roma · Reggio Emilia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

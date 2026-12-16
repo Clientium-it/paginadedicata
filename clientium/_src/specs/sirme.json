@@ -1,0 +1,28 @@
+{
+ "slug": "sirme",
+ "company": "Sirme",
+ "first_name": "Daniela",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sirme si occupa a Torino di manutenzione, revisione e riparazione dei macchinari per costruire e mantenere in efficienza le linee ferroviarie e tramviarie. Qui trova come lavoriamo e cosa potremmo fare per Sirme.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sirme.",
+ "evidence": [
+  {
+   "claim": "Sirme si occupa a Torino di manutenzione, revisione e riparazione dei macchinari per costruire e mantenere in efficienza le linee ferroviarie e tramviarie.",
+   "url": "https://sirmeferroviaria.it/",
+   "quote": "Ci occupiamo della manutenzione, revisione e riparazione dei macchinari per costruzione e mantenimento in efficienza delle linee ferroviarie e tramviarie. || Strada del Francese, 134A – 10156 Area Produttiva Rostia – TORINO, Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

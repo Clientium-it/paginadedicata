@@ -1,0 +1,28 @@
+{
+ "slug": "tecnoespe",
+ "company": "Tecnoespe",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecnoespe ha un centro di produzione e un laboratorio di ricerca e sviluppo, con più di 20 specialisti di integrazione di sistemi. Qui trova come lavoriamo e cosa potremmo fare per Tecnoespe.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecnoespe.",
+ "evidence": [
+  {
+   "claim": "Tecnoespe ha un centro di produzione e un laboratorio di ricerca e sviluppo, con più di 20 specialisti di integrazione di sistemi.",
+   "url": "https://www.tecnoespe.it/it/chi-siamo/",
+   "quote": "Un centro di produzione e un laboratorio di Ricerca e Sviluppo avanzato con più di 20 System Integrator Specialists || TECNOESPE Via cappello, 14 35010 San Pietro in Gù Padova || nei più svariati settori cartario, tessile, siderurgico, alimentare, energetico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

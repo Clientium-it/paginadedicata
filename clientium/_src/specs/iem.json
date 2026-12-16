@@ -1,0 +1,28 @@
+{
+ "slug": "iem",
+ "company": "IEM",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IEM ha sede a Cagliari, progetta, realizza e certifica impianti elettrici e si occupa di installazione e manutenzione del fotovoltaico. Qui trova come lavoriamo e cosa potremmo fare per IEM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IEM.",
+ "evidence": [
+  {
+   "claim": "IEM ha sede a Cagliari, progetta, realizza e certifica impianti elettrici e si occupa di installazione e manutenzione del fotovoltaico.",
+   "url": "https://www.iemsrl.eu/",
+   "quote": "Progettazione, realizzazione, montaggio, riparazione e certificazione di impianti elettrici Realizzazione e manutenzione impianti fotovoltaici || S.S. 554 Km 1,600, 09122, Cagliari"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}
