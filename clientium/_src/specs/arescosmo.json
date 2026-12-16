@@ -1,0 +1,28 @@
+{
+ "slug": "arescosmo",
+ "company": "Arescosmo",
+ "first_name": "Valerio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arescosmo è nata nel 1987, ha sede ad Aprilia e sviluppa prodotti e servizi per le forze di difesa e sicurezza e le operazioni aerospaziali. Qui trova come lavoriamo e cosa potremmo fare per Arescosmo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Arescosmo.",
+ "evidence": [
+  {
+   "claim": "Arescosmo è nata nel 1987, ha sede ad Aprilia e sviluppa prodotti e servizi per le forze di difesa e sicurezza e le operazioni aerospaziali.",
+   "url": "https://arescosmo.it/",
+   "quote": "Established in 1987, Arescosmo has always aimed to design, produce and qualify products and services for the survival of our defence and security forces. The company is structured into two Lines of Business: Defence and Space. || Via delle Valli, 46 04011 Aprilia LT - Italy || Arescosmo’s mission is to provide products and services aimed to support life and survival of Defence and Security Forces as well as to support operations in the aerospace field."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

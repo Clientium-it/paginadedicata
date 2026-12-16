@@ -1,0 +1,28 @@
+{
+ "slug": "tisco",
+ "company": "Tisco",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tisco ha sede a Villa Guardia e dal 1976 lavora per conto terzi con tintoria e finissaggio di tessuti per abbigliamento, accessori e arredamento. Qui trova come lavoriamo e cosa potremmo fare per Tisco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tisco.",
+ "evidence": [
+  {
+   "claim": "Tisco ha sede a Villa Guardia e dal 1976 lavora per conto terzi con tintoria e finissaggio di tessuti per abbigliamento, accessori e arredamento.",
+   "url": "https://tisco.it/",
+   "quote": "Tintoria e finissaggio dal 1976 La Tisco s.p.a. è una società tessile costituita nel 1976 che ha come oggetto sociale le lavorazioni di tintoria e finissaggio di tessuti per conto terzi di abbigliamento, accessorio e arredamento. || Via San Gottardo 6 22079 Villa Guardia (CO) || Settore Abbigliamento Settore Accessorio Settore Arredamento"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

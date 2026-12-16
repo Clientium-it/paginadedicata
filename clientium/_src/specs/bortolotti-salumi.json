@@ -1,0 +1,28 @@
+{
+ "slug": "bortolotti-salumi",
+ "company": "Bortolotti Salumi",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bortolotti Salumi porta a maturazione più di 2.000 quintali di prodotto nella fabbrica di Cene, in locali di stagionatura ricavati sottoterra in una collina. Qui trova come lavoriamo e cosa potremmo fare per Bortolotti Salumi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bortolotti Salumi.",
+ "evidence": [
+  {
+   "claim": "Bortolotti Salumi porta a maturazione più di 2.000 quintali di prodotto nella fabbrica di Cene, in locali di stagionatura ricavati sottoterra in una collina.",
+   "url": "https://www.salumibortolotti.it/it/azienda/",
+   "quote": "In un’unica grande fabbrica costruita a misura d’uomo , portiamo a maturazione più di 2.000 quintali di prodotto in stagionature ricavate nel sottosuolo nel cuore di una collina. || La scelta di collocare la nostra fabbrica a Cene rispondeva a due esigenze ben precise"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

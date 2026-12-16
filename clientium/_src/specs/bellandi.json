@@ -1,0 +1,28 @@
+{
+ "slug": "bellandi",
+ "company": "Bellandi",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bellandi riunisce 4 marchi tessili e 3 stabilimenti e affianca aziende di moda e designer nello sviluppo delle collezioni. Qui trova come lavoriamo e cosa potremmo fare per Bellandi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bellandi.",
+ "evidence": [
+  {
+   "claim": "Bellandi riunisce 4 marchi tessili e 3 stabilimenti e affianca aziende di moda e designer nello sviluppo delle collezioni.",
+   "url": "https://www.bellandi.it/about-us/the-group/",
+   "quote": "4 textile brands. 3 mills. One partner. Bellandi Group combines a broad textile portfolio with integrated R&D and production || Our production mills Filatura Mirò Spinning Tessitura Emmegi Weaving Bellandi Slovensko Spinning, winding, warping, weaving || we have always supported fashion companies and designers in building their collections"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}
