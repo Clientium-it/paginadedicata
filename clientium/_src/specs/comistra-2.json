@@ -1,0 +1,28 @@
+{
+ "slug": "comistra-2",
+ "company": "Comistra",
+ "first_name": "Cinzia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Comistra trasforma meccanicamente scarti tessili in lana rigenerata, filati riciclati e tessuti da oltre 100 anni nel distretto di Prato. Qui trova come lavoriamo e cosa potremmo fare per Comistra.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Comistra.",
+ "evidence": [
+  {
+   "claim": "Comistra trasforma meccanicamente scarti tessili in lana rigenerata, filati riciclati e tessuti da oltre 100 anni nel distretto di Prato.",
+   "url": "https://comistra.com/",
+   "quote": "For over 100 years, in the heart of the Textile District of Prato , we gift a second life to rags and textile waste by transforming them mechanically into regenerated wool, new recycled yarns, and fabrics || Comistra S.r.l. Via R. Scarpettini, 326 Montemurlo (PO) Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

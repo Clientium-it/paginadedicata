@@ -1,0 +1,28 @@
+{
+ "slug": "audes",
+ "company": "Audes",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Audes produce abbigliamento da lavoro, capi moda e accessori aziendali da oltre 15 anni e ha più di dieci sedi nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Audes.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Audes.",
+ "evidence": [
+  {
+   "claim": "Audes produce abbigliamento da lavoro, capi moda e accessori aziendali da oltre 15 anni e ha più di dieci sedi nel mondo.",
+   "url": "https://audes.com/azienda/",
+   "quote": "Produciamo abbigliamento professionale, capi moda e accessori aziendali. E lo facciamo da più di 15 anni . || Un Headquarter sempre operativo situato nell’Hinterland di Padova, più di dieci sedi produttive e commerciali distribuite in tutto il mondo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "sylvie-2",
+ "company": "Sylvie",
+ "first_name": "Sylvieann",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sylvie esegue lavorazioni ad alta frequenza e realizza accessori per calzature, pelletteria e abbigliamento, con sedi a Ghemme e Romagnano Sesia. Qui trova come lavoriamo e cosa potremmo fare per Sylvie.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sylvie.",
+ "evidence": [
+  {
+   "claim": "Sylvie esegue lavorazioni ad alta frequenza e realizza accessori per calzature, pelletteria e abbigliamento, con sedi a Ghemme e Romagnano Sesia.",
+   "url": "https://sylvie.it/chi-siamo/",
+   "quote": "Lavorazione ad alta frequenza (HF) per calzature, pelletteria e abbigliamento. || SEDE LEGALE E PRODUTTIVA Via Novara 140 28074 Ghemme (NO) Italy Via Giacomo Grai, 20 28078 Romagnano Sesia (NO) Italy || i nostri accessori completano calzature, borse, articoli di pelletteria e abbigliamento."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

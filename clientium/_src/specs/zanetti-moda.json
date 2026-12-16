@@ -1,0 +1,28 @@
+{
+ "slug": "zanetti-moda",
+ "company": "Zanetti Moda",
+ "first_name": "Serenella",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Zanetti Moda ha sede a Grumolo delle Abbadesse e si è specializzata nella produzione di camicie da donna. Qui trova come lavoriamo e cosa potremmo fare per Zanetti Moda.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Zanetti Moda.",
+ "evidence": [
+  {
+   "claim": "Zanetti Moda ha sede a Grumolo delle Abbadesse e si è specializzata nella produzione di camicie da donna.",
+   "url": "https://www.zanetti1965.com/it/content/l-azienda.html",
+   "quote": "La produzione si specializza sulla camicia da donna: una scelta rivelatasi nel tempo vincente. || via Nazionale 27 36040 Grumolo delle Abbadesse (VI) Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}

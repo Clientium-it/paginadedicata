@@ -1,0 +1,28 @@
+{
+ "slug": "keido",
+ "company": "Keido",
+ "first_name": "Anna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Keido ha sede a Carbonera, sviluppa linee proprie, produce abbigliamento per marchi del ciclismo e offre consulenza alle squadre. Qui trova come lavoriamo e cosa potremmo fare per Keido.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Keido.",
+ "evidence": [
+  {
+   "claim": "Keido ha sede a Carbonera, sviluppa linee proprie, produce abbigliamento per marchi del ciclismo e offre consulenza alle squadre.",
+   "url": "http://keidosportswear.com/",
+   "quote": "The company operates on the market with its own apparel lines and as a producer of apparel for a number of the leading brand names in the biking sector. || 31100 Carbonera (TV) Italy - via Tommaso Salsa, 73 || the leading brand names in the biking sector. Continuous in-house study for the development of the lines of apparel combined with a dynamic staff, are the strong points which Keido offers as a commercial partner for the famous brands in the sector. The company also provides total consultant services to the teams"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q0_clean.json)"
+}
