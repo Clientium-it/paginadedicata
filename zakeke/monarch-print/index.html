@@ -155,6 +155,21 @@ html.phone .priv{font-size:12px}
 .talk .who{display:flex;align-items:center;gap:14px}
 .talk .who .av{flex:0 0 80px;width:80px;height:80px;border-radius:50%;object-fit:cover;object-position:50% 40%}
 html.phone .talk .who .av{flex-basis:72px;width:72px;height:72px}
+.cta .bx.cal{width:min(820px,100%);padding:22px 26px;gap:10px}
+.cta .bx.cal svg{display:none}
+.cta .bx.cal b{font-size:24px}
+.calz{display:block;width:calc(100% / .82);height:700px;border:0;background:#fff;transform:scale(.82);transform-origin:0 0;margin-bottom:-126px}
+html:not(.phone) .cta .bk{display:none}
+html:not(.phone) .cta .bx.cal{padding:14px 22px;gap:6px}
+html:not(.phone) .cta .bx.cal>b{display:none}
+html:not(.phone) .cta .bx.cal small{font-size:13.5px}
+html:not(.phone) .cta .bx.cal .priv{font-size:12.5px}
+.open{font-size:14.5px;color:var(--vi);font-weight:700}
+.ph-only{display:none}
+html.phone .ph-only{display:block}html.phone .bk.ph-only{display:inline-block}
+html.phone .dt-only,html.phone .calz{display:none}
+html.phone .cta .bx.cal svg{display:block}
+html:not(.phone) .cta{padding:10px 40px}
 </style>
 </head>
 <body>
@@ -226,11 +241,13 @@ html.phone .talk .who .av{flex-basis:72px;width:72px;height:72px}
       <p class="site">zakeke.com</p>
     </div>
   </div>
-  <div class="cta"><div class="bx">
+  <div class="cta"><div class="bx cal">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
     <b>Pick a time for a short demo</b>
-    <span>Choose a day and time in Giusi's calendar, the invitation arrives straight away.</span>
-    <a class="bk" href="https://meetings-eu1.hubspot.com/giusi/giusi_ext?uuid=2ad1370d-828c-4330-99bc-1de1ee028e63&amp;utm_source=clientium&amp;utm_medium=linkedin&amp;utm_campaign=zakeke_c1&amp;utm_content=monarch-print" target="_blank" rel="noopener">Book a call</a>
+    <span class="ph-only">Choose a day and time in Giusi's calendar, the invitation arrives straight away.</span>
+    <iframe class="calz" title="Giusi Cobuzzi's calendar" data-src="https://meetings-eu1.hubspot.com/giusi/giusi_ext?embed=true&amp;uuid=2ad1370d-828c-4330-99bc-1de1ee028e63&amp;utm_source=clientium&amp;utm_medium=linkedin&amp;utm_campaign=zakeke_c1&amp;utm_content=monarch-print"></iframe>
+    <a class="bk ph-only" href="https://meetings-eu1.hubspot.com/giusi/giusi_ext?uuid=2ad1370d-828c-4330-99bc-1de1ee028e63&amp;utm_source=clientium&amp;utm_medium=linkedin&amp;utm_campaign=zakeke_c1&amp;utm_content=monarch-print" target="_blank" rel="noopener">Book a call</a>
+    <a class="open dt-only" href="https://meetings-eu1.hubspot.com/giusi/giusi_ext?uuid=2ad1370d-828c-4330-99bc-1de1ee028e63&amp;utm_source=clientium&amp;utm_medium=linkedin&amp;utm_campaign=zakeke_c1&amp;utm_content=monarch-print" target="_blank" rel="noopener">Open the calendar in a new tab</a>
     <small>If a colleague looks after artwork or the online shop, just let me know who I should write to.</small>
     <a class="priv" href="https://www.zakeke.com/general-conditions-and-privacy/#privacy-policy" target="_blank" rel="noopener">Zakeke privacy policy</a>
   </div></div>
@@ -250,6 +267,10 @@ if(ph){secs.forEach(s=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isInters
 else{const fit=()=>box.style.setProperty('--k',Math.min(innerWidth/1280,innerHeight/720));fit();addEventListener('resize',fit);
 addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();go(cur+1)}if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();go(cur-1)}});
 let wl=0;addEventListener('wheel',e=>{const t=Date.now();if(t-wl<700||Math.abs(e.deltaY)<20)return;wl=t;go(cur+(e.deltaY>0?1:-1))},{passive:true});paint(0)}})();
+</script>
+<script>
+/* Giusi's calendar: the HubSpot page loads only on desktop and only once the last slide is open (no HubSpot requests for leads who never get there) */
+(()=>{const f=document.querySelector('.calz');if(!f||document.documentElement.classList.contains('phone'))return;const sec=f.closest('section');const go=()=>{if(sec.classList.contains('on')&&!f.src){f.src=f.dataset.src.replace(/&amp;/g,'&');}};new MutationObserver(go).observe(sec,{attributes:true,attributeFilter:['class']});go();})();
 </script>
 </body>
 </html>
