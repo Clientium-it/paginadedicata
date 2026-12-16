@@ -1,0 +1,28 @@
+{
+ "slug": "rinaldo-2",
+ "company": "Rinaldo",
+ "first_name": "Nello",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rinaldo produce allestimenti per veicoli commerciali e industriali e opera a Pagani in uno stabilimento di 13.000 metri quadrati, di cui 4.000 coperti. Qui trova come lavoriamo e cosa potremmo fare per Rinaldo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rinaldo.",
+ "evidence": [
+  {
+   "claim": "Rinaldo produce allestimenti per veicoli commerciali e industriali e opera a Pagani in uno stabilimento di 13.000 metri quadrati, di cui 4.000 coperti.",
+   "url": "https://www.rinaldo.it/it/chi-siamo",
+   "quote": "una solida esperienza nella produzione di allestimenti per veicoli commerciali e industriali. || Con questo obbiettivo la Rinaldo opera da tempo nello stabilimento di Pagani. Dati Tecnici e Organizzativi : Tredicimila (13.000) metri quadrati , di cui quattromila (4.000) coperti. Il futuro è già iniziato, una nuova unità produttiva si è attivata dal Settembre 1999"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q4_clean.json)"
+}
