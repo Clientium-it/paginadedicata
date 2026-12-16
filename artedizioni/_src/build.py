@@ -14,7 +14,7 @@ def render(sp):
     if first.lower() in slug.split('-'): raise ValueError(f'{slug}: slug holds the first name')
     E=html.escape
     cal=(f'<a class="bk" href="{E(CAL)}" target="_blank" rel="noopener">Prenota la call</a>' if CAL else '<div class="calph">Qui va il calendario di Arianna</div>')
-    v={'CO':E(c),'PREP':E(f'{first} di {c}'),'FATTO':E(fatto[0].lower()+fatto[1:] if fatto[:2].istitle() and not fatto.startswith(c) else fatto),'PROB':E(prob if prob.endswith(('.','?')) else prob+'.'),'T1':E(t1),'T2':E(t2),'SLUG':slug,'CAL':cal}
+    v={'CO':E(c),'PREP':E(f'{first} di {c}'),'FATTO':E(fatto if fatto.startswith(c) else f'{c} {fatto}'),'PROB':E(prob if prob.endswith(('.','?')) else prob+'.'),'T1':E(t1),'T2':E(t2),'SLUG':slug,'CAL':cal}
     return re.sub(r'\{\{(\w+)\}\}',lambda m:v[m.group(1)],TPL)
 def main():
     a=sys.argv[1:]; i=a.index('--out'); out=os.path.abspath(a[i+1]); specs=a[:i]+a[i+2:]; n=0
