@@ -1,0 +1,28 @@
+{
+ "slug": "prati-2",
+ "company": "Prati",
+ "first_name": "Marcellino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Prati produce tavoli, tavolini e scrivanie per conto terzi e con marchio proprio e lavora con marchi internazionali, creativi e architetti. Qui trova come lavoriamo e cosa potremmo fare per Prati.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Prati.",
+ "evidence": [
+  {
+   "claim": "Prati produce tavoli, tavolini e scrivanie per conto terzi e con marchio proprio e lavora con marchi internazionali, creativi e architetti.",
+   "url": "https://www.prati-srl.it/chi-siamo/",
+   "quote": "Ci siamo specializzati nella produzione di tavoli, tavolini, scrivanie, sia per conto terzi sia con marchio proprio. || Via Pioppazza, 34/A Loc. Bonavicina 37050 San Pietro di Morubio (VR) || con le esigenze di brand internazionali, creativi ed architetti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

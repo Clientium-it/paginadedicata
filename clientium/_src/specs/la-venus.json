@@ -1,0 +1,28 @@
+{
+ "slug": "la-venus",
+ "company": "La Venus",
+ "first_name": "Gianpietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Venus produce porte per la grande distribuzione e collezioni con finiture diverse per rivenditori, installatori, negozi di edilizia e settore contract in Italia e in Europa. Qui trova come lavoriamo e cosa potremmo fare per La Venus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Venus.",
+ "evidence": [
+  {
+   "claim": "La Venus produce porte per la grande distribuzione e collezioni con finiture diverse per rivenditori, installatori, negozi di edilizia e settore contract in Italia e in Europa.",
+   "url": "https://la-venus.com/prodotti-e-applicazioni/",
+   "quote": "La Venus produce una serie di modelli di porte per la GDO e collezioni con diverse caratteristiche e finiture per dealer, installatori, negozi di edilizia e settore contract su tutto il territorio italiano ed europeo. || per dealer, installatori, negozi di edilizia e settore contract"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

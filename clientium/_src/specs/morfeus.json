@@ -1,0 +1,28 @@
+{
+ "slug": "morfeus",
+ "company": "Morfeus",
+ "first_name": "Giuliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Morfeus ha sede a Tavoleto e studia i materassi e i guanciali della linea Contract secondo le norme antincendio per le strutture ricettive. Qui trova come lavoriamo e cosa potremmo fare per Morfeus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Morfeus.",
+ "evidence": [
+  {
+   "claim": "Morfeus ha sede a Tavoleto e studia i materassi e i guanciali della linea Contract secondo le norme antincendio per le strutture ricettive.",
+   "url": "https://www.morfeus.it/catalogo-prodotti-morfeus/contract/",
+   "quote": "I materassi, i sommiers, i guanciali e coprimaterassi della nostra linea “ Contract ” sono studiati in conformità alla normativa sulla Sicurezza e Prevenzione Incendi delle strutture ricettive || Morfeus Spa via Casinella 26 61020 Tavoleto (Pesaro-Urbino)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}

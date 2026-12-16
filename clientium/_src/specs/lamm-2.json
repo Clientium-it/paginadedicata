@@ -1,0 +1,28 @@
+{
+ "slug": "lamm-2",
+ "company": "LAMM",
+ "first_name": "Esther",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LAMM sviluppa a San Secondo Parmense sedie, poltrone e divani per spazi collettivi, tra cui sale d’attesa, sale conferenze, cinema e teatri. Qui trova come lavoriamo e cosa potremmo fare per LAMM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LAMM.",
+ "evidence": [
+  {
+   "claim": "LAMM sviluppa a San Secondo Parmense sedie, poltrone e divani per spazi collettivi, tra cui sale d’attesa, sale conferenze, cinema e teatri.",
+   "url": "https://www.lamm.it/",
+   "quote": "To furnish public and private multipurpose spaces, reception, catering and leisure areas, and work places, LAMM has developed a full range of collectivity chairs, armchairs and sofas for waiting rooms || LAMM s.r.l. Via Verdi 19/21 43017 - San Secondo Parmense Parma, Italy || conference halls, cinemas, theatres"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}
