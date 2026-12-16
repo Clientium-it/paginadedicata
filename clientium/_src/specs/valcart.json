@@ -1,0 +1,28 @@
+{
+ "slug": "valcart",
+ "company": "Valcart",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Valcart raccoglie e trasporta ogni tipo di scarto per aziende, attività commerciali e privati in tutta Italia e tratta 100.000 tonnellate di rifiuti l’anno. Qui trova come lavoriamo e cosa potremmo fare per Valcart.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Valcart.",
+ "evidence": [
+  {
+   "claim": "Valcart raccoglie e trasporta ogni tipo di scarto per aziende, attività commerciali e privati in tutta Italia e tratta 100.000 tonnellate di rifiuti l’anno.",
+   "url": "https://www.valcart.com/azienda/",
+   "quote": "raccogliere e trasportare ogni tipologia di scarto, trattando 100.000 tonnellate di rifiuti ogni anno || 19.260 mq (sito 1) e 13.660 mq (sito 3) || aziende, attività commerciali ma anche privati di tutto il territorio italiano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

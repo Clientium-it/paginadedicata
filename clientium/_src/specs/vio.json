@@ -1,0 +1,28 @@
+{
+ "slug": "vio",
+ "company": "Vio",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vio opera da Marghera come Volvo Penta Center per cantieri e armatori e collabora con oltre 40 Volvo Penta Services tra Trieste e Pescara. Qui trova come lavoriamo e cosa potremmo fare per Vio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vio.",
+ "evidence": [
+  {
+   "claim": "Vio opera da Marghera come Volvo Penta Center per cantieri e armatori e collabora con oltre 40 Volvo Penta Services tra Trieste e Pescara.",
+   "url": "https://www.vio.it/chi-siamo/",
+   "quote": "Svolge il ruolo di Volvo Penta Center, uno dei pochi in Europa, collaborando con oltre 40 Volvo Penta Services dislocati tra Trieste e Pescara. || Via dell’Avena, 18 30175 Marghera (VE) || VIO si rivolge a Cantieri nautici e navali, armatori, professionisti e diportisti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

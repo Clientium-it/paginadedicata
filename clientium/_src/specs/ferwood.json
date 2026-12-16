@@ -1,0 +1,28 @@
+{
+ "slug": "ferwood",
+ "company": "Ferwood",
+ "first_name": "John",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ferwood affianca da oltre vent’anni le aziende che lavorano il legno con tecnologie e servizi. Qui trova come lavoriamo e cosa potremmo fare per Ferwood.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ferwood.",
+ "evidence": [
+  {
+   "claim": "Ferwood affianca da oltre vent’anni le aziende che lavorano il legno con tecnologie e servizi.",
+   "url": "https://www.ferwoodgroup.com/it/servizi",
+   "quote": "Da oltre vent’anni competenze, tecnologie e servizi al fianco delle aziende della lavorazione del legno. || commercianti di legname più grandi e rinomati della Germania. Il suo bacino d'utenza si estende alla Vestfalia meridionale e alla Renania meridionale. Häcker Küchen - Germania Häcker Küchen, azienda di famiglia guidata dai titolari, è uno dei maggiori produttori di cucine in Germania."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

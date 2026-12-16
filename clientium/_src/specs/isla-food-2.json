@@ -1,0 +1,28 @@
+{
+ "slug": "isla-food-2",
+ "company": "Isla Food",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Isla Food propone oltre 50 tipi di farine per diversi impasti, un assortimento di passate di pomodoro e forniture specifiche per bar, hotel e B&B. Qui trova come lavoriamo e cosa potremmo fare per Isla Food.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Isla Food.",
+ "evidence": [
+  {
+   "claim": "Isla Food propone oltre 50 tipi di farine per diversi impasti, un assortimento di passate di pomodoro e forniture specifiche per bar, hotel e B&B.",
+   "url": "https://www.islafood.it/about-page/",
+   "quote": "delle nostre forniture, con una scelta di oltre 50 tipi di farine per ogni tipo di impasto e una gamma altrettanto vasta di passate di pomodoro || la nostra offerta è completa anche sul fronte delle soluzioni specifiche per esigenze di bar, hotel e B&B"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

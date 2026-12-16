@@ -1,0 +1,28 @@
+{
+ "slug": "agritalia-2",
+ "company": "Agritalia",
+ "first_name": "Katia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Agritalia è nata nel 1987, ha sede operativa a Napoli e si occupa di marchi privati ed esportazione alimentare soprattutto dall’Italia al Nord America. Qui trova come lavoriamo e cosa potremmo fare per Agritalia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Agritalia.",
+ "evidence": [
+  {
+   "claim": "Agritalia è nata nel 1987, ha sede operativa a Napoli e si occupa di marchi privati ed esportazione alimentare soprattutto dall’Italia al Nord America.",
+   "url": "https://www.agritalia.com/about-us/",
+   "quote": "Founded in 1987 by the brothers Sergio and Stefano Massa, Agritalia specializes in private label programs and the export of food products mainly from Italy to North America || Operational headquarter Centro Direzionale, Isola E2 80143 Napoli – Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

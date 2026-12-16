@@ -1,0 +1,28 @@
+{
+ "slug": "elesud",
+ "company": "Elesud",
+ "first_name": "Ciro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elesud distribuisce dal 1999 materiale elettrico civile e industriale all'ingrosso e al dettaglio con sette punti vendita in Campania e uno nel Lazio. Qui trova come lavoriamo e cosa potremmo fare per Elesud.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elesud.",
+ "evidence": [
+  {
+   "claim": "Elesud distribuisce dal 1999 materiale elettrico civile e industriale all'ingrosso e al dettaglio con sette punti vendita in Campania e uno nel Lazio.",
+   "url": "https://elesud.it/",
+   "quote": "Dal 1999 in Elesud siamo impegnati nella distribuzione al dettaglio e all’ingrosso di materiale elettrico civile ed industriale, sistemi fotovoltaici, illuminazione, automazione industriale, sicurezza, cablaggio strutturato, climatizzazione e caldaie. || Attualmente siamo presenti con otto punti vendita: 7 in Campania e 1 nel Lazio"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}

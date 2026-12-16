@@ -1,0 +1,28 @@
+{
+ "slug": "coretech-2",
+ "company": "CoreTech",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CoreTech offre a MSP e software house in Italia la piattaforma cloud proprietaria 1Stack white label, distribuzione IT, supporto tecnico e 3 data center Tier 4. Qui trova come lavoriamo e cosa potremmo fare per CoreTech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CoreTech.",
+ "evidence": [
+  {
+   "claim": "CoreTech offre a MSP e software house in Italia la piattaforma cloud proprietaria 1Stack white label, distribuzione IT, supporto tecnico e 3 data center Tier 4.",
+   "url": "https://www.coretech.it/it/service/home/home.php",
+   "quote": "CoreTech è il provider di riferimento per MSP e Software House in Italia. Piattaforma cloud proprietaria 1Stack white label, distribuzione dei principali vendor IT e supporto tecnico con SLA garantiti per iscritto. || 3 Data Center TIER 4, tra i più avanzati in Italia. || Distribuiamo i principali vendor IT per MSP e Software House."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q7_clean.json)"
+}
