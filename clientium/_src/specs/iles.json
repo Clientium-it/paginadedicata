@@ -1,0 +1,28 @@
+{
+ "slug": "iles",
+ "company": "ILES",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ILES offre da oltre 40 anni soluzioni chiavi in mano per gestire e monitorare il traffico urbano e ha collaborato con pubbliche amministrazioni. Qui trova come lavoriamo e cosa potremmo fare per ILES.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ILES.",
+ "evidence": [
+  {
+   "claim": "ILES offre da oltre 40 anni soluzioni chiavi in mano per gestire e monitorare il traffico urbano e ha collaborato con pubbliche amministrazioni.",
+   "url": "https://www.ilessrl.com/chi-siamo/",
+   "quote": "ILES da oltre 40 anni offre soluzioni chiavi in mano per la gestione ed il monitoraggio del traffico urbano || l’azienda si è trasferita in Via Franco Vannetti Donnini a Prato , all’interno di un’area industriale strategica || ILES ha collaborato con numerose Pubbliche Amministrazioni, enti e operatori del settore"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

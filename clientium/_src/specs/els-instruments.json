@@ -1,0 +1,28 @@
+{
+ "slug": "els-instruments",
+ "company": "ELS Instruments",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ELS Instruments offre alimentatori per magneti destinati alla ricerca in fisica e ad applicazioni industriali e ha aperto una filiale in Germania nel 2016. Qui trova come lavoriamo e cosa potremmo fare per ELS Instruments.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ELS Instruments.",
+ "evidence": [
+  {
+   "claim": "ELS Instruments offre alimentatori per magneti destinati alla ricerca in fisica e ad applicazioni industriali e ha aperto una filiale in Germania nel 2016.",
+   "url": "https://www.els-instruments.com/about-us/jobs/",
+   "quote": "ELS Instruments is a member of the global particle accelerator community and its product portfolio covers high-performance magnet power supplies || our German Branch Office, established in 2016 || for the physical research community as well as for high end industrial applications"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

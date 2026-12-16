@@ -1,0 +1,28 @@
+{
+ "slug": "electrica",
+ "company": "Electrica",
+ "first_name": "Adolfo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Electrica progetta e realizza impianti fotovoltaici, elettrici e di automazione nel Triveneto per imprese, pubbliche amministrazioni, terziario e privati. Qui trova come lavoriamo e cosa potremmo fare per Electrica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Electrica.",
+ "evidence": [
+  {
+   "claim": "Electrica progetta e realizza impianti fotovoltaici, elettrici e di automazione nel Triveneto per imprese, pubbliche amministrazioni, terziario e privati.",
+   "url": "https://electrica.org/",
+   "quote": "Progettiamo e realizziamo impianti fotovoltaici, impianti elettrici con sistemi tecnologici come cabine di trasformazione, impianti di videosorveglianza, di domotica e automazione || Operiamo nel Triveneto e abbiamo sede alle porte delle Dolomiti || Siamo il partner ideale per imprese, pubbliche amministrazioni, settore terziario e privati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

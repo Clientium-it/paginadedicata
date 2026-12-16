@@ -1,0 +1,28 @@
+{
+ "slug": "keyless",
+ "company": "Keyless",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Keyless offre ad aziende, studi e attività commerciali sistemi integrati con gestionali e hardware per gestire gli accessi a uffici, magazzini e spazi condivisi. Qui trova come lavoriamo e cosa potremmo fare per Keyless.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Keyless.",
+ "evidence": [
+  {
+   "claim": "Keyless offre ad aziende, studi e attività commerciali sistemi integrati con gestionali e hardware per gestire gli accessi a uffici, magazzini e spazi condivisi.",
+   "url": "https://keyless.it/clienti.html",
+   "quote": "Software gestionali, channel manager e soluzioni hardware con cui Keyless si integra in modo nativo || aziende, studi professionali, immobiliari, retail e attività commerciali utilizzano i nostri sistemi per gestire accessi a uffici, magazzini, locali tecnici e spazi condivisi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "elsalink",
+ "company": "Elsalink",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elsalink ha sede a Poggibonsi e realizza sistemi chiavi in mano per digitalizzare le macchine di proprietari e costruttori. Qui trova come lavoriamo e cosa potremmo fare per Elsalink.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elsalink.",
+ "evidence": [
+  {
+   "claim": "Elsalink ha sede a Poggibonsi e realizza sistemi chiavi in mano per digitalizzare le macchine di proprietari e costruttori.",
+   "url": "https://www.elsalink.com/",
+   "quote": "Con sede a Poggibonsi (SI), Elsalink è un'azienda per la realizzazione di sistemi turnkey di digitalizzazione di macchine. || Elsalink s.r.l. Piazzale Emilia Romagna 13 53036 Poggibonsi (Siena) - Italia || Elsalink si rivolge a proprietari di macchine e a costruttori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

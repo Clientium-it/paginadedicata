@@ -1,0 +1,28 @@
+{
+ "slug": "graziadio",
+ "company": "Graziadio",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Graziadio da oltre 65 anni progetta e produce condotti a sbarre prefabbricati per la distribuzione elettrica in industrie e centri logistici, con installazioni in oltre 55 paesi. Qui trova come lavoriamo e cosa potremmo fare per Graziadio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Graziadio.",
+ "evidence": [
+  {
+   "claim": "Graziadio da oltre 65 anni progetta e produce condotti a sbarre prefabbricati per la distribuzione elettrica in industrie e centri logistici, con installazioni in oltre 55 paesi.",
+   "url": "https://www.graziadio.it/",
+   "quote": "Da oltre 65 anni, Graziadio & C. progetta e produce condotti a sbarre prefabbricati di alta qualità per il trasporto e la distribuzione di energia elettrica, da 25 a 6300 A. || Le nostre installazioni in oltre 55 Paesi nel mondo || Dalle grandi industrie ai centri logistici, i nostri busbars sono protagonisti di impianti per il trasporto e la distribuzione elettrica, efficienti e sicuri."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}

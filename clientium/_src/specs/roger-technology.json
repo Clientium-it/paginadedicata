@@ -1,0 +1,28 @@
+{
+ "slug": "roger-technology",
+ "company": "Roger Technology",
+ "first_name": "Dino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Roger Technology produce motori digitali brushless per cancelli, porte, portoni e barriere automatiche e ha sede e sette stabilimenti a Bonisiolo di Mogliano Veneto. Qui trova come lavoriamo e cosa potremmo fare per Roger Technology.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Roger Technology.",
+ "evidence": [
+  {
+   "claim": "Roger Technology produce motori digitali brushless per cancelli, porte, portoni e barriere automatiche e ha sede e sette stabilimenti a Bonisiolo di Mogliano Veneto.",
+   "url": "https://www.rogertechnology.it:443/it/azienda",
+   "quote": "produzione di Motori Digitali Brushless per cancelli, porte, portoni e barriere automatiche || A Bonisiolo di Mogliano Veneto è situata la Roger Technology con Head Quarter e sette stabilimenti produttivi. || Lo spazio aperto alla formazione e al dialogo, dove rivenditori, installatori e la squadra Roger Technology si incontrano, condividono esperienze e costruiscono relazioni."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q1_clean.json)"
+}
