@@ -1,0 +1,28 @@
+{
+ "slug": "fgl-international",
+ "company": "FGL International",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FGL International produce chimici per la concia e la riconcia, con sede a Castelfranco di Sotto, una filiale ad Arzignano e un distributore esclusivo per Solofra. Qui trova come lavoriamo e cosa potremmo fare per FGL International.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FGL International.",
+ "evidence": [
+  {
+   "claim": "FGL International produce chimici per la concia e la riconcia, con sede a Castelfranco di Sotto, una filiale ad Arzignano e un distributore esclusivo per Solofra.",
+   "url": "https://fglinternational.com/it/25/_/Filiali",
+   "quote": "FGL International produce una gamma completa di prodotti chimici innovativi ed efficaci per le fasi di concia e riconcia. || Con la sede a Castelfranco di Sotto, la filiale di Arzignano e la Gimar Chimica srl distributore in esclusiva per il mercato di Solofra || Top quality auxiliaries for tannery."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

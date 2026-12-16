@@ -1,0 +1,28 @@
+{
+ "slug": "carrara-4",
+ "company": "Carrara",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Carrara, fondata nel 1961, produce guarnizioni industriali, tra cui baderne e sistemi di tenuta per valvole, e ha più di 1500 clienti nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Carrara.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Carrara.",
+ "evidence": [
+  {
+   "claim": "Carrara, fondata nel 1961, produce guarnizioni industriali, tra cui baderne e sistemi di tenuta per valvole, e ha più di 1500 clienti nel mondo.",
+   "url": "https://carrara.it/it/about-carrara",
+   "quote": "CARRARA S.p.a. , oggi tra i principali produttori Europei di guarnizioni industriali , specializzato nella produzione di baderne , sistemi di tenuta per valvole e guarnizioni per flange , è stata fondata nel 1961 || Abbiamo più di 1500 clienti in tutto il mondo e decine di distributori autorizzati per garantire localmente la disponibilità dei nostri prodotti. || l’avviamento dei processi di qualificazione nei segmenti Raffinazione, Petrolchimico, Power Generation ed EPC – Engineering Procurement and Construction – in Italia ed all’Estero."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

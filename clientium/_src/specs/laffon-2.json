@@ -1,0 +1,28 @@
+{
+ "slug": "laffon-2",
+ "company": "Laffon",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Laffon ha sede a Venegono Inferiore e offre due formati proprietari di stick solari personalizzabili per il mercato cosmetico, farmaceutico e parafarmaceutico. Qui trova come lavoriamo e cosa potremmo fare per Laffon.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Laffon.",
+ "evidence": [
+  {
+   "claim": "Laffon ha sede a Venegono Inferiore e offre due formati proprietari di stick solari personalizzabili per il mercato cosmetico, farmaceutico e parafarmaceutico.",
+   "url": "https://laffon.it/prodotti/sticks/",
+   "quote": "Laffon detiene due formati proprietari e standard di «STICK SOLARI» che servono il mercato cosmetico-farmaceutico e parafarmaceutico, personalizzabili secondo le necessità del Cliente. || Laffon Via dell'Industria 6 21040 - Venegono Inferiore Varese - ITALY || che servono il mercato cosmetico-farmaceutico e parafarmaceutico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

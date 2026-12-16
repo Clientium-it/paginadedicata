@@ -1,0 +1,28 @@
+{
+ "slug": "daken",
+ "company": "Daken",
+ "first_name": "Nikolas",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Daken produce accessori per camion e rimorchi e per il settore antincendio e sicurezza, con sede operativa a Matera. Qui trova come lavoriamo e cosa potremmo fare per Daken.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Daken.",
+ "evidence": [
+  {
+   "claim": "Daken produce accessori per camion e rimorchi e per il settore antincendio e sicurezza, con sede operativa a Matera.",
+   "url": "https://daken.it/chi-siamo/",
+   "quote": "Esperti nella produzione di accessori per il settore Truck&Trailer e Fire&Safety. || Sede Legale : Via Dante Alighieri 142, 70122, Bari, Italy Sede Operativa : Zona Ind.le Jesce, 75100, Matera, Italy || Esperti nella produzione di accessori per il settore Truck&Trailer e Fire&Safety."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

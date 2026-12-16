@@ -1,0 +1,28 @@
+{
+ "slug": "pierrel-2",
+ "company": "Pierrel",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pierrel ha sede a Capua, vanta oltre settant’anni di esperienza e produce anestetici dentali che commercializza con marchi propri. Qui trova come lavoriamo e cosa potremmo fare per Pierrel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pierrel.",
+ "evidence": [
+  {
+   "claim": "Pierrel ha sede a Capua, vanta oltre settant’anni di esperienza e produce anestetici dentali che commercializza con marchi propri.",
+   "url": "https://www.pierrelgroup.com/",
+   "quote": "Dopo oltre settant’anni di esperienza, Pierrel è uno dei principali produttori di anestetici dentali con un ampio portafoglio di molecole commercializzate con i propri marchi: Ubisestin™, Xylestesin™, Mepivastesin™ e Orabloc || Con sede a Capua (CE) in Italia, Pierrel è autorizzata da EMA, FDA e dai principali enti autorizzativi mondiali per la produzione di farmaci iniettabili."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

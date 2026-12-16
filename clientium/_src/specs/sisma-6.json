@@ -1,0 +1,28 @@
+{
+ "slug": "sisma-6",
+ "company": "Sisma",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sisma produce e commercializza prodotti di largo consumo per la cura della persona, la condivisione del cibo e la cura della casa. Qui trova come lavoriamo e cosa potremmo fare per Sisma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sisma.",
+ "evidence": [
+  {
+   "claim": "Sisma produce e commercializza prodotti di largo consumo per la cura della persona, la condivisione del cibo e la cura della casa.",
+   "url": "https://www.sismaspa.it/chi-siamo/",
+   "quote": "Sisma è un’azienda con radici italiane specializzata nella produzione e commercializzazione di prodotti di largo consumo per la cura della persona, per il food sharing e per la cura casa. || 2 Stabilimenti 170+ Collaboratori 50 Paesi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}

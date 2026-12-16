@@ -1,0 +1,28 @@
+{
+ "slug": "lubrimetal-2",
+ "company": "Lubrimetal",
+ "first_name": "Anselmo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lubrimetal nasce a Lecco nel 1959 e produce lubrificanti e altri prodotti chimici per la trafilatura e il trattamento delle superfici metalliche. Qui trova come lavoriamo e cosa potremmo fare per Lubrimetal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lubrimetal.",
+ "evidence": [
+  {
+   "claim": "Lubrimetal nasce a Lecco nel 1959 e produce lubrificanti e altri prodotti chimici per la trafilatura e il trattamento delle superfici metalliche.",
+   "url": "https://lubrimetal.com/",
+   "quote": "Lubrimetal is a chemical company specializing in the production of lubricants and other chemicals for wire drawing and metal surface treatment . Established in 1959 by Mr. Giorgio Corso, Lubrimetal was started in Lecco (Italy) || Via Lido Moggio, 19 - 23808 Vercurago (LC) - ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q1_clean.json)"
+}
