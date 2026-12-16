@@ -1,0 +1,28 @@
+{
+ "slug": "automarca",
+ "company": "Automarca",
+ "first_name": "Ernesto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Automarca vende auto nuove, usate e a km zero a Treviso e Venezia e affianca privati e aziende da oltre cinquant’anni. Qui trova come lavoriamo e cosa potremmo fare per Automarca.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Automarca.",
+ "evidence": [
+  {
+   "claim": "Automarca vende auto nuove, usate e a km zero a Treviso e Venezia e affianca privati e aziende da oltre cinquant’anni.",
+   "url": "https://www.gruppoautomarca.it/",
+   "quote": "Vendita auto nuove, usate e km0 a Treviso e Venezia Automarca è un punto di riferimento per chi cerca auto nuove, Km0 e usate nelle province di Treviso e Venezia. Da oltre cinquant’anni affianchiamo privati e aziende || ti aspettiamo nelle nostre sedi di Silea, Mestre e San Fior per i Ford Black Days || Da oltre cinquant’anni affianchiamo privati e aziende nella scelta della vettura ideale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q5_clean.json)"
+}
