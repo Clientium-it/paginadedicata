@@ -1,0 +1,28 @@
+{
+ "slug": "em-service",
+ "company": "EM Service",
+ "first_name": "Efisio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "EM Service esegue manutenzioni elettromeccaniche su macchine elettriche di qualsiasi marca e costruttore in una struttura di 1000 metri quadrati. Qui trova come lavoriamo e cosa potremmo fare per EM Service.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EM Service.",
+ "evidence": [
+  {
+   "claim": "EM Service esegue manutenzioni elettromeccaniche su macchine elettriche di qualsiasi marca e costruttore in una struttura di 1000 metri quadrati.",
+   "url": "https://www.em-servicesrl.com/azienda/officina-e-attrezzature/",
+   "quote": "EM Service è specializzata in manutenzioni elettromeccaniche di tutte le macchine elettriche di qualsiasi marca e costruttore || Le lavorazioni vengono eseguite in una moderna struttura di 1000 mq complessivi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q0_clean.json)"
+}

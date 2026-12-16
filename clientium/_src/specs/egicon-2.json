@@ -1,0 +1,28 @@
+{
+ "slug": "egicon-2",
+ "company": "Egicon",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Egicon progetta e produce soluzioni elettroniche pronte da integrare in due stabilimenti e collabora con marchi europei del settore automobilistico e industriale. Qui trova come lavoriamo e cosa potremmo fare per Egicon.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Egicon.",
+ "evidence": [
+  {
+   "claim": "Egicon progetta e produce soluzioni elettroniche pronte da integrare in due stabilimenti e collabora con marchi europei del settore automobilistico e industriale.",
+   "url": "https://www.egicon.com/en/about",
+   "quote": "We design and produce “Plug & Play” electronic solutions for high-performance systems, where reliability, durability and longevity are top priority requirements. We collaborate with top European brands active in the automotive and industrial sectors. || 4000 sqm on 2 plants 33 engineers on R&D || We work with European leaders of many markets: cars, motorcycles, industrial an militar vehicles, industrial automation, power and energy, food and beverage, fashion, packaging, medical, aerospace"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q0_clean.json)"
+}

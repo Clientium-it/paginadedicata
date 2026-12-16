@@ -1,0 +1,28 @@
+{
+ "slug": "quantum",
+ "company": "Quantum",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Quantum ha sede a Milano, progetta impianti di illuminazione per negozi e uffici e integra nei corpi illuminanti LED tecnologie per gestirli via Internet. Qui trova come lavoriamo e cosa potremmo fare per Quantum.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Quantum.",
+ "evidence": [
+  {
+   "claim": "Quantum ha sede a Milano, progetta impianti di illuminazione per negozi e uffici e integra nei corpi illuminanti LED tecnologie per gestirli via Internet.",
+   "url": "https://www.quantumesco.it/",
+   "quote": "Quantum Srl integra tecnologie proprietarie nei corpi illuminanti LED per ambienti industriali, commerciali e pubblici, rendendoli intelligenti, connessi in rete e gestibili via Internet. || Quantum Srl Via Zumbini, 29 – 20143 Milano (MI) || Progettiamo impianti di illuminazione per negozi, showroom, supermercati e uffici"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clel_q0_clean.json)"
+}
