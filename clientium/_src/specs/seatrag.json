@@ -1,0 +1,28 @@
+{
+ "slug": "seatrag",
+ "company": "Seatrag",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Seatrag ha sede a Livorno e movimenta oltre 160.000 mezzi tra rimorchi e autovetture. Qui trova come lavoriamo e cosa potremmo fare per Seatrag.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Seatrag.",
+ "evidence": [
+  {
+   "claim": "Seatrag ha sede a Livorno e movimenta oltre 160.000 mezzi tra rimorchi e autovetture.",
+   "url": "https://www.seatragadm.it/servizi/movimentazione/",
+   "quote": "Movimentando oltre 160.000 mezzi fra trailer ed autovetture || Sede Legale Via Montegrappa, 5 57123 – Livorno"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q9_clean.json)"
+}

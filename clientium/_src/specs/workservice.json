@@ -1,0 +1,28 @@
+{
+ "slug": "workservice",
+ "company": "Workservice",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Workservice ha sede a Trieste, da dove offre servizi di facility management, logistica, imballaggio, manutenzione industriale e pulizia. Qui trova come lavoriamo e cosa potremmo fare per Workservice.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Workservice.",
+ "evidence": [
+  {
+   "claim": "Workservice ha sede a Trieste, da dove offre servizi di facility management, logistica, imballaggio, manutenzione industriale e pulizia.",
+   "url": "https://www.workservice.net/",
+   "quote": "Workservice leader a Trieste nel facility service, logistica, imballaggi, manutenzione industriale e pulizie || Sede legale e operativa, Via Caboto 23, 34147 Trieste"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q9_clean.json)"
+}

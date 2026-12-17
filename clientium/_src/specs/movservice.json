@@ -1,0 +1,28 @@
+{
+ "slug": "movservice",
+ "company": "MovService",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "MovService ha sede a Piacenza e ha iniziato gestendo tutta la movimentazione interna di tre stabilimenti italiani che producono e trasformano pomodoro da conserva. Qui trova come lavoriamo e cosa potremmo fare per MovService.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per MovService.",
+ "evidence": [
+  {
+   "claim": "MovService ha sede a Piacenza e ha iniziato gestendo tutta la movimentazione interna di tre stabilimenti italiani che producono e trasformano pomodoro da conserva.",
+   "url": "https://www.movservicesrl.com/chi-siamo/",
+   "quote": "Inizialmente, MOVSERVICE ha concentrato le proprie energie sulla gestione totale e autonoma della movimentazione all’interno di tre tra i principali stabilimenti leader nella produzione e trasformazione di pomodoro da conserva in Italia. || MovService Srl via Bartolomeo Riva, 6 29122 Piacenza"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q9_clean.json)"
+}
