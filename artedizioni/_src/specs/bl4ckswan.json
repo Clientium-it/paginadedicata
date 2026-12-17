@@ -1,0 +1,26 @@
+{
+ "slug": "bl4ckswan",
+ "company": "Bl4ckSwan",
+ "full_name": "Fabio",
+ "first": "Fabio",
+ "linkedin": "https://www.linkedin.com/in/fabioguasconi",
+ "cover_note": "Bl4ckSwan conduce valutazioni di conformità allo standard PCI DSS e rilascia la certificazione in autonomia.",
+ "evidence": [
+  {
+   "claim": "Bl4ckSwan conduce valutazioni di conformità allo standard PCI DSS e rilascia la certificazione in autonomia.",
+   "url": "https://www.bl4ckswan.it",
+   "quote": "BL4CKSWAN conduce assessment PCI DSS v4.0 e certifica in piena autonomia."
+  },
+  {
+   "claim": "Bl4ckSwan conduce valutazioni di conformità allo standard PCI DSS e rilascia la certificazione in autonomia.",
+   "url": "https://www.bl4ckswan.it",
+   "quote": "Milano Â· Roma"
+  }
+ ],
+ "checked": "2026-12-17 VPS5 playwright verbatim (art2a)",
+ "fatto": "ho visto che Bl4ckSwan conduce valutazioni di conformità allo standard PCI DSS e rilascia la certificazione in autonomia",
+ "prob": "Immagino che chi deve certificarsi secondo lo standard PCI DSS faccia fatica a capire dal preventivo come si svolgerà la valutazione.",
+ "t1": "Come si svolge una valutazione di conformità",
+ "t2": "Dalla valutazione al rilascio della certificazione",
+ "tema": "valutazione e certificazione"
+}
