@@ -1,0 +1,28 @@
+{
+ "slug": "re-novo",
+ "company": "Re Novo",
+ "first_name": "Mirko",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Re Novo ha sede a Pioraco e trasporta diversi tipi di carico su tratte locali e nazionali con motrici e bilici propri. Qui trova come lavoriamo e cosa potremmo fare per Re Novo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Re Novo.",
+ "evidence": [
+  {
+   "claim": "Re Novo ha sede a Pioraco e trasporta diversi tipi di carico su tratte locali e nazionali con motrici e bilici propri.",
+   "url": "https://www.re-novo.it/",
+   "quote": "Trasporti locali e nazionali di diverse tipologie di carico tramite motrici e bilici di nostra proprietà. || Sede legale: Viale R. Sanzio 28, 62025 Pioraco (MC)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}
