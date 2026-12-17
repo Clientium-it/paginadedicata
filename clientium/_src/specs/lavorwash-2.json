@@ -1,0 +1,28 @@
+{
+ "slug": "lavorwash-2",
+ "company": "Lavorwash",
+ "first_name": "Sam",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lavorwash ha sede a Pegognaga e produce idropulitrici, aspiratori, generatori di vapore e macchine per la pulizia dei pavimenti per uso domestico e professionale. Qui trova come lavoriamo e cosa potremmo fare per Lavorwash.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lavorwash.",
+ "evidence": [
+  {
+   "claim": "Lavorwash ha sede a Pegognaga e produce idropulitrici, aspiratori, generatori di vapore e macchine per la pulizia dei pavimenti per uso domestico e professionale.",
+   "url": "https://lavor.com/it/chisiamo/",
+   "quote": "Siamo specializzati nella produzione di idropulitrici ad acqua fredda e calda, aspiratori, generatori di vapore , e prodotti Floor Care , come lavasciuga pavimenti e spazzatrici. || Lavorwash nasce a Pegognaga , Mantova, dove si trova tutt’ora il nostro Headquarter , si aggiungono ben presto filiali in vari paesi del mondo come Francia, Regno Unito, Spagna, Polonia, Brasile, Messico e Cina . || la nostra gamma soddisfa qualsiasi tipologia di impiego, dall’uso domestico a quello professionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

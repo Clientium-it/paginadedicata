@@ -1,0 +1,28 @@
+{
+ "slug": "essequattro",
+ "company": "Essequattro",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Essequattro ha sede a Grisignano di Zocco e oltre 40 anni di storia e produce internamente arredi su misura chiavi in mano per negozi e hotel. Qui trova come lavoriamo e cosa potremmo fare per Essequattro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Essequattro.",
+ "evidence": [
+  {
+   "claim": "Essequattro ha sede a Grisignano di Zocco e oltre 40 anni di storia e produce internamente arredi su misura chiavi in mano per negozi e hotel.",
+   "url": "https://essequattro.it/it/",
+   "quote": "Essequattro spa , azienda italiana con oltre 40 anni di storia, produce al proprio interno arredamenti su misura con formula chiavi in mano per negozi, boutique, grandi spazi, flagship store, hotel, resort, residenze private, librerie, uffici || La sua sede principale è a Grisignano di Zocco || per negozi, boutique, grandi spazi, flagship store, hotel"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

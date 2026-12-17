@@ -1,0 +1,28 @@
+{
+ "slug": "deart",
+ "company": "DeART",
+ "first_name": "Elìa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DeART realizza mobili, interni completi e vetrine per sigari e progetta ambienti per club e tabaccherie. Qui trova come lavoriamo e cosa potremmo fare per DeART.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DeART.",
+ "evidence": [
+  {
+   "claim": "DeART realizza mobili, interni completi e vetrine per sigari e progetta ambienti per club e tabaccherie.",
+   "url": "https://www.deart.it/about/",
+   "quote": "DeART products range from fine furniture to complete interiors, from showcases for cigars to designs for clubs and tobacco shops || designs for clubs and tobacco shops"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

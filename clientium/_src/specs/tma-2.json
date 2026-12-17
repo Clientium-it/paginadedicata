@@ -1,0 +1,28 @@
+{
+ "slug": "tma-2",
+ "company": "TMA",
+ "first_name": "Tommaso",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TMA progetta argani da sollevamento e verricelli da traino per gru, macchine da perforazione e applicazioni marine e fornisce argani in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per TMA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TMA.",
+ "evidence": [
+  {
+   "claim": "TMA progetta argani da sollevamento e verricelli da traino per gru, macchine da perforazione e applicazioni marine e fornisce argani in tutto il mondo.",
+   "url": "https://tmawinches.com/chi-siamo/la-nostra-storia.html",
+   "quote": "TMA progetta e realizza argani da sollevamento e verricelli da traino per qualunque applicazione e per diversi settori: argani compatti per gru retrocabina, argani veloci per gru mobili || TMA fornisce argani in tutto il mondo. || argani veloci per gru mobili, argani speciali per macchine da perforazione, argani dedicati per applicazioni marine"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

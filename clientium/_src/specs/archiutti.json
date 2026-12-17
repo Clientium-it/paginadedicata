@@ -1,0 +1,28 @@
+{
+ "slug": "archiutti",
+ "company": "Archiutti",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Archiutti ha oltre 65 anni di esperienza e produce nello stabilimento di Olmi arredi per ufficio, pareti divisorie in vetro, contenitori e librerie. Qui trova come lavoriamo e cosa potremmo fare per Archiutti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Archiutti.",
+ "evidence": [
+  {
+   "claim": "Archiutti ha oltre 65 anni di esperienza e produce nello stabilimento di Olmi arredi per ufficio, pareti divisorie in vetro, contenitori e librerie.",
+   "url": "https://archiutti.it/about-us/",
+   "quote": "Oggi produciamo soluzioni di arredo per uffici, pareti divisorie in vetro e attrezzate, contenitori e librerie || Oltre 65 anni di esperienza e passione si rispecchiano in ogni aspetto della nostra produzione, realizzata nello stabilimento di Olmi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

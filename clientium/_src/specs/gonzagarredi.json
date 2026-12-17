@@ -1,0 +1,28 @@
+{
+ "slug": "gonzagarredi",
+ "company": "Gonzagarredi",
+ "first_name": "Giovanna",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gonzagarredi ha sede a Gonzaga e ha arredato migliaia di asili nido, scuole e biblioteche in Italia e nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Gonzagarredi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gonzagarredi.",
+ "evidence": [
+  {
+   "claim": "Gonzagarredi ha sede a Gonzaga e ha arredato migliaia di asili nido, scuole e biblioteche in Italia e nel mondo.",
+   "url": "https://www.gonzagarredi.com/it/",
+   "quote": "Gonzagarredi ha arredato migliaia di asili nido e scuole dell’infanzia, scuole dell’obbligo e biblioteche di ogni titolarità, in Italia e nel mondo. || Nella sede GAM di via Leone XIII n. 7 a Gonzaga (MN) || asili nido e scuole dell’infanzia, scuole dell’obbligo e biblioteche"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

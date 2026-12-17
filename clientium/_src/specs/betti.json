@@ -1,0 +1,28 @@
+{
+ "slug": "betti",
+ "company": "Betti",
+ "first_name": "Ubaldo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Betti dagli anni ’70 opera anche nel confezionamento per il settore chimico e si occupa di prodotti confezionabili in astucci e barattoli con riempimento verticale. Qui trova come lavoriamo e cosa potremmo fare per Betti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Betti.",
+ "evidence": [
+  {
+   "claim": "Betti dagli anni ’70 opera anche nel confezionamento per il settore chimico e si occupa di prodotti confezionabili in astucci e barattoli con riempimento verticale.",
+   "url": "https://www.bettimacchine.it/it/p/3/azienda",
+   "quote": "Negli anni ’70 si è diversificato il mercato entrando in campi del confezionamento nuovi, specialmente in quello chimico e il settore di competenza si è allargato a tutti i prodotti confezionabili in astucci e barattoli con riempimento verticale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}
