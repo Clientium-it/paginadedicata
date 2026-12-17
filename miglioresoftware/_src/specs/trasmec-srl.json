@@ -1,0 +1,14 @@
+{
+ "slug": "trasmec-srl",
+ "company": "Trasmec",
+ "first": "Marco",
+ "fact": "Trasmec progetta sistemi di trasporto e stoccaggio per materiali sfusi",
+ "idea": "Immagino che quando un cliente chiede di ridurre la velocità del trasportatore per movimentare un granulato più fragile, la modifica al software passi sempre dalle stesse poche persone, e che il cliente debba rimandare il trasferimento del materiale.",
+ "evidence": [
+  {
+   "url": "https://www.trasmec.com/",
+   "quote": "Trasmec is skilled in the systems engineering for bulk materials conveying and storage"
+  }
+ ],
+ "checked": "2026-12-17 VPS playwright verbatim check (ms_pages_request_dwms10b)"
+}
