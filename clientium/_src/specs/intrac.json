@@ -1,0 +1,28 @@
+{
+ "slug": "intrac",
+ "company": "Intrac",
+ "first_name": "Graziano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Intrac produce dal 1999 a Rovigo scaffali, espositori e banchi cassa per la grande distribuzione e i negozi specializzati, alimentari e non. Qui trova come lavoriamo e cosa potremmo fare per Intrac.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Intrac.",
+ "evidence": [
+  {
+   "claim": "Intrac produce dal 1999 a Rovigo scaffali, espositori e banchi cassa per la grande distribuzione e i negozi specializzati, alimentari e non.",
+   "url": "https://www.intrac.it/it/about-intrac",
+   "quote": "Dal 1999 nello stabilimento di Rovigo, produciamo scaffali commerciali ed industriali , espositori per qualunque tipo di merceologia e banchi cassa, destinati al settore food e non food || L'azienda si estende su un'area di 100.000 m 2 , di cui 40.000 m 2 coperti || INTRAC è il punto di riferimento per la grande distribuzione organizzata e per i negozi specializzati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

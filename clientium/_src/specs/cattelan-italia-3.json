@@ -1,0 +1,28 @@
+{
+ "slug": "cattelan-italia-3",
+ "company": "Cattelan Italia",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cattelan Italia ha sede a Carrè e propone arredi interamente made in Italy per tutta la casa, dai tavoli alle librerie. Qui trova come lavoriamo e cosa potremmo fare per Cattelan Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cattelan Italia.",
+ "evidence": [
+  {
+   "claim": "Cattelan Italia ha sede a Carrè e propone arredi interamente made in Italy per tutta la casa, dai tavoli alle librerie.",
+   "url": "https://www.cattelanitalia.com/",
+   "quote": "in unseren 100% Made in Italy Produkten zusammengefaßt. Tische, Stühle, Betten, Sideboards, Buchregalen, Lichten und andere Wohnzubehöre für ein komplett eingerichtetes Haus. || Cattelan Italia Spa, Via Pilastri 19 - 36010 Carrè (VI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "roda-4",
+ "company": "RODA",
+ "first_name": "Daniele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RODA affianca alla sede di Gavirate un nuovo polo produttivo e logistico e lavora nel residenziale, nel contract e su progetti personalizzati. Qui trova come lavoriamo e cosa potremmo fare per RODA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RODA.",
+ "evidence": [
+  {
+   "claim": "RODA affianca alla sede di Gavirate un nuovo polo produttivo e logistico e lavora nel residenziale, nel contract e su progetti personalizzati.",
+   "url": "https://www.rodaonline.com/it/storia/",
+   "quote": "al quartier generale di Gavirate si aggiunge un nuovo polo produttivo e logistico che permette di raggiungere un’elevata flessibilità in termini di prototipazione, manifattura e confezione || al quartier generale di Gavirate si aggiunge un nuovo polo produttivo e logistico || Oltre al settore residenziale, RODA si rivolge sempre più al mondo del contract e a quello delle customizzazioni per commissioni e collaborazioni di rilievo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

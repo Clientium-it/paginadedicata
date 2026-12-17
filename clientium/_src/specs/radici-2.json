@@ -1,0 +1,28 @@
+{
+ "slug": "radici-2",
+ "company": "Radici",
+ "first_name": "Ivan",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Radici ha sede a Cazzano Sant’Andrea e fornisce pavimentazioni tessili su misura ai professionisti delle crociere, dei traghetti e degli yacht. Qui trova come lavoriamo e cosa potremmo fare per Radici.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Radici.",
+ "evidence": [
+  {
+   "claim": "Radici ha sede a Cazzano Sant’Andrea e fornisce pavimentazioni tessili su misura ai professionisti delle crociere, dei traghetti e degli yacht.",
+   "url": "https://www.radici.it/",
+   "quote": "lavora in stretto contatto con i professionisti del settore delle crociere, dei traghetti e degli yacht per fornire soluzioni di pavimentazione tessile su misura per le loro specifiche esigenze || Via Cavalier Pietro Radici, 19 - 24026 Cazzano Sant'Andrea (BG) ITALY || i professionisti del settore delle crociere, dei traghetti e degli yacht"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "agenzia-saitta",
+ "company": "Agenzia Saitta",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Agenzia Saitta ritira e consegna anche con urgenza buste, pacchi e borse per aziende e privati, usando anche biciclette nel centro di Milano. Qui trova come lavoriamo e cosa potremmo fare per Agenzia Saitta.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Agenzia Saitta.",
+ "evidence": [
+  {
+   "claim": "Agenzia Saitta ritira e consegna anche con urgenza buste, pacchi e borse per aziende e privati, usando anche biciclette nel centro di Milano.",
+   "url": "http://agenziasaetta.it/",
+   "quote": "La nostra attività principale è il \"Servizio Pony\" di recapito pilotato (prese e consegne) anche urgente, di buste, pacchi e shopping bag || Per muoversi rapidamente nel centro di Milano disponiamo inoltre di biciclette che coniugano velocità ed ecologia || Ci rivolgiamo sia ad aziende, attraverso abbonamenti con prezzi dedicati, che a privati per corse occasionali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

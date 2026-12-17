@@ -1,0 +1,28 @@
+{
+ "slug": "arteak",
+ "company": "Arteak",
+ "first_name": "Diego",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arteak è nata nel 1985 producendo mobili e accessori in teak per imbarcazioni e allestisce barche in produzione nei cantieri di Viareggio. Qui trova come lavoriamo e cosa potremmo fare per Arteak.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Arteak.",
+ "evidence": [
+  {
+   "claim": "Arteak è nata nel 1985 producendo mobili e accessori in teak per imbarcazioni e allestisce barche in produzione nei cantieri di Viareggio.",
+   "url": "https://www.arteakviareggio.it/",
+   "quote": "La ditta, nata nel 1985, ha iniziato con la produzione di mobili e accessori in teak per imbarcazioni || Via Michele Coppino 3 - 55049 Viareggio info@arteakviareggio.it 0584 395658 || allestimento di imbarcazioni in produzione nei vari cantieri viareggini"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

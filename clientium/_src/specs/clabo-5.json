@@ -1,0 +1,28 @@
+{
+ "slug": "clabo-5",
+ "company": "Clabo",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Clabo propone arredi per bar, pasticcerie, gelaterie e gastronomie, con tre sedi italiane e una filiale a Union City. Qui trova come lavoriamo e cosa potremmo fare per Clabo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Clabo.",
+ "evidence": [
+  {
+   "claim": "Clabo propone arredi per bar, pasticcerie, gelaterie e gastronomie, con tre sedi italiane e una filiale a Union City.",
+   "url": "https://www.clabo.it/about/storia/",
+   "quote": "Clabo detiene così il 100% della società di Philadelphia a supporto del proprio percorso di sviluppo internazionale || distribuiti tra le 3 sedi italiane e la filiale americana di Union City (CA) || soluzioni d’arredo per bar, pasticceria, gelateria e gastronomia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

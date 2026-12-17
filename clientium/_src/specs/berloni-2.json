@@ -1,0 +1,28 @@
+{
+ "slug": "berloni-2",
+ "company": "Berloni",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Berloni realizza cucine e nel settembre 2026 ha aperto un negozio monomarca a Marbella. Qui trova come lavoriamo e cosa potremmo fare per Berloni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Berloni.",
+ "evidence": [
+  {
+   "claim": "Berloni realizza cucine e nel settembre 2026 ha aperto un negozio monomarca a Marbella.",
+   "url": "https://berloni.com/",
+   "quote": "Creiamo cucine che donano carattere a ogni spazio. Scoprile nel catalogo. || Il 18 settembre 2026 abbiamo aperto le porte del nostro nuovo store monomarca a Marbella"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

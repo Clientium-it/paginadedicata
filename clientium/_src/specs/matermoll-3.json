@@ -1,0 +1,28 @@
+{
+ "slug": "matermoll-3",
+ "company": "Matermoll",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Matermoll nasce nel 1950 come laboratorio di materassi su misura, serve navi da crociera e hotel di lusso e ha uffici e magazzini a Miami. Qui trova come lavoriamo e cosa potremmo fare per Matermoll.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Matermoll.",
+ "evidence": [
+  {
+   "claim": "Matermoll nasce nel 1950 come laboratorio di materassi su misura, serve navi da crociera e hotel di lusso e ha uffici e magazzini a Miami.",
+   "url": "https://www.matermoll.com/it/chisiamo/",
+   "quote": "Matermoll nasce nel 1950 come laboratorio specializzato nella creazione di materassi su misura. || L’espansione continua con l’apertura di uffici e magazzini a Miami, epicentro dell’industria delle crociere || Dalle navi da crociera agli hotel di lusso, l'obiettivo è sempre lo stesso"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}
