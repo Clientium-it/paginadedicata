@@ -1,0 +1,28 @@
+{
+ "slug": "ellepi-6",
+ "company": "Ellepi",
+ "first_name": "Luciano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ellepi vende circa 6 milioni di capi l’anno a più di 500 clienti tra grossisti, negozi specializzati e grandi catene. Qui trova come lavoriamo e cosa potremmo fare per Ellepi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ellepi.",
+ "evidence": [
+  {
+   "claim": "Ellepi vende circa 6 milioni di capi l’anno a più di 500 clienti tra grossisti, negozi specializzati e grandi catene.",
+   "url": "https://ellepionline.it/it/company.html",
+   "quote": "Ogni anno vengono venduti circa 6 milioni di capi, distribuiti attraverso più di 500 clienti tra ingrosso, dettaglio specializzato e grandi catene. || più di 500 clienti tra ingrosso, dettaglio specializzato e grandi catene"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q0_clean.json)"
+}

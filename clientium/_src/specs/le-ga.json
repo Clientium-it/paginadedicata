@@ -1,0 +1,28 @@
+{
+ "slug": "le-ga",
+ "company": "LE.GA",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LE.GA. produce da oltre 60 anni articoli per la casa e il giardino e ha sede a Ercolano. Qui trova come lavoriamo e cosa potremmo fare per LE.GA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LE.GA.",
+ "evidence": [
+  {
+   "claim": "LE.GA. produce da oltre 60 anni articoli per la casa e il giardino e ha sede a Ercolano.",
+   "url": "https://www.lega.it/azienda/",
+   "quote": "Da oltre 60 anni, LE.GA. S.p.A. è attiva nella produzione di articoli per la casa e il giardino || Via San Sebastiano al Vesuvio, 3 80056 Ercolano (NA) – Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "stommpy-2",
+ "company": "STOMMPY",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "STOMMPY produce a Rubiera protezioni antiurto per il settore alimentare, la grande distribuzione, la logistica e i trasporti. Qui trova come lavoriamo e cosa potremmo fare per STOMMPY.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per STOMMPY.",
+ "evidence": [
+  {
+   "claim": "STOMMPY produce a Rubiera protezioni antiurto per il settore alimentare, la grande distribuzione, la logistica e i trasporti.",
+   "url": "https://www.stommpy.it/chi-siamo",
+   "quote": "STOMMPY, primo produttore italiano di Protezioni Antiurto per uso industriale || STOMMPY SpA Head Office & Production Via del Simposio, 5 - 42048 Rubiera (RE) - Italy || dal Food & Beverage alla Grande Distribuzione Organizzata, alla Logistica & Trasporti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q0_clean.json)"
+}

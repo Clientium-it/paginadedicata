@@ -1,0 +1,28 @@
+{
+ "slug": "fanny-3",
+ "company": "Fanny",
+ "first_name": "Gloria",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fanny segue l’intera produzione conto terzi, dal filato al tessuto e dal prototipo al capo finito, e ha un recapito a Nonantola. Qui trova come lavoriamo e cosa potremmo fare per Fanny.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fanny.",
+ "evidence": [
+  {
+   "claim": "Fanny segue l’intera produzione conto terzi, dal filato al tessuto e dal prototipo al capo finito, e ha un recapito a Nonantola.",
+   "url": "https://www.fannygroup.com/",
+   "quote": "L’intero processo di produzione conto terzi: dal filato al tessuto, dalla realizzazione del prototipo al capo finito. || Via Nicolò Copernico, 15 - 41015 Nonantola (MO)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q0_clean.json)"
+}
