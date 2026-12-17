@@ -1,0 +1,28 @@
+{
+ "slug": "world-cargo-2",
+ "company": "World Cargo",
+ "first_name": "Krijn",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "World Cargo ha sedi a Roma, Liscate e Torino, spedisce farmaci con stoccaggio refrigerato e offre servizi logistici all’industria automobilistica. Qui trova come lavoriamo e cosa potremmo fare per World Cargo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per World Cargo.",
+ "evidence": [
+  {
+   "claim": "World Cargo ha sedi a Roma, Liscate e Torino, spedisce farmaci con stoccaggio refrigerato e offre servizi logistici all’industria automobilistica.",
+   "url": "https://www.worldcargo.it/",
+   "quote": "Spedizioni di medicinali e prodotti farmaceutici: servizio “on call” - 24/7 con stoccaggio refrigerato, ritiri e consegne con mezzi dedicati. || World Cargo S.r.l. | Roma Via del Fosso della Magliana, 12 00148 Rome, Italy Tel. (+39) 0665029134 World Cargo S.r.l. | Milano Via G. Di Vittorio, 8/10 20060 Liscate (Milan), Italy Tel. (+39) 0292271294 World Cargo S.r.l. | Torino Via Varallo 22 10153 Torino (TO) , Italy || Spedizioni Pharma Spedizioni di medicinali e prodotti farmaceutici: servizio “on call” - 24/7 con stoccaggio refrigerato, ritiri e consegne con mezzi dedicati. scopri di più Spedizioni Automotive Dalle auto ai pezzi di ricambio, offriamo soluzioni logistiche su misura per l'industria automobilistica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

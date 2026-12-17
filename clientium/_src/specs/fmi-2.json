@@ -1,0 +1,28 @@
+{
+ "slug": "fmi-2",
+ "company": "FMI",
+ "first_name": "Claudio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "FMI rilascia pareri sulla mobilità pubblica e privata nei procedimenti urbanistici del Comune di Forlì. Qui trova come lavoriamo e cosa potremmo fare per FMI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per FMI.",
+ "evidence": [
+  {
+   "claim": "FMI rilascia pareri sulla mobilità pubblica e privata nei procedimenti urbanistici del Comune di Forlì.",
+   "url": "https://www.fmi.fc.it/infrastrutture/progettazione/",
+   "quote": "FMI si occupa del rilascio di pareri relativi alla mobilità pubblico/privata nell’ambito dei procedimenti urbanistici del Comune di Forlì"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

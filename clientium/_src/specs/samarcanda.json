@@ -1,0 +1,28 @@
+{
+ "slug": "samarcanda",
+ "company": "Samarcanda",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Samarcanda gestisce un call center taxi attivo 24 ore su 24 tutto l’anno e offre un servizio di prenotazione online per aziende, hotel e ristoranti. Qui trova come lavoriamo e cosa potremmo fare per Samarcanda.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Samarcanda.",
+ "evidence": [
+  {
+   "claim": "Samarcanda gestisce un call center taxi attivo 24 ore su 24 tutto l’anno e offre un servizio di prenotazione online per aziende, hotel e ristoranti.",
+   "url": "https://065551.it/chi-siamo/",
+   "quote": "Servizio call center 06/55.51 attivo 24 h su 24, ogni giorno dell’anno. Servizio Web-Taxi: riservato ad aziende, hotel e ristoranti. Servizio SMS-Taxi : possibilità di richiedere o prenotare un taxi via sms, whatsapp o telegram || Servizio Web-Taxi: riservato ad aziende, hotel e ristoranti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

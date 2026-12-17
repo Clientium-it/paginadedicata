@@ -1,0 +1,28 @@
+{
+ "slug": "asstra",
+ "company": "AsstrA",
+ "first_name": "Luba",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AsstrA Italia ha sede a Trescore Balneario e offre trasporti internazionali e pratiche doganali di importazione ed esportazione anche per cosmetica e farmaceutica. Qui trova come lavoriamo e cosa potremmo fare per AsstrA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AsstrA.",
+ "evidence": [
+  {
+   "claim": "AsstrA Italia ha sede a Trescore Balneario e offre trasporti internazionali e pratiche doganali di importazione ed esportazione anche per cosmetica e farmaceutica.",
+   "url": "https://www.asstraitalia.com/it/altri-settori/",
+   "quote": "Trasporto internazionale dei carichi con tutti i mezzi di trasporto, Controllo doganale e servizi doganali, Organizzazione delle pratiche di importazione ed esportazione || Il nostro indirizzo: VIA ALESSANDRO VOLTA 24 24069 TRESCORE BALNEARIO (BG) || Cosmetici Farmaceutica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

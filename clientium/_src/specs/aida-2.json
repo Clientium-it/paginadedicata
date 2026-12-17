@@ -1,0 +1,28 @@
+{
+ "slug": "aida-2",
+ "company": "Aida",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Aida gestisce importazioni ed esportazioni in tutto il mondo via aerea, mare, strada e ferrovia e ha magazzini a Roma e Milano. Qui trova come lavoriamo e cosa potremmo fare per Aida.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Aida.",
+ "evidence": [
+  {
+   "claim": "Aida gestisce importazioni ed esportazioni in tutto il mondo via aerea, mare, strada e ferrovia e ha magazzini a Roma e Milano.",
+   "url": "https://aidaglobal.it/",
+   "quote": "AIDA garantisce spedizioni in tutto il mondo e fornisce un’ampia gamma di servizi logistici : esportazioni/importazioni via aerea, mare, strada e ferrovia, servizi di magazzinaggio e e-commerce. || i nostri magazzini di Roma e Milano sono il cuore pulsante di Aida"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

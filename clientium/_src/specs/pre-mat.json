@@ -1,0 +1,28 @@
+{
+ "slug": "pre-mat",
+ "company": "Pre.Mat",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pre.Mat offre a spedizionieri, importatori ed esportatori dogana in magazzino, stoccaggio e trasporto container con mezzi propri, con 27.500 m² su due sedi. Qui trova come lavoriamo e cosa potremmo fare per Pre.Mat.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pre.Mat.",
+ "evidence": [
+  {
+   "claim": "Pre.Mat offre a spedizionieri, importatori ed esportatori dogana in magazzino, stoccaggio e trasporto container con mezzi propri, con 27.500 m² su due sedi.",
+   "url": "https://premat.it/",
+   "quote": "dogana dentro il magazzino e un unico interlocutore per stoccaggio, container e trasporto, con camion nostri || 27.500 mÂ² di magazzino, su due sedi || Spedizionieri Importatori ed esportatori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

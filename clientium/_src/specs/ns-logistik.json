@@ -1,0 +1,28 @@
+{
+ "slug": "ns-logistik",
+ "company": "NS Logistik",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "NS Logistik offre deposito e stoccaggio merci, gestione di magazzino, assemblaggio conto terzi e trasporto in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per NS Logistik.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per NS Logistik.",
+ "evidence": [
+  {
+   "claim": "NS Logistik offre deposito e stoccaggio merci, gestione di magazzino, assemblaggio conto terzi e trasporto in tutta Italia.",
+   "url": "https://www.nslogistik.com/servizi-logistici/",
+   "quote": "NS Logistik fornisce un sistema di servizi logistici completo composto da deposito e stoccaggio merci , gestione magazzino, assemblaggio conto terzi e servizi di trasporto su tutto il territorio italiano . || servizi di trasporto su tutto il territorio italiano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

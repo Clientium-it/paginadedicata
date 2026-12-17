@@ -1,0 +1,28 @@
+{
+ "slug": "midsea",
+ "company": "Midsea",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Midsea offre imbarco, sbarco, deposito e project cargo nei porti del Friuli Venezia Giulia e opera direttamente a Monfalcone. Qui trova come lavoriamo e cosa potremmo fare per Midsea.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Midsea.",
+ "evidence": [
+  {
+   "claim": "Midsea offre imbarco, sbarco, deposito e project cargo nei porti del Friuli Venezia Giulia e opera direttamente a Monfalcone.",
+   "url": "https://www.midsea.it/",
+   "quote": "Midsea opera in tutti i porti del Friuli Venezia Giulia ed offre servizi di imbarco e sbarco merci, deposito merci , project cargo e servizi portuali generali. || Opera direttamente al Porto di Monfalcone e tramite le società partecipate Seaway, Gruppo Servizi Trieste (GST), Terminal Porto Nogaro (TPN) e Ferest Shipping al Porto di Trieste e Porto Nogaro."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}

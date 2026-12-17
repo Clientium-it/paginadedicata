@@ -1,0 +1,28 @@
+{
+ "slug": "sgs-stella-3",
+ "company": "SGS Stella",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SGS Stella affianca dal 1980 le aziende nelle pratiche di importazione, esportazione e Intrastat e ha sede all’Interporto di Bologna. Qui trova come lavoriamo e cosa potremmo fare per SGS Stella.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SGS Stella.",
+ "evidence": [
+  {
+   "claim": "SGS Stella affianca dal 1980 le aziende nelle pratiche di importazione, esportazione e Intrastat e ha sede all’Interporto di Bologna.",
+   "url": "https://www.stellanet.it/",
+   "quote": "Dal 1980, affianchiamo le aziende con soluzioni su misura per ogni esigenza di import, export, intrastat e consulenza specialistica. || Comparto 6.2 - Unità B 40010 Interporto di Bologna"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl8_q8_clean.json)"
+}
