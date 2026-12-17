@@ -1,0 +1,26 @@
+{
+ "slug": "datamap-consulting",
+ "company": "Datamap Consulting",
+ "full_name": "Luigi",
+ "first": "Luigi",
+ "linkedin": "https://www.linkedin.com/in/luigi-falco-0088718",
+ "cover_note": "Datamap Consulting crea, gestisce e analizza banche dati territoriali e produce cartografia di base e tematica.",
+ "evidence": [
+  {
+   "claim": "Datamap Consulting crea, gestisce e analizza banche dati territoriali e produce cartografia di base e tematica.",
+   "url": "https://www.datamapconsulting.it/",
+   "quote": "costituita nel 2020, le cui attività si svolgono nell’ambito dei sistemi informativi geografici (GIS) e in particolare riguardano la creazione, gestione e analisi di banche dati territoriali, la produzione cartografica di base e tematica"
+  },
+  {
+   "claim": "Datamap Consulting crea, gestisce e analizza banche dati territoriali e produce cartografia di base e tematica.",
+   "url": "https://www.datamapconsulting.it/",
+   "quote": "Sede legale: Via Emanuele Filiberto 66/B 00185 Roma"
+  }
+ ],
+ "checked": "2026-12-17 VPS5 playwright verbatim (art1b2)",
+ "fatto": "ho visto che Datamap Consulting crea, gestisce e analizza banche dati territoriali e produce cartografia di base e tematica",
+ "prob": "Immagino che chi commissiona una mappa tematica veda il risultato finale e faccia fatica a cogliere il lavoro sui dati territoriali.",
+ "t1": "Dai dati territoriali alla mappa tematica",
+ "t2": "Come si costruisce una banca dati territoriale",
+ "tema": "dati territoriali"
+}
