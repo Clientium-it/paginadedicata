@@ -1,0 +1,14 @@
+{
+ "slug": "exakta",
+ "company": "Exakta",
+ "first": "Filippo",
+ "fact": "Exakta progetta e sviluppa pompe di processo API 674 e pompe dosatrici API 675",
+ "idea": "Immagino che quando un cliente chiede di regolare il dosaggio della pompa in base alla portata della linea, adattare il software passi sempre dalle stesse poche persone, e che nel frattempo gli operatori debbano correggere il dosaggio a mano.",
+ "evidence": [
+  {
+   "url": "https://www.exakta.com/cp/page/company",
+   "quote": "Since 1963, Exakta has designed and developed API 674 process pumps and API 675 metering pumps destined for the oil, gas and heavy-industrial sectors."
+  }
+ ],
+ "checked": "2026-12-17 VPS playwright verbatim check (ms_pages_request_dwms9)"
+}
