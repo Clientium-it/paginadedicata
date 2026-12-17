@@ -1,0 +1,28 @@
+{
+ "slug": "sinteris",
+ "company": "Sinteris",
+ "first_name": "Romano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sinteris produce a Bentivoglio, in provincia di Bologna, componenti sinterizzati da polveri metalliche tramite pressatura e trattamento in forni ad atmosfera e temperatura controllate. Qui trova come lavoriamo e cosa potremmo fare per Sinteris.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sinteris.",
+ "evidence": [
+  {
+   "claim": "Sinteris produce a Bentivoglio, in provincia di Bologna, componenti sinterizzati da polveri metalliche tramite pressatura e trattamento in forni ad atmosfera e temperatura controllate.",
+   "url": "https://www.sinteris.it/it/azienda",
+   "quote": "componenti sinterizzati, a partire da polveri metalliche, mediante pressatura e trattamento in forni ad atmosfera e temperature controllate. || Via Casa Rossa, 2 40010 Bentivoglio (Bologna) - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

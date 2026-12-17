@@ -1,0 +1,28 @@
+{
+ "slug": "nobili",
+ "company": "Nobili",
+ "first_name": "Cuono",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nobili ha un’unità produttiva a Suno e propone soluzioni a produttori di cucine, architetti e interior designer. Qui trova come lavoriamo e cosa potremmo fare per Nobili.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nobili.",
+ "evidence": [
+  {
+   "claim": "Nobili ha un’unità produttiva a Suno e propone soluzioni a produttori di cucine, architetti e interior designer.",
+   "url": "https://www.nobili.it/it/corporate/chi-siamo/",
+   "quote": "452 centri di lavoro dislocati su un’area di 88.000 mq, per un totale di 2,8 milioni di articoli venduti all'anno. || Il NIT (Nobili Institute of Technology), l’unità produttiva di Suno, in provincia di Novara, || mettiamo a disposizione della clientela, in primis produttori di cucine, ma anche architetti e interior designer, una gamma pressochè infinita di soluzioni."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

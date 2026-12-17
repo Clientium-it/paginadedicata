@@ -1,0 +1,28 @@
+{
+ "slug": "ismec-2",
+ "company": "Ismec",
+ "first_name": "Gianni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ismec esegue dal 1973 lavorazioni meccaniche di precisione su componenti di medie e grandi dimensioni per settori come energia, navale e aerospazio. Qui trova come lavoriamo e cosa potremmo fare per Ismec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ismec.",
+ "evidence": [
+  {
+   "claim": "Ismec esegue dal 1973 lavorazioni meccaniche di precisione su componenti di medie e grandi dimensioni per settori come energia, navale e aerospazio.",
+   "url": "https://www.ismecitalia.com/",
+   "quote": "Ismec is an Italian company specializing in precision machining of medium and large-sized components. Since 1973, we have combined traditional expertise with innovation || ISMEC S.R.L. . Via Rossano, 42 - Belvedere di Tezze sul Brenta, 36056 (VI) - ITALY || We proudly serve the POWER , HYDRO , NAVAL , METALS , AEROSPACE , HYDROGEN , and OIL&GAS industries."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "c-r-2",
+ "company": "C.R",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "C.R. lavora nella meccanica di precisione per conto terzi da quasi 50 anni, ha sede a Trebaseleghe e serve settori come ferroviario, navale e packaging. Qui trova come lavoriamo e cosa potremmo fare per C.R.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per C.R.",
+ "evidence": [
+  {
+   "claim": "C.R. lavora nella meccanica di precisione per conto terzi da quasi 50 anni, ha sede a Trebaseleghe e serve settori come ferroviario, navale e packaging.",
+   "url": "https://www.cr-srl.it/azienda/",
+   "quote": "C.R. SRL opera nel settore della meccanica di precisione per conto terzi da quasi 50 anni || Sede legale: Via dell'industria,3 Trebaseleghe (PD) || I nostri clienti si occupano principalmente di: Alimentare Ceramiche Marmo e graniti Macchine utensili Ferroviario Navale Packaging"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}

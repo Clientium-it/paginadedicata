@@ -1,0 +1,28 @@
+{
+ "slug": "swegon-3",
+ "company": "Swegon",
+ "first_name": "Nilesh",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Swegon si occupa di refrigeratori e pompe di calore per uso commerciale e industriale e ha aperto nel 2008 uno stabilimento di 25.000 m² a Cantarana di Cona. Qui trova come lavoriamo e cosa potremmo fare per Swegon.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Swegon.",
+ "evidence": [
+  {
+   "claim": "Swegon si occupa di refrigeratori e pompe di calore per uso commerciale e industriale e ha aperto nel 2008 uno stabilimento di 25.000 m² a Cantarana di Cona.",
+   "url": "https://www.blueboxcooling.com/en/azienda.html",
+   "quote": "becoming one of the top ten European companies in the industry of Commercial/Industrial Chillers and Heat pumps || In 2008 Swegon Operations Srl opened the new 25.000 sqm facility in Cantarana di Cona (Venice)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q2_clean.json)"
+}
