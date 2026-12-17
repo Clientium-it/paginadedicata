@@ -1,0 +1,26 @@
+{
+ "slug": "genomsys",
+ "company": "GenomSys",
+ "full_name": "Antonio",
+ "first": "Antonio",
+ "linkedin": "https://www.linkedin.com/in/antonioaitoro",
+ "cover_note": "GenomSys ha aperto a Milano un centro dedicato allo sviluppo software, alla bioinformatica e al supporto tecnico internazionale per laboratori diagnostici, ospedali e centri di ricerca.",
+ "evidence": [
+  {
+   "claim": "GenomSys ha aperto a Milano un centro dedicato allo sviluppo software, alla bioinformatica e al supporto tecnico internazionale per laboratori diagnostici, ospedali e centri di ricerca.",
+   "url": "https://www.genomsys.com:443/about/",
+   "quote": "In 2024 the company embarked on a major industrial reorganization, establishing GenomSys S.r.l. in Italy and setting up its MPEG-G Competence Center in Milan, dedicated to software development, bioinformatics and international technical support."
+  },
+  {
+   "claim": "GenomSys ha aperto a Milano un centro dedicato allo sviluppo software, alla bioinformatica e al supporto tecnico internazionale per laboratori diagnostici, ospedali e centri di ricerca.",
+   "url": "https://www.genomsys.com:443/about/",
+   "quote": "diagnostic laboratories, hospitals, research centers"
+  }
+ ],
+ "checked": "2026-12-17 VPS5 playwright verbatim (art1b)",
+ "fatto": "ho visto che GenomSys ha aperto a Milano un centro dedicato allo sviluppo software, alla bioinformatica e al supporto tecnico internazionale per laboratori diagnostici, ospedali e centri di ricerca",
+ "prob": "Immagino che a un laboratorio diagnostico una demo dica poco su come verrà seguito quando avrà bisogno di supporto tecnico.",
+ "t1": "Come si sviluppa il software per laboratori diagnostici",
+ "t2": "Il supporto tecnico per il software di bioinformatica",
+ "tema": "software di bioinformatica"
+}

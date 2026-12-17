@@ -1,0 +1,21 @@
+{
+ "slug": "polo-strategico-nazionale",
+ "company": "Polo Strategico Nazionale",
+ "full_name": "Emanuele",
+ "first": "Emanuele",
+ "linkedin": "https://www.linkedin.com/in/emanuele-iannetti",
+ "cover_note": "Polo Strategico Nazionale fornisce un’infrastruttura cloud alla pubblica amministrazione.",
+ "evidence": [
+  {
+   "claim": "Polo Strategico Nazionale fornisce un’infrastruttura cloud alla pubblica amministrazione.",
+   "url": "https://www.polostrategiconazionale.it/chi-siamo/",
+   "quote": "Polo Strategico Nazionale nasce per dotare la PA di un’infrastruttura cloud sicura, efficiente ed affidabile."
+  }
+ ],
+ "checked": "2026-12-17 VPS5 playwright verbatim (art1b)",
+ "fatto": "ho visto che Polo Strategico Nazionale fornisce un’infrastruttura cloud alla pubblica amministrazione",
+ "prob": "Immagino che per una pubblica amministrazione sia difficile capire da una demo chi ha già fornito un’infrastruttura cloud a un ente pubblico.",
+ "t1": "Come si fornisce il cloud alla pubblica amministrazione",
+ "t2": "L’infrastruttura cloud per gli enti pubblici",
+ "tema": "cloud per enti pubblici"
+}

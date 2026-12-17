@@ -1,0 +1,26 @@
+{
+ "slug": "eurospace",
+ "company": "EuroSpace",
+ "full_name": "Sandro",
+ "first": "Sandro",
+ "linkedin": "https://www.linkedin.com/in/sandro-bianchini",
+ "cover_note": "EuroSpace sviluppa software per agenzie di viaggi e tour operator.",
+ "evidence": [
+  {
+   "claim": "EuroSpace sviluppa software per agenzie di viaggi e tour operator.",
+   "url": "https://www.eurospace.it/",
+   "quote": "EuroSpace è una software house specializzata nella realizzazione di software per agenzie di viaggi e tour operator."
+  },
+  {
+   "claim": "EuroSpace sviluppa software per agenzie di viaggi e tour operator.",
+   "url": "https://www.eurospace.it/",
+   "quote": "EuroSpace si trova a Milano, in via Natale Battaglia 25, angolo Via Venini, zona Piazzale Loreto."
+  }
+ ],
+ "checked": "2026-12-17 VPS5 playwright verbatim (art1b)",
+ "fatto": "ho visto che EuroSpace sviluppa software per agenzie di viaggi e tour operator",
+ "prob": "Immagino che per un tour operator sia difficile capire da una demo come il software si adatti al lavoro di tutti i giorni.",
+ "t1": "Come si progetta software per agenzie di viaggi",
+ "t2": "Dal lavoro del tour operator al software",
+ "tema": "software per viaggi"
+}

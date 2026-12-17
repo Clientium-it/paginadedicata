@@ -1,0 +1,26 @@
+{
+ "slug": "asset",
+ "company": "Asset",
+ "full_name": "Severino",
+ "first": "Severino",
+ "linkedin": "https://www.linkedin.com/in/severino-meregalli-0b687",
+ "cover_note": "Asset offre consulenza direzionale.",
+ "evidence": [
+  {
+   "claim": "Asset offre consulenza direzionale.",
+   "url": "https://www.asset.it/chi-siamo/",
+   "quote": "1990 Una nuova idea di consulenza prende forma Dall’incontro tra le competenze e la visione di Alberto Grando e Severino Meregalli, professori della Bocconi, nasce Asset: una società di consulenza direzionale"
+  },
+  {
+   "claim": "Asset offre consulenza direzionale.",
+   "url": "https://www.asset.it/chi-siamo/",
+   "quote": "Indirizzo Corso Italia 17, 20122 Milano – Italy"
+  }
+ ],
+ "checked": "2026-12-17 VPS5 playwright verbatim (art1b)",
+ "fatto": "ho visto che Asset offre consulenza direzionale",
+ "prob": "Immagino che a chi cerca consulenza direzionale i preventivi possano sembrare simili e che a decidere sia il prezzo.",
+ "t1": "Come si svolge un progetto di consulenza direzionale",
+ "t2": "Come scegliere un consulente di direzione",
+ "tema": "consulenza direzionale"
+}

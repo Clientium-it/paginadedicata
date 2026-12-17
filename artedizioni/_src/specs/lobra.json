@@ -1,0 +1,21 @@
+{
+ "slug": "lobra",
+ "company": "Lobra",
+ "full_name": "Fabrizio",
+ "first": "Fabrizio",
+ "linkedin": "https://www.linkedin.com/in/fabriziorubino",
+ "cover_note": "Lobra implementa sistemi gestionali in cloud, in sede e in configurazione ibrida per le aziende.",
+ "evidence": [
+  {
+   "claim": "Lobra implementa sistemi gestionali in cloud, in sede e in configurazione ibrida per le aziende.",
+   "url": "https://www.lobra.com/what-we-do/",
+   "quote": "We are experts at implementing next-generation cloud, on-premise and hybrid ERP solutions that drive down costs, increase scalability and create new levels of business insight."
+  }
+ ],
+ "checked": "2026-12-17 VPS5 playwright verbatim (art1b)",
+ "fatto": "ho visto che Lobra implementa sistemi gestionali in cloud, in sede e in configurazione ibrida per le aziende",
+ "prob": "Immagino che per chi deve introdurre un gestionale sia difficile capire da una demo quanto lavoro richieda una configurazione ibrida.",
+ "t1": "Come si introduce un gestionale in cloud",
+ "t2": "Come si configura un gestionale ibrido",
+ "tema": "sistemi gestionali ibridi"
+}

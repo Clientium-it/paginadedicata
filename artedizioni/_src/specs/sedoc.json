@@ -1,0 +1,26 @@
+{
+ "slug": "sedoc",
+ "company": "Sedoc",
+ "full_name": "Massimo",
+ "first": "Massimo",
+ "linkedin": "https://www.linkedin.com/in/massimobonifati",
+ "cover_note": "Sedoc fornisce un servizio di sicurezza web con Cisco Umbrella per contrastare le infezioni da malware e limitare gli effetti di phishing e ransomware.",
+ "evidence": [
+  {
+   "claim": "Sedoc fornisce un servizio di sicurezza web con Cisco Umbrella per contrastare le infezioni da malware e limitare gli effetti di phishing e ransomware.",
+   "url": "https://www.sedocdigitalgroup.it/servizi/web-security/",
+   "quote": "Il servizio di Web Security fornito da SEDOC, mediante Cisco Umbrella, consente di contrastare le infezioni da malware e di ridurre o calmierare gli effetti del phishing e dei ransomware."
+  },
+  {
+   "claim": "Sedoc fornisce un servizio di sicurezza web con Cisco Umbrella per contrastare le infezioni da malware e limitare gli effetti di phishing e ransomware.",
+   "url": "https://www.sedocdigitalgroup.it/servizi/web-security/",
+   "quote": "Sede Legale: via Brigata Reggio, 37 – 42124 Reggio Emilia (RE)."
+  }
+ ],
+ "checked": "2026-12-17 VPS5 playwright verbatim (art1b)",
+ "fatto": "ho visto che Sedoc fornisce un servizio di sicurezza web con Cisco Umbrella per contrastare le infezioni da malware e limitare gli effetti di phishing e ransomware",
+ "prob": "Immagino che per chi cerca protezione da phishing e ransomware sia difficile distinguere da una demo il lavoro che ciascun fornitore svolge davvero.",
+ "t1": "Come si protegge la navigazione web",
+ "t2": "Come limitare gli effetti del phishing",
+ "tema": "sicurezza web"
+}
