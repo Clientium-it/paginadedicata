@@ -1,0 +1,28 @@
+{
+ "slug": "timossi",
+ "company": "Timossi",
+ "first_name": "Carla",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Timossi dal 1952 aiuta ristoranti, bar e hotel a scegliere vini, birre e distillati e li rifornisce con un magazzino di 12.500 metri quadrati. Qui trova come lavoriamo e cosa potremmo fare per Timossi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Timossi.",
+ "evidence": [
+  {
+   "claim": "Timossi dal 1952 aiuta ristoranti, bar e hotel a scegliere vini, birre e distillati e li rifornisce con un magazzino di 12.500 metri quadrati.",
+   "url": "https://www.timossi.it/",
+   "quote": "Tradizione e Qualità dal 1952 Vini, birre, spirits e non solo: vi aiutiamo a sceglierli e li portiamo nel vostro locale || la realizzazione del nuovo magazzino che con i suoi 12.500 mq di superficie rappresenta tuttora il nostro fiore all’occhiello || Riguarda ogni bartender, ogni ristoratore, ogni hotel che sceglie questa filiera."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

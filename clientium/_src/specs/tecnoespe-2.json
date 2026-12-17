@@ -1,0 +1,28 @@
+{
+ "slug": "tecnoespe-2",
+ "company": "Tecnoespe",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecnoespe ha a San Pietro in Gù un centro produttivo e un laboratorio di ricerca e sviluppo con oltre 20 specialisti e lavora anche nel cartario. Qui trova come lavoriamo e cosa potremmo fare per Tecnoespe.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecnoespe.",
+ "evidence": [
+  {
+   "claim": "Tecnoespe ha a San Pietro in Gù un centro produttivo e un laboratorio di ricerca e sviluppo con oltre 20 specialisti e lavora anche nel cartario.",
+   "url": "https://www.tecnoespe.it/it/chi-siamo/",
+   "quote": "Un centro di produzione e un laboratorio di Ricerca e Sviluppo avanzato con più di 20 System Integrator Specialists || TECNOESPE Via cappello, 14 35010 San Pietro in Gù Padova || nei più svariati settori cartario, tessile, siderurgico, alimentare, energetico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

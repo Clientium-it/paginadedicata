@@ -1,0 +1,28 @@
+{
+ "slug": "miwenti-2",
+ "company": "Miwenti",
+ "first_name": "Renato",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Miwenti sviluppa, progetta e produce componenti in rame per impianti siderurgici ed è presente in 29 paesi. Qui trova come lavoriamo e cosa potremmo fare per Miwenti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Miwenti.",
+ "evidence": [
+  {
+   "claim": "Miwenti sviluppa, progetta e produce componenti in rame per impianti siderurgici ed è presente in 29 paesi.",
+   "url": "https://miwenti.com/",
+   "quote": "as well as an extensive practice in the development, engineering and manufacturing of copper components applied in the steel plants. || We are present in 29 countries across the globe, bringing our services closer to you, wherever you are."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "eleva",
+ "company": "Eleva",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eleva è nata nel 2007, ha sede a San Martino Siccomario e si occupa di sviluppo software e servizi cloud. Qui trova come lavoriamo e cosa potremmo fare per Eleva.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eleva.",
+ "evidence": [
+  {
+   "claim": "Eleva è nata nel 2007, ha sede a San Martino Siccomario e si occupa di sviluppo software e servizi cloud.",
+   "url": "https://eleva.it/chi-siamo/",
+   "quote": "Eleva è un’azienda di sviluppo software e servizi cloud fondata nel 2007 con l’obiettivo di cambiare l’approccio e le regole nella gestione dei progetti informatici || Via Aldo Moro 5, 27028, San Martino Siccomario (PV), Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "manuzzi-2",
+ "company": "Manuzzi",
+ "first_name": "Aurelio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Manuzzi si occupa a Cesena della lavorazione e della distribuzione di frutta secca, esotica e disidratata. Qui trova come lavoriamo e cosa potremmo fare per Manuzzi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Manuzzi.",
+ "evidence": [
+  {
+   "claim": "Manuzzi si occupa a Cesena della lavorazione e della distribuzione di frutta secca, esotica e disidratata.",
+   "url": "https://www.manuzzisrl.it/azienda",
+   "quote": "dedicandosi esclusivamente alla lavorazione ed alla distribuzione della frutta secca, esotica e disidratata || Manuzzi Srl a socio unico Via Vilfredo Pareto, 175 - 47521 Cesena (FC)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

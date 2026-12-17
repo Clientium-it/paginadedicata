@@ -1,0 +1,28 @@
+{
+ "slug": "walcam-2",
+ "company": "Walcam",
+ "first_name": "Camillo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Walcam fornisce macchinari per la pulizia e attrezzature per la ristorazione, con due sedi a Castelfranco Veneto. Qui trova come lavoriamo e cosa potremmo fare per Walcam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Walcam.",
+ "evidence": [
+  {
+   "claim": "Walcam fornisce macchinari per la pulizia e attrezzature per la ristorazione, con due sedi a Castelfranco Veneto.",
+   "url": "https://walcam.it/",
+   "quote": "la fornitura e l’assistenza legata a macchinari , soluzioni per la pulizia e per la ristorazione , attrezzature e grandi impianti. || Due sedi per accoglierti meglio. Sede principale Via della Borsa, 4 31033 Castelfranco Veneto TV Sede officina, noleggio e dimostrazioni Via G.Rossi, 8 31033 Castelfranco Veneto TV || La mia impresa di pulizia La mia industria manifatturiera Il mio ristorante / bar"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

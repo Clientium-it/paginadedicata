@@ -1,0 +1,28 @@
+{
+ "slug": "pistilli",
+ "company": "Pistilli",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pistilli distribuisce all’ingrosso bevande alcoliche e analcoliche dal 1949, installa impianti di spillatura e ha depositi a Vinchiaturo, Termoli e Campobasso. Qui trova come lavoriamo e cosa potremmo fare per Pistilli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pistilli.",
+ "evidence": [
+  {
+   "claim": "Pistilli distribuisce all’ingrosso bevande alcoliche e analcoliche dal 1949, installa impianti di spillatura e ha depositi a Vinchiaturo, Termoli e Campobasso.",
+   "url": "https://www.bevandepistilli.com/chi-siamo/",
+   "quote": "Azienda di Distribuzione Bevande nata nel 1949, specializzata nel commercio all’ingrosso di bevande alcoliche e analcoliche oltre che nell’installazione di impianti di spillatura. || Depositi: Vinchiaturo, Termoli, Campobasso"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

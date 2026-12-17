@@ -1,0 +1,28 @@
+{
+ "slug": "omar-4",
+ "company": "OMAR",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OMAR nasce come officina nel 1979 a Monte di Procida, ha sede nel porto di Napoli e serve compagnie navali passeggeri e merci. Qui trova come lavoriamo e cosa potremmo fare per OMAR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OMAR.",
+ "evidence": [
+  {
+   "claim": "OMAR nasce come officina nel 1979 a Monte di Procida, ha sede nel porto di Napoli e serve compagnie navali passeggeri e merci.",
+   "url": "https://officineomar.com/it/storia",
+   "quote": "L'officina OMAR nasce nel lontano 1979 in un piccolo borgo di periferia “Monte di Procida” in provincia di Napoli. || La nostra sede Napoli Molo Carmine 31 Interno porto, Napoli(NA), Campania, Italia || le più importanti compagnie navali, sia passeggeri che da carico."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

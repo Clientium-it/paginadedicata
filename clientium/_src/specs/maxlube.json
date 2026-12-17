@@ -1,0 +1,28 @@
+{
+ "slug": "maxlube",
+ "company": "Maxlube",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Maxlube ha sede a Tradate e produce e rivende lubrificanti e fluidi per la lavorazione, il lavaggio e la protezione dei metalli nei processi industriali. Qui trova come lavoriamo e cosa potremmo fare per Maxlube.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Maxlube.",
+ "evidence": [
+  {
+   "claim": "Maxlube ha sede a Tradate e produce e rivende lubrificanti e fluidi per la lavorazione, il lavaggio e la protezione dei metalli nei processi industriali.",
+   "url": "https://www.maxlube.it/chi-siamo/",
+   "quote": "Rivendita e produzione di prodotti di lubrificazione, fluidi per processi di trasformazione dei metalli, lavaggio e protezione impiegati nei processi produttivi industriali || MAXLUBE S.R.L. Via Cremona, 3/A 21049 Tradate VA"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

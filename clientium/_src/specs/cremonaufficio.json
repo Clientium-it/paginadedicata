@@ -1,0 +1,28 @@
+{
+ "slug": "cremonaufficio",
+ "company": "Cremonaufficio",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cremonaufficio ha sede a Cremona e conta 23 tecnici per gli interventi in sede, soprattutto presso medie e grandi aziende locali senza reparto IT interno. Qui trova come lavoriamo e cosa potremmo fare per Cremonaufficio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cremonaufficio.",
+ "evidence": [
+  {
+   "claim": "Cremonaufficio ha sede a Cremona e conta 23 tecnici per gli interventi in sede, soprattutto presso medie e grandi aziende locali senza reparto IT interno.",
+   "url": "https://cremonaufficio.com/azienda-2/",
+   "quote": "su un totale di 35 addetti che compongono la struttura CREMONAUFFICIO, 23 sono i tecnici specializzati ed automuniti per le assistenze “on site”. || Indirizzo: Via della Fogarina, 8 Cremona, ITALIA || CREMONAUFFICIO lavora soprattutto con medie e grandi aziende del territorio, che non dispongono di una divisione IT interna."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}
