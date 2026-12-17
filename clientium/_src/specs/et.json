@@ -1,0 +1,28 @@
+{
+ "slug": "et",
+ "company": "ET",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ET ha sede a Bariano e sviluppa prodotti su misura per sport, moda, medicale, auto, sicurezza sul lavoro, tempo libero e prima infanzia. Qui trova come lavoriamo e cosa potremmo fare per ET.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ET.",
+ "evidence": [
+  {
+   "claim": "ET ha sede a Bariano e sviluppa prodotti su misura per sport, moda, medicale, auto, sicurezza sul lavoro, tempo libero e prima infanzia.",
+   "url": "https://www.etsrl.it/it",
+   "quote": "ET sviluppa prodotti su misura per diversi settori industriali e commerciali. Dallo sport alla moda , dal medicale all' automotive , fino alla sicurezza sul lavoro , al tempo libero e alla prima infanzia || Via Vecchia Fornace, 9 24050 Bariano (BG), Italia || Dallo sport alla moda , dal medicale all' automotive"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q0_clean.json)"
+}

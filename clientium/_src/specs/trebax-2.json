@@ -1,0 +1,28 @@
+{
+ "slug": "trebax-2",
+ "company": "Trebax",
+ "first_name": "Rick",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Trebax è partita nel 1975 dagli stampi per pezzi speciali e oggi lavora nei settori dei refrattari tecnici, del calcestruzzo pressato e della ceramica. Qui trova come lavoriamo e cosa potremmo fare per Trebax.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trebax.",
+ "evidence": [
+  {
+   "claim": "Trebax è partita nel 1975 dagli stampi per pezzi speciali e oggi lavora nei settori dei refrattari tecnici, del calcestruzzo pressato e della ceramica.",
+   "url": "https://trebaxmoulds.com/en/",
+   "quote": "Trebax began in 1975 with the production of moulds for special pieces. Over 50 years of operation, we have expanded our expertise across a wide range of sectors, from technical refractory to pressed concrete, and the ceramic industry in general. || Via Cimabue, 66 42014 Castellarano (RE), Italy || across a wide range of sectors, from technical refractory to pressed concrete, and the ceramic industry in general."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q0_clean.json)"
+}

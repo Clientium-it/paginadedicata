@@ -1,0 +1,28 @@
+{
+ "slug": "eriplast-2",
+ "company": "Eriplast",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eriplast ha sede a Bassano del Grappa e produce sacchetti per usi alimentari e industriali e film da imballaggio per alimentare e medicale. Qui trova come lavoriamo e cosa potremmo fare per Eriplast.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eriplast.",
+ "evidence": [
+  {
+   "claim": "Eriplast ha sede a Bassano del Grappa e produce sacchetti per usi alimentari e industriali e film da imballaggio per alimentare e medicale.",
+   "url": "https://www.eriplast.it/history/",
+   "quote": "the range of products is extended with the production of bags for various food and industrial applications || Via Dei Tulipani n.21 36061 Bassano del Grappa (VI) || the proposal of packaging films to the food and medical segments"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q0_clean.json)"
+}

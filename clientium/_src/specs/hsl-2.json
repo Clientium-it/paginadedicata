@@ -1,0 +1,28 @@
+{
+ "slug": "hsl-2",
+ "company": "HSL",
+ "first_name": "Ignazio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "HSL ha sede a Trento e realizza sistemi di illuminazione intelligenti e componenti ad alte prestazioni per il settore auto, anche per piccole serie. Qui trova come lavoriamo e cosa potremmo fare per HSL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per HSL.",
+ "evidence": [
+  {
+   "claim": "HSL ha sede a Trento e realizza sistemi di illuminazione intelligenti e componenti ad alte prestazioni per il settore auto, anche per piccole serie.",
+   "url": "https://www.hsl-italia.com/",
+   "quote": "We make products that solve the emerging needs of the automotive market and small series car production. We build Intelligent Lighting Systems and High-Performance Components for the most innovative car makers. || Italy / Trent HEADQUARTER Italy / Turin TECHNICAL CENTER Germany / Menden CUSTOMER CENTER Slovenia / Ljubljana TECHNICAL CENTER Sweden / Gothenburg CUSTOMER CENTER"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q0_clean.json)"
+}

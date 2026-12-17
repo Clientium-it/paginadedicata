@@ -1,0 +1,28 @@
+{
+ "slug": "metallika-2",
+ "company": "Metallika",
+ "first_name": "Cristian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Metallika realizza componenti su richiesta per marchi della climatizzazione, dell’arredamento e dell’illuminazione e gestisce 32.000 codici all’anno. Qui trova come lavoriamo e cosa potremmo fare per Metallika.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Metallika.",
+ "evidence": [
+  {
+   "claim": "Metallika realizza componenti su richiesta per marchi della climatizzazione, dell’arredamento e dell’illuminazione e gestisce 32.000 codici all’anno.",
+   "url": "https://www.metallika.it/chi-siamo/mission/",
+   "quote": "svolgiamo la nostra attività principalmente nel mercato della climatizzazione, dell’arredamento e dell’illuminazione, realizzando componenti su richiesta da parte dei brand che commercializzano il prodotto finito. || 32.000 Codici annuali gestiti 4000 mq Superficie operativa disponibile || principalmente nel mercato della climatizzazione, dell’arredamento e dell’illuminazione, realizzando componenti su richiesta da parte dei brand"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q0_clean.json)"
+}
