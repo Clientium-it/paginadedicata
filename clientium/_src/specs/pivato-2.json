@@ -1,0 +1,28 @@
+{
+ "slug": "pivato-2",
+ "company": "Pivato",
+ "first_name": "Romina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pivato offre migliaia di combinazioni di porte e dispone di uno stabilimento di oltre 13 mila metri quadrati. Qui trova come lavoriamo e cosa potremmo fare per Pivato.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pivato.",
+ "evidence": [
+  {
+   "claim": "Pivato offre migliaia di combinazioni di porte e dispone di uno stabilimento di oltre 13 mila metri quadrati.",
+   "url": "https://www.pivatoporte.com/",
+   "quote": "Oggi con oltre 13 mila metri quadrati di stabilimento, Pivato è in grado di offrire migliaia di combinazioni di porte per farti scegliere quella che meglio valorizza il tuo ambiente."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

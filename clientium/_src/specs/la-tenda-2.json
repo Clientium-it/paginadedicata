@@ -1,0 +1,28 @@
+{
+ "slug": "la-tenda-2",
+ "company": "La Tenda",
+ "first_name": "Armando",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Tenda realizza nel laboratorio di Capriate San Gervasio tende su misura per case, bar, ristoranti, uffici e negozi. Qui trova come lavoriamo e cosa potremmo fare per La Tenda.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Tenda.",
+ "evidence": [
+  {
+   "claim": "La Tenda realizza nel laboratorio di Capriate San Gervasio tende su misura per case, bar, ristoranti, uffici e negozi.",
+   "url": "https://www.la-tenda.it/negozio-tende-interni",
+   "quote": "Nel nostro laboratorio realizziamo svariate tipologie di tende (tendaggi, a pannello, a pacchetto, a vetro ecc.) su misura e in linea con il tuo gusto e il design della tua casa. || La Tenda Sas Via Roma 29 24042 Capriate San Gervasio Bergamo || Siamo specializzati anche in ambienti commerciali come bar, ristoranti, uffici e negozi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

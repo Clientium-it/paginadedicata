@@ -1,0 +1,28 @@
+{
+ "slug": "calzificio-saber",
+ "company": "Calzificio Saber",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Calzificio Saber gestisce a Rezzato tutte le fasi delle produzioni grandi e piccole, dalla scelta delle materie prime al confezionamento. Qui trova come lavoriamo e cosa potremmo fare per Calzificio Saber.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Calzificio Saber.",
+ "evidence": [
+  {
+   "claim": "Calzificio Saber gestisce a Rezzato tutte le fasi delle produzioni grandi e piccole, dalla scelta delle materie prime al confezionamento.",
+   "url": "https://calze-saber.com/",
+   "quote": "Ogni fase del processo produttivo viene svolto all’interno dell’azienda, dalla scelta delle materie prime, alla progettazione dei modelli, alla produzione fino al confezionamento. || Negli anni ’90 il Calzificio Saber si sposta nel nuovo sito produttivo di Rezzato || per qualsiasi tipo di grandi o piccole produzioni"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

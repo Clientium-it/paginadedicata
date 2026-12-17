@@ -1,0 +1,28 @@
+{
+ "slug": "calzificio-l-ord",
+ "company": "Calzificio L'Ord",
+ "first_name": "Cosimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Calzificio L’Ord produce dal 1982 calze per uomo, donna e bambino nel proprio impianto e collabora con marchi della moda. Qui trova come lavoriamo e cosa potremmo fare per Calzificio L'Ord.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Calzificio L'Ord.",
+ "evidence": [
+  {
+   "claim": "Calzificio L’Ord produce dal 1982 calze per uomo, donna e bambino nel proprio impianto e collabora con marchi della moda.",
+   "url": "https://www.calzificiolord.com/azienda/",
+   "quote": "che dal 1982 realizza con professionalità e passione calze per uomo, donna e bambino || Il calzificio l’Ord possiede un impianto di produzione all’avanguardia || a collaborare con i più importanti marchi del settore moda-tessile"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

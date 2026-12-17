@@ -1,0 +1,28 @@
+{
+ "slug": "iluna",
+ "company": "Iluna",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Iluna offre pizzi per intimo, corsetteria, calzetteria, moda mare e abbigliamento con una rete mondiale di produzione, vendita e distribuzione. Qui trova come lavoriamo e cosa potremmo fare per Iluna.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Iluna.",
+ "evidence": [
+  {
+   "claim": "Iluna offre pizzi per intimo, corsetteria, calzetteria, moda mare e abbigliamento con una rete mondiale di produzione, vendita e distribuzione.",
+   "url": "https://iluna.com/chi-siamo/storia/",
+   "quote": "I pizzi della migliore qualità costituiscono il core business dell’azienda, con soluzioni per intimo, corsetteria, calzetteria, beachwear e abbigliamento || Con un network produttivo, commerciale e distributivo ramiﬁcato a livello mondiale || con soluzioni per intimo, corsetteria, calzetteria, beachwear e abbigliamento"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

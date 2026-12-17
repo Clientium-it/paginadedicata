@@ -1,0 +1,28 @@
+{
+ "slug": "esperiri",
+ "company": "Esperiri",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Esperiri propone arredi di oltre 800 marchi italiani, serramenti e materiali per pavimenti e pareti a proprietari di ville, architetti e hotel nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Esperiri.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Esperiri.",
+ "evidence": [
+  {
+   "claim": "Esperiri propone arredi di oltre 800 marchi italiani, serramenti e materiali per pavimenti e pareti a proprietari di ville, architetti e hotel nel mondo.",
+   "url": "https://www.esperiri.com/",
+   "quote": "furniture from more than 800 Italian brands, windows, doors and materials such as stone, marble and wood for walls and floors || Worldwide, from Lake Como, Porto Cervo and St. Moritz to Dubai, London, New York and Singapore || Owners of high-end homes, villas and second homes, and the architects, developers and hotels who work with them"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

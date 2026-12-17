@@ -1,0 +1,28 @@
+{
+ "slug": "longoni",
+ "company": "Longoni",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Longoni produce a Cabiate sedute imbottite come poltrone, pouf, panche, sgabelli e sedie da ufficio. Qui trova come lavoriamo e cosa potremmo fare per Longoni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Longoni.",
+ "evidence": [
+  {
+   "claim": "Longoni produce a Cabiate sedute imbottite come poltrone, pouf, panche, sgabelli e sedie da ufficio.",
+   "url": "https://longonisrl.com/",
+   "quote": "Oggi, l’azienda produce imbottiti: sedie, poltrone, pouf, panche, sgabelli, sedie da ufficio. || Via Giuseppe Verdi 29 22060 Cabiate (CO) Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

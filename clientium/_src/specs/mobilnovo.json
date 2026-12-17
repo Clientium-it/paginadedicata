@@ -1,0 +1,28 @@
+{
+ "slug": "mobilnovo",
+ "company": "Mobilnovo",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mobilnovo ha sede a Roma, propone divani, cucine, tavoli, camere e complementi d’arredo e offre servizi per architetti e privati. Qui trova come lavoriamo e cosa potremmo fare per Mobilnovo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mobilnovo.",
+ "evidence": [
+  {
+   "claim": "Mobilnovo ha sede a Roma, propone divani, cucine, tavoli, camere e complementi d’arredo e offre servizi per architetti e privati.",
+   "url": "https://www.mobilnovo.it/it/about",
+   "quote": "Divani, salotti, cucine, tavoli, camere e complementi d’arredo rappresentano da sempre il cuore della varietà che mobilnovo propone a tutti gli amanti dell’interior || Sede legale Via Anastasio II, 103 - 00165 Roma || Per gli architetti i nostri servizi per i professionisti Per i privati i nostri servizi a 360 gradi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

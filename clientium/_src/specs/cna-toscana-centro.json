@@ -1,0 +1,28 @@
+{
+ "slug": "cna-toscana-centro",
+ "company": "CNA Toscana Centro",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CNA Toscana Centro ha la sede direzionale a Prato e riunisce oltre 24.000 associati, tra cui più di 6.400 imprese e imprenditori. Qui trova come lavoriamo e cosa potremmo fare per CNA Toscana Centro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CNA Toscana Centro.",
+ "evidence": [
+  {
+   "claim": "CNA Toscana Centro ha la sede direzionale a Prato e riunisce oltre 24.000 associati, tra cui più di 6.400 imprese e imprenditori.",
+   "url": "https://toscanacentro.cna.it/chi-siamo/",
+   "quote": "annovera infatti ad oggi una comunità di oltre 24.000 Associati , con più di 6.400 tra imprese e imprenditori iscritti || Sede Legale e Direzionale Tel 0574.57.85.89 Via Perlasca 41 – 59100 Prato Sedi Centrali || con più di 6.400 tra imprese e imprenditori iscritti, oltre 10.000 pensionati associati e quasi 8.000 cittadini soci"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

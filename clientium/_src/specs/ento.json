@@ -1,0 +1,28 @@
+{
+ "slug": "ento",
+ "company": "Ento",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ento è un marchio di Salice Paolo, azienda di maniglieria classica fondata a Cantù nel 1937 e distribuita in più di 80 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Ento.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ento.",
+ "evidence": [
+  {
+   "claim": "Ento è un marchio di Salice Paolo, azienda di maniglieria classica fondata a Cantù nel 1937 e distribuita in più di 80 Paesi.",
+   "url": "https://www.ento.it/it/azienda/",
+   "quote": "Ento è un marchio Salice Paolo, storica azienda di maniglieria classica fondata a Cantù nel 1937, posizionata nella fascia alta del mercato e distribuita in più di 80 Paesi || facilitare il più possibile il lavoro di architetti, interior designer e clienti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}
