@@ -1,0 +1,28 @@
+{
+ "slug": "proni-2",
+ "company": "Proni",
+ "first_name": "Denis",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Proni offre prodotti e macchinari per gelaterie e ha oltre 50 anni di esperienza nel settore del gelato. Qui trova come lavoriamo e cosa potremmo fare per Proni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Proni.",
+ "evidence": [
+  {
+   "claim": "Proni offre prodotti e macchinari per gelaterie e ha oltre 50 anni di esperienza nel settore del gelato.",
+   "url": "https://proni.com/",
+   "quote": "Siamo pionieri nel settore del gelato, con oltre 50 anni di esperienza e passione nell’offrire i migliori prodotti e macchinari per gelaterie."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q2_clean.json)"
+}

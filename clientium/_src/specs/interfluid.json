@@ -1,0 +1,28 @@
+{
+ "slug": "interfluid",
+ "company": "Interfluid",
+ "first_name": "Giampaolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Interfluid ha sede a Gallarate e integra sistemi idraulici, pneumatici e ad alta pressione per l’automazione dei costruttori di macchinari e per le rinnovabili. Qui trova come lavoriamo e cosa potremmo fare per Interfluid.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Interfluid.",
+ "evidence": [
+  {
+   "claim": "Interfluid ha sede a Gallarate e integra sistemi idraulici, pneumatici e ad alta pressione per l’automazione dei costruttori di macchinari e per le rinnovabili.",
+   "url": "https://interfluid.net/about-us",
+   "quote": "As a prominent international system integrator, Interfluid excels in integrating technologically advanced solutions for industrial automation, specializing in hydraulic, pneumatic technologies and high pressure generation systems. || HEADQUARTERS Via Lazzaretto, 10/F Gallarate (VA) ITALY || Our expertise significantly extends to industrial machinery manufacturers and the renewable energy sector"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "crosa-2",
+ "company": "Crosa",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Crosa ha sede ad Alba e offre componenti che vanno dalle viti ai cuscinetti fino ai motori elettrici. Qui trova come lavoriamo e cosa potremmo fare per Crosa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Crosa.",
+ "evidence": [
+  {
+   "claim": "Crosa ha sede ad Alba e offre componenti che vanno dalle viti ai cuscinetti fino ai motori elettrici.",
+   "url": "https://crosa.it/",
+   "quote": "A partire da semplici viti, passando per cuscinetti di altissima qualità ed arrivando ai più complessi ed efficienti motori elettrici || Copyright © 2025 Crosa SRL – Corso Canale 68, 12051 Alba (CN)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q2_clean.json)"
+}

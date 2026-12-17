@@ -1,0 +1,28 @@
+{
+ "slug": "faip",
+ "company": "Faip",
+ "first_name": "Martino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Faip nasce nel 1969 e propone macchine per la pulizia ad aziende pubbliche e private con sedi a Ranica, Brescia e Cassano Magnago. Qui trova come lavoriamo e cosa potremmo fare per Faip.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Faip.",
+ "evidence": [
+  {
+   "claim": "Faip nasce nel 1969 e propone macchine per la pulizia ad aziende pubbliche e private con sedi a Ranica, Brescia e Cassano Magnago.",
+   "url": "https://www.faip.it/it/content/6-azienda",
+   "quote": "Faip nasce nel 1969 con lo scopo di creare condizioni ottimali di pulizia all'interno di tutti gli ambienti con particolare attenzione agli spazi dedicati al lavoro || Sede di Ranica Filiale di Brescia Filiale di Cassano Magnago || ponendosi come la migliore scelta per aziende pubbliche e private che desiderano avvalersi di idropulitrici , motoscope , lavasciuga , aspiratori professionali e attrezzature tecniche"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q2_clean.json)"
+}

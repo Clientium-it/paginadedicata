@@ -1,0 +1,28 @@
+{
+ "slug": "power-tech-3",
+ "company": "Power Tech",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Power Tech distribuisce elettronica di consumo alle aziende in tutta Italia dal 1994 e ospita nella sede logistica oltre 2000 metri quadrati di esposizione. Qui trova come lavoriamo e cosa potremmo fare per Power Tech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Power Tech.",
+ "evidence": [
+  {
+   "claim": "Power Tech distribuisce elettronica di consumo alle aziende in tutta Italia dal 1994 e ospita nella sede logistica oltre 2000 metri quadrati di esposizione.",
+   "url": "https://www.powertechstore.com/it/chi-siamo",
+   "quote": "Dal 1994 PowerTech si occupa della distribuzione di elettronica di consumo B2B su tutto il territorio nazionale || “The Stock” è la sede logistica di Power Tech da cui partono le spedizioni e dove è possibile fare direttamente i propri acquisti girando tra gli oltre 2000mq di esposizione"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q2_clean.json)"
+}
