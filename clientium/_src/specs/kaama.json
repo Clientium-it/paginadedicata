@@ -1,0 +1,28 @@
+{
+ "slug": "kaama",
+ "company": "Kaama",
+ "first_name": "Mariapia",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Kaama dal 1979 produce abbigliamento tecnico e professionale in tre fabbriche proprie per forze dell’ordine, aziende di trasporto e multiutility. Qui trova come lavoriamo e cosa potremmo fare per Kaama.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Kaama.",
+ "evidence": [
+  {
+   "claim": "Kaama dal 1979 produce abbigliamento tecnico e professionale in tre fabbriche proprie per forze dell’ordine, aziende di trasporto e multiutility.",
+   "url": "https://kaama.it/pages/azienda",
+   "quote": "Kaama , dal 1979, opera nel settore dell’abbigliamento tecnico e professionale . || 3 FABBRICHE DI PROPRIETÀ || Forze dell’ordine (Polizia locale, municipale e di Stato, Carabinieri), trasporti, aziende e multiutility"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

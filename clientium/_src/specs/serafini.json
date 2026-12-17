@@ -1,0 +1,28 @@
+{
+ "slug": "serafini",
+ "company": "Serafini",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Serafini trasforma disegni personalizzati in arredi di marmo su misura per privati, architetti e designer in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Serafini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Serafini.",
+ "evidence": [
+  {
+   "claim": "Serafini trasforma disegni personalizzati in arredi di marmo su misura per privati, architetti e designer in tutto il mondo.",
+   "url": "https://www.serafini.com/how-we-work-innovation-marble-products-customizable",
+   "quote": "Through close collaboration, technical expertise and the finest craftsmanship made in Italy, we transform custom designs into timeless marble creations. Imagine your Table, Console, Cabinet, Sink, Bathtub and create your dream custom marble complement with Serafini. || We work closely with private clients, architects and designers all over the world, translating specific visions into tailor-made marble solutions."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "lumi",
+ "company": "Lumi",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lumi è nata nel 1944 per ideare e realizzare apparecchi di illuminazione. Qui trova come lavoriamo e cosa potremmo fare per Lumi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lumi.",
+ "evidence": [
+  {
+   "claim": "Lumi è nata nel 1944 per ideare e realizzare apparecchi di illuminazione.",
+   "url": "https://lumi.it/chi-siamo/",
+   "quote": "Lumi nasce nel 1944 con la missione di ideare e realizzare apparecchi di illuminazione"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

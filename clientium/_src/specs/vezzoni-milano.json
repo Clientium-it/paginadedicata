@@ -1,0 +1,28 @@
+{
+ "slug": "vezzoni-milano",
+ "company": "Vezzoni Milano",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vezzoni Milano realizza cucine di lusso per interni ed esterni e soluzioni per l’arredo bagno, con showroom a Milano e Lanaken. Qui trova come lavoriamo e cosa potremmo fare per Vezzoni Milano.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vezzoni Milano.",
+ "evidence": [
+  {
+   "claim": "Vezzoni Milano realizza cucine di lusso per interni ed esterni e soluzioni per l’arredo bagno, con showroom a Milano e Lanaken.",
+   "url": "https://www.vezzdesign.it/aboutus/",
+   "quote": "Siamo un’azienda italiana specializzata nella creazione di cucine di lusso per ambienti interni ed esterni, oltre a soluzioni esclusive per l’arredo bagno. || Office Via Cremona, 94 26013 Crema (CR) ITALY Showroom Via Larga, 26 20122 Milano (MI) ITALY Showroom Van Kerckemstraat, 24 3620 Lanaken BELGIUM"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}
