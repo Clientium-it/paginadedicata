@@ -1,0 +1,28 @@
+{
+ "slug": "scm",
+ "company": "SCM",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SCM a Cordignano lavora metalli, produce stampi e attrezzature speciali da oltre 20 anni e realizza componenti a disegno per costruttori di macchine. Qui trova come lavoriamo e cosa potremmo fare per SCM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SCM.",
+ "evidence": [
+  {
+   "claim": "SCM a Cordignano lavora metalli, produce stampi e attrezzature speciali da oltre 20 anni e realizza componenti a disegno per costruttori di macchine.",
+   "url": "https://scm-group.it/",
+   "quote": "con oltre 20 anni di esperienza nella lavorazioni meccaniche e produzione di stampi ed attrezzature speciali. || Via del Lavoro, 38/40 Cordignano (TV) — 31016 || Produzioni seriali di componenti a disegno per l'industria delle macchine utensili Costruttori di macchine speciali Produzioni su misura progettate per sistemi meccanici speciali, unici e altamente personalizzati."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q0_clean.json)"
+}

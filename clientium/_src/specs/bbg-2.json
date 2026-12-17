@@ -1,0 +1,28 @@
+{
+ "slug": "bbg-2",
+ "company": "BBG",
+ "first_name": "Danilo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BBG ha sede a Gordona, progetta e produce chiusure su misura per garage e capannoni e ha rivenditori in Italia e Svizzera. Qui trova come lavoriamo e cosa potremmo fare per BBG.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BBG.",
+ "evidence": [
+  {
+   "claim": "BBG ha sede a Gordona, progetta e produce chiusure su misura per garage e capannoni e ha rivenditori in Italia e Svizzera.",
+   "url": "https://www.bbgsrl.it/azienda/",
+   "quote": "BBG conta oggi 45 dipendenti, una rete commerciale di 120 rivenditori tra Italia e Svizzera e oltre 20mila clienti. || BBG è specializzata nella produzione di chiusure residenziali e industriali con sede a Gordona, in provincia di Sondrio, e una presenza radicata su tutto il territorio nazionale e all’estero. || BBG progetta e produce su misura chiusure made in Italy per garage, capannoni e industrie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q0_clean.json)"
+}

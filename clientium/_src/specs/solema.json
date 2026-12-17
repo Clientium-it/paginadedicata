@@ -1,0 +1,28 @@
+{
+ "slug": "solema",
+ "company": "Solema",
+ "first_name": "Alessio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Solema automatizza la legatoria dal 1982, opera anche nel packaging, nel converting del cartone e nella robotica e dal 2002 ha uffici a Crawfordsville. Qui trova come lavoriamo e cosa potremmo fare per Solema.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Solema.",
+ "evidence": [
+  {
+   "claim": "Solema automatizza la legatoria dal 1982, opera anche nel packaging, nel converting del cartone e nella robotica e dal 2002 ha uffici a Crawfordsville.",
+   "url": "https://www.solema.it/it/chi-siamo",
+   "quote": "Solema nasce nel 1982 a Pedrengo (BG), con lo scopo di automatizzare i processi nell'ambito della legatoria || Nel 2002 , con l'apertura di Solema USA , l'accesso a installazioni , fornitura di ricambi originali e assistenza post-vendita per il mercato nordamericano è completamente gestito dai nostri uffici in Crawfordsville - INDIANA. || Questo ci rende il punto di riferimento mondiale per il settore della legatoria, packaging e converting di cartone ed infine per la robotica."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q0_clean.json)"
+}

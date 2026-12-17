@@ -1,0 +1,28 @@
+{
+ "slug": "pegasus",
+ "company": "Pegasus",
+ "first_name": "Martha",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pegasus produce componenti forgiati e laminati soprattutto per il settore petrolifero e del gas e per la meccanica generale. Qui trova come lavoriamo e cosa potremmo fare per Pegasus.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pegasus.",
+ "evidence": [
+  {
+   "claim": "Pegasus produce componenti forgiati e laminati soprattutto per il settore petrolifero e del gas e per la meccanica generale.",
+   "url": "https://www.pegasusforging.com/welcome-pegasus.html",
+   "quote": "for the production of forged and rolled components mainly for the Oil and Gas industry and for General Mechanics purposes || Pegasus Srl Via Polo Stampaggio a caldo, 4/6 10083 Favria (TO) || mainly for the Oil and Gas industry and for General Mechanics purposes"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q0_clean.json)"
+}
