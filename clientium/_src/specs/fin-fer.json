@@ -1,0 +1,28 @@
+{
+ "slug": "fin-fer",
+ "company": "Fin Fer",
+ "first_name": "Diana",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fin Fer ha due siti industriali tra Rotondi e Paolisi e a Paolisi zinca a caldo materiali ferrosi in un impianto di 23.000 metri quadrati. Qui trova come lavoriamo e cosa potremmo fare per Fin Fer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fin Fer.",
+ "evidence": [
+  {
+   "claim": "Fin Fer ha due siti industriali tra Rotondi e Paolisi e a Paolisi zinca a caldo materiali ferrosi in un impianto di 23.000 metri quadrati.",
+   "url": "https://finfer.it/chi-siamo",
+   "quote": "Presso il polo produttivo di Paolisi è specializzato nella zincatura a caldo. L’impianto si estende su una superficie di 23.000 mq di cui 7.500 coperti. Qui, rivestiamo i materiali ferrosi con lo zinco || Ci troviamo in Campania con 2 siti industriali: Rotondi (AV) e Paolisi (BN)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

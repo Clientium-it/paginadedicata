@@ -1,0 +1,28 @@
+{
+ "slug": "car-studio-2",
+ "company": "Car Studio",
+ "first_name": "Alessio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Car Studio offre ingegneria, prototipazione e produzione per auto, moto e veicoli fuoristrada, con sedi a Carate Brianza e a Troy. Qui trova come lavoriamo e cosa potremmo fare per Car Studio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Car Studio.",
+ "evidence": [
+  {
+   "claim": "Car Studio offre ingegneria, prototipazione e produzione per auto, moto e veicoli fuoristrada, con sedi a Carate Brianza e a Troy.",
+   "url": "https://carstudio.it/",
+   "quote": "The Group has made a mark in the international market, offering engineering, prototyping and production services. || ITALY Car Studio Srl Via Della Valle 46 A/B 20841 Carate Brianza (MB) Italy UNITED STATES Car Studio North America, Inc. 1397 Piedmont Drive, Suite 500 Troy, Michigan 48083 United States || Car Studio has made headway in the automotive, off-highway, motorcycle and product designs."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

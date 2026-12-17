@@ -1,0 +1,28 @@
+{
+ "slug": "micromet",
+ "company": "Micromet",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Micromet realizza ad Arezzo bigiotteria e minuterie metalliche in microfusione a cera persa per pelletteria, calzature e abbigliamento di alta moda. Qui trova come lavoriamo e cosa potremmo fare per Micromet.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Micromet.",
+ "evidence": [
+  {
+   "claim": "Micromet realizza ad Arezzo bigiotteria e minuterie metalliche in microfusione a cera persa per pelletteria, calzature e abbigliamento di alta moda.",
+   "url": "https://www.micrometsrl.com/chi-siamo/",
+   "quote": "Micromet è specializzata nella realizzazione di bigiotteria e minuterie metalliche per prodotti di alta moda , dalla pelletteria, alla calzatura, all’abbigliamento con processi di microfusione a cera persa || Via del Maspino, 4/A – 52100 Arezzo – Italia || dalla pelletteria, alla calzatura, all’abbigliamento"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

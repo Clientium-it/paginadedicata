@@ -1,0 +1,28 @@
+{
+ "slug": "anofor",
+ "company": "Anofor",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Anofor tratta le superfici dell’alluminio dal 1967 e ha a Forlì sia la sede principale sia quella dedicata alla verniciatura. Qui trova come lavoriamo e cosa potremmo fare per Anofor.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Anofor.",
+ "evidence": [
+  {
+   "claim": "Anofor tratta le superfici dell’alluminio dal 1967 e ha a Forlì sia la sede principale sia quella dedicata alla verniciatura.",
+   "url": "https://www.anofor.com/",
+   "quote": "Anofor srl opera nel settore dei trattamenti superficiali dell’alluminio dal 1967. || Sede principale Via Giovanni Ansaldo, 6 47122 Forlì (FC) Tel. 0543 781081 Fax 0543 473984 Sede Verniciatura Via Gramadora, 1/1 47122 Forlì (FC)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

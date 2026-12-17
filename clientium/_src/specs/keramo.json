@@ -1,0 +1,28 @@
+{
+ "slug": "keramo",
+ "company": "Keramo",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Keramo ha sede a Tavernerio e da oltre 50 anni produce particolari ceramici piccoli e medi per i settori elettrico, elettronico e meccanico. Qui trova come lavoriamo e cosa potremmo fare per Keramo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Keramo.",
+ "evidence": [
+  {
+   "claim": "Keramo ha sede a Tavernerio e da oltre 50 anni produce particolari ceramici piccoli e medi per i settori elettrico, elettronico e meccanico.",
+   "url": "https://www.keramo.com/about/",
+   "quote": "Da oltre 50 anni produciamo particolari ceramici di medie e piccole dimensioni, isopressati, stampati o trafilati || Con sede a Tavernerio (CO) || Mercati Elettrico Elettronico Meccanico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}
