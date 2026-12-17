@@ -1,0 +1,28 @@
+{
+ "slug": "majocchi",
+ "company": "Majocchi",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Majocchi produce dal 1941 tessuti tecnici per marchi di moda, eserciti europei e abbigliamento da lavoro, con ricerca e produzione sul lago di Como. Qui trova come lavoriamo e cosa potremmo fare per Majocchi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Majocchi.",
+ "evidence": [
+  {
+   "claim": "Majocchi produce dal 1941 tessuti tecnici per marchi di moda, eserciti europei e abbigliamento da lavoro, con ricerca e produzione sul lago di Como.",
+   "url": "https://majocchi.it/about/",
+   "quote": "We produce innovative, high performance textile, since 1941. || The company is based in Milan, the fashion capital of the world. Design, R&D center and production facilities are located on the lake Como, a strategic point for high-end textile. || Our goal is to design and produce Made in Italy quality fabrics for the best brands in the world’s fashion scene, which combine quality performances in line with the latest fashion trends. Today we are also suppliers of performing fabrics for the major European armies and for technical workwear."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

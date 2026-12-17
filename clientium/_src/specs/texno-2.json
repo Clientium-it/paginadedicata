@@ -1,0 +1,28 @@
+{
+ "slug": "texno-2",
+ "company": "Texno",
+ "first_name": "Damiano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Texno produce tessuto non tessuto in stabilimenti in Italia e Brasile e sviluppa soluzioni su misura insieme ai clienti. Qui trova come lavoriamo e cosa potremmo fare per Texno.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Texno.",
+ "evidence": [
+  {
+   "claim": "Texno produce tessuto non tessuto in stabilimenti in Italia e Brasile e sviluppa soluzioni su misura insieme ai clienti.",
+   "url": "https://www.texno.it/azienda/",
+   "quote": "Siamo un’azienda leader nella produzione di tessuto non tessuto, con sede in Italia e stabilimenti in Italia e Brasile. || fornendo soluzioni su misura in co-design con i nostri clienti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

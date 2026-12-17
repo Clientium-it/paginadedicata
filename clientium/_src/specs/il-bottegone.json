@@ -1,0 +1,28 @@
+{
+ "slug": "il-bottegone",
+ "company": "Il Bottegone",
+ "first_name": "Gianpiero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Il Bottegone è nato nel 1980 vendendo biancheria da corredo porta a porta e oggi offre forniture per enti e comunità. Qui trova come lavoriamo e cosa potremmo fare per Il Bottegone.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Il Bottegone.",
+ "evidence": [
+  {
+   "claim": "Il Bottegone è nato nel 1980 vendendo biancheria da corredo porta a porta e oggi offre forniture per enti e comunità.",
+   "url": "https://www.ilbottegone.com/chi-siamo",
+   "quote": "La nostra azienda nasce nel 1980, dall'idea di Carlo Perrone, che inizia la vendita porta a porta di biancheria da corredo in molte parti d'Italia. || GIAFRATEX SRLS Via Luigi Trabucco, 46 73010 Surbo (LE) || offriamo una vasta gamma di forniture per Enti e Comunità, per soddisfare le esigenze specifiche di piccole e grandi strutture"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

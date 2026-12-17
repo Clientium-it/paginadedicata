@@ -1,0 +1,28 @@
+{
+ "slug": "fradi",
+ "company": "Fradi",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fradi allestisce punti vendita e showroom per la grande distribuzione, il franchising e i rivenditori indipendenti. Qui trova come lavoriamo e cosa potremmo fare per Fradi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fradi.",
+ "evidence": [
+  {
+   "claim": "Fradi allestisce punti vendita e showroom per la grande distribuzione, il franchising e i rivenditori indipendenti.",
+   "url": "https://fradigroup.com/",
+   "quote": "Allestiamo punti vendita e showroom, mettendoci al servizio della GDO, del franchising e del rivenditore indipendente || mettendoci al servizio della GDO, del franchising e del rivenditore indipendente"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}

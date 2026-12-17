@@ -1,0 +1,28 @@
+{
+ "slug": "opinion-ciatti",
+ "company": "Opinion Ciatti",
+ "first_name": "Lapo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Opinion Ciatti ha sede a Calenzano e realizza accessori, librerie, tavoli e sedute per la casa, il lavoro e gli spazi comuni. Qui trova come lavoriamo e cosa potremmo fare per Opinion Ciatti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Opinion Ciatti.",
+ "evidence": [
+  {
+   "claim": "Opinion Ciatti ha sede a Calenzano e realizza accessori, librerie, tavoli e sedute per la casa, il lavoro e gli spazi comuni.",
+   "url": "https://www.opinionciatti.com/it",
+   "quote": "Realizziamo accessori e complementi d’arred o , librerie , tavoli e sedute , per la casa , il lavoro e gli spazi comuni . || Opinion Ciatti srl - Via di Prato 80 - 50041 Calenzano FI"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q3_clean.json)"
+}
