@@ -1,0 +1,28 @@
+{
+ "slug": "mornagoglass",
+ "company": "Mornagoglass",
+ "first_name": "Valter",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mornagoglass lavora il vetro piano e produce vetrate isolanti in un reparto di circa 7500 metri quadrati a Crugnola di Mornago. Qui trova come lavoriamo e cosa potremmo fare per Mornagoglass.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mornagoglass.",
+ "evidence": [
+  {
+   "claim": "Mornagoglass lavora il vetro piano e produce vetrate isolanti in un reparto di circa 7500 metri quadrati a Crugnola di Mornago.",
+   "url": "https://www.mornagoglass.it/azienda/",
+   "quote": "Mornagoglass ha un dipartimento produttivo di circa 7500 mq, funzionalizzato per la lavorazione del vetro piano e la produzione di vetrate isolanti || Via Consorziale dei Ressi 22 21020 Crugnola di Mornago (VA)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

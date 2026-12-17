@@ -1,0 +1,28 @@
+{
+ "slug": "deltats",
+ "company": "Deltats",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Deltats produce componenti per il settore automobilistico, tra cui valvole di controllo della pressione e valvole antideflusso, in due unità produttive con 7.000 m² coperti. Qui trova come lavoriamo e cosa potremmo fare per Deltats.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Deltats.",
+ "evidence": [
+  {
+   "claim": "Deltats produce componenti per il settore automobilistico, tra cui valvole di controllo della pressione e valvole antideflusso, in due unità produttive con 7.000 m² coperti.",
+   "url": "https://www.deltats.eu/",
+   "quote": "produrre svariati prodotti per il settore automotive, tipo: frame, valvole controllo pressione, valvole antideflusso, canister per filtri carbone, controllo devio luci, oil cup-filler. || L’attività viene svolta in due unità produttive attigue, per un totale di 7.000 mq. coperti su un’area di 30.000 mq."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

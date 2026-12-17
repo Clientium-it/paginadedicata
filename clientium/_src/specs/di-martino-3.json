@@ -1,0 +1,28 @@
+{
+ "slug": "di-martino-3",
+ "company": "Di Martino",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Di Martino produce pompe, vaporizzatori e utensili per professionisti e hobbisti, con 18.000 mq coperti tra Mussolente e Borso del Grappa. Qui trova come lavoriamo e cosa potremmo fare per Di Martino.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Di Martino.",
+ "evidence": [
+  {
+   "claim": "Di Martino produce pompe, vaporizzatori e utensili per professionisti e hobbisti, con 18.000 mq coperti tra Mussolente e Borso del Grappa.",
+   "url": "https://www.dimartino.it/it/about/114-storia",
+   "quote": "L’azienda è specializzata nella produzione di pompe e vaporizzatori, utensili e accessori per l’agricoltura e il giardinaggio, la casa, il cleaning e la sanificazione per il professionista e l’hobbista. || 18000 mq di superficie coperta distribuiti in due sedi, Mussolente e Borso del Grappa || per il professionista e l’hobbista"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

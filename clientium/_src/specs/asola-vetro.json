@@ -1,0 +1,28 @@
+{
+ "slug": "asola-vetro",
+ "company": "Asola Vetro",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Asola Vetro è specializzata nella tecnologia del vetro riscaldato per la produzione di vetrine refrigerate e ha sede ad Asola. Qui trova come lavoriamo e cosa potremmo fare per Asola Vetro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Asola Vetro.",
+ "evidence": [
+  {
+   "claim": "Asola Vetro è specializzata nella tecnologia del vetro riscaldato per la produzione di vetrine refrigerate e ha sede ad Asola.",
+   "url": "https://asolavetro.com/",
+   "quote": "Asola Vetro specialises in heated glass technology, a key element in the manufacture of high-performance refrigerated display cases. || Via Mantova n. 121 | 46041, Asola (MN) - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

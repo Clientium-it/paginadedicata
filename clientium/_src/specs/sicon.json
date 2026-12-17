@@ -1,0 +1,28 @@
+{
+ "slug": "sicon",
+ "company": "Sicon",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sicon ha sede a Milano e produce ogni anno 800 milioni di preforme in PET per il mercato delle bibite e delle acque minerali. Qui trova come lavoriamo e cosa potremmo fare per Sicon.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sicon.",
+ "evidence": [
+  {
+   "claim": "Sicon ha sede a Milano e produce ogni anno 800 milioni di preforme in PET per il mercato delle bibite e delle acque minerali.",
+   "url": "https://sicon.org/azienda.html",
+   "quote": "Sicon oggi produce 800 milioni di preforme all'anno con un diversificato portafoglio clienti. || Via San Martino,7 20122 Milano (MI) || la produzione di preforme in PET per il mercato delle bibite e acque minerali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

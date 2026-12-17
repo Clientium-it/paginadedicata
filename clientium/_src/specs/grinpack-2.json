@@ -1,0 +1,28 @@
+{
+ "slug": "grinpack-2",
+ "company": "Grinpack",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Grinpack nasce nel 2003 e si specializza nella produzione di sacchi per la raccolta di diversi tipi di rifiuti. Qui trova come lavoriamo e cosa potremmo fare per Grinpack.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Grinpack.",
+ "evidence": [
+  {
+   "claim": "Grinpack nasce nel 2003 e si specializza nella produzione di sacchi per la raccolta di diversi tipi di rifiuti.",
+   "url": "https://www.grinpack.it/azienda/",
+   "quote": "nasce nel 2003 e in breve tempo si specializza nella produzione di sacchi per la raccolta di rifiuti di vario genere || Via Taglio Sinistro, 67 - 30035 Mirano (Venezia) Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}

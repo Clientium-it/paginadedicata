@@ -1,0 +1,28 @@
+{
+ "slug": "devon-devon-4",
+ "company": "Devon&Devon",
+ "first_name": "Gianni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Devon&Devon ha sede a Firenze, progetta e produce soluzioni da bagno anche su misura e offre consulenza ad architetti, designer d’interni e imprese. Qui trova come lavoriamo e cosa potremmo fare per Devon&Devon.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Devon&Devon.",
+ "evidence": [
+  {
+   "claim": "Devon&Devon ha sede a Firenze, progetta e produce soluzioni da bagno anche su misura e offre consulenza ad architetti, designer d’interni e imprese.",
+   "url": "https://www.devon-devon.com/eu/",
+   "quote": "Devon&Devon is an Italian company based in Florence that designs and produces luxury products for the bathroom and custom solutions || Most of the production is manufactured in Tuscany, the cradle of millenary manufacturing knowledge. The other small production units are located in Italy and England || Architects, interior designers and contractors can benefit from an exclusive free consultancy service"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q1_clean.json)"
+}
