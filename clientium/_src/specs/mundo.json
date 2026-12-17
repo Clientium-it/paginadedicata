@@ -1,0 +1,28 @@
+{
+ "slug": "mundo",
+ "company": "Mundo",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mundo vende prodotti e servizi per la ristorazione, l’ospitalità e la pulizia professionale, con sede operativa a Casoria. Qui trova come lavoriamo e cosa potremmo fare per Mundo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mundo.",
+ "evidence": [
+  {
+   "claim": "Mundo vende prodotti e servizi per la ristorazione, l’ospitalità e la pulizia professionale, con sede operativa a Casoria.",
+   "url": "https://www.mundosrl.it/chi-siamo",
+   "quote": "Mundo s.r.l. è specializzata nella vendita professionale di prodotti e servizi per l’HO.RE.CA. ed il Cleaning. || SEDE LEGALE: Viale Elena 106, 80044 Ottaviano (NA) SEDE OPERATIVA: Via Circunvallazione Esterna, snc (ang. Via Ischia) 80026 Casoria (NA) || Scuole, ospedali, alberghi, ristoranti, palazzi: quanto del loro valore è strettamente legato alla cura e alla pulizia degli ambienti?"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

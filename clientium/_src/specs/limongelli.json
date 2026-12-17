@@ -1,0 +1,28 @@
+{
+ "slug": "limongelli",
+ "company": "Limongelli",
+ "first_name": "Amilcare",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Limongelli vende forniture navali e industriali all’ingrosso e al dettaglio, con una rete vendita interna ed esterna e due punti vendita. Qui trova come lavoriamo e cosa potremmo fare per Limongelli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Limongelli.",
+ "evidence": [
+  {
+   "claim": "Limongelli vende forniture navali e industriali all’ingrosso e al dettaglio, con una rete vendita interna ed esterna e due punti vendita.",
+   "url": "https://www.limongelli.it/chi-siamo/",
+   "quote": "relativo al commercio all’ingrosso ed al dettaglio di forniture navali e industriali. || La struttura si avvale di una rete vendita esterna ed interna , di 2 punti vendita al dettaglio || dalle industrie alle strutture ricettive, dalle cucine agli studi medici"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

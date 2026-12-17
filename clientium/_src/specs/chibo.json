@@ -1,0 +1,28 @@
+{
+ "slug": "chibo",
+ "company": "Chibo",
+ "first_name": "Earl",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Chibo gestisce le apparecchiature informatiche dal ritiro al ricondizionamento o allo smaltimento, con un servizio indicato per banche, società di leasing e aziende multisede. Qui trova come lavoriamo e cosa potremmo fare per Chibo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Chibo.",
+ "evidence": [
+  {
+   "claim": "Chibo gestisce le apparecchiature informatiche dal ritiro al ricondizionamento o allo smaltimento, con un servizio indicato per banche, società di leasing e aziende multisede.",
+   "url": "https://chibo.it/servizi/",
+   "quote": "CHIBO SRL gestisce l’intero processo di reverse logistics IT e ITAD , dal ritiro delle apparecchiature al ricondizionamento o allo smaltimento finale. || Parma Via Alfred Bernhard Nobel 27/29A – Quartiere SPIP || Il servizio è particolarmente indicato per banche, società di leasing e aziende multisede, con magazzini dedicati e inventari sempre consultabili."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

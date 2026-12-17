@@ -1,0 +1,28 @@
+{
+ "slug": "prean",
+ "company": "Prean",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Prean si occupa di sicurezza sul lavoro da oltre 30 anni per aziende di diversi settori e ha 17 sedi in Italia. Qui trova come lavoriamo e cosa potremmo fare per Prean.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Prean.",
+ "evidence": [
+  {
+   "claim": "Prean si occupa di sicurezza sul lavoro da oltre 30 anni per aziende di diversi settori e ha 17 sedi in Italia.",
+   "url": "https://www.prean.com/servizi/",
+   "quote": "Con oltre 30 anni di esperienza, PREAN offre servizi sicurezza sul lavoro certificati e personalizzati per ogni settore, garantendo conformità normativa D.Lgs 81/08 e supporto continuo. || 17 sedi su tutto il territorio italiano || i nostri servizi sicurezza sul lavoro sono modulari e adattabili a settori diversi: industria, edilizia, ristorazione, sanità."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}

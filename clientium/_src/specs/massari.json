@@ -1,0 +1,28 @@
+{
+ "slug": "massari",
+ "company": "Massari",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Massari Food Service consegna alimentari e surgelati a bar, ristoranti e hotel con circa 400 consegne al giorno tra Lazio e Centro Italia. Qui trova come lavoriamo e cosa potremmo fare per Massari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Massari.",
+ "evidence": [
+  {
+   "claim": "Massari Food Service consegna alimentari e surgelati a bar, ristoranti e hotel con circa 400 consegne al giorno tra Lazio e Centro Italia.",
+   "url": "https://massarifoodservice.com/content/4-chi-siamo",
+   "quote": "Ogni giorno gestiamo circa 400 consegne tra Lazio e Centro Italia, grazie a una flotta di autocarri con temperatura controllata e a magazzini di proprietà con oltre 2.500 mq di superficie. || Massari Food Service VIA ASI - ASSE ATTREZZATO, 5/7 03013 FERRENTINO Frosinone Italia || prodotti alimentari e surgelati per bar, ristoranti e hotel"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9b_q1_clean.json)"
+}
