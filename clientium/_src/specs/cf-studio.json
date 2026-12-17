@@ -1,0 +1,28 @@
+{
+ "slug": "cf-studio",
+ "company": "CF Studio",
+ "first_name": "Felice",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CF Studio è nato nel 1990, ha sede a Noventa Vicentina e assiste grandi gruppi e piccole e medie aziende familiari con un team multidisciplinare. Qui trova come lavoriamo e cosa potremmo fare per CF Studio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CF Studio.",
+ "evidence": [
+  {
+   "claim": "CF Studio è nato nel 1990, ha sede a Noventa Vicentina e assiste grandi gruppi e piccole e medie aziende familiari con un team multidisciplinare.",
+   "url": "https://cf-studio.com/site/it/chi-siamo/",
+   "quote": "Cf Studio nasce nel 1990 come una realtà professionale multidisciplinare con un chiaro, spiccato approccio imprenditoriale e manageriale || Cf Studio Via Roma, 98 - 36025 - Noventa Vicentina (VI) Tel +39 0444.760255 Tel +39 0444.887744 || Il Team di Professionisti di Cf Studio assiste sia i grandi Gruppi che le Piccole-Medie Aziende Famigliari"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

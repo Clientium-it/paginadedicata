@@ -1,0 +1,28 @@
+{
+ "slug": "bma",
+ "company": "BMA",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BMA ha la sede principale e un reparto produttivo a Bergamo e arreda hotel, ristoranti, negozi e spazi pubblici delle navi da crociera in Italia e all’estero. Qui trova come lavoriamo e cosa potremmo fare per BMA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BMA.",
+ "evidence": [
+  {
+   "claim": "BMA ha la sede principale e un reparto produttivo a Bergamo e arreda hotel, ristoranti, negozi e spazi pubblici delle navi da crociera in Italia e all’estero.",
+   "url": "https://www.bma.bg.it/chi-siamo",
+   "quote": "Opera in Italia e all'estero per hotel, ristoranti, bar, negozi, uffici, residenze e spazi pubblici delle navi da crociera || Sede principale: uffici, ufficio tecnico e Produzione 1 Via dell’Industria 38/40 24126 Bergamo (BG) || Hotel, ristoranti e bar Arredamento bar Arredamento pasticcerie Negozi e boutique Uffici Residenze Navi da crociera"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "papi-fabio",
+ "company": "Papi Fabio",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Papi Fabio produce tutti i suoi filati cardati nello stabilimento di Gaggio Montano, sulle colline bolognesi, e rifornisce case di moda e designer internazionali. Qui trova come lavoriamo e cosa potremmo fare per Papi Fabio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Papi Fabio.",
+ "evidence": [
+  {
+   "claim": "Papi Fabio produce tutti i suoi filati cardati nello stabilimento di Gaggio Montano, sulle colline bolognesi, e rifornisce case di moda e designer internazionali.",
+   "url": "https://papifabio.feeltheyarn.it/company/",
+   "quote": "Papi Fabio produces all carded yarns in the Gaggio Montano plant || in the Gaggio Montano plant, on the Bolognese hills || it supplies the most important international fashion houses and designers"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

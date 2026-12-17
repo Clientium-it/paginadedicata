@@ -1,0 +1,28 @@
+{
+ "slug": "teseo-4",
+ "company": "Teseo",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Teseo nasce a Como nel 1926 come seteria, ha lo stabilimento a Grandate e propone tessuti a marchi internazionali e stilisti emergenti. Qui trova come lavoriamo e cosa potremmo fare per Teseo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Teseo.",
+ "evidence": [
+  {
+   "claim": "Teseo nasce a Como nel 1926 come seteria, ha lo stabilimento a Grandate e propone tessuti a marchi internazionali e stilisti emergenti.",
+   "url": "https://www.teseo.como.it/it/homepage.php",
+   "quote": "La TESEO ha origine nel 1926 quando Enrico Clerici fonda a Como l'omonima seteria. || muovendone anche la sede presso il più moderno e ampio stabilimento di Grandate. || i suoi tessuti sono da sempre base e fonte d'ispirazione per i più affermati Brand internazionali e per stilisti emergenti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

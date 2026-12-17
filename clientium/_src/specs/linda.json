@@ -1,0 +1,28 @@
+{
+ "slug": "linda",
+ "company": "Linda",
+ "first_name": "Lisa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Linda Confezioni produce a Fratta Polesine abiti, gonne, camicie e pantaloni di fascia medio alta per stilisti, con una capacità di circa 15.000 capi annui. Qui trova come lavoriamo e cosa potremmo fare per Linda.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Linda.",
+ "evidence": [
+  {
+   "claim": "Linda Confezioni produce a Fratta Polesine abiti, gonne, camicie e pantaloni di fascia medio alta per stilisti, con una capacità di circa 15.000 capi annui.",
+   "url": "https://www.lindaconfezioni.eu/",
+   "quote": "nella produzione di abiti, gonne, camicie e pantaloni di fascia medio alta con una capacità produttiva di circa 15.000 capi annui || Linda Confezioni Srl Via P. Nenni, 99/107 45025 Fratta Polesine (RO) Italy || I nostri clienti sono conosciuti in tutti il mondo…dallo stilista emergente a quello più blasonato."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

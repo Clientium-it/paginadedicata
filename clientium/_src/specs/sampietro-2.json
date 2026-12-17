@@ -1,0 +1,28 @@
+{
+ "slug": "sampietro-2",
+ "company": "Sampietro",
+ "first_name": "Guido",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sampietro a Como produce, rifinisce e commercializza tessuti di fascia medio alta e di lusso per abbigliamento uomo e donna, accessori e moda mare. Qui trova come lavoriamo e cosa potremmo fare per Sampietro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sampietro.",
+ "evidence": [
+  {
+   "claim": "Sampietro a Como produce, rifinisce e commercializza tessuti di fascia medio alta e di lusso per abbigliamento uomo e donna, accessori e moda mare.",
+   "url": "https://sampietro.it/en/about-us/",
+   "quote": "Sampietro is an important textile company for the production, finishing and commercialisation of medium-high and luxury apparel fabrics for men’s, women’s, accessories and beachwear. || Contacts Via al Piano, 31 22100 COMO (fraz. Albate) || apparel fabrics for men’s, women’s, accessories and beachwear"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

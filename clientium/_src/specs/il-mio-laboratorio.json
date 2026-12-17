@@ -1,0 +1,28 @@
+{
+ "slug": "il-mio-laboratorio",
+ "company": "Il Mio Laboratorio",
+ "first_name": "Maurizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Il Mio Laboratorio sviluppa, formula e produce dermocosmetici, nutraceutici e nutricosmetici per startup e aziende già avviate. Qui trova come lavoriamo e cosa potremmo fare per Il Mio Laboratorio.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Il Mio Laboratorio.",
+ "evidence": [
+  {
+   "claim": "Il Mio Laboratorio sviluppa, formula e produce dermocosmetici, nutraceutici e nutricosmetici per startup e aziende già avviate.",
+   "url": "https://www.iltuolaboratorio.com/chi-siamo/",
+   "quote": "Oggi è un centro avanzato di Formulazione, Produzione e Ricerca & Sviluppo di DermoCosmetici, Nutraceutici e NutriCosmetici || Aiutiamo fondatori visionari di start-up e aziende affermate a trasformare idee in prodotti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

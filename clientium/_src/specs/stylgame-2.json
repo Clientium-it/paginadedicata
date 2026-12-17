@@ -1,0 +1,28 @@
+{
+ "slug": "stylgame-2",
+ "company": "StylGame",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "StylGame dal 2001 progetta e produce sedute, basi per slot e sistemi per casinò e operatori, con sedi in Italia e a Las Vegas. Qui trova come lavoriamo e cosa potremmo fare per StylGame.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per StylGame.",
+ "evidence": [
+  {
+   "claim": "StylGame dal 2001 progetta e produce sedute, basi per slot e sistemi per casinò e operatori, con sedi in Italia e a Las Vegas.",
+   "url": "https://stylgame.com/chi-siamo/",
+   "quote": "StylGame è un’azienda italiana specializzata nella progettazione e produzione di sedute, basi per slot machine e sistemi tecnologici integrati per il settore del gaming e dei casinò. Fondata nel 2001 || con due sedi operative — in Italia e a Las Vegas — e una rete vendita attiva in tutto il mondo. || Collaboriamo con casinò, operatori e produttori OEM a livello internazionale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "casali-3",
+ "company": "Casali",
+ "first_name": "Tiziana",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Casali da oltre cinquant’anni produce in Italia soluzioni in vetro su misura per residenze di lusso, strutture ricettive e progetti d’interni in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Casali.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Casali.",
+ "evidence": [
+  {
+   "claim": "Casali da oltre cinquant’anni produce in Italia soluzioni in vetro su misura per residenze di lusso, strutture ricettive e progetti d’interni in tutto il mondo.",
+   "url": "https://www.casali.group/",
+   "quote": "For over fifty years, Casali has crafted bespoke Italian glass solutions for luxury residences, hospitality environments, and architectural interiors worldwide. || Every product is meticulously crafted in Italy and shipped directly from there || for luxury residences, hospitality environments, and architectural interiors"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

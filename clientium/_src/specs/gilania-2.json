@@ -1,0 +1,28 @@
+{
+ "slug": "gilania-2",
+ "company": "Gilania",
+ "first_name": "Omar",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gilania produce, importa e personalizza prodotti tessili e accessori per la casa e il fitness destinati alla grande distribuzione e ai rivenditori. Qui trova come lavoriamo e cosa potremmo fare per Gilania.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gilania.",
+ "evidence": [
+  {
+   "claim": "Gilania produce, importa e personalizza prodotti tessili e accessori per la casa e il fitness destinati alla grande distribuzione e ai rivenditori.",
+   "url": "https://www.gilania.eu/chi-siamo/",
+   "quote": "Con costante impegno Gilania si occupa di produzione, importazione e customizzazione di prodotti tessili, accessori per la casa e per il fitness. || dare supporto agli operatori della GDO e ai retailer che vogliono offrire ai propri clienti prodotti di qualità"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}

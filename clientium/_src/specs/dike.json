@@ -1,0 +1,28 @@
+{
+ "slug": "dike",
+ "company": "Dike",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dike produce e distribuisce contenitori in plastica e cartone per rifiuti sanitari a rischio infettivo, raccolta differenziata e rifiuti speciali. Qui trova come lavoriamo e cosa potremmo fare per Dike.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dike.",
+ "evidence": [
+  {
+   "claim": "Dike produce e distribuisce contenitori in plastica e cartone per rifiuti sanitari a rischio infettivo, raccolta differenziata e rifiuti speciali.",
+   "url": "https://dikeitalia.it/",
+   "quote": "Produzione e distribuzione di contenitori, in plastica e in cartone, per rifiuti ospedalieri sanitari pericolosi a rischio infettivo, per la raccolta differenziata e rifiuti speciali || Sede Legale Tel. +39 324 774 0077 Partita IVA 14241321000 Stabilimento Tel. +39 324 774 0077 || Esplora la nostra gamma di prodotti per diverse industrie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q2_clean.json)"
+}
