@@ -1,0 +1,28 @@
+{
+ "slug": "franchini-2",
+ "company": "Franchini",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Franchini ha sostenuto lo scavo per riportare alla luce mosaici del III secolo. Qui trova come lavoriamo e cosa potremmo fare per Franchini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Franchini.",
+ "evidence": [
+  {
+   "claim": "Franchini ha sostenuto lo scavo per riportare alla luce mosaici del III secolo.",
+   "url": "https://www.franchinivini.com/",
+   "quote": "La nostra cantina ha supportato l’opera di scavo finalizzata a far riemergere i magnifici mosaici del III secolo d.C."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

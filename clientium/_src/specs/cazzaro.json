@@ -1,0 +1,28 @@
+{
+ "slug": "cazzaro",
+ "company": "Cazzaro",
+ "first_name": "Dante",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cazzaro costruisce infrastrutture e reti per il trasporto di gas e fluidi in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per Cazzaro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cazzaro.",
+ "evidence": [
+  {
+   "claim": "Cazzaro costruisce infrastrutture e reti per il trasporto di gas e fluidi in tutta Italia.",
+   "url": "https://cazzarospa.it/clienti-cazzaro/",
+   "quote": "Siamo specializzati nella costruzione di infrastrutture e reti di trasporto gas e fluidi || Garantiamo un servizio di alta qualità in tutto il territorio italiano || Chi ci ha dato fiducia nelle reti di trasporto fluidi e gas"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

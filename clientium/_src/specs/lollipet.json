@@ -1,0 +1,28 @@
+{
+ "slug": "lollipet",
+ "company": "Lollipet",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lollipet ha sede a Prato e realizza modelli personalizzati sulle misure degli animali per privati, negozianti e distributori. Qui trova come lavoriamo e cosa potremmo fare per Lollipet.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lollipet.",
+ "evidence": [
+  {
+   "claim": "Lollipet ha sede a Prato e realizza modelli personalizzati sulle misure degli animali per privati, negozianti e distributori.",
+   "url": "https://www.lollipet.it/",
+   "quote": "crea dei modelli speciali, che sono personalizzati secondo le misure del vostro animale || SEDE LEGALE Viale Montegrappa, 214 59100 Prato || cliente (privato, negoziante o distributore)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "gieffe-2",
+ "company": "Gieffe",
+ "first_name": "Giacomo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gieffe progetta e produce arredi su misura e ha seguito migliaia di progetti per spazi privati e commerciali, dalle ville agli appartamenti. Qui trova come lavoriamo e cosa potremmo fare per Gieffe.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gieffe.",
+ "evidence": [
+  {
+   "claim": "Gieffe progetta e produce arredi su misura e ha seguito migliaia di progetti per spazi privati e commerciali, dalle ville agli appartamenti.",
+   "url": "https://www.gieffearredamenti.it/",
+   "quote": "produce e progetta arredo su misura personalizzato per ogni tipo di esigenza di spazio || Gieffe Arredamenti ha affrontato migliaia di progetti ed arredato metrature ed ambienti di tutti le tipologie e dimensioni, dal privato al commerciale, dalla villa all'appartamento."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

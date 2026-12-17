@@ -1,0 +1,28 @@
+{
+ "slug": "tintess-3",
+ "company": "Tintess",
+ "first_name": "Ezio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tintess da cinquant’anni lavora i tessuti dal greggio al finito per marchi tessili che forniscono maison e marchi sportivi. Qui trova come lavoriamo e cosa potremmo fare per Tintess.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tintess.",
+ "evidence": [
+  {
+   "claim": "Tintess da cinquant’anni lavora i tessuti dal greggio al finito per marchi tessili che forniscono maison e marchi sportivi.",
+   "url": "https://www.tintess.com/",
+   "quote": "Tintess è tra le poche realtà a poter gestire l’intero processo di perfezionamento dei tessuti, dal greggio al finito. || Da cinquant’anni Tintess aggiunge valore ai tessuti che saranno utilizzati per confezionare i capi più prestigiosi e performanti. || marchi del comparto tessile, i cui prodotti diventeranno i capi firmati dalle maison più celebri e dai brand sportivi più quotati."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}

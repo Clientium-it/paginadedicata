@@ -1,0 +1,28 @@
+{
+ "slug": "gimar",
+ "company": "Gimar",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gimar importa, trasforma e distribuisce carni fresche e congelate e serve alberghi, ristoranti, mense aziendali e catering aereo. Qui trova come lavoriamo e cosa potremmo fare per Gimar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gimar.",
+ "evidence": [
+  {
+   "claim": "Gimar importa, trasforma e distribuisce carni fresche e congelate e serve alberghi, ristoranti, mense aziendali e catering aereo.",
+   "url": "https://www.ingrossocarnigimar.it/",
+   "quote": "leader nell'importazione, trasformazione e distribuzione di carni fresche e congelate, salumi, formaggi e prodotti halal || Viale Alexander Gustave Eiffel, 100 Commercity - 00148 Roma || Alberghi Villaggi turistici Ristoranti Mense aziendali Catering aereo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q0_clean.json)"
+}
