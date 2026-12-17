@@ -1,0 +1,28 @@
+{
+ "slug": "luigi-verga",
+ "company": "Luigi Verga",
+ "first_name": "Martina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Luigi Verga produce tessuti tracciabili Made in Italy e ha uno stabilimento a Bulgorello di Cadorago. Qui trova come lavoriamo e cosa potremmo fare per Luigi Verga.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Luigi Verga.",
+ "evidence": [
+  {
+   "claim": "Luigi Verga produce tessuti tracciabili Made in Italy e ha uno stabilimento a Bulgorello di Cadorago.",
+   "url": "https://luigiverga.com/en/company",
+   "quote": "For three generations, we have been producing traceable Made in Italy fabrics || FACTORY Via Risorgimento, 12 Bulgorello di Cadorago CO 22071 - Italy REGISTERED OFFICE Via Alessandro Volta, 54 Como CO 22100 - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "tre-emme",
+ "company": "Tre Emme",
+ "first_name": "Cesare",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tre Emme è nata nel 1985, si occupa di recupero e commercio di carta e altri materiali e ha sedi a Boffalora sopra Ticino e Loria. Qui trova come lavoriamo e cosa potremmo fare per Tre Emme.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tre Emme.",
+ "evidence": [
+  {
+   "claim": "Tre Emme è nata nel 1985, si occupa di recupero e commercio di carta e altri materiali e ha sedi a Boffalora sopra Ticino e Loria.",
+   "url": "https://treemmesrl.com/chi-siamo.html",
+   "quote": "Tre Emme s.r.l. nasce nel 1985 e negli anni cresce facendosi strada nel settore del recupero e del commercio di materiali cartacei e non || Video girati nelle nostre sedi di Boffalora sopra Ticino e Loria"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

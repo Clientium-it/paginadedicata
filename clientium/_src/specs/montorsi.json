@@ -1,0 +1,28 @@
+{
+ "slug": "montorsi",
+ "company": "Montorsi",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Montorsi produce e commercializza prosciutti e salumi tipici della zona di Modena e li lavora nel suo stabilimento sulle colline di Vignola. Qui trova come lavoriamo e cosa potremmo fare per Montorsi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Montorsi.",
+ "evidence": [
+  {
+   "claim": "Montorsi produce e commercializza prosciutti e salumi tipici della zona di Modena e li lavora nel suo stabilimento sulle colline di Vignola.",
+   "url": "https://www.casamontorsi.it/azienda",
+   "quote": "Produciamo e commercializziamo prosciutti e salumi tipici della zona di Modena || La lavorazione dei prodotti avviene poi nella cornice delle splendide colline di Vignola (MO), dove si trova il nostro moderno e attrezzato stabilimento"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

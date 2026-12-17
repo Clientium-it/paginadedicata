@@ -1,0 +1,28 @@
+{
+ "slug": "trj",
+ "company": "TRJ",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "TRJ ha sedi a Palermo e Milano, forma e supporta i rivenditori, offre consulenza agli studi di progettazione e affianca i general contractor nei progetti complessi. Qui trova come lavoriamo e cosa potremmo fare per TRJ.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per TRJ.",
+ "evidence": [
+  {
+   "claim": "TRJ ha sedi a Palermo e Milano, forma e supporta i rivenditori, offre consulenza agli studi di progettazione e affianca i general contractor nei progetti complessi.",
+   "url": "https://trj.it/about-us/",
+   "quote": "accompagna i professionisti in ogni fase del processo: dalla formazione e supporto per i rivenditori, nostri partners, alla consulenza per studi di architettura e interior design || TRJ srl via San Lorenzo 155—163 90146 Palermo +39 091 689 0738 via Vincenzo Monti 8 20123 Milano || dalla formazione e supporto per i rivenditori, nostri partners, alla consulenza per studi di architettura e interior design, fino all’affiancamento operativo nei progetti complessi dei general contractor"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

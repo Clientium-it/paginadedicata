@@ -1,0 +1,28 @@
+{
+ "slug": "ethimo",
+ "company": "Ethimo",
+ "first_name": "Francesca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ethimo ha sede a Vitorchiano, è presente in oltre 70 paesi e collabora con designer per creare prodotti per giardini privati, hotel di campagna e resort. Qui trova come lavoriamo e cosa potremmo fare per Ethimo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ethimo.",
+ "evidence": [
+  {
+   "claim": "Ethimo ha sede a Vitorchiano, è presente in oltre 70 paesi e collabora con designer per creare prodotti per giardini privati, hotel di campagna e resort.",
+   "url": "https://www.ethimo.com/en/about",
+   "quote": "Ethimo is currently present in over 70 countries and is proud to collaborate with designers of international fame for the creation of its products || Headquarters via La Nova, 6/A 01030 Vitorchiano (VT) — Italy || private gardens, exclusive country hotels and sophisticated resorts"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

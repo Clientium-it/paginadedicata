@@ -1,0 +1,28 @@
+{
+ "slug": "formenti-2",
+ "company": "Formenti",
+ "first_name": "Moreno",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Formenti ha sede a Bovisio Masciago e si occupa di benessere legato al sonno. Qui trova come lavoriamo e cosa potremmo fare per Formenti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Formenti.",
+ "evidence": [
+  {
+   "claim": "Formenti ha sede a Bovisio Masciago e si occupa di benessere legato al sonno.",
+   "url": "https://gruppoformenti.it/",
+   "quote": "La missione strategica del Gruppo Industriale Formenti è quella di sviluppare al meglio la cultura del benessere legata al modo di dormire || Via Desio 47/49 20813 Bovisio Masciago (MB) Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

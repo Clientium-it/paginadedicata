@@ -1,0 +1,28 @@
+{
+ "slug": "iris",
+ "company": "Iris",
+ "first_name": "Simona",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Iris sviluppa moduli per recuperare acqua, energia e materie prime da materiali destinati allo scarto, anche per piccole comunità che puntano all’autosufficienza. Qui trova come lavoriamo e cosa potremmo fare per Iris.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Iris.",
+ "evidence": [
+  {
+   "claim": "Iris sviluppa moduli per recuperare acqua, energia e materie prime da materiali destinati allo scarto, anche per piccole comunità che puntano all’autosufficienza.",
+   "url": "https://www.irissrl.eu/azienda/",
+   "quote": "IRIS sviluppa moduli funzionali per il recupero di risorse, acqua, energia, materie prime da matrici altrimenti destinate allo scarto. || in piccole comunità che hanno necessità di essere autosufficienti (comunità energetiche, piccoli comuni, piccoli distretti urbani)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}
