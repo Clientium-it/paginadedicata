@@ -1,0 +1,28 @@
+{
+ "slug": "bonci",
+ "company": "Bonci",
+ "first_name": "Anthony",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bonci apre nel 2012 a Roma un panificio laboratorio dove forma professionisti e apre un ristorante di pizza e cucina italiana negli Emirati Arabi Uniti. Qui trova come lavoriamo e cosa potremmo fare per Bonci.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bonci.",
+ "evidence": [
+  {
+   "claim": "Bonci apre nel 2012 a Roma un panificio laboratorio dove forma professionisti e apre un ristorante di pizza e cucina italiana negli Emirati Arabi Uniti.",
+   "url": "https://bonci.it/pages/la-storia",
+   "quote": "Nel 2012 apre un panificio laboratorio nel cuore di Roma, dove forma nuovi professionisti. Qui il pane torna a essere un alimento vivo, preparato con farine selezionate, lievito madre e tempi lunghi di fermentazione. || Abbiamo aperto il nostro nuovo ristorante all'interno di Chef's Society, nel Mirdif City Centre, portando per la prima volta la nostra idea di pizza e di cucina italiana negli Emirati Arabi Uniti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q0_clean.json)"
+}

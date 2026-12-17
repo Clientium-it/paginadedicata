@@ -1,0 +1,28 @@
+{
+ "slug": "pastificio-regal-2",
+ "company": "Pastificio Regal",
+ "first_name": "Alvaro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pastificio Regal prepara pasta fresca dal 1986 a Pineto, in Abruzzo, con grano italiano. Qui trova come lavoriamo e cosa potremmo fare per Pastificio Regal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pastificio Regal.",
+ "evidence": [
+  {
+   "claim": "Pastificio Regal prepara pasta fresca dal 1986 a Pineto, in Abruzzo, con grano italiano.",
+   "url": "https://pastificioregal.it/",
+   "quote": "La buona pasta fresca dal 1986 Preparata a Pineto, in Abruzzo, con grano italiano. || Via dei Pastai 5, zona industriale 64025 – Pineto (TE)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q0_clean.json)"
+}

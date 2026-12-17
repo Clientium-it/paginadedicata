@@ -1,0 +1,28 @@
+{
+ "slug": "vigano-2",
+ "company": "Viganò",
+ "first_name": "Alessandra",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Viganò produce a Nibionno tessuti e velluti per l’arredo e per grandi marchi internazionali e lavora anche nei settori navale e alberghiero. Qui trova come lavoriamo e cosa potremmo fare per Viganò.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Viganò.",
+ "evidence": [
+  {
+   "claim": "Viganò produce a Nibionno tessuti e velluti per l’arredo e per grandi marchi internazionali e lavora anche nei settori navale e alberghiero.",
+   "url": "https://www.vigano.it/it/tessitura-como/",
+   "quote": "Con sede tra Como, Lecco e Milano, è leader nel tessile per interior design, contract e fashion , producendo tessuti e velluti per l’arredo e grandi marchi internazionali. || Viganò S.p.A. Via Volta 2, 23895 Nibionno (Lc) Italy || operando anche nei settori navale e alberghiero."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q0_clean.json)"
+}

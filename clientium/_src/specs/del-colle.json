@@ -1,0 +1,28 @@
+{
+ "slug": "del-colle",
+ "company": "Del Colle",
+ "first_name": "Piergiorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Del Colle ha sede a Bientina, rifornisce grossisti, supermercati e negozi e serve catene della GDO a marchio proprio e in private label. Qui trova come lavoriamo e cosa potremmo fare per Del Colle.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Del Colle.",
+ "evidence": [
+  {
+   "claim": "Del Colle ha sede a Bientina, rifornisce grossisti, supermercati e negozi e serve catene della GDO a marchio proprio e in private label.",
+   "url": "https://www.delcolle.com/chi-siamo/",
+   "quote": "Riforniamo grossisti, supermercati, negozi e siamo presenti in importanti catene della GDO che serviamo sia a marchio nostro che con private label italiano ed estero. || Via Fibonacci 593/B – 56031 Bientina (PI) – Italia || Riforniamo grossisti, supermercati, negozi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q0_clean.json)"
+}

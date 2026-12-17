@@ -1,0 +1,28 @@
+{
+ "slug": "loiudice-2",
+ "company": "Loiudice",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Loiudice ha sede ad Altamura, produce semole confezionate per pastifici artigianali e panificatori e consegna ogni giorno in tutta Italia. Qui trova come lavoriamo e cosa potremmo fare per Loiudice.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Loiudice.",
+ "evidence": [
+  {
+   "claim": "Loiudice ha sede ad Altamura, produce semole confezionate per pastifici artigianali e panificatori e consegna ogni giorno in tutta Italia.",
+   "url": "https://www.loiudice.it/",
+   "quote": "ci permettono di consegnare quotidianamente in tutta Italia diverse decine di tipologie di semola || Via Santeramo s.s. 171 km 9+050 70022 Altamura (BA) Italy || Produciamo semole confezionate per i pastifici artigianali e per i panificatori."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q0_clean.json)"
+}
