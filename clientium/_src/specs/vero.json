@@ -1,0 +1,28 @@
+{
+ "slug": "vero",
+ "company": "Vero",
+ "first_name": "Pasquale",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Vero è nata a Galatina, ha sede a Milano, crea mobili e oggetti per interni contemporanei e offre consulenza per contract e hospitality. Qui trova come lavoriamo e cosa potremmo fare per Vero.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Vero.",
+ "evidence": [
+  {
+   "claim": "Vero è nata a Galatina, ha sede a Milano, crea mobili e oggetti per interni contemporanei e offre consulenza per contract e hospitality.",
+   "url": "https://verointernational.com/pages/about",
+   "quote": "VERO is an Italian design brand, founded in Galatina, Puglia, creating furniture and objects for contemporary interiors. || Vero International s.r.l. Corso di Porta Romana, 6 20122 Milan || a full consultancy service for the contract and hospitality sectors"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

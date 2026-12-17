@@ -1,0 +1,28 @@
+{
+ "slug": "felma",
+ "company": "Felma",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Felma progetta e installa impianti di sicurezza su misura per negozi, piattaforme logistiche, industrie e aree pubbliche, con assistenza e manutenzione. Qui trova come lavoriamo e cosa potremmo fare per Felma.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Felma.",
+ "evidence": [
+  {
+   "claim": "Felma progetta e installa impianti di sicurezza su misura per negozi, piattaforme logistiche, industrie e aree pubbliche, con assistenza e manutenzione.",
+   "url": "https://www.felma.it/chi-siamo/",
+   "quote": "Felma offre servizi e soluzioni di consulenza, progettazione e installazione di impianti di sicurezza su misura e per ogni campo di applicazione, garantendo inoltre un eccellente servizio di assistenza e manutenzione. || Soluzioni Retail e Grande Distribuzione Piattaforme logistiche, trasporto merci e centri intermodali Aree ed edifici pubblici, viabilità e gestione del patrimonio pubblico Residenziale e supercondomini Business park e Business center Industrie e lavorazioni materiali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

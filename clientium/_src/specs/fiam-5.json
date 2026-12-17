@@ -1,0 +1,28 @@
+{
+ "slug": "fiam-5",
+ "company": "Fiam",
+ "first_name": "Ennio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fiam ha sede a Ghedi e realizza sedute da giardino vendute in tutto il mondo tramite rivenditori e distributori. Qui trova come lavoriamo e cosa potremmo fare per Fiam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fiam.",
+ "evidence": [
+  {
+   "claim": "Fiam ha sede a Ghedi e realizza sedute da giardino vendute in tutto il mondo tramite rivenditori e distributori.",
+   "url": "https://www.fiam.it/",
+   "quote": "ha fatto propri i valori della Qualità, Comfort e Design 100% Made in Italy, creando le migliori sedute per arredo da giardino, oggi vendute in tutto il mondo || Fiam S.r.l. Via Montichiari, 87 - 25016 Ghedi Brescia - Italy || Moltissimi rivenditori e distributori si affidano a Fiam"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

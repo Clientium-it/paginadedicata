@@ -1,0 +1,28 @@
+{
+ "slug": "la-spaziale",
+ "company": "La Spaziale",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Spaziale produce macchine professionali per caffè espresso apprezzate in oltre 150 Paesi e offre formazione a baristi, torrefazioni e installatori. Qui trova come lavoriamo e cosa potremmo fare per La Spaziale.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Spaziale.",
+ "evidence": [
+  {
+   "claim": "La Spaziale produce macchine professionali per caffè espresso apprezzate in oltre 150 Paesi e offre formazione a baristi, torrefazioni e installatori.",
+   "url": "https://www.laspaziale.com/",
+   "quote": "Leader mondiale nella produzione di macchine professionali per caffè espresso || La qualità dei nostri prodotti è riconosciuta e apprezzata in oltre 150 paesi nel mondo || La Spaziale fornisce il servizio di formazione a baristi, torrefazioni e installatori"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

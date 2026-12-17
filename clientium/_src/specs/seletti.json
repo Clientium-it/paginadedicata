@@ -1,0 +1,28 @@
+{
+ "slug": "seletti",
+ "company": "Seletti",
+ "first_name": "Pierangelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Seletti ha sede legale a Cicognara e sviluppa progetti di design con collezioni che mescolano arte e oggetti di uso quotidiano. Qui trova come lavoriamo e cosa potremmo fare per Seletti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Seletti.",
+ "evidence": [
+  {
+   "claim": "Seletti ha sede legale a Cicognara e sviluppa progetti di design con collezioni che mescolano arte e oggetti di uso quotidiano.",
+   "url": "https://www.seletti.it/pages/about",
+   "quote": "The company focuses on design projects and on creative characteristic Italian excellence. The collections containing art blended with daily life icons , send a message of shape and function || sede legale in Cicognara (MN), via Codebruni Levante, 32."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

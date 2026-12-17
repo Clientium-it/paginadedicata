@@ -1,0 +1,28 @@
+{
+ "slug": "arbi-2",
+ "company": "Arbi",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Arbi opera nell’arredo bagno da quasi quarant’anni e ha sede a Maron di Brugnera. Qui trova come lavoriamo e cosa potremmo fare per Arbi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Arbi.",
+ "evidence": [
+  {
+   "claim": "Arbi opera nell’arredo bagno da quasi quarant’anni e ha sede a Maron di Brugnera.",
+   "url": "https://www.arbiarredobagno.it/",
+   "quote": "Con quasi quarant’anni di esperienza, Arbi rappresenta una realtà solida e di successo nel settore dell’arredo bagno. || V.le Lino Zanussi 34/a 33070 Maron di Brugnera (PN) Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}

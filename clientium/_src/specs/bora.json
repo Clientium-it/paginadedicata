@@ -1,0 +1,28 @@
+{
+ "slug": "bora",
+ "company": "Bora",
+ "first_name": "Raffaele",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bora ha sede a Livorno e realizza arredi su misura per yacht di lusso insieme a cantieri navali, architetti e interior designer. Qui trova come lavoriamo e cosa potremmo fare per Bora.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bora.",
+ "evidence": [
+  {
+   "claim": "Bora ha sede a Livorno e realizza arredi su misura per yacht di lusso insieme a cantieri navali, architetti e interior designer.",
+   "url": "https://bora.srl/chi-siamo/",
+   "quote": "L’esperienza maturata nel settore nautico consente all’azienda di realizzare arredi su misura che rispondono agli standard più elevati del mercato degli yacht di lusso || Indirizzo Via dei Mulini 4 – cap. 57125- Livorno (LI) || Lavoriamo in stretta e totale sinergia con cantieri navali, architetti e interior designer"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_clft_q1_clean.json)"
+}
