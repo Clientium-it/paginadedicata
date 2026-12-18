@@ -1,0 +1,28 @@
+{
+ "slug": "tradvance",
+ "company": "Tradvance",
+ "first_name": "Diodato",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tradvance trasporta prodotti freschi a temperatura controllata per la GDO, i produttori e i distributori dalla sede al Mercato Ortofrutticolo. Qui trova come lavoriamo e cosa potremmo fare per Tradvance.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tradvance.",
+ "evidence": [
+  {
+   "claim": "Tradvance trasporta prodotti freschi a temperatura controllata per la GDO, i produttori e i distributori dalla sede al Mercato Ortofrutticolo.",
+   "url": "https://www.tradvance.it/",
+   "quote": "Tradvance offre soluzioni di trasporto refrigerato avanzate, progettate per garantire la massima integrità dei vostri prodotti sensibili. || Sede: Mercato Ortofrutticolo, Via Cesare Lombroso, 54, 20137 - Piattaforma Prologis DC3 || Tradvance lavora con clienti importanti della GDO, produttori e distributori di prodotti freschi"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "maganetti",
+ "company": "Maganetti",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Maganetti si occupa di trasporto industriale in Italia dalla sede di Tirano, con oltre 250 bilici e autotreni in circolazione ogni giorno. Qui trova come lavoriamo e cosa potremmo fare per Maganetti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Maganetti.",
+ "evidence": [
+  {
+   "claim": "Maganetti si occupa di trasporto industriale in Italia dalla sede di Tirano, con oltre 250 bilici e autotreni in circolazione ogni giorno.",
+   "url": "https://www.maganetti.com/it/servizi/trasporti",
+   "quote": "Con più di 250 bilici ed autotreni in circolazione ogni giorno sul territorio italiano è in grado di effettuare tutte le tipologie di di trasporto industriale in Italia. || Amministrazione, ufficio traffico e veicoli di proprietà, ufficio qualità,Direzione e IT. via del Progresso 2 Tirano (SO) ITALY"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}

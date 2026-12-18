@@ -1,0 +1,28 @@
+{
+ "slug": "attiva-3",
+ "company": "Attiva",
+ "first_name": "Franco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Attiva nasce a Vicenza nel 1996, opera nell’informatica e nell’elettronica di consumo, ha una sede a Brendola e un’offerta per rivenditori IT e integratori di sistemi. Qui trova come lavoriamo e cosa potremmo fare per Attiva.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Attiva.",
+ "evidence": [
+  {
+   "claim": "Attiva nasce a Vicenza nel 1996, opera nell’informatica e nell’elettronica di consumo, ha una sede a Brendola e un’offerta per rivenditori IT e integratori di sistemi.",
+   "url": "https://www.attiva.com/chi-siamo/",
+   "quote": "Siamo nati a Vicenza nel 1996 e ci siamo sviluppati rapidamente, trasformandoci da un piccolo centro logistico in un player di rilievo nel settore IT e Consumer Electronics || Prende vita una nuova sede a Brendola, in provincia di Vicenza || la nostra proposta di Attiva Evolution dedicata a rivenditori IT e System Integrator"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}

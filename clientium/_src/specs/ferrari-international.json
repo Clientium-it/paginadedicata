@@ -1,0 +1,28 @@
+{
+ "slug": "ferrari-international",
+ "company": "Ferrari International",
+ "first_name": "Ferrari",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ferrari International sviluppa componenti idraulici per macchine operatrici da sollevamento e movimentazione, con vendita e assistenza per costruttori, rivenditori e utilizzatori in oltre 120 paesi. Qui trova come lavoriamo e cosa potremmo fare per Ferrari International.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ferrari International.",
+ "evidence": [
+  {
+   "claim": "Ferrari International sviluppa componenti idraulici per macchine operatrici da sollevamento e movimentazione, con vendita e assistenza per costruttori, rivenditori e utilizzatori in oltre 120 paesi.",
+   "url": "https://www.ferrariinternational.com/",
+   "quote": "Ferrari International sviluppa componenti e accessori idraulici per macchine operatrici , progettati per soddisfare tutte le possibili esigenze di chi opera nel mercato del sollevamento e della movimentazione. || Rete di vendita e assistenza in oltre 120 paesi nei cinque continenti News novità ed eventi || Ferrari International è oggi il partner professionale ideale per OEM, dealer e utilizzatori finali in tutto il mondo."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}
