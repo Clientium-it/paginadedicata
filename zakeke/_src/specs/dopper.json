@@ -1,0 +1,23 @@
+{
+ "slug": "dopper",
+ "company": "Dopper",
+ "full_name": "Paul",
+ "first": "Paul",
+ "linkedin": "https://www.linkedin.com/in/paul-krab-b485a219",
+ "cover_note": "Dopper lets customers order personalized Dopper bottles from 60 pieces through an order tool and ships webshop orders across the EU.",
+ "evidence": [
+  {
+   "claim": "Dopper lets customers order personalized Dopper bottles from 60 pieces through an order tool and ships webshop orders across the EU.",
+   "url": "https://www.dopper.com/products/custom",
+   "quote": "It's possible to order your customised bottles from 60 Dopper bottles through our order tool."
+  },
+  {
+   "claim": "Dopper lets customers order personalized Dopper bottles from 60 pieces through an order tool and ships webshop orders across the EU.",
+   "url": "https://www.dopper.com/products/custom",
+   "quote": "We ship orders from our webshop across the EU, select your shipping country in the checkout."
+  }
+ ],
+ "checked": "2026-12-18 VPS5 playwright verbatim (zk1rt)",
+ "hero": "bottle",
+ "fatto": "I noticed Dopper lets customers order personalized Dopper bottles from 60 pieces through an order tool and ships webshop orders across the EU"
+}
