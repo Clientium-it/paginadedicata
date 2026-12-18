@@ -1,0 +1,28 @@
+{
+ "slug": "desiree",
+ "company": "Desiree",
+ "first_name": "Ivano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Desiree opera nel settore degli imbottiti a Tezze di Piave dal 1968 e dal 1995 fa parte del Gruppo Euromobil. Qui trova come lavoriamo e cosa potremmo fare per Desiree.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Desiree.",
+ "evidence": [
+  {
+   "claim": "Desiree opera nel settore degli imbottiti a Tezze di Piave dal 1968 e dal 1995 fa parte del Gruppo Euromobil.",
+   "url": "https://www.gruppoeuromobil.com/it/il-gruppo/storia",
+   "quote": "Nel 1995 il Gruppo Euromobil acquisisce La Desiree, un’azienda del settore dell’imbottito situata a Tezze di Piave, che esisteva dal 1968."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q3_clean.json)"
+}

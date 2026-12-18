@@ -1,0 +1,28 @@
+{
+ "slug": "certego",
+ "company": "Certego",
+ "first_name": "Bernardino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Certego, fondata nel 2013 con sede a Modena, offre servizi gestiti di rilevamento e risposta alle minacce informatiche e si occupa di analisi e incidenti. Qui trova come lavoriamo e cosa potremmo fare per Certego.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Certego.",
+ "evidence": [
+  {
+   "claim": "Certego, fondata nel 2013 con sede a Modena, offre servizi gestiti di rilevamento e risposta alle minacce informatiche e si occupa di analisi e incidenti.",
+   "url": "https://www.certego.net/company/about-us/",
+   "quote": "We are an innovative Italian provider of Managed Detection & Response (MDR) services, specialized in Cyber Threat Intelligence and Incident Response Operations || Set up in May 2013, with registered offices in Modena"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q3_clean.json)"
+}

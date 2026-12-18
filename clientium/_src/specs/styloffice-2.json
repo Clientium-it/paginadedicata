@@ -1,0 +1,28 @@
+{
+ "slug": "styloffice-2",
+ "company": "Styloffice",
+ "first_name": "Raimondo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Styloffice progetta e produce a Miglianico pareti divisorie e arredi standard e su misura per uffici direzionali e operativi, reception e sale riunioni. Qui trova come lavoriamo e cosa potremmo fare per Styloffice.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Styloffice.",
+ "evidence": [
+  {
+   "claim": "Styloffice progetta e produce a Miglianico pareti divisorie e arredi standard e su misura per uffici direzionali e operativi, reception e sale riunioni.",
+   "url": "https://www.styloffice.com/about-us",
+   "quote": "We design and manufacture furnishing solutions for executive, operational, reception, and meeting environments, with a complete production of partitions and furniture, both standard and custom-made. || Headquarters and production facilities are located in Abruzzo, in the industrial area of Miglianico (CH)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q3_clean.json)"
+}

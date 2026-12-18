@@ -1,0 +1,28 @@
+{
+ "slug": "finceramica",
+ "company": "Finceramica",
+ "first_name": "Mike",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Finceramica nasce nel 1987 dal CNR e sviluppa soluzioni biomimetiche per la chirurgia rigenerativa destinate a medici, ospedali e sistemi sanitari nazionali. Qui trova come lavoriamo e cosa potremmo fare per Finceramica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Finceramica.",
+ "evidence": [
+  {
+   "claim": "Finceramica nasce nel 1987 dal CNR e sviluppa soluzioni biomimetiche per la chirurgia rigenerativa destinate a medici, ospedali e sistemi sanitari nazionali.",
+   "url": "https://www.finceramica.it/en/company",
+   "quote": "Finceramica develops and markets pioneering biomimetic solutions that have transformed the landscape of regenerative surgery . Our research efforts are focused on patient and surgeon needs , addressing challenges in cranial, orthopedic, maxillo-facial and spinal surgery. || 1987 Finceramica was founded as a spin-off of the Institute of Science and Technology of Ceramic Materials of the CNR || Doctors, Hospitals and National Health Systems are the aim of our mission."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q3_clean.json)"
+}
