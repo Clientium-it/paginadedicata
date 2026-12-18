@@ -1,0 +1,28 @@
+{
+ "slug": "nuova-fima",
+ "company": "Nuova Fima",
+ "first_name": "Ruggero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nuova Fima ha più di 80 anni di storia, 5 filiali nel mondo e produce strumenti di pressione e temperatura per l'industria. Qui trova come lavoriamo e cosa potremmo fare per Nuova Fima.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nuova Fima.",
+ "evidence": [
+  {
+   "claim": "Nuova Fima ha più di 80 anni di storia, 5 filiali nel mondo e produce strumenti di pressione e temperatura per l'industria.",
+   "url": "https://www.nuovafima.com/",
+   "quote": "Nuova Fima è il primo produttore italiano di manometri, trasmettitori elettronici di pressione, separatori di fluido, termometri, pozzetti termometrici per la misurazione e il controllo di pressione e temperatura nei processi industriali. || Con più di 80 anni di storia e 5 filiali nel mondo, Nuova Fima da sempre ha contribuito all’esportazione del “Made in Italy” in tutto il mondo || Per l’industria di processo Per l’industria petrolifera a norme NACE Per impianti sanitari ed alimentari"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q1_clean.json)"
+}
