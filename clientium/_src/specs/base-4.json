@@ -1,0 +1,28 @@
+{
+ "slug": "base-4",
+ "company": "BASE",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BASE, con sede a Fornacette, offre consulenza e servizi tecnologici ad aziende, pubbliche amministrazioni e professionisti con un team di 50 persone. Qui trova come lavoriamo e cosa potremmo fare per BASE.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BASE.",
+ "evidence": [
+  {
+   "claim": "BASE, con sede a Fornacette, offre consulenza e servizi tecnologici ad aziende, pubbliche amministrazioni e professionisti con un team di 50 persone.",
+   "url": "https://www.basenet.it/about-us/",
+   "quote": "team di 50 professionisti rappresenta la forza trainante di BASE. Siamo uniti dalla passione per la consulenza e i servizi di alta tecnologia, che ci permettono di promuovere l’evoluzione tecnologica per le aziende, le pubbliche amministrazioni e i professionisti. || Via Mazzei 2F, 56012 Fornacette PISA || per le aziende, le pubbliche amministrazioni e i professionisti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

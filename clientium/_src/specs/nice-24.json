@@ -1,0 +1,28 @@
+{
+ "slug": "nice-24",
+ "company": "Nice",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nice nasce nel 1995 come importatore e distributore di giocattoli e inizia presto a sviluppare prodotti su commissione per aziende clienti. Qui trova come lavoriamo e cosa potremmo fare per Nice.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nice.",
+ "evidence": [
+  {
+   "claim": "Nice nasce nel 1995 come importatore e distributore di giocattoli e inizia presto a sviluppare prodotti su commissione per aziende clienti.",
+   "url": "https://nicegroup.it/chi-siamo/",
+   "quote": "Nice nasce nel 1995 come importatore e distributore di giocattoli. In breve tempo comincia a occuparsi anche dello sviluppo di prodotti su commissione per aziende clienti || Via Salgari, 10 41123 Modena (MO), Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

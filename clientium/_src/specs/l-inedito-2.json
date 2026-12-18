@@ -1,0 +1,28 @@
+{
+ "slug": "l-inedito-2",
+ "company": "L'Inedito",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "L'Inedito produce ogni giorno più di 5000 kg di salmone e altri prodotti ittici e vende a diverse catene della grande distribuzione. Qui trova come lavoriamo e cosa potremmo fare per L'Inedito.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per L'Inedito.",
+ "evidence": [
+  {
+   "claim": "L'Inedito produce ogni giorno più di 5000 kg di salmone e altri prodotti ittici e vende a diverse catene della grande distribuzione.",
+   "url": "https://www.linedito.com/chi-siamo/",
+   "quote": "vende a diverse catene della grande distribuzione e produce ogni giorno più di 5000Kg di salmone e altri prodotti ittici. || L'INEDITO Srl Indirizzo Via Serra 8, Calderara di Reno (BO)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "nord-est-2",
+ "company": "Nord Est Group",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nord Est Group è nata nel 1996, ha sede a Verona e affianca persone e imprese nell’accesso al leasing e al credito. Qui trova come lavoriamo e cosa potremmo fare per Nord Est Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nord Est Group.",
+ "evidence": [
+  {
+   "claim": "Nord Est Group è nata nel 1996, ha sede a Verona e affianca persone e imprese nell’accesso al leasing e al credito.",
+   "url": "https://www.nordest-group.com/",
+   "quote": "Nord Est Group è una realtà imprenditoriale nata nel 1996 e attiva nei settori Finance, Mobility e Tech. || Via Adriano Garbini 15 37135 Verona (VR), Italia || Dal leasing alla mediazione creditizia con Affida , affianchiamo persone e imprese nell'accesso a prodotti e servizi finanziari."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

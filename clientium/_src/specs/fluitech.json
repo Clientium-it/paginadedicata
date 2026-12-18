@@ -1,0 +1,28 @@
+{
+ "slug": "fluitech",
+ "company": "Fluitech",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fluitech, con sede a Cerro Maggiore, distribuisce e installa sistemi di pompaggio e filtrazione per applicazioni industriali, anche in agricoltura e nelle energie rinnovabili. Qui trova come lavoriamo e cosa potremmo fare per Fluitech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fluitech.",
+ "evidence": [
+  {
+   "claim": "Fluitech, con sede a Cerro Maggiore, distribuisce e installa sistemi di pompaggio e filtrazione per applicazioni industriali, anche in agricoltura e nelle energie rinnovabili.",
+   "url": "https://www.fluitech.com/",
+   "quote": "Siamo una realtà specializzata nella distribuzione, installazione, manutenzione e riparazione di prodotti per l’agitazione, il pompaggio, la filtrazione e il caricamento dei fluidi in molteplici applicazioni industriali. || Via delle Arnasche, 29 20023 - Cerro Maggiore (MI) Italy || lavoriamo a stretto contatto con aziende agricole e impianti di produzione di energia rinnovabile"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

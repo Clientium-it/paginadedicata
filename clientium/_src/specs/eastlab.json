@@ -1,0 +1,28 @@
+{
+ "slug": "eastlab",
+ "company": "Eastlab",
+ "first_name": "Filippo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Eastlab dal 2015 produce e commercializza borse, calzature, accessori e valigeria, con sede a Civitanova Marche e showroom a Firenze. Qui trova come lavoriamo e cosa potremmo fare per Eastlab.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Eastlab.",
+ "evidence": [
+  {
+   "claim": "Eastlab dal 2015 produce e commercializza borse, calzature, accessori e valigeria, con sede a Civitanova Marche e showroom a Firenze.",
+   "url": "https://www.eastlab.it/",
+   "quote": "Eastlab inizia la sua attività nel 2015 e, nonostante la giovane età, rappresenta oggi uno dei player di riferimento nel panorama italiano per quanto riguarda la produzione e commercializzazione di borse, calzature, accessori e valigeria. || EastLab S.r.l. via Piero Gobetti 146/2B Zona Industriale A Civitanova Marche (MC) PH. +39 0733 1871629 info@eastlab.it Showroom Piazza de’ Frescobaldi, 4 50125 Firenze"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}
