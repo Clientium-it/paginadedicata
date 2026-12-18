@@ -1,0 +1,31 @@
+{
+ "slug": "hellfirecloud",
+ "company": "HellfireCloud",
+ "full_name": "Francesco",
+ "first": "Francesco",
+ "linkedin": "https://www.linkedin.com/in/francesco-oghabi",
+ "cover_note": "HellfireCloud installa e gestisce modelli linguistici open source in cloud privato o presso aziende che devono mantenere i dati al proprio interno.",
+ "evidence": [
+  {
+   "claim": "HellfireCloud installa e gestisce modelli linguistici open source in cloud privato o presso aziende che devono mantenere i dati al proprio interno.",
+   "url": "https://hellfirecloud.it/servizi/llm-aziendali/",
+   "quote": "HellfireCloud SRL è una società di consulenza AI e LLM con sede ad Ancona che installa e gestisce LLM open source on-premise o in cloud privato, per aziende che non possono far uscire i propri dati."
+  },
+  {
+   "claim": "HellfireCloud installa e gestisce modelli linguistici open source in cloud privato o presso aziende che devono mantenere i dati al proprio interno.",
+   "url": "https://hellfirecloud.it/servizi/llm-aziendali/",
+   "quote": "Via Matteo Ricci 32, 60126 Ancona"
+  },
+  {
+   "claim": "HellfireCloud installa e gestisce modelli linguistici open source in cloud privato o presso aziende che devono mantenere i dati al proprio interno.",
+   "url": "https://hellfirecloud.it/servizi/llm-aziendali/",
+   "quote": "Banche, assicurazioni, fintech con requisiti di compliance stringenti."
+  }
+ ],
+ "checked": "2026-12-18 VPS5 playwright verbatim (art2)",
+ "fatto": "ho visto che HellfireCloud installa e gestisce modelli linguistici open source in cloud privato o presso aziende che devono mantenere i dati al proprio interno",
+ "prob": "Immagino che chi deve tenere i dati al proprio interno faccia fatica a distinguere chi ha già gestito questi modelli da chi mostra una demo.",
+ "t1": "Come gestire modelli linguistici in cloud privato",
+ "t2": "Installare modelli linguistici senza far uscire dati",
+ "tema": "modelli linguistici in azienda"
+}
