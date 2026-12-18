@@ -1,0 +1,28 @@
+{
+ "slug": "serto",
+ "company": "Serto",
+ "first_name": "Berry",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Serto Italiana fa parte di un gruppo di sette società che produce raccordi e componenti in stabilimenti in Italia e Repubblica Ceca. Qui trova come lavoriamo e cosa potremmo fare per Serto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Serto.",
+ "evidence": [
+  {
+   "claim": "Serto Italiana fa parte di un gruppo di sette società che produce raccordi e componenti in stabilimenti in Italia e Repubblica Ceca.",
+   "url": "https://www.serto.com/it/azienda/sedi/",
+   "quote": "produciamo raccordi e componenti nei nostri stabilimenti produttivi nella Repubblica Ceca e in Italia. || Il Gruppo SERTO è composto da sette società presenti in tutto il mondo. La sede centrale si trova a Frauenfeld, in Svizzera. || Settori Hightech Servizi sanitari Energia Trasporti Navale Industrie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q1_clean.json)"
+}

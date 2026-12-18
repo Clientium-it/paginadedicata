@@ -1,0 +1,28 @@
+{
+ "slug": "tyref-2",
+ "company": "Tyref",
+ "first_name": "Alexander",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tyref produce ad Arco caucciù e lastre da stampa per l'industria della stampa offset e flexo di imballaggi. Qui trova come lavoriamo e cosa potremmo fare per Tyref.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tyref.",
+ "evidence": [
+  {
+   "claim": "Tyref produce ad Arco caucciù e lastre da stampa per l'industria della stampa offset e flexo di imballaggi.",
+   "url": "https://www.tyref.com/",
+   "quote": "Tyref is a manufacturer specialized in products for offset and flexo packaging printing industry, printing blankets and printing plates. || Via Cogozzi 9 - 38062 Arco (TN) - Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q1_clean.json)"
+}
