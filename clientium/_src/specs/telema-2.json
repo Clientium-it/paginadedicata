@@ -1,0 +1,28 @@
+{
+ "slug": "telema-2",
+ "company": "Telema",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Telema progetta e produce dal 1975 a Piacenza resistenze elettriche in acciaio inox e rifornisce costruttori mondiali di veicoli ferroviari. Qui trova come lavoriamo e cosa potremmo fare per Telema.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Telema.",
+ "evidence": [
+  {
+   "claim": "Telema progetta e produce dal 1975 a Piacenza resistenze elettriche in acciaio inox e rifornisce costruttori mondiali di veicoli ferroviari.",
+   "url": "https://telemait.com/chi-siamo.html",
+   "quote": "TELEMA S.p.A. progetta e produce dal 1975 resistenze elettriche in acciaio inossidabile nel proprio stabilimento di Piacenza. || ha ampliato il proprio mercato in Europa (Francia, Regno Unito, Germania) e in seguito in tutto il mondo (Stati Uniti, Canada, Cina, India, Australia, Russia e Sud Africa) || TELEMA è nella lista dei “migliori fornitori” dei più significativi ed importanti costruttori mondiali di veicoli ferroviari, dai tram alle metropolitane"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q2_clean.json)"
+}

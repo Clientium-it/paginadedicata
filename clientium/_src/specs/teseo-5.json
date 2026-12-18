@@ -1,0 +1,28 @@
+{
+ "slug": "teseo-5",
+ "company": "Teseo",
+ "first_name": "Gianluca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Teseo realizza dal 1978 prodotti in fibra ottica e opera in settori come aeronautica, spazio, difesa, automotive, medicale ed energia. Qui trova come lavoriamo e cosa potremmo fare per Teseo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Teseo.",
+ "evidence": [
+  {
+   "claim": "Teseo realizza dal 1978 prodotti in fibra ottica e opera in settori come aeronautica, spazio, difesa, automotive, medicale ed energia.",
+   "url": "https://en.teseo.clemessy.com/products/fiber-optic-links/",
+   "quote": "Teseo excels in fiber optic based products and has done since 1978 || Eiffage TESEO S.p.A. - Corso A. Fleming 27 10040 Druento (TO) || Aeronautics - Space - Defense Automotive - transportation Medical, electonics and energy industries"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q2_clean.json)"
+}

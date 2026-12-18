@@ -1,0 +1,28 @@
+{
+ "slug": "kc-industrie",
+ "company": "KC Industrie",
+ "first_name": "Biagio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "KC Industrie produce a Villanova sull'Arda cavi flessibili a bassa tensione e offre soluzioni personalizzate per l'automazione industriale. Qui trova come lavoriamo e cosa potremmo fare per KC Industrie.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per KC Industrie.",
+ "evidence": [
+  {
+   "claim": "KC Industrie produce a Villanova sull'Arda cavi flessibili a bassa tensione e offre soluzioni personalizzate per l'automazione industriale.",
+   "url": "https://kcindustrie.it/azienda/",
+   "quote": "KC Industrie con sede a Villanova sull’Arda in provincia di Piacenza, è specializzata nella produzione di cavi flessibili a bassa tensione per applicazioni industriali. || Il gruppo KC INDUSTRIE è il plant produttivo del gruppo Industrial Cable Connectivity ed offre una vasta gamma di soluzioni personalizzate per le applicazioni di automazione industriale."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q2_clean.json)"
+}

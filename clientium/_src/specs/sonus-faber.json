@@ -1,0 +1,28 @@
+{
+ "slug": "sonus-faber",
+ "company": "Sonus faber",
+ "first_name": "Mirko",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sonus faber realizza a mano diffusori a Vicenza da oltre 40 anni, è presente in più di 50 paesi e porta le sue tecnologie anche nella nautica. Qui trova come lavoriamo e cosa potremmo fare per Sonus faber.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sonus faber.",
+ "evidence": [
+  {
+   "claim": "Sonus faber realizza a mano diffusori a Vicenza da oltre 40 anni, è presente in più di 50 paesi e porta le sue tecnologie anche nella nautica.",
+   "url": "https://www.sonusfaber.com/en",
+   "quote": "Sonus faber has been handcrafting speakers in Vicenza, Italy for over 40 years. || Sonus faber is present in over 50 countries worldwide. || We infuse our technologies into diverse realms, such as automotive and marine,"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q2_clean.json)"
+}

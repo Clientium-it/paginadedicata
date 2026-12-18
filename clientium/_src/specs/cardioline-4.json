@@ -1,0 +1,28 @@
+{
+ "slug": "cardioline-4",
+ "company": "Cardioline",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cardioline supporta l'assistenza cardiaca in ospedali, cliniche e punti di assistenza in tutto il mondo. Qui trova come lavoriamo e cosa potremmo fare per Cardioline.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cardioline.",
+ "evidence": [
+  {
+   "claim": "Cardioline supporta l'assistenza cardiaca in ospedali, cliniche e punti di assistenza in tutto il mondo.",
+   "url": "http://cardioline.com/chi-siamo/",
+   "quote": "per supportare un’assistenza cardiaca accurata ed efficiente in ospedali, cliniche e punti di assistenza in tutto il mondo || in ospedali, cliniche e punti di assistenza in tutto il mondo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q2_clean.json)"
+}

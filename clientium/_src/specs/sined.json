@@ -1,0 +1,28 @@
+{
+ "slug": "sined",
+ "company": "Sined",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sined, del Gruppo Théradial, si occupa della gestione informatica di strutture sanitarie, con soluzioni per la cura della malattia renale cronica, da Bologna e Nantes. Qui trova come lavoriamo e cosa potremmo fare per Sined.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sined.",
+ "evidence": [
+  {
+   "claim": "Sined, del Gruppo Théradial, si occupa della gestione informatica di strutture sanitarie, con soluzioni per la cura della malattia renale cronica, da Bologna e Nantes.",
+   "url": "https://www.sined.it/sined/",
+   "quote": "SINED è un’Azienda specializzata nella gestione informatica delle strutture sanitarie Forniamo soluzioni d’avanguardia per il supporto alla cura della malattia renale cronica || SINED è una Società italiana dislocata nei due uffici di Bologna e di Nantes, facente parte del Gruppo Théradial."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q2_clean.json)"
+}

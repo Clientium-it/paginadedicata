@@ -1,0 +1,28 @@
+{
+ "slug": "delcon-3",
+ "company": "Delcon",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Delcon sviluppa da oltre 40 anni soluzioni per il settore del sangue, rifornisce centri trasfusionali e ospedali ed è presente in oltre 70 paesi. Qui trova come lavoriamo e cosa potremmo fare per Delcon.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Delcon.",
+ "evidence": [
+  {
+   "claim": "Delcon sviluppa da oltre 40 anni soluzioni per il settore del sangue, rifornisce centri trasfusionali e ospedali ed è presente in oltre 70 paesi.",
+   "url": "https://www.delcon.it/",
+   "quote": "We are a medtech company with 40+ years experience in designing and developing solutions for the blood industry || our high-end quality solutions are already in use across 70+ countries worldwide || We supply blood centers and hospitals with medical devices and solutions as well as diagnostic equipment"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q2_clean.json)"
+}
