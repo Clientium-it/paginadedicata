@@ -1,0 +1,28 @@
+{
+ "slug": "pastificio-liguori",
+ "company": "Pastificio Liguori",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Pastificio Liguori produce Pasta di Gragnano IGP ed è presente con la sua pasta in oltre 70 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Pastificio Liguori.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Pastificio Liguori.",
+ "evidence": [
+  {
+   "claim": "Pastificio Liguori produce Pasta di Gragnano IGP ed è presente con la sua pasta in oltre 70 Paesi.",
+   "url": "https://www.pastaliguori.com/la-storia/",
+   "quote": "La Pasta Liguori, presente in oltre 70 paesi, è tra i maggiori rappresentati del Made in Italy nel mondo. || Dal 2013 il Pastificio Liguori è tra i maggiori produttori di Pasta di Gragnano I.G.P."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q0_clean.json)"
+}

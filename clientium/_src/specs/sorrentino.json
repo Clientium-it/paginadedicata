@@ -1,0 +1,28 @@
+{
+ "slug": "sorrentino",
+ "company": "Sorrentino",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sorrentino lavora nel macello interno circa 1.000 suini a settimana, con un complesso produttivo a Mozzagrogna, in provincia di Chieti. Qui trova come lavoriamo e cosa potremmo fare per Sorrentino.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sorrentino.",
+ "evidence": [
+  {
+   "claim": "Sorrentino lavora nel macello interno circa 1.000 suini a settimana, con un complesso produttivo a Mozzagrogna, in provincia di Chieti.",
+   "url": "https://www.salumisorrentino.com/stabilimento",
+   "quote": "Nel macello interno, ogni settimana vengono lavorati circa 1.000 capi di suino. || Il complesso produttivo sorge in località Villa Romagnoli di Mozzagrogna (Chieti) su un terreno di 56.290 mq"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q0_clean.json)"
+}

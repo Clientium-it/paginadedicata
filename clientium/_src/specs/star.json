@@ -1,0 +1,28 @@
+{
+ "slug": "star",
+ "company": "Star",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Star ha sede ad Agrate Brianza e negli anni '70 ha creato Pummarò, la prima passata di pomodoro prodotta a livello industriale in Italia. Qui trova come lavoriamo e cosa potremmo fare per Star.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Star.",
+ "evidence": [
+  {
+   "claim": "Star ha sede ad Agrate Brianza e negli anni '70 ha creato Pummarò, la prima passata di pomodoro prodotta a livello industriale in Italia.",
+   "url": "https://www.star.it/storia/",
+   "quote": "Negli anni ’70 nasce Pummarò STAR, la prima passata di pomodoro prodotta a livello industriale in Italia || Sempre nel corso degli anni sessanta la sede si trasferisce ad Agrate Brianza."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q0_clean.json)"
+}

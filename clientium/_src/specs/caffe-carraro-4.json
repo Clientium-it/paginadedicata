@@ -1,0 +1,28 @@
+{
+ "slug": "caffe-carraro-4",
+ "company": "Caffè Carraro",
+ "first_name": "Armando",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Caffè Carraro ha uno stabilimento per la torrefazione e uno per capsule e cialde, è in oltre 50 Paesi e serve oltre 2.600 bar italiani. Qui trova come lavoriamo e cosa potremmo fare per Caffè Carraro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Caffè Carraro.",
+ "evidence": [
+  {
+   "claim": "Caffè Carraro ha uno stabilimento per la torrefazione e uno per capsule e cialde, è in oltre 50 Paesi e serve oltre 2.600 bar italiani.",
+   "url": "https://www.carraro1927.com/it/content/4-mondo-carraro",
+   "quote": "L’azienda opera su 2 stabilimenti produttivi: uno dedicato alla torrefazione (10.000 mq) e uno al confezionamento Caps & Pods (5.000 mq). || All’estero, siamo presenti in più di 50 Paesi, raggiungendo oltre 6.000 caffetterie. || In Italia, serviamo il settore Ho.Re.Ca. con oltre 2.600 bar, oltre al canale retail e al vending."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q0_clean.json)"
+}
