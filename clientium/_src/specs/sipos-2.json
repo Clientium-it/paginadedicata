@@ -1,0 +1,28 @@
+{
+ "slug": "sipos-2",
+ "company": "SIPOS",
+ "first_name": "Catello",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SIPOS offre hardware e software integrati a negozi, farmacie e ristoranti, con sede a Napoli e filiali a Varedo, Triggiano e Cosenza. Qui trova come lavoriamo e cosa potremmo fare per SIPOS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SIPOS.",
+ "evidence": [
+  {
+   "claim": "SIPOS offre hardware e software integrati a negozi, farmacie e ristoranti, con sede a Napoli e filiali a Varedo, Triggiano e Cosenza.",
+   "url": "https://www.sipos.it/software-gestione-negozi/",
+   "quote": "SIPOS propone soluzioni integrate hardware e software per il Retail, la ristorazione e il settore non-food (farmacie, grandi ferramenta, negozi di elettronica). || SEDE Via F. Imparato, 190 – 80146 Napoli c/o Centro Napoli Est – Isola F4 T +39 081 5591558 F +39 081 5598976 FILIALE LOMBARDIA Via Torino 3/5 20814 Varedo (MB) FILIALE PUGLIA Via G. Falcone, 28 70019 Triggiano (BA) FILIALE CALABRIA Via G. Tommasi, snc 87100 Cosenza || Oltre a supermercati e alimentari, numerose farmacie, negozi di elettronica, ferramenta e altre realtà retail no food hanno scelto i nostri software"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}

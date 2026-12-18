@@ -1,0 +1,28 @@
+{
+ "slug": "croci-2",
+ "company": "Croci",
+ "first_name": "Cesare",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Croci è nata a Varese nel 1990 e propone oltre 8.000 referenze tra accessori, alimenti per animali e abbigliamento per cani. Qui trova come lavoriamo e cosa potremmo fare per Croci.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Croci.",
+ "evidence": [
+  {
+   "claim": "Croci è nata a Varese nel 1990 e propone oltre 8.000 referenze tra accessori, alimenti per animali e abbigliamento per cani.",
+   "url": "https://croci.net/pages/chi-siamo",
+   "quote": "Oggi il brand Croci propone un ampio portfolio con oltre 8.000 referenze che spaziano dagli accessori al pet food, fino a collezioni di abbigliamento per cani. || CROCI SPA nasce a Varese nel 1990"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "sanico",
+ "company": "Sanico",
+ "first_name": "Meti",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sanico ha sede operativa a Cusago e distribuisce in Italia e all’estero circa 20 marchi e linee per farmacie, parafarmacie e ortopedie. Qui trova come lavoriamo e cosa potremmo fare per Sanico.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sanico.",
+ "evidence": [
+  {
+   "claim": "Sanico ha sede operativa a Cusago e distribuisce in Italia e all’estero circa 20 marchi e linee per farmacie, parafarmacie e ortopedie.",
+   "url": "https://sanicare.it/sanico-azienda-distributrice-salute-e-benessere/",
+   "quote": "Sanico ha una forte rete di distribuzione in Italia e all’estero e commercializza circa 20 diversi marchi e linee di prodotti che vanno dalla Salute alla Cura della persona e dalla Prevenzione alla Bellezza. || Sanico ha trasferito la propria sede operativa a Cusago || alle farmacie e parafarmacie, alle ortopedie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}

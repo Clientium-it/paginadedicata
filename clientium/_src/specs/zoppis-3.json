@@ -1,0 +1,28 @@
+{
+ "slug": "zoppis-3",
+ "company": "Zoppis",
+ "first_name": "Guido",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Zoppis distribuisce bevande dal 1916 e rifornisce bar, ristoranti e hotel in Lombardia e Piemonte con vini, birre, distillati e bibite. Qui trova come lavoriamo e cosa potremmo fare per Zoppis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Zoppis.",
+ "evidence": [
+  {
+   "claim": "Zoppis distribuisce bevande dal 1916 e rifornisce bar, ristoranti e hotel in Lombardia e Piemonte con vini, birre, distillati e bibite.",
+   "url": "https://zoppis.com/",
+   "quote": "Zoppis distributore beverage dal 1916 Al fianco del mondo HoReCa per la distribuzione di vino, birre, spirits e soft drink in Lombardia e Piemonte. || Via Cesare Battisti 47 28010 Briga Novarese NO || Hotel Esperienza, servizio su misura per le tue esigenze e rapidità. Per garantirti rifornimenti costanti, senza minimi d'ordine. Ristoranti Riduci il magazzino e migliora la rotazione della cantina per migliorare la tua offerta e proporre sempre l'abbinamento perfetto. Bar"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}

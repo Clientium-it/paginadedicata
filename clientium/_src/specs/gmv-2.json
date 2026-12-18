@@ -1,0 +1,28 @@
+{
+ "slug": "gmv-2",
+ "company": "GMV",
+ "first_name": "Vincenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GMV ha sede a Zanica, importa in Italia macchine utensili per l’asportazione di truciolo e ne ha installate oltre 10.000. Qui trova come lavoriamo e cosa potremmo fare per GMV.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GMV.",
+ "evidence": [
+  {
+   "claim": "GMV ha sede a Zanica, importa in Italia macchine utensili per l’asportazione di truciolo e ne ha installate oltre 10.000.",
+   "url": "https://www.gmvmacchine.it/rivenditori-macchine-utensili/",
+   "quote": "ci ha portato a essere uno dei maggiori importatori di macchine utensili per l’asportazione di truciolo sul mercato nazionale, con oltre 10.000 macchine utensili installate || GMV Macchine Utensili s.r.l. Via G. Paglia, 9 - 24050 Zanica (BG) IT"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ghezzi-alimentari",
+ "company": "Ghezzi Alimentari",
+ "first_name": "Marta",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ghezzi Alimentari ha sede a Vinci e importa, produce e distribuisce conserve e semiconserve ittiche. Qui trova come lavoriamo e cosa potremmo fare per Ghezzi Alimentari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ghezzi Alimentari.",
+ "evidence": [
+  {
+   "claim": "Ghezzi Alimentari ha sede a Vinci e importa, produce e distribuisce conserve e semiconserve ittiche.",
+   "url": "https://ghezziitalia.com/azienda/",
+   "quote": "Azienda specializzata nell’importazione, distribuzione e produzione di conserve e semi conserve ittiche. || GHEZZI ALIMENTARI SpA – Via Provinciale di Mercatale, 155 50059 Vinci (FI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q5_clean.json)"
+}
