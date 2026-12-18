@@ -1,0 +1,28 @@
+{
+ "slug": "waico-2",
+ "company": "Waico",
+ "first_name": "Riccardo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Waico unisce sette marchi italiani, tra cui Italforni e Starmix, e produce macchine e forni professionali per panifici, pizzerie e pasticcerie. Qui trova come lavoriamo e cosa potremmo fare per Waico.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Waico.",
+ "evidence": [
+  {
+   "claim": "Waico unisce sette marchi italiani, tra cui Italforni e Starmix, e produce macchine e forni professionali per panifici, pizzerie e pasticcerie.",
+   "url": "https://www.waicogroup.com/",
+   "quote": "Nati dall’unione di sette brand italiani, Vitella, Effedue, Starmix, Flamic, Italforni, Logiudice e Mecateck produciamo macchine e forni professionali || FATTURATO 2025 57M paesi di esportazione 152 MACCHINE PRODUZIONE ANNUALE 20.200 || adatte a panifici, pizzerie e pasticcerie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10b_q0_clean.json)"
+}

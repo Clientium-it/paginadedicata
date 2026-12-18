@@ -1,0 +1,28 @@
+{
+ "slug": "mesar-2",
+ "company": "Mesar",
+ "first_name": "Pietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mesar progetta e realizza dal 1986 apparati elettronici per conversione di potenza e trasmissione dati, con applicazioni ferroviarie, navali e aeronautiche. Qui trova come lavoriamo e cosa potremmo fare per Mesar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mesar.",
+ "evidence": [
+  {
+   "claim": "Mesar progetta e realizza dal 1986 apparati elettronici per conversione di potenza e trasmissione dati, con applicazioni ferroviarie, navali e aeronautiche.",
+   "url": "https://www.mesar.it/chi-siamo/",
+   "quote": "MESAR S.r.l., sin dal 1986 opera nel campo della progettazione e realizzazione di apparati elettronici, nei settori della conversione di potenza, della trasmissione dati, dell’elettronica di controllo e dei sistemi integrati di alimentazione. || le soluzioni Mesar trovano applicazione nel campo ferroviario come, nelle versioni civili e militari, in ambito navale ed aeronautico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10b_q0_clean.json)"
+}

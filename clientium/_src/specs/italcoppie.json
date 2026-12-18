@@ -1,0 +1,28 @@
+{
+ "slug": "italcoppie",
+ "company": "Italcoppie",
+ "first_name": "Fabrizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Italcoppie sviluppa e produce sensori di temperatura dal 1978, con più di sei milioni di sonde l'anno in cinque stabilimenti, il maggiore a Cremona. Qui trova come lavoriamo e cosa potremmo fare per Italcoppie.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Italcoppie.",
+ "evidence": [
+  {
+   "claim": "Italcoppie sviluppa e produce sensori di temperatura dal 1978, con più di sei milioni di sonde l'anno in cinque stabilimenti, il maggiore a Cremona.",
+   "url": "https://www.italcoppie.it/chi-siamo/",
+   "quote": "siamo un azienda di oltre 500 dipendenti che dal 1978 si dedica allo sviluppo e alla produzione dei sensori di temperatura. || Nei nostri cinque stabilimenti, produciamo più di sei milioni di sonde di temperatura ogni anno. L’impianto più grande è direttamente presso la nostra sede di Cremona. || Dai macchinari industriali, come le presse a iniezione, alle macchine da caffè professionali; dai congelatori a bassa temperatura agli armadi di controllo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10b_q0_clean.json)"
+}

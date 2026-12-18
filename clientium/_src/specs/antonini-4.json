@@ -1,0 +1,28 @@
+{
+ "slug": "antonini-4",
+ "company": "Gruppo Antonini",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gruppo Antonini lavora i metalli dal 1943 e costruisce grandi impianti e infrastrutture energetiche, con un sito ad Arcola attivo anche per la difesa. Qui trova come lavoriamo e cosa potremmo fare per Gruppo Antonini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gruppo Antonini.",
+ "evidence": [
+  {
+   "claim": "Gruppo Antonini lavora i metalli dal 1943 e costruisce grandi impianti e infrastrutture energetiche, con un sito ad Arcola attivo anche per la difesa.",
+   "url": "https://www.gruppoantonini.it/",
+   "quote": "Since 1943, we are an Italian family-run company specialised in metalworking. Founded in La Spezia by Walter Antonini after World War II, we are now an international reference in the construction of large plants and energy infrastructures. || Beijing , China Lerici, Arcola, Groppoli di Mulazzo , Italy Tripoli , Libya Luanda , Angola Pointe-Noire , Rep. of Congo Accra , Ghana || The Arcola industrial site is dedicated to advanced metalworking, heavy carpentry, and the production of components for the energy, process and defence sectors."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10b_q0_clean.json)"
+}

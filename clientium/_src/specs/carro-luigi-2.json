@@ -1,0 +1,28 @@
+{
+ "slug": "carro-luigi-2",
+ "company": "Carro Luigi",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Carro Luigi costruisce stampi dal 1977 e dal 1990 si occupa dello stampaggio di materie plastiche. Qui trova come lavoriamo e cosa potremmo fare per Carro Luigi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Carro Luigi.",
+ "evidence": [
+  {
+   "claim": "Carro Luigi costruisce stampi dal 1977 e dal 1990 si occupa dello stampaggio di materie plastiche.",
+   "url": "https://carroluigi.it/",
+   "quote": "Dal 1977 costruiamo stampi e dal 1990, ci occupiamo dello stampaggio di materie plastiche. || Traversa Trecentottanta di Via Lavoro e Industria, 20 25030 Rudiano BS"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10b_q0_clean.json)"
+}

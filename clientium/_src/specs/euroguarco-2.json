@@ -1,0 +1,28 @@
+{
+ "slug": "euroguarco-2",
+ "company": "Euroguarco",
+ "first_name": "Willy",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Euroguarco serve clienti di oil e gas, energia e acqua con prodotti di tenuta, isolanti, valvole, tubazioni e skid, con sedi ad Arcola e Moscazzano. Qui trova come lavoriamo e cosa potremmo fare per Euroguarco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Euroguarco.",
+ "evidence": [
+  {
+   "claim": "Euroguarco serve clienti di oil e gas, energia e acqua con prodotti di tenuta, isolanti, valvole, tubazioni e skid, con sedi ad Arcola e Moscazzano.",
+   "url": "https://www.euroguarco.com/",
+   "quote": "1958 – has implemented business units specialized in diverse areas: from sealing products and insulating materials to production of valves, piping products, engineering and fabrication of skid packages, engineering and manufacturing of light-weight systems of ducts, wallheads and interiors for transportation || Euroguarco Facilities Headquarters – Arcola (SP) La Spezia 1, (SP) La Spezia 2, (SP) Moscazzano (CR) || place the company as a trusted single-source for customers operating in the oil & gas, power and water industries."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10b_q0_clean.json)"
+}

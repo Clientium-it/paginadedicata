@@ -1,0 +1,28 @@
+{
+ "slug": "lombardi-2",
+ "company": "Lombardi",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lombardi progetta e produce da oltre trent'anni macchine da stampa flessografica modulari per etichette e imballaggi flessibili, con installazioni in più di 100 paesi. Qui trova come lavoriamo e cosa potremmo fare per Lombardi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lombardi.",
+ "evidence": [
+  {
+   "claim": "Lombardi progetta e produce da oltre trent'anni macchine da stampa flessografica modulari per etichette e imballaggi flessibili, con installazioni in più di 100 paesi.",
+   "url": "https://www.lombardi.it/bin/index.php?id=3&lng=IT",
+   "quote": "con oltre trent'anni di esperienza internazionale nel settore della progettazione e produzione di macchine da stampa flessografica modulari in linea. || Con installazioni in più di 100 paesi in tutto il mondo, Lombardi Converting Machinery || guadagnandosi la fiducia e l'apprezzamento degli stampatori di etichette e imballaggi flessibili"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10b_q0_clean.json)"
+}

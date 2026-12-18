@@ -1,0 +1,28 @@
+{
+ "slug": "coelme",
+ "company": "Coelme",
+ "first_name": "Nicolò",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coelme, con sede e fabbrica a Santa Maria di Sala, è stata scelta per i sezionatori AC di Tyrrhenian Link e Adriatic Link. Qui trova come lavoriamo e cosa potremmo fare per Coelme.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coelme.",
+ "evidence": [
+  {
+   "claim": "Coelme, con sede e fabbrica a Santa Maria di Sala, è stata scelta per i sezionatori AC di Tyrrhenian Link e Adriatic Link.",
+   "url": "https://coelme-egic.com/en/about/history/",
+   "quote": "Coelme Egic was awarded as supplier of AC Disconnectors for Tyrrhenian Link and Adriatic Link HVDC interconnection || COELME’s headquarters and factory were moved to Santa Maria di Sala"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10b_q0_clean.json)"
+}
