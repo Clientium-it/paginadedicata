@@ -1,0 +1,28 @@
+{
+ "slug": "proservice-2",
+ "company": "Proservice",
+ "first_name": "Proservice",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Proservice esegue trasporti e sollevamenti con gru usando veicoli specializzati e ha otto sedi in Trentino Alto Adige. Qui trova come lavoriamo e cosa potremmo fare per Proservice.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Proservice.",
+ "evidence": [
+  {
+   "claim": "Proservice esegue trasporti e sollevamenti con gru usando veicoli specializzati e ha otto sedi in Trentino Alto Adige.",
+   "url": "https://www.proservice.cc/it/azienda",
+   "quote": "Gli incarichi di trasporto e i lavori di sollevamento con gru più complessi vengono eseguiti in modo professionale da personale competente e motivato, avvalendosi di veicoli specializzati. || Le otto sedi presenti nella regione Trentino-Alto Adige"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q6_clean.json)"
+}

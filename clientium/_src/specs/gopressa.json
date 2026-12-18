@@ -1,0 +1,28 @@
+{
+ "slug": "gopressa",
+ "company": "GoPressa",
+ "first_name": "Manoj",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GoPressa offre da Vicenza servizi di ritiro, consegna a domicilio, trasporto urgente, magazzino e confezionamento per aziende, rivenditori e privati. Qui trova come lavoriamo e cosa potremmo fare per GoPressa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GoPressa.",
+ "evidence": [
+  {
+   "claim": "GoPressa offre da Vicenza servizi di ritiro, consegna a domicilio, trasporto urgente, magazzino e confezionamento per aziende, rivenditori e privati.",
+   "url": "https://www.gopressa.com/servizi/",
+   "quote": "Offriamo una gamma completa di servizi logistici pensati per aziende, rivenditori e privati: dal pick up e consegna a domicilio ai trasporti urgenti ed espressi, dalla gestione dei magazzini al confezionamento accurato delle merci. || GoPressa Srl V.le Zamenhof 829 – 36100 Vicenza || servizi logistici pensati per aziende, rivenditori e privati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q6_clean.json)"
+}

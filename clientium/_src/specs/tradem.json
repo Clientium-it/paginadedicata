@@ -1,0 +1,28 @@
+{
+ "slug": "tradem",
+ "company": "Tradem",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tradem ha sede a Cercola e si occupa da oltre 30 anni di bunkeraggio navale e trasporto di merci pericolose. Qui trova come lavoriamo e cosa potremmo fare per Tradem.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tradem.",
+ "evidence": [
+  {
+   "claim": "Tradem ha sede a Cercola e si occupa da oltre 30 anni di bunkeraggio navale e trasporto di merci pericolose.",
+   "url": "https://www.trademtrasporti.it/",
+   "quote": "Possiamo vantare oltre 30 anni di esperienza nel bunkeraggio navale e nel trasporto di merci pericolose. || VIA ARGINE 10 - 80040 - CERCOLA (NA)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q6_clean.json)"
+}

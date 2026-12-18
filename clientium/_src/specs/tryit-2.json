@@ -1,0 +1,28 @@
+{
+ "slug": "tryit-2",
+ "company": "Tryit",
+ "first_name": "Maurizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tryit serve tutta Italia in 24 o 48 ore con due piattaforme logistiche in Campania e la sede principale a San Marco Evangelista. Qui trova come lavoriamo e cosa potremmo fare per Tryit.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tryit.",
+ "evidence": [
+  {
+   "claim": "Tryit serve tutta Italia in 24 o 48 ore con due piattaforme logistiche in Campania e la sede principale a San Marco Evangelista.",
+   "url": "https://www.tryitlogistics.it/azienda/",
+   "quote": "Tryit è in grado di offrire un servizio che in 24/48 h soddisfi le richieste su tutto il territorio nazionale. || Con 2 piattaforme logistiche dirette in Campania, la sede principale in San Marco Evangelista a Caserta e le sedi distaccate di Polla, Salerno e di Perugia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q6_clean.json)"
+}

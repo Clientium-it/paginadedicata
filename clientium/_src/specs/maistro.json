@@ -1,0 +1,28 @@
+{
+ "slug": "maistro",
+ "company": "Maistro",
+ "first_name": "Gianpietro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Maistro distribuisce merci a temperatura controllata in tutto il Triveneto dalle sedi di Mogliano Veneto e Maserà di Padova. Qui trova come lavoriamo e cosa potremmo fare per Maistro.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Maistro.",
+ "evidence": [
+  {
+   "claim": "Maistro distribuisce merci a temperatura controllata in tutto il Triveneto dalle sedi di Mogliano Veneto e Maserà di Padova.",
+   "url": "https://www.trasportirefrigerati.com/",
+   "quote": "Trasporto a temperatura controllata Distribuiamo capillarmente in tutto il Triveneto e non solo , le nostre sedi operative si trovano a Mogliano Veneto (TV) e Maserà di Padova (PD) . || le nostre sedi operative si trovano a Mogliano Veneto (TV) e Maserà di Padova (PD) ."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q6_clean.json)"
+}
