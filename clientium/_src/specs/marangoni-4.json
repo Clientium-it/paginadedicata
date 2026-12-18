@@ -1,0 +1,28 @@
+{
+ "slug": "marangoni-4",
+ "company": "Marangoni",
+ "first_name": "Ronny",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Marangoni produce gli pneumatici ricostruiti MARIX nello stabilimento di Rovereto, con l'esperienza maturata in 70 anni di ricostruzione. Qui trova come lavoriamo e cosa potremmo fare per Marangoni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Marangoni.",
+ "evidence": [
+  {
+   "claim": "Marangoni produce gli pneumatici ricostruiti MARIX nello stabilimento di Rovereto, con l'esperienza maturata in 70 anni di ricostruzione.",
+   "url": "https://www.marangoni.com/tyre-division/",
+   "quote": "MARIX tyres uniquely produced by Marangoni in Italy (in its Rovereto plant), represent the know-how and experience built up over the past 70 years in the tyre retreading manufacturing process. || in its Rovereto plant || The use of retreaded tyres for earth moving or industrial handling activities results in significant savings in economic terms and with regard to raw materials."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q0_clean.json)"
+}

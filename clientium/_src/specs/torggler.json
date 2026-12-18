@@ -1,0 +1,28 @@
+{
+ "slug": "torggler",
+ "company": "Torggler",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Torggler produce soluzioni per i professionisti di edilizia, serramento e nautica, con un gruppo presente in Italia, Polonia e Germania. Qui trova come lavoriamo e cosa potremmo fare per Torggler.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Torggler.",
+ "evidence": [
+  {
+   "claim": "Torggler produce soluzioni per i professionisti di edilizia, serramento e nautica, con un gruppo presente in Italia, Polonia e Germania.",
+   "url": "https://www.torggler.com/it/it/azienda/",
+   "quote": "produttore nazionale ed internazionale di soluzioni rivolte a tutti i professionisti nel campo dell’edilizia || Marlengo, Rieti, Zgierz, Oberhaching. Siamo un gruppo con sedi in Italia, Polonia e Germania || Edilizia Serramento Nautica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "baraldi-3",
+ "company": "Baraldi",
+ "first_name": "Flavio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Baraldi dal 1917 sviluppa e produce distaccanti e lubrificanti per la pressocolata e l'estrusione dell'alluminio, con sede a Castel San Pietro. Qui trova come lavoriamo e cosa potremmo fare per Baraldi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Baraldi.",
+ "evidence": [
+  {
+   "claim": "Baraldi dal 1917 sviluppa e produce distaccanti e lubrificanti per la pressocolata e l'estrusione dell'alluminio, con sede a Castel San Pietro.",
+   "url": "https://baraldi.com/chi-siamo/azienda/",
+   "quote": "Fondata nel 1917, Baraldi sviluppa e produce distaccanti e lubrificanti per la lavorazione a caldo dei metalli ed in particolare per la pressocolata e l’estrusione di alluminio. || Baraldi S.r.l. - Via Lombardia 2/I-2/L - 40024 Osteria Grande - Castel San Pietro - Bologna (BO) - Italy || in particolare per la pressocolata e l’estrusione di alluminio"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10a_q0_clean.json)"
+}
