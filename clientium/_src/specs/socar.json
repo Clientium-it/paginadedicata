@@ -1,0 +1,28 @@
+{
+ "slug": "socar",
+ "company": "Socar",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Socar dal 1984 vende e noleggia a imprese e industrie carrelli elevatori e piattaforme aeree in pronta consegna a Brescia e Cremona. Qui trova come lavoriamo e cosa potremmo fare per Socar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Socar.",
+ "evidence": [
+  {
+   "claim": "Socar dal 1984 vende e noleggia a imprese e industrie carrelli elevatori e piattaforme aeree in pronta consegna a Brescia e Cremona.",
+   "url": "https://www.socar.it/concessionaria-carrelli-elevatori-still/azienda-carrelli-elevatori-e-piattaforme-aeree/",
+   "quote": "Dal 1984 siamo a fianco di imprese e industrie con carrelli elevatori e piattaforme aeree in pronta consegna, disponibili per l’acquisto o il noleggio a Brescia e Cremona. || Filiale Cremona (+39) 0372 444062 || Settori per carrelli elevatori Industria alimentare Industria chimica Industria meccanica"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

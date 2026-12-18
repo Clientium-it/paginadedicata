@@ -1,0 +1,28 @@
+{
+ "slug": "ellevu-2",
+ "company": "Ellevu",
+ "first_name": "Vincenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ellevu nasce nel 1989 ad Aci Castello, realizza gadget personalizzati per le imprese e ha aperto uno showroom a Parigi. Qui trova come lavoriamo e cosa potremmo fare per Ellevu.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ellevu.",
+ "evidence": [
+  {
+   "claim": "Ellevu nasce nel 1989 ad Aci Castello, realizza gadget personalizzati per le imprese e ha aperto uno showroom a Parigi.",
+   "url": "https://www.ellevuparis.com/it/content/4-azienda",
+   "quote": "È il 1989 quando Vincenzo Longhitano fonda la Ellevu S.r.l. azienda volta a promuovere l’immagine delle imprese attraverso la realizzazione di gadget personalizzati. || La nostra realtà è nata nel 1989 in Sicilia, ad Aci Castello e nel corso degli anni grazie ad una progressiva espansione nel mercato estero, è stato inaugurato uno showroom a Parigi."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ims-4",
+ "company": "IMS",
+ "first_name": "Ludovico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IMS ha oltre 30.000 tonnellate di acciai speciali subito disponibili e 5 filiali con magazzino in Italia. Qui trova come lavoriamo e cosa potremmo fare per IMS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IMS.",
+ "evidence": [
+  {
+   "claim": "IMS ha oltre 30.000 tonnellate di acciai speciali subito disponibili e 5 filiali con magazzino in Italia.",
+   "url": "https://www.ims.it/chi-siamo/le-sedi/",
+   "quote": "I nostri magazzini sono pieni di acciai speciali. Oltre 30.000 tonnellate sono immediatamente disponibili per esserti consegnate nel più breve tempo possibile. || con 5 filiali con magazzino, puoi trovarci nelle zone più produttive d’italia."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

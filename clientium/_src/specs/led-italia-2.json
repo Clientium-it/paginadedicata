@@ -1,0 +1,28 @@
+{
+ "slug": "led-italia-2",
+ "company": "LED Italia",
+ "first_name": "Mirco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LED Italia vende i prodotti V‑TAC in tutta Italia e può tenere a magazzino più di 4.000 articoli in pronta consegna. Qui trova come lavoriamo e cosa potremmo fare per LED Italia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LED Italia.",
+ "evidence": [
+  {
+   "claim": "LED Italia vende i prodotti V‑TAC in tutta Italia e può tenere a magazzino più di 4.000 articoli in pronta consegna.",
+   "url": "https://led-italia.it/chi-siamo",
+   "quote": "L’azienda si avvale di un’importante area logistica, in grado di stoccare più di 4.000 articoli in pronta consegna || vendendo i prodotti V-TAC in tutta Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

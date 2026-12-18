@@ -1,0 +1,28 @@
+{
+ "slug": "tea-car",
+ "company": "Tea Car",
+ "first_name": "Tea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tea Car ripara auto e veicoli commerciali e ne cura la manutenzione in Brianza, con una carrozzeria ad Arcore e una sede a Monza dal 2010. Qui trova come lavoriamo e cosa potremmo fare per Tea Car.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tea Car.",
+ "evidence": [
+  {
+   "claim": "Tea Car ripara auto e veicoli commerciali e ne cura la manutenzione in Brianza, con una carrozzeria ad Arcore e una sede a Monza dal 2010.",
+   "url": "https://www.teacarservice.it/chi-siamo.html",
+   "quote": "TEA CAR Ã¨ una carrozzeria multiservice specializzata nelle riparazioni e nella manutenzione di auto e veicoli commerciali che opera nella provincia di Monza e della Brianza. || TEA CAR Ã¨ tra le prime carrozzerie di Arcore, da sempre impegnata a offrire servizi di alto livello. 2010 TEA CAR a Monza Dopo anni di successi, lâazienda decide di aprire un punto strategico a Monza."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}

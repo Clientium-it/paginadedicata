@@ -1,0 +1,28 @@
+{
+ "slug": "jampel",
+ "company": "Jampel",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Jampel distribuisce da oltre 40 anni in Italia e in Europa apparati elettronici e sistemi embedded per l’industria e le infrastrutture critiche. Qui trova come lavoriamo e cosa potremmo fare per Jampel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Jampel.",
+ "evidence": [
+  {
+   "claim": "Jampel distribuisce da oltre 40 anni in Italia e in Europa apparati elettronici e sistemi embedded per l’industria e le infrastrutture critiche.",
+   "url": "https://www.jampel.it/",
+   "quote": "Da oltre 40 anni Jampel distribuisce prodotti, apparati elettronici e sistemi embedded per fornire soluzioni integrabili al mercato industriale ed a quello delle infrastrutture critiche || Distributore Hardware Industriale in Italia e in Europa || operando su diversi mercati verticali come macchine per l’agricoltura , macchine movimento terra"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q4_clean.json)"
+}
