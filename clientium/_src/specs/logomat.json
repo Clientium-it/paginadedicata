@@ -1,0 +1,28 @@
+{
+ "slug": "logomat",
+ "company": "Logomat",
+ "first_name": "Gian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Logomat ha sede a Pianoro e da 30 anni fornisce servizi tecnici per l’automazione industriale. Qui trova come lavoriamo e cosa potremmo fare per Logomat.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Logomat.",
+ "evidence": [
+  {
+   "claim": "Logomat ha sede a Pianoro e da 30 anni fornisce servizi tecnici per l’automazione industriale.",
+   "url": "https://www.logomat.it/it/",
+   "quote": "Logomat S.r.l. è un'azienda italiana presente da 30 anni nel settore dei servizi tecnici per l'automazione industriale. || Logomat S.r.l Via Nazionale 79 40065 Pianoro (BO) – Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q3_clean.json)"
+}

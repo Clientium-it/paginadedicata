@@ -1,0 +1,28 @@
+{
+ "slug": "eu-wings-6",
+ "company": "EU Wings",
+ "first_name": "Vincenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "EU Wings, fondata nel 2009 e certificata EASA Part 145, offre manutenzione aeronautica e gestione dell’aeronavigabilità a compagnie aeree, società di leasing e proprietari. Qui trova come lavoriamo e cosa potremmo fare per EU Wings.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EU Wings.",
+ "evidence": [
+  {
+   "claim": "EU Wings, fondata nel 2009 e certificata EASA Part 145, offre manutenzione aeronautica e gestione dell’aeronavigabilità a compagnie aeree, società di leasing e proprietari.",
+   "url": "https://www.euwings.it/about-us/",
+   "quote": "EU Wings is an aircraft Approved Maintenance Organization (AMO), founded in 2009 and certified under EASA Part 145 regulation, by ENAC, the Italian Civil Aviation Authority || we drive our support towards the Aviation World such as, but not limited to, Airlines, Lessors or simply, aircraft Owners in the need of technical assistance, ranging from normal certified maintenance right through Airworthiness management and control"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q3_clean.json)"
+}

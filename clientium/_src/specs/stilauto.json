@@ -1,0 +1,28 @@
+{
+ "slug": "stilauto",
+ "company": "Stilauto",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Stilauto ha sedi a Prato e Pistoia e offre il noleggio Toyota a lungo termine a privati, partite IVA e aziende. Qui trova come lavoriamo e cosa potremmo fare per Stilauto.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Stilauto.",
+ "evidence": [
+  {
+   "claim": "Stilauto ha sedi a Prato e Pistoia e offre il noleggio Toyota a lungo termine a privati, partite IVA e aziende.",
+   "url": "https://www.stilautospa.it/",
+   "quote": "Il noleggio a lungo termine Toyota per privati, partite iva e aziende che semplifica la mobilità. || le sedi Stilauto in via Cecchi 16 a Prato e via Fermi a Pistoia || privati, partite iva e aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl9_q3_clean.json)"
+}
