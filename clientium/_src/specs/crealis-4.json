@@ -1,0 +1,28 @@
+{
+ "slug": "crealis-4",
+ "company": "Crealis",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Crealis realizza soluzioni di chiusura per vini fermi e spumanti, distillati, birre, olio d'oliva e aceto. Qui trova come lavoriamo e cosa potremmo fare per Crealis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Crealis.",
+ "evidence": [
+  {
+   "claim": "Crealis realizza soluzioni di chiusura per vini fermi e spumanti, distillati, birre, olio d'oliva e aceto.",
+   "url": "https://www.crealisgroup.com/en/group/about-crealis/",
+   "quote": "CREALIS is the leader in closure solutions for still and sparkling wines, spirits, beers, olive oil and vinegar. || Customers in more +70 countries 13 production sites worldwide 5 billion units produced per year || closure solutions for still and sparkling wines, spirits, beers, olive oil and vinegar"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10c_q0_clean.json)"
+}

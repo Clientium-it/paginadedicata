@@ -1,0 +1,28 @@
+{
+ "slug": "gel",
+ "company": "GEL",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GEL progetta e realizza dal 1979 prodotti per trattare l'acqua e conta oltre 2000 rivenditori in Italia. Qui trova come lavoriamo e cosa potremmo fare per GEL.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GEL.",
+ "evidence": [
+  {
+   "claim": "GEL progetta e realizza dal 1979 prodotti per trattare l'acqua e conta oltre 2000 rivenditori in Italia.",
+   "url": "https://www.gel.it/azienda/",
+   "quote": "Dal 1979 ci prendiamo cura dell’acqua progettando e realizzando prodotti per trattare l’acqua, conformi ai più severi standard in termini di salute, sicurezza e prestazione ambientale. || +350 Centri di Assistenza Tecnica e Agenzie di Vendita +2000 Rivenditori in Italia || corsi di formazione tecnica, rivolti a: Centri Assistenza Tecnica, Installatori e Progettisti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10c_q0_clean.json)"
+}

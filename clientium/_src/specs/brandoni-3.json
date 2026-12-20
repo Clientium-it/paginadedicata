@@ -1,0 +1,28 @@
+{
+ "slug": "brandoni-3",
+ "company": "Brandoni",
+ "first_name": "Piero",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Brandoni produce valvole industriali in ghisa e bronzo per impianti di riscaldamento e climatizzazione da oltre 50 anni ed esporta in 53 paesi. Qui trova come lavoriamo e cosa potremmo fare per Brandoni.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Brandoni.",
+ "evidence": [
+  {
+   "claim": "Brandoni produce valvole industriali in ghisa e bronzo per impianti di riscaldamento e climatizzazione da oltre 50 anni ed esporta in 53 paesi.",
+   "url": "https://brandonivalves.com/",
+   "quote": "industrial valves in Cast iron and Bronze. For over 50 years it has focused mainly on the plant engineering of domestic and industrial heating and air conditioning, but also the naval industry and the city gas and water distribution. || 53 Countries where we export || the plant engineering of domestic and industrial heating and air conditioning, but also the naval industry and the city gas and water distribution."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10c_q0_clean.json)"
+}
