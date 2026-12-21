@@ -1,0 +1,28 @@
+{
+ "slug": "novaltec",
+ "company": "Novaltec",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Novaltec è nata nel 1994 e oggi produce e vende una linea completa di strumenti e macchine per pulizia e sanificazione con sede a Scorzè. Qui trova come lavoriamo e cosa potremmo fare per Novaltec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Novaltec.",
+ "evidence": [
+  {
+   "claim": "Novaltec è nata nel 1994 e oggi produce e vende una linea completa di strumenti e macchine per pulizia e sanificazione con sede a Scorzè.",
+   "url": "https://www.novaltecgroup.com/",
+   "quote": "Novaltec Group was born in 1994 and currently produce and sell a complete line of tools and machines for cleaning and sanification. Our headquarters is in Scorzè, in the province of Venice. || Our headquarters is in Scorzè, in the province of Venice."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w3b_q0_clean.json)"
+}
