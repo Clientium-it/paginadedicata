@@ -1,0 +1,28 @@
+{
+ "slug": "breda-energia-2",
+ "company": "Breda Energia",
+ "first_name": "Giuliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Breda Energia produce a Sesto San Giovanni apparecchiature per il mercato Oil & Gas mondiale e per la transizione energetica. Qui trova come lavoriamo e cosa potremmo fare per Breda Energia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Breda Energia.",
+ "evidence": [
+  {
+   "claim": "Breda Energia produce a Sesto San Giovanni apparecchiature per il mercato Oil & Gas mondiale e per la transizione energetica.",
+   "url": "https://bredaenergia.it/company/",
+   "quote": "We are an Italian leading manufacturer of equipment for the worldwide Oil & Gas market, with technologies suitable also for energy transition (CO2 and H2 gas). We provide design, manufacturing, testing, installation, after sales service and maintenance || Manufacturing takes place at the high-tech facilities in Sesto San Giovanni (Milan) – Italy, to grant a 100% MADE IN ITALY production."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1a_q0_clean.json)"
+}

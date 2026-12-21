@@ -1,0 +1,28 @@
+{
+ "slug": "lafer-4",
+ "company": "Lafer",
+ "first_name": "Carl",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Lafer progetta e realizza al proprio interno macchine e impianti per il finissaggio tessile dal 1974. Qui trova come lavoriamo e cosa potremmo fare per Lafer.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Lafer.",
+ "evidence": [
+  {
+   "claim": "Lafer progetta e realizza al proprio interno macchine e impianti per il finissaggio tessile dal 1974.",
+   "url": "https://www.laferspa.com/it/made-in-lafer",
+   "quote": "Le macchine e gli impianti sono completamente progettati e realizzati all’interno della nostra azienda || Dal 1974, Lafer è un punto di riferimento nel settore del finissaggio tessile"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1a_q0_clean.json)"
+}

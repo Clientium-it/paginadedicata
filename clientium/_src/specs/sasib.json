@@ -1,0 +1,28 @@
+{
+ "slug": "sasib",
+ "company": "SASIB",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SASIB ha sede a Bologna e produce macchine automatiche per fare e confezionare sigarette e altri prodotti del tabacco. Qui trova come lavoriamo e cosa potremmo fare per SASIB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SASIB.",
+ "evidence": [
+  {
+   "claim": "SASIB ha sede a Bologna e produce macchine automatiche per fare e confezionare sigarette e altri prodotti del tabacco.",
+   "url": "https://www.sasib.com/en/about-us",
+   "quote": "SASIB manufactures automatic machinery for the tobacco industry and specialises in cigarette making and packing, filter tubes, and machines for other tobacco products (OTP). || Based in Bologna, SASIB works through the Coesia global sales network and service centres to guarantee customers rapid and efficient service in all countries. || from making and packing solutions for Nicotine Delivery Systems, including OTP, modern oral and HnB, to advanced cartoning solutions for Consumer Electronics."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1a_q0_clean.json)"
+}

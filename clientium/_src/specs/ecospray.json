@@ -1,0 +1,28 @@
+{
+ "slug": "ecospray",
+ "company": "Ecospray",
+ "first_name": "Fabio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ecospray pulisce i gas di scarico dei motori diesel marini e liquefa biometano e CO2, con un centro di ricerca nel porto di Genova. Qui trova come lavoriamo e cosa potremmo fare per Ecospray.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ecospray.",
+ "evidence": [
+  {
+   "claim": "Ecospray pulisce i gas di scarico dei motori diesel marini e liquefa biometano e CO2, con un centro di ricerca nel porto di Genova.",
+   "url": "https://ecospray.eu/company/",
+   "quote": "exhaust gas cleaning of marine diesel engines (EGCS), but also an important player in the sector of innovative bio-fuels with the liquefaction of biomethane in bio-LNG and the liquefaction of CO 2 || We also have a brand new R&D facility in the heart of the Genoa Port, a production facility for industrial catalytic systems, unique in Italy, and a new office in Miami. || Marine Renewables Industry"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1a_q0_clean.json)"
+}

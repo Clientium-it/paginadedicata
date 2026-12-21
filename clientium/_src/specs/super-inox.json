@@ -1,0 +1,28 @@
+{
+ "slug": "super-inox",
+ "company": "Super Inox",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Super Inox produce solo rubinetti di alta gamma per bagno e cucina in acciaio inox AISI316L con oltre 600 prodotti in 14 collezioni. Qui trova come lavoriamo e cosa potremmo fare per Super Inox.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Super Inox.",
+ "evidence": [
+  {
+   "claim": "Super Inox produce solo rubinetti di alta gamma per bagno e cucina in acciaio inox AISI316L con oltre 600 prodotti in 14 collezioni.",
+   "url": "https://www.superinox.it/",
+   "quote": "produce esclusivamente rubinetti di alta gamma per bagno e cucina in acciaio inox AISI316L. || Un catalogo prodotti che conta più di 600 prodotti, divisi in 14 collezioni"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1a_q0_clean.json)"
+}
