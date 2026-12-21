@@ -1,0 +1,28 @@
+{
+ "slug": "gloria-med",
+ "company": "Gloria Med",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Gloria Med produce calze e tutori medicali di compressione e distribuisce prodotti per flebologia, linfologia, chirurgia vascolare, medicina estetica e chirurgia plastica. Qui trova come lavoriamo e cosa potremmo fare per Gloria Med.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Gloria Med.",
+ "evidence": [
+  {
+   "claim": "Gloria Med produce calze e tutori medicali di compressione e distribuisce prodotti per flebologia, linfologia, chirurgia vascolare, medicina estetica e chirurgia plastica.",
+   "url": "https://www.gloriamed.com/",
+   "quote": "Un’evoluzione costante e punto di riferimento nella produzione di calze e tutori medicali di compressione, unita alla distribuzione di prodotti per Flebologia, Linfologia, Chirurgia vascolare, Medicina estetica, Chirurgia plastica. || Indirizzo via Diaz, 7 22017, Menaggio (CO) || Supportiamo medici, farmacie e specialisti con dispositivi elastocompressivi di alta qualità e programmi dedicati alla formazione e alla prevenzione."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w2b_q0_clean.json)"
+}

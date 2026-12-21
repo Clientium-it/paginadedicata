@@ -1,0 +1,28 @@
+{
+ "slug": "rodo",
+ "company": "Rodo",
+ "first_name": "Annalisa",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Rodo produce calzature dal 1975, prima a Firenze e poi a Mogliano nelle Marche. Qui trova come lavoriamo e cosa potremmo fare per Rodo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Rodo.",
+ "evidence": [
+  {
+   "claim": "Rodo produce calzature dal 1975, prima a Firenze e poi a Mogliano nelle Marche.",
+   "url": "https://rodo.it/pages/about-us",
+   "quote": "Nel 1975 inizia la produzione di calzature, prima a Firenze e poi a Mogliano. || Mogliano La nostra manifattura nelle Marche dal 1961"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w2b_q0_clean.json)"
+}

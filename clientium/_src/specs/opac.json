@@ -1,0 +1,28 @@
+{
+ "slug": "opac",
+ "company": "OPAC",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OPAC sviluppa formule cosmetiche dal 1989 ed è passata dalle salviette umidificate alla cosmetica conto terzi Made in Italy. Qui trova come lavoriamo e cosa potremmo fare per OPAC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OPAC.",
+ "evidence": [
+  {
+   "claim": "OPAC sviluppa formule cosmetiche dal 1989 ed è passata dalle salviette umidificate alla cosmetica conto terzi Made in Italy.",
+   "url": "https://www.opac.it/",
+   "quote": "Dal 1989 OPAC sviluppa formule cosmetiche innovative, evolvendosi da produttore di salviette umidificate a partner strategico nella cosmetica conto terzi Made in Italy. || Headquarters O-PAC S.r.l. Via al Mognago, 42 23848 Oggiono (LC)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w2b_q0_clean.json)"
+}

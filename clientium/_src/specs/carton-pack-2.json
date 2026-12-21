@@ -1,0 +1,28 @@
+{
+ "slug": "carton-pack-2",
+ "company": "Carton Pack",
+ "first_name": "Massimo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Carton Pack progetta e produce imballaggi per frutta e verdura con sedi a Rutigliano e Verona e lavora con produttori e catene alimentari nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Carton Pack.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Carton Pack.",
+ "evidence": [
+  {
+   "claim": "Carton Pack progetta e produce imballaggi per frutta e verdura con sedi a Rutigliano e Verona e lavora con produttori e catene alimentari nel mondo.",
+   "url": "https://cartonpack.com/",
+   "quote": "design and produce packaging solutions dedicated to fruits and vegetables || Carton Pack S.p.A | Headquarters | Via Adelfia ZI s.c., 70018 Rutigliano, BA Italy Carton Pack S.p.A | Verona site | Via Verdi, Castel D'Azzano 46/48 - 37060 Verona, VR Italy || we’ve stood side by side with renowned food manufacturers and retailers across the world"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w2b_q0_clean.json)"
+}
