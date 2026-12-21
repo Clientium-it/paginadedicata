@@ -1,0 +1,28 @@
+{
+ "slug": "camel",
+ "company": "Camel",
+ "first_name": "Aldo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Camel propone frutta candita, creme, glasse e confetture e dopo 75 anni conta oltre 6000 clienti in Italia e nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Camel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Camel.",
+ "evidence": [
+  {
+   "claim": "Camel propone frutta candita, creme, glasse e confetture e dopo 75 anni conta oltre 6000 clienti in Italia e nel mondo.",
+   "url": "https://www.cameldistillerie.it/azienda/",
+   "quote": "frutta candita, creme, glasse, gelatine, confetture fino alle recenti gamme di prodotti UHT e puree di frutta. Oggi, dopo 75 anni, l’azienda conta oltre 6000 clienti in Italia e nel mondo || Dalla passione del fondatore per quest’antica arte tramandatagli dalla famiglia nasce, a Marsure di Povoletto, Distillerie Camel || dal moderno laboratorio di pasticceria a bar, ristoranti e gelaterie sempre con l’imperativo di offrire la qualità più alta"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w3a_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "mangiatorella",
+ "company": "Mangiatorella",
+ "first_name": "Antonio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mangiatorella distribuisce la propria acqua in Italia e in paesi come Malta, Canada, Australia e USA, con stabilimenti in Calabria e Sicilia. Qui trova come lavoriamo e cosa potremmo fare per Mangiatorella.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mangiatorella.",
+ "evidence": [
+  {
+   "claim": "Mangiatorella distribuisce la propria acqua in Italia e in paesi come Malta, Canada, Australia e USA, con stabilimenti in Calabria e Sicilia.",
+   "url": "https://www.mangiatorella.it/azienda/",
+   "quote": "L’azienda distribuisce Acqua Mangiatorella, oltre che in Italia, anche a Malta, in Canada, Australia, Lettonia, USA, Hong Kong, e altri paesi, in base a piani di sviluppo internazionale. || Le fonti e gli stabilimenti del Gruppo Mangiatorella sono situate nelle principali catene montuose di Calabria e Sicilia || prodotte in formati studiati per canali diversificati, dal retail alla GDO e all’horeca"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w3a_q0_clean.json)"
+}

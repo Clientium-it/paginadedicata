@@ -1,0 +1,28 @@
+{
+ "slug": "schenk",
+ "company": "Schenk",
+ "first_name": "Roberta",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Schenk Italia ha sede a Ora e produce vini dalle sue tenute in Alto Adige, Veneto, Toscana e Puglia, compresi i biologici. Qui trova come lavoriamo e cosa potremmo fare per Schenk.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Schenk.",
+ "evidence": [
+  {
+   "claim": "Schenk Italia ha sede a Ora e produce vini dalle sue tenute in Alto Adige, Veneto, Toscana e Puglia, compresi i biologici.",
+   "url": "https://www.schenkitalia.it/it/",
+   "quote": "Dalle nostre tenute in Alto Adige, in Veneto, in Toscana e in Puglia, i frutti della nostra passione: una raffinata scelta di vini che vanno dagli aromatici ai più secchi, dai leggeri ai più corposi, passando per i vini biologici. || Headquarter Via Stazione 43 - I 39040 Ora (Bolzano) Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w3a_q0_clean.json)"
+}

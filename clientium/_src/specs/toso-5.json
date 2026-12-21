@@ -1,0 +1,28 @@
+{
+ "slug": "toso-5",
+ "company": "Toso",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Toso ha trasferito l'azienda a Cossano Belbo nel 1993 e porta i marchi Fiorelli, Gamondi e Toccasana al bar, al ristorante e a casa. Qui trova come lavoriamo e cosa potremmo fare per Toso.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Toso.",
+ "evidence": [
+  {
+   "claim": "Toso ha trasferito l'azienda a Cossano Belbo nel 1993 e porta i marchi Fiorelli, Gamondi e Toccasana al bar, al ristorante e a casa.",
+   "url": "https://toso.it/chi-siamo/",
+   "quote": "1993 Trasferimento dell’azienda a Cossano Belbo in un nuovo complesso industriale. 2003 Acquisizione del brand Villa Fiori, poi diventato Fiorelli. 2009 Acquisizione dei brand Gamondi e Toccasana. || Il nostro modello organizzativo si fonda sulla stretta integrazione di qualità, rigorose procedure di controllo e rispetto assoluto di leggi e regolamenti sulla sicurezza alimentare. || i prodotti Toso trovano spazio al bar, al ristorante e a casa, portando in Italia e all’estero l’eccellenza della tradizione piemontese e italiana"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w3a_q0_clean.json)"
+}
