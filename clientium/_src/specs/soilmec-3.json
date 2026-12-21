@@ -1,0 +1,28 @@
+{
+ "slug": "soilmec-3",
+ "company": "Soilmec",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Soilmec progetta e produce attrezzature per l'ingegneria del terreno usate in cantieri di ponti, gallerie e ferrovie in tutto il mondo dalla sede di Cesena. Qui trova come lavoriamo e cosa potremmo fare per Soilmec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Soilmec.",
+ "evidence": [
+  {
+   "claim": "Soilmec progetta e produce attrezzature per l'ingegneria del terreno usate in cantieri di ponti, gallerie e ferrovie in tutto il mondo dalla sede di Cesena.",
+   "url": "https://www.soilmec.com/en/companyoverview/",
+   "quote": "Soilmec is an international company leader in design, manufacture, and distribution of equipment for the ground engineering industry. || Headquarters: Via Dismano, 5819 47522 Cesena (Forlì Cesena) Italy || Soilmec equipment is used everyday on jobsites all around the world for bridges, viaducts, motorways, tunnels, underground lines, railways and buildings of all types."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10d_q0_clean.json)"
+}

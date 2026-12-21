@@ -1,0 +1,28 @@
+{
+ "slug": "tecnorama-4",
+ "company": "Tecnorama",
+ "first_name": "Lorenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tecnorama a Prato propone sistemi automatici per gestire le tinture, con macchine di dosaggio e macchine di tintura robotizzate per tutte le fibre tessili. Qui trova come lavoriamo e cosa potremmo fare per Tecnorama.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tecnorama.",
+ "evidence": [
+  {
+   "claim": "Tecnorama a Prato propone sistemi automatici per gestire le tinture, con macchine di dosaggio e macchine di tintura robotizzate per tutte le fibre tessili.",
+   "url": "https://www.tecnorama.it/",
+   "quote": "sistemi completamente automatici di gestione delle tinture sia in laboratorio che per la produzione attraverso la combinazione e l’integrazione di macchine di dosaggio automatiche con speciali macchine di tintura robotizzate per la tintura di tutte le fibre tessili || Tecnorama s.r.l. - via Onorio Vannucchi, 15/1 59100 Prato (Po)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl10d_q0_clean.json)"
+}
