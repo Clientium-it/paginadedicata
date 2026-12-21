@@ -1,0 +1,28 @@
+{
+ "slug": "petrol-lavori-2",
+ "company": "Petrol Lavori",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Petrol Lavori offre a clienti inshore e offshore servizi di bonifica, decontaminazione e ripristino di condotte. Qui trova come lavoriamo e cosa potremmo fare per Petrol Lavori.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Petrol Lavori.",
+ "evidence": [
+  {
+   "claim": "Petrol Lavori offre a clienti inshore e offshore servizi di bonifica, decontaminazione e ripristino di condotte.",
+   "url": "https://petrollavori.com/chi-siamo/our-story/",
+   "quote": "offer new services to both inshore and offshore customers, including reclamation, decontamination and pipeline refurbishment. || both inshore and offshore customers"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1b_q0_clean.json)"
+}

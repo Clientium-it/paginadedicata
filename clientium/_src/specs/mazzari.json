@@ -1,0 +1,28 @@
+{
+ "slug": "mazzari",
+ "company": "Mazzari",
+ "first_name": "Dario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Mazzari produce alcol etilico per uso industriale in diverse gradazioni e dal luglio 2017 comprende nel gruppo la Distilleria Deta di Barberino Tavarnelle. Qui trova come lavoriamo e cosa potremmo fare per Mazzari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Mazzari.",
+ "evidence": [
+  {
+   "claim": "Mazzari produce alcol etilico per uso industriale in diverse gradazioni e dal luglio 2017 comprende nel gruppo la Distilleria Deta di Barberino Tavarnelle.",
+   "url": "https://mazzarispa.com/",
+   "quote": "Produciamo alcol etilico ad uso industriale in diverse gradazioni, da 90° fino a oltre 99,9°, secondo i più elevati standard qualitativi. || Nel Luglio 2017 la Distilleria Deta di Barberino Tavarnelle (Firenze) è entrata a far parte del Gruppo Mazzari"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1b_q0_clean.json)"
+}

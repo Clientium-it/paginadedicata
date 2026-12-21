@@ -1,0 +1,28 @@
+{
+ "slug": "covis-2",
+ "company": "Covis",
+ "first_name": "Sergio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Covis lavora conto terzi con lavorazioni meccaniche e saldature, ha tre società e quattro stabilimenti e opera in oil&gas, energetico e farmaceutico. Qui trova come lavoriamo e cosa potremmo fare per Covis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Covis.",
+ "evidence": [
+  {
+   "claim": "Covis lavora conto terzi con lavorazioni meccaniche e saldature, ha tre società e quattro stabilimenti e opera in oil&gas, energetico e farmaceutico.",
+   "url": "https://covisgroup.it/",
+   "quote": "opera conto terzi, offrendo lavorazioni meccaniche su componenti di piccole e medie dimensioni, saldature e un servizio di progetto “chiavi in mano” || oggi COVIS GROUP è costituito da tre società e quattro stabilimenti. || con rilevante esperienza in mercati strategici quali oil&gas, energetico e farmaceutico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1b_q0_clean.json)"
+}
