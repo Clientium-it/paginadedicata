@@ -1,0 +1,28 @@
+{
+ "slug": "coem-3",
+ "company": "Coem",
+ "first_name": "Alberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coem realizza rivestimenti e pavimenti in gres porcellanato in 2 stabilimenti nel distretto ceramico italiano, per edilizia residenziale e commerciale. Qui trova come lavoriamo e cosa potremmo fare per Coem.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coem.",
+ "evidence": [
+  {
+   "claim": "Coem realizza rivestimenti e pavimenti in gres porcellanato in 2 stabilimenti nel distretto ceramico italiano, per edilizia residenziale e commerciale.",
+   "url": "https://www.coem.it/azienda/storia-e-valori/",
+   "quote": "I rivestimenti e pavimenti in gres porcellanato di Coem sono realizzati in 2 stabilimenti produttivi all’avanguardia , situati nel cuore del distretto ceramico italiano. || in 2 stabilimenti produttivi all’avanguardia , situati nel cuore del distretto ceramico italiano. || destinati all’edilizia residenziale e commerciale"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w2a_q0_clean.json)"
+}
