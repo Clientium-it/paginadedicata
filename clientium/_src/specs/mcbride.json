@@ -1,0 +1,28 @@
+{
+ "slug": "mcbride",
+ "company": "McBride",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "McBride produce prodotti a marchio privato e in conto terzi per la pulizia e l'igiene, con uno stabilimento a Bagnatica. Qui trova come lavoriamo e cosa potremmo fare per McBride.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per McBride.",
+ "evidence": [
+  {
+   "claim": "McBride produce prodotti a marchio privato e in conto terzi per la pulizia e l'igiene, con uno stabilimento a Bagnatica.",
+   "url": "https://www.mcbride.co.uk/it/il-gruppo/chi-siamo/",
+   "quote": "Siamo il principale produttore e fornitore europeo di prodotti a marchio privato e in conto terzi per il mercato domestico e professionale della pulizia e dell’igiene. || Italia Bagnatica (stabilimento) || 50 maggiori rivenditori di generi alimentari è cliente McBride"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1a_q0_clean.json)"
+}

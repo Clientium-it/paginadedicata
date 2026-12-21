@@ -1,0 +1,28 @@
+{
+ "slug": "dellas-3",
+ "company": "Dellas",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Dellas produce utensili diamantati per la lavorazione di pietre naturali, agglomerato e ceramica, e li realizza nello stabilimento di Verona. Qui trova come lavoriamo e cosa potremmo fare per Dellas.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Dellas.",
+ "evidence": [
+  {
+   "claim": "Dellas produce utensili diamantati per la lavorazione di pietre naturali, agglomerato e ceramica, e li realizza nello stabilimento di Verona.",
+   "url": "https://www.dellasdiamondtools.com/it/azienda",
+   "quote": "primo piano nel mercato internazionale della produzione di utensili diamantati per la lavorazione delle pietre naturali, dell’agglomerato, della ceramica || Entra nel nostro stabilimento a Verona. Qui produciamo tutte le linee di prodotto."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1a_q0_clean.json)"
+}

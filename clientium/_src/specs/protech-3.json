@@ -1,0 +1,28 @@
+{
+ "slug": "protech-3",
+ "company": "Protech",
+ "first_name": "Christian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Protech costruisce macchine e serbatoi per sabbiatrici collaudati secondo la normativa europea PED e ha sede a Lainate. Qui trova come lavoriamo e cosa potremmo fare per Protech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Protech.",
+ "evidence": [
+  {
+   "claim": "Protech costruisce macchine e serbatoi per sabbiatrici collaudati secondo la normativa europea PED e ha sede a Lainate.",
+   "url": "https://www.protech.it/index.htm",
+   "quote": "delle macchine nel proprio stabilimento, e tutti i suoi serbatoi per sabbiatrici sono collaudati secondo le normative Europee 2014/68/UE PED || Potete trovarci presso la nostra nuova sede di Lainate (Milano)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1a_q0_clean.json)"
+}

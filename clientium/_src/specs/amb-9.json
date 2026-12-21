@@ -1,0 +1,28 @@
+{
+ "slug": "amb-9",
+ "company": "AMB",
+ "first_name": "Alexandre",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AMB serve l'industria alimentare seguendo l'imballaggio dal design alla produzione del film con siti produttivi in Italia e nel Regno Unito. Qui trova come lavoriamo e cosa potremmo fare per AMB.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AMB.",
+ "evidence": [
+  {
+   "claim": "AMB serve l'industria alimentare seguendo l'imballaggio dal design alla produzione del film con siti produttivi in Italia e nel Regno Unito.",
+   "url": "https://www.ambpackaging.com/about/",
+   "quote": "AMB is a leading international company that delivers a unique difference to the food and food packaging industry. From packaging design through to film production under one roof || 4 production sites through Italy and UK 8 warehouses through Europe 430 employees"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w1a_q0_clean.json)"
+}
