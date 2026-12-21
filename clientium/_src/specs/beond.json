@@ -1,0 +1,28 @@
+{
+ "slug": "beond",
+ "company": "BeonD",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "BeonD sviluppa pacchi batteria e sistemi di gestione su misura per i trasporti ed è nata nel 2013 dal Politecnico di Torino. Qui trova come lavoriamo e cosa potremmo fare per BeonD.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per BeonD.",
+ "evidence": [
+  {
+   "claim": "BeonD sviluppa pacchi batteria e sistemi di gestione su misura per i trasporti ed è nata nel 2013 dal Politecnico di Torino.",
+   "url": "https://www.beond.net/chi-siamo/",
+   "quote": "Offriamo servizi di ingegneria avanzata, lo sviluppo completo di Pacchi Batteria e Battery Management System custom per il settore dei trasporti || BeonD nasce nel 2013, come Spin Off del Politecnico di Torino || Car Makers OEM Centri di ricerca Tier One Aziende di ingegneria"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w2c_q0_clean.json)"
+}
