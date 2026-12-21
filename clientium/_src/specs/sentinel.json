@@ -1,0 +1,28 @@
+{
+ "slug": "sentinel",
+ "company": "Sentinel",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sentinel sviluppa, produce e fornisce in tutto il mondo da quarant'anni prodotti per chimica clinica, immunochimica, test FIT e diagnostica molecolare. Qui trova come lavoriamo e cosa potremmo fare per Sentinel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sentinel.",
+ "evidence": [
+  {
+   "claim": "Sentinel sviluppa, produce e fornisce in tutto il mondo da quarant'anni prodotti per chimica clinica, immunochimica, test FIT e diagnostica molecolare.",
+   "url": "https://www.sentineldiagnostics.com/about-sentinel-diagnostics/",
+   "quote": "Our areas of activity are three: Clinical Chemistry & Immunochemistry, Fecal Immunochemical Testing (FIT) and Molecular Diagnostics. || We are an Italian company with forty years of experience, which develops, produces and supplies its products all over the world."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w3a_q0_clean.json)"
+}
