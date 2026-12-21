@@ -1,0 +1,28 @@
+{
+ "slug": "deca",
+ "company": "Deca",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Deca dal 1923 sviluppa e produce terapie per l'apparato respiratorio e oggi anche per pediatria, gastroenterologia, medicina di base e otorinolaringoiatria. Qui trova come lavoriamo e cosa potremmo fare per Deca.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Deca.",
+ "evidence": [
+  {
+   "claim": "Deca dal 1923 sviluppa e produce terapie per l'apparato respiratorio e oggi anche per pediatria, gastroenterologia, medicina di base e otorinolaringoiatria.",
+   "url": "https://www.labdeca.com/azienda/",
+   "quote": "Azienda farmaceutica fondata nel 1923, Laboratorio Chimico Deca è specializzato nella ricerca, sviluppo, produzione e commercializzazione di terapie innovative finalizzate alla cura di patologie riguardanti l’apparato respiratorio. || La pluriennale esperienza ha successivamente portato all’ampliamento dei target terapeutici ed ulteriori aree quali pediatria, gastroenterologia, medicina di base e otorinolaringoiatria."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w2a_q0_clean.json)"
+}

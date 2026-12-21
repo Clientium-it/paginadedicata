@@ -1,0 +1,28 @@
+{
+ "slug": "giano-2",
+ "company": "Giano",
+ "first_name": "Gianni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Giano ha origine nel 1946 quando Umberto Intorbida apre un laboratorio artigianale di scarpe fatte a mano, spesso su misura. Qui trova come lavoriamo e cosa potremmo fare per Giano.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Giano.",
+ "evidence": [
+  {
+   "claim": "Giano ha origine nel 1946 quando Umberto Intorbida apre un laboratorio artigianale di scarpe fatte a mano, spesso su misura.",
+   "url": "https://giano.eu/pages/la-storia",
+   "quote": "1946 Umberto Intorbida apre un laboratorio artigianale. Scarpe fatte a mano, resistenti, spesso su misura. || HEADQUARTERS Via Umberto Intorbida 13 63814 Torre San Patrizio (FM)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl11w2a_q0_clean.json)"
+}
