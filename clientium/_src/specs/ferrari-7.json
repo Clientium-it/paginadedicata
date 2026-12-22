@@ -1,0 +1,28 @@
+{
+ "slug": "ferrari-7",
+ "company": "Ferrari",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ferrari produce e fornisce da Ravenna flange secondo norme UNI, DIN e ASME, tra le altre, per i settori offshore, energetico e industriale. Qui trova come lavoriamo e cosa potremmo fare per Ferrari.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ferrari.",
+ "evidence": [
+  {
+   "claim": "Ferrari produce e fornisce da Ravenna flange secondo norme UNI, DIN e ASME, tra le altre, per i settori offshore, energetico e industriale.",
+   "url": "https://ferrari-flange.it/services/",
+   "quote": "Ferrari SRL manufactures and supplies flanges UNI, DIN, EN, ASME, ANSI, API, MSS-SP, BS, AWWA in a wide range of materials: carbon steel, alloy steel, low-temperature steel, stainless steel and special alloys . || Registered office: Via Achille Grandi n. 29 – 48123 Ravenna (RA) Italia Operational offices: Via Bruno Buozzi, 28 | Via Bruno Buozzi, 30 – 48123 Ravenna (RA) Italia || Our products are used in the offshore, energy and industrial sectors"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12w1b_q0_clean.json)"
+}

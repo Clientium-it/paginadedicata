@@ -1,0 +1,28 @@
+{
+ "slug": "point",
+ "company": "Point",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Point realizza tavoli, sedie e complementi da quasi 40 anni e ha sede a Gorgo al Monticano. Qui trova come lavoriamo e cosa potremmo fare per Point.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Point.",
+ "evidence": [
+  {
+   "claim": "Point realizza tavoli, sedie e complementi da quasi 40 anni e ha sede a Gorgo al Monticano.",
+   "url": "https://www.pointhouse.it/it/azienda/chi-siamo",
+   "quote": "Da quasi 40 anni, realizziamo tavoli , sedie e complementi . || POINT S.R.L. Via Veneto, 10 Gorgo al Monticano (TV) 31040, Italia"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12w1b_q0_clean.json)"
+}

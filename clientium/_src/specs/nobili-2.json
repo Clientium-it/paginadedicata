@@ -1,0 +1,28 @@
+{
+ "slug": "nobili-2",
+ "company": "Nobili",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Nobili ha un’unità produttiva a Suno, in provincia di Novara, e realizza prodotti per bagno e cucina rivolti anche ai produttori di cucine. Qui trova come lavoriamo e cosa potremmo fare per Nobili.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Nobili.",
+ "evidence": [
+  {
+   "claim": "Nobili ha un’unità produttiva a Suno, in provincia di Novara, e realizza prodotti per bagno e cucina rivolti anche ai produttori di cucine.",
+   "url": "https://www.nobili.it/it/corporate/chi-siamo/",
+   "quote": "ci impegniamo a costruire prodotti di riferimento dedicati all'ambiente bagno e cucina || Il NIT (Nobili Institute of Technology), l’unità produttiva di Suno, in provincia di Novara || in primis produttori di cucine, ma anche architetti e interior designer"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12w1b_q0_clean.json)"
+}

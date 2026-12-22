@@ -1,0 +1,28 @@
+{
+ "slug": "actuatech",
+ "company": "Actuatech",
+ "first_name": "Giovanni",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Actuatech produce dal 2001 attuatori pneumatici per valvole industriali, anche per il settore chimico e solare, con uno stabilimento di 8.000 m² a Villa Carcina. Qui trova come lavoriamo e cosa potremmo fare per Actuatech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Actuatech.",
+ "evidence": [
+  {
+   "claim": "Actuatech produce dal 2001 attuatori pneumatici per valvole industriali, anche per il settore chimico e solare, con uno stabilimento di 8.000 m² a Villa Carcina.",
+   "url": "https://www.actuatech.com/company/about-us.html",
+   "quote": "Since 2001 ACTUATECH has specialized in the production of pneumatic actuators for the control of industrial valves. || In the production plant at Villa Carcina (8,000 m²) we perform production, painting and assembly of small and medium-sized actuators. || production companies from the most varied industries, from chemicals to the solar industry."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12w1b_q0_clean.json)"
+}
