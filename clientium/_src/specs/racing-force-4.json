@@ -1,0 +1,28 @@
+{
+ "slug": "racing-force-4",
+ "company": "Racing Force",
+ "first_name": "Christian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Racing Force equipaggia piloti, team e costruttori e produce i caschi Bell Racing in uno stabilimento di 60.000 metri quadrati a Sakhir. Qui trova come lavoriamo e cosa potremmo fare per Racing Force.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Racing Force.",
+ "evidence": [
+  {
+   "claim": "Racing Force equipaggia piloti, team e costruttori e produce i caschi Bell Racing in uno stabilimento di 60.000 metri quadrati a Sakhir.",
+   "url": "https://www.bellracing.com/about-us/",
+   "quote": "Through its portfolio of brands – including OMP, Bell Racing, Zeronoise, and Racing Spirit – equips professional drivers, teams, and manufacturers, as well as passionate amateurs, with racewear, helmets, car parts, communication systems, and technical apparel. || All Bell Racing helmets are engineered and manufactured in a 60,000 square meter manufacturing facility in Sakhir, Bahrain, adjacent to the state-of-the-art Bahrain International Circuit (BIC). || professional drivers, teams, and manufacturers"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12cb_q0_clean.json)"
+}

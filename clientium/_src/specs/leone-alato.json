@@ -1,0 +1,28 @@
+{
+ "slug": "leone-alato",
+ "company": "Leone Alato",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Leone Alato produce e vende vini e distillati, opera nell’agricoltura e nella forestazione e genera energia rinnovabile, con 24 aziende agricole in Italia e 3 in Romania. Qui trova come lavoriamo e cosa potremmo fare per Leone Alato.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Leone Alato.",
+ "evidence": [
+  {
+   "claim": "Leone Alato produce e vende vini e distillati, opera nell’agricoltura e nella forestazione e genera energia rinnovabile, con 24 aziende agricole in Italia e 3 in Romania.",
+   "url": "https://www.leonealato.net/it",
+   "quote": "Si occupa di produzione e commercializzazione di vini e distillati, attività agricole, compresa la forestazione, e di generazione di energia da fonti rinnovabili. || 24 aziende agricole in Italia, 3 aziende in Romania"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12cb_q0_clean.json)"
+}
