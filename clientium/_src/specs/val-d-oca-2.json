@@ -1,0 +1,28 @@
+{
+ "slug": "val-d-oca-2",
+ "company": "Val d'Oca",
+ "first_name": "Mauro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Val d'Oca propone il Prosecco Superiore DOCG di Valdobbiadene e distribuisce in Italia lo Champagne Encry. Qui trova come lavoriamo e cosa potremmo fare per Val d'Oca.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Val d'Oca.",
+ "evidence": [
+  {
+   "claim": "Val d'Oca propone il Prosecco Superiore DOCG di Valdobbiadene e distribuisce in Italia lo Champagne Encry.",
+   "url": "https://www.valdoca.com/",
+   "quote": "Val d'Oca: il Prosecco Superiore DOCG di Valdobbiadene || Val d’Oca è il distributore per l’Italia di Champagne Encry"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12ca_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "fiore-4",
+ "company": "Fiore",
+ "first_name": "Vittorio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Fiore distribuisce dal 1983 prodotti per cablaggio, reti e comunicazione unificata a rivenditori e integratori ICT, con sede a Paderno Dugnano e tre filiali. Qui trova come lavoriamo e cosa potremmo fare per Fiore.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Fiore.",
+ "evidence": [
+  {
+   "claim": "Fiore distribuisce dal 1983 prodotti per cablaggio, reti e comunicazione unificata a rivenditori e integratori ICT, con sede a Paderno Dugnano e tre filiali.",
+   "url": "https://www.fioresrl.com/chi-siamo/",
+   "quote": "Dal 1983 siamo punto di riferimento per la distribuzione di prodotti e accessori per il Cabling , per il Networking e per il mondo UCC . || 1 Sede Uffici direzionali e logistica a Paderno Dugnano (MI) 3 Filiali in Italia Vicenza, Roma e Bari || VAR e System Integrator che lavorano nel mercato ICT Italiano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12ca_q0_clean.json)"
+}

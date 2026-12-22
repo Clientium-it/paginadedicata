@@ -1,0 +1,28 @@
+{
+ "slug": "albatrans-2",
+ "company": "Albatrans",
+ "first_name": "Gavin",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Albatrans offre servizi di logistica internazionale per bevande alcoliche e moda e opera con una rete di filiali nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Albatrans.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Albatrans.",
+ "evidence": [
+  {
+   "claim": "Albatrans offre servizi di logistica internazionale per bevande alcoliche e moda e opera con una rete di filiali nel mondo.",
+   "url": "https://albatrans.com/about-us/",
+   "quote": "Albatrans is among the leading global providers of international logistics services in the alcoholic beverage sector and is the operating partner of the American Wine and Spirits Shippers Association (W.S.S.A.). || By expanding our network of branches across all five continents, we have solidified our structure and established a widespread presence in the world. || In addition to our strong ties to the beverage industry, we have also developed a high level of expertise in the fashion sector and are able to offer tailor-made services that meet the specific needs of this clientele."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12ca_q0_clean.json)"
+}

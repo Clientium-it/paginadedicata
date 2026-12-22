@@ -1,0 +1,28 @@
+{
+ "slug": "perar-2",
+ "company": "Perar",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Perar ha sede a Rescaldina e progetta e produce valvole e attuatori industriali per i settori petrolifero, del gas, chimico, dell’idrogeno e della cattura della CO₂. Qui trova come lavoriamo e cosa potremmo fare per Perar.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Perar.",
+ "evidence": [
+  {
+   "claim": "Perar ha sede a Rescaldina e progetta e produce valvole e attuatori industriali per i settori petrolifero, del gas, chimico, dell’idrogeno e della cattura della CO₂.",
+   "url": "https://perar.net/",
+   "quote": "Perar is a global manufacturer and designer of industrial and engineered valves and actuators for the Oil & Gas, Chemical, Hydrogen, Carbon Capture || Headquarters Via Grigna, 37 - 20027 Rescaldina (MI) TEL: +39 0331 465208 || for the Oil & Gas, Chemical, Hydrogen, Carbon Capture and other sectors involved in process and fluid handling equipment"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12ca_q0_clean.json)"
+}

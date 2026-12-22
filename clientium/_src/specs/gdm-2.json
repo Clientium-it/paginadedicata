@@ -1,0 +1,28 @@
+{
+ "slug": "gdm-2",
+ "company": "GDM",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GDM progetta e produce dal 1986 macchinari per prodotti monouso per l’igiene e ha sedi di assistenza negli Stati Uniti, Brasile, Turchia e Vietnam. Qui trova come lavoriamo e cosa potremmo fare per GDM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GDM.",
+ "evidence": [
+  {
+   "claim": "GDM progetta e produce dal 1986 macchinari per prodotti monouso per l’igiene e ha sedi di assistenza negli Stati Uniti, Brasile, Turchia e Vietnam.",
+   "url": "https://www.gdm-spa.com/en/about-us/our-history",
+   "quote": "GDM was founded in 1986 , inheriting the business from two formerly existing Italian companies: Tekma and Nuova Red Italiana. Eversince, we have been successfully researching, designing, and manufacturing machinery for Disposable Hygiene products || it establishes technical support branches in USA, Brazil, Turkey and Vietnam || GDM is an Italian company & leader in industrial solutions for the Disposable Hygiene and Healthcare industries"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12ca_q0_clean.json)"
+}
