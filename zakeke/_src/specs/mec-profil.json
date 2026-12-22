@@ -1,0 +1,23 @@
+{
+ "slug": "mec-profil",
+ "company": "MEC Profil",
+ "full_name": "Evert",
+ "first": "Evert",
+ "linkedin": "https://www.linkedin.com/in/evert-grahn-ba570434",
+ "cover_note": "MEC Profil lists document bags, picnic backpacks, and laptop bags in its catalog.",
+ "evidence": [
+  {
+   "claim": "MEC Profil lists document bags, picnic backpacks, and laptop bags in its catalog.",
+   "url": "https://www.mecprofil.se/en/who-we-are/",
+   "quote": "Our collections Main categories Bags & Travel Backpacks Backpacks Drawstring backpacks Laptop backpacks Picnic backpacks Business bags Document bags Laptop bags"
+  },
+  {
+   "claim": "MEC Profil lists document bags, picnic backpacks, and laptop bags in its catalog.",
+   "url": "https://www.mecprofil.se/en/who-we-are/",
+   "quote": "Office in China"
+  }
+ ],
+ "checked": "2026-12-22 VPS5 playwright verbatim (zk3bt)",
+ "hero": "bottle",
+ "fatto": "I noticed MEC Profil lists document bags, picnic backpacks, and laptop bags in its catalog"
+}
