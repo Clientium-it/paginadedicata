@@ -1,0 +1,28 @@
+{
+ "slug": "estel-3",
+ "company": "Estel",
+ "first_name": "Federico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Estel lavora nell’arredamento da oltre 80 anni, progetta e realizza mobili per ufficio da più di 40 e offre consulenza ad architetti e aziende. Qui trova come lavoriamo e cosa potremmo fare per Estel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Estel.",
+ "evidence": [
+  {
+   "claim": "Estel lavora nell’arredamento da oltre 80 anni, progetta e realizza mobili per ufficio da più di 40 e offre consulenza ad architetti e aziende.",
+   "url": "https://www.estel.com/",
+   "quote": "Con oltre 80 anni di esperienza nel settore dell’arredamento e più di 40 anni nella progettazione e realizzazione di mobili per l’ufficio || Esplora le collezioni Estel all’interno dei nostri spazi espositivi dedicati in Italia e nel mondo. || Offriamo supporto e consulenza a architetti, space planner e piccole o grandi aziende"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12w1a_q0_clean.json)"
+}

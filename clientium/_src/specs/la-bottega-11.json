@@ -1,0 +1,28 @@
+{
+ "slug": "la-bottega-11",
+ "company": "La Bottega",
+ "first_name": "Jessica",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Bottega, con sede a Trecastelli, propone prodotti di cortesia per hotel come The Balmoral e collabora con marchi di moda, design e profumeria. Qui trova come lavoriamo e cosa potremmo fare per La Bottega.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Bottega.",
+ "evidence": [
+  {
+   "claim": "La Bottega, con sede a Trecastelli, propone prodotti di cortesia per hotel come The Balmoral e collabora con marchi di moda, design e profumeria.",
+   "url": "https://www.labottega.com/en_EN/",
+   "quote": "La Bottega boasts important collaborations with renowned fashion, design, and perfume brands. Design represents our creative strength. || © Copyright 2025 La Bottega Via Marco Polo, 2 - 60012 Trecastelli (AN) Tel. +39 071791191 || HALL OF BEAUTY Luxury Hotel Amenities OUR CLIENTS BADRUTT'S PALACE, ST. MORITZ THE BALMORAL ROCCO FORTE, EDINBURGH"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12w1a_q0_clean.json)"
+}

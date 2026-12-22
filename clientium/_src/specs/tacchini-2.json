@@ -1,0 +1,28 @@
+{
+ "slug": "tacchini-2",
+ "company": "Tacchini",
+ "first_name": "Alfonso",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Tacchini nasce come falegnameria a Seveso nel 1967 e crea mobili e complementi per negozi, alberghi, istituzioni e aziende. Qui trova come lavoriamo e cosa potremmo fare per Tacchini.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Tacchini.",
+ "evidence": [
+  {
+   "claim": "Tacchini nasce come falegnameria a Seveso nel 1967 e crea mobili e complementi per negozi, alberghi, istituzioni e aziende.",
+   "url": "https://tacchini.it/about",
+   "quote": "Tacchini crea mobili e complementi d’arredo senza tempo, dal 1967. Fondata da Antonio Tacchini a Seveso, in Brianza, l’azienda nasce come falegnameria || Spazi Retail • Hospitality • Institutional • Corporate"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12w1a_q0_clean.json)"
+}
