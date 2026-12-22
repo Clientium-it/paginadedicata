@@ -1,0 +1,28 @@
+{
+ "slug": "cabol",
+ "company": "Cabol",
+ "first_name": "Giorgio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cabol è nata nel 1980, ha sede a Modena e produce centraline e cilindri oleodinamici per settori come ceramica, plastica e siderurgia. Qui trova come lavoriamo e cosa potremmo fare per Cabol.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cabol.",
+ "evidence": [
+  {
+   "claim": "Cabol è nata nel 1980, ha sede a Modena e produce centraline e cilindri oleodinamici per settori come ceramica, plastica e siderurgia.",
+   "url": "https://cabol.eu/azienda/chi-siamo/",
+   "quote": "Nata nel 1980 da precedenti esperienze nel settore oleodinamico, Cabol si è subito imposta all’attenzione generale per l’ideazione e la produzione di centraline e cilindri oleodinamici di alta qualità. || Cabol Fluid Engineering srl Via Gazzotti, 251/269 41122 Modena, Italy || L’azienda da sempre opera nei principali settori industriali come gli impianti per ceramica, plastica, lamiera, legno, navi, siderurgia e movimentazione in genere."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12w1a_q0_clean.json)"
+}

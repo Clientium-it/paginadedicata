@@ -1,0 +1,28 @@
+{
+ "slug": "campagnolo-4",
+ "company": "Campagnolo",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Campagnolo opera a livello internazionale con oltre 200 punti vendita tra negozi specializzati e rivenditori autorizzati. Qui trova come lavoriamo e cosa potremmo fare per Campagnolo.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Campagnolo.",
+ "evidence": [
+  {
+   "claim": "Campagnolo opera a livello internazionale con oltre 200 punti vendita tra negozi specializzati e rivenditori autorizzati.",
+   "url": "https://www.campagnolo.com/de-de/stores/",
+   "quote": "Campagnolo ist ein internationales Unternehmen mit über 200 Fachgeschäften und autorisierten Händlern. || Campagnolo ist ein internationales Unternehmen mit über 200 Fachgeschäften und autorisierten Händlern."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cl12w1a_q0_clean.json)"
+}
