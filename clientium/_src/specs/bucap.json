@@ -1,0 +1,28 @@
+{
+ "slug": "bucap",
+ "company": "Bucap",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bucap dal 1982 offre ad aziende e pubbliche amministrazioni servizi di gestione documentale, digitalizzazione e automazione dei processi e ha 11 sedi nel Centro Nord. Qui trova come lavoriamo e cosa potremmo fare per Bucap.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bucap.",
+ "evidence": [
+  {
+   "claim": "Bucap dal 1982 offre ad aziende e pubbliche amministrazioni servizi di gestione documentale, digitalizzazione e automazione dei processi e ha 11 sedi nel Centro Nord.",
+   "url": "https://www.bucap.it/",
+   "quote": "Dal 1982 Bucap accompagna aziende e pubbliche amministrazioni nella Digital Transformation, con soluzioni su misura per la gestione documentale, attività di digitalizzazione e automazione dei processi. || 11 Sedi dislocate nel Centro-Nord Italia || Dal 1982 Bucap accompagna aziende e pubbliche amministrazioni nella Digital Transformation"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2312wa_q0_clean.json)"
+}

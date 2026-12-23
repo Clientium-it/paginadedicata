@@ -1,0 +1,28 @@
+{
+ "slug": "castiglia-2",
+ "company": "Castiglia",
+ "first_name": "Cesare",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Castiglia progetta e gestisce reti idriche e fognarie e impianti di depurazione per poli industriali e gestori del servizio idrico. Qui trova come lavoriamo e cosa potremmo fare per Castiglia.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Castiglia.",
+ "evidence": [
+  {
+   "claim": "Castiglia progetta e gestisce reti idriche e fognarie e impianti di depurazione per poli industriali e gestori del servizio idrico.",
+   "url": "https://www.castigliasrl.it/azienda/",
+   "quote": "progettazione, realizzazione, manutenzione e gestione delle reti idriche e fognarie, e degli impianti di depurazione e potabilizzazione . Inoltre, Castiglia S.r.l. ha a disposizione un impianto di gestione rifiuti speciali || Km 636, SS7, 74016 Massafra TA ITALIA || la Castiglia offre ai Poli Industriali, ai gestori del Servizio Idrico Integrato ed ulteriori enti pubblici e privati"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2312wa_q0_clean.json)"
+}

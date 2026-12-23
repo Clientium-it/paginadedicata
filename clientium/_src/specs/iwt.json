@@ -1,0 +1,28 @@
+{
+ "slug": "iwt",
+ "company": "IWT",
+ "first_name": "Francois",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "IWT realizza soluzioni di lavaggio, isolamento e decontaminazione per i settori farmaceutico, nutraceutico e cosmetico, con una sede produttiva di oltre 20.000 metri quadrati a Varese. Qui trova come lavoriamo e cosa potremmo fare per IWT.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per IWT.",
+ "evidence": [
+  {
+   "claim": "IWT realizza soluzioni di lavaggio, isolamento e decontaminazione per i settori farmaceutico, nutraceutico e cosmetico, con una sede produttiva di oltre 20.000 metri quadrati a Varese.",
+   "url": "https://www.iwtpharma.com/en/company-overview.html",
+   "quote": "IWT offers a comprehensive range of cleaning, isolation, and decontamination solutions for the pharmaceutical, nutraceutical, cosmetic markets, and related industries. || Our manufacturing base in Varese, just a few kilometers away from Milan Malpensa International Airport, spans over 20,000 square meters || solutions for the pharmaceutical, nutraceutical, cosmetic markets, and related industries"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2312wa_q0_clean.json)"
+}

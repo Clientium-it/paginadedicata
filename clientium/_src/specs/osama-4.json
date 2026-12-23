@@ -1,0 +1,28 @@
+{
+ "slug": "osama-4",
+ "company": "Osama",
+ "first_name": "Maurizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Osama cerca fornitori attraverso le sue sedi in Cina, gestisce lo stoccaggio in un magazzino automatizzato di 9.000 m² e consegna anche ai punti vendita. Qui trova come lavoriamo e cosa potremmo fare per Osama.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Osama.",
+ "evidence": [
+  {
+   "claim": "Osama cerca fornitori attraverso le sue sedi in Cina, gestisce lo stoccaggio in un magazzino automatizzato di 9.000 m² e consegna anche ai punti vendita.",
+   "url": "https://www.osama.com/servizi/",
+   "quote": "Grazie allo staff italiano di logistica e un magazzino altamente automatizzato con una superficie di 9.000 mq, Osama gestisce lo stoccaggio della merce e l’eventuale distribuzione direttamente al cliente o nei punti vendita || La presenza delle sedi Osama in Cina consente un’approfondita attività di sourcing"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2312wa_q0_clean.json)"
+}
