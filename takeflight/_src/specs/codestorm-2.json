@@ -1,0 +1,28 @@
+{
+ "slug": "codestorm-2",
+ "company": "Codestorm",
+ "full_name": "Giuseppe",
+ "first": "Giuseppe",
+ "linkedin": "https://www.linkedin.com/in/giuseppematranga",
+ "cover_note": "Codestorm aiuta le aziende a costruire infrastrutture cloud sicure e scalabili su AWS.",
+ "evidence": [
+  {
+   "claim": "Codestorm aiuta le aziende a costruire infrastrutture cloud sicure e scalabili su AWS.",
+   "url": "https://www.codestorm.it/tech/aws",
+   "quote": "With deep AWS expertise, we help businesses build scalable, secure, and cost-effective cloud infrastructure that grows with their ambitions."
+  },
+  {
+   "claim": "Codestorm aiuta le aziende a costruire infrastrutture cloud sicure e scalabili su AWS.",
+   "url": "https://www.codestorm.it/tech/aws",
+   "quote": "Corporate office Via Bernardo Quaranta 45 Milano (MI), 20139 Operative offices Mortara Piazza Silvabella 7 27036 Mortara (PV) Voghera Via Ercole Ricotti, 10 27058 Voghera (PV)"
+  },
+  {
+   "claim": "Codestorm aiuta le aziende a costruire infrastrutture cloud sicure e scalabili su AWS.",
+   "url": "https://www.codestorm.it/tech/aws",
+   "quote": "Healthcare & Life Sciences Healthcare & Life Sciences HIPAA-compliant infrastructure for patient data, medical imaging, research, and telemedicine applications. Financial Services Financial Services"
+  }
+ ],
+ "checked": "2026-12-23 VPS5 playwright verbatim (tff2312a)",
+ "fatto": "ho visto che Codestorm aiuta le aziende a costruire infrastrutture cloud sicure e scalabili su AWS",
+ "prob": "Immagino che sia difficile trovare ingegneri cloud che sappiano ampliare un’infrastruttura AWS mantenendo i controlli sugli accessi."
+}

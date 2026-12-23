@@ -1,0 +1,18 @@
+{
+ "slug": "alpha-test",
+ "company": "Alpha Test",
+ "full_name": "Alessandro",
+ "first": "Alessandro",
+ "linkedin": "https://www.linkedin.com/in/alessandromagno",
+ "cover_note": "Alpha Test offre corsi e libri per i test di ammissione all’università.",
+ "evidence": [
+  {
+   "claim": "Alpha Test offre corsi e libri per i test di ammissione all’università.",
+   "url": "https://www.alphatest.it/",
+   "quote": "Alpha Test: dal 1987 corsi e libri per i test di ammissione all'università Più di 6 milioni di libri venduti"
+  }
+ ],
+ "checked": "2026-12-23 VPS5 playwright verbatim (tff2312a)",
+ "fatto": "ho visto che Alpha Test offre corsi e libri per i test di ammissione all’università",
+ "prob": "Immagino che sia difficile trovare docenti che sappiano spiegare come affrontare i quesiti e riconoscere dove gli studenti si bloccano."
+}

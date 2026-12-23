@@ -1,0 +1,23 @@
+{
+ "slug": "vetpartners",
+ "company": "VetPartners",
+ "full_name": "David",
+ "first": "David",
+ "linkedin": "https://www.linkedin.com/in/david-f-giraldi-a0218a71",
+ "cover_note": "VetPartners riunisce cliniche e ospedali veterinari ed è presente in Italia dal 2019.",
+ "evidence": [
+  {
+   "claim": "VetPartners riunisce cliniche e ospedali veterinari ed è presente in Italia dal 2019.",
+   "url": "https://www.vetpartnersitalia.it/chi-siamo/",
+   "quote": "VetPartners, presente in Italia dal 2019, è un network di cliniche e ospedali veterinari"
+  },
+  {
+   "claim": "VetPartners riunisce cliniche e ospedali veterinari ed è presente in Italia dal 2019.",
+   "url": "https://www.vetpartnersitalia.it/chi-siamo/",
+   "quote": "Sede operativa: Via della Liberazione 15/D, 40128 – Bologna Sede Legale: Piazza Tre Torri 2, 20145 Milano"
+  }
+ ],
+ "checked": "2026-12-23 VPS5 playwright verbatim (tff2312a)",
+ "fatto": "ho visto che VetPartners riunisce cliniche e ospedali veterinari ed è presente in Italia dal 2019",
+ "prob": "Immagino che sia difficile trovare un veterinario che sappia lasciare ai colleghi indicazioni chiare sui casi in cura."
+}

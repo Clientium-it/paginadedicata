@@ -1,0 +1,23 @@
+{
+ "slug": "sirio",
+ "company": "Sirio",
+ "full_name": "Tom",
+ "first": "Tom",
+ "linkedin": "https://www.linkedin.com/in/tomengelhard",
+ "cover_note": "Sirio gestisce aeromobili e ne cura la manutenzione a livello globale.",
+ "evidence": [
+  {
+   "claim": "Sirio gestisce aeromobili e ne cura la manutenzione a livello globale.",
+   "url": "https://www.sirio.aero/en",
+   "quote": "Established in 1984, Sirio is a global aircraft management and maintenance organisation"
+  },
+  {
+   "claim": "Sirio gestisce aeromobili e ne cura la manutenzione a livello globale.",
+   "url": "https://www.sirio.aero/en",
+   "quote": "Milan | London"
+  }
+ ],
+ "checked": "2026-12-23 VPS5 playwright verbatim (tff2312a)",
+ "fatto": "ho visto che Sirio gestisce aeromobili e ne cura la manutenzione a livello globale",
+ "prob": "Immagino che sia difficile trovare tecnici di manutenzione che sappiano passare le consegne in modo chiaro ai colleghi."
+}
