@@ -1,0 +1,18 @@
+{
+ "slug": "shellrent",
+ "company": "Shellrent",
+ "full_name": "Nicola",
+ "first": "Nicola",
+ "linkedin": "https://www.linkedin.com/in/nicolavianelli",
+ "cover_note": "Shellrent offre hosting gestito per applicazioni ASP.NET e SQL Server.",
+ "evidence": [
+  {
+   "claim": "Shellrent offre hosting gestito per applicazioni ASP.NET e SQL Server.",
+   "url": "https://www.shellrent.com/",
+   "quote": "Hosting Windows Hosting gestito per applicazioni ASP.NET e SQL Server."
+  }
+ ],
+ "checked": "2026-12-23 VPS5 playwright verbatim (tfd2312a)",
+ "fatto": "ho visto che Shellrent offre hosting gestito per applicazioni ASP.NET e SQL Server",
+ "prob": "Immagino che sia difficile trovare tecnici capaci di capire se un problema riguarda l’applicazione ASP.NET o il database SQL Server."
+}
