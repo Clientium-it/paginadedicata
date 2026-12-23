@@ -1,0 +1,23 @@
+{
+ "slug": "caboto",
+ "company": "Caboto",
+ "full_name": "Francesco Solinas",
+ "first": "Francesco Solinas",
+ "linkedin": "https://www.linkedin.com/in/francesco-solinas-6998b4166",
+ "cover_note": "Caboto sviluppa moduli di sensoristica per diverse piattaforme e software per robot autonomi destinati a ispezioni, monitoraggio, mappatura e gemelli digitali.",
+ "evidence": [
+  {
+   "claim": "Caboto sviluppa moduli di sensoristica per diverse piattaforme e software per robot autonomi destinati a ispezioni, monitoraggio, mappatura e gemelli digitali.",
+   "url": "https://www.caboto.net/",
+   "quote": "Caboto develops modular, carrier-agnostic sensing payloads and autonomous robotics software for inspection, monitoring, mapping, and digital twin generation."
+  },
+  {
+   "claim": "Caboto sviluppa moduli di sensoristica per diverse piattaforme e software per robot autonomi destinati a ispezioni, monitoraggio, mappatura e gemelli digitali.",
+   "url": "https://www.caboto.net/",
+   "quote": "Caboto helps infrastructure operators, cities, and industrial companies turn hard-to-monitor physical environments into measurable, searchable, real-time 3D intelligence."
+  }
+ ],
+ "checked": "2026-12-23 VPS5 playwright verbatim (tfe2312a)",
+ "fatto": "ho visto che Caboto sviluppa moduli di sensoristica per diverse piattaforme e software per robot autonomi destinati a ispezioni, monitoraggio, mappatura e gemelli digitali",
+ "prob": "Immagino che sia difficile trovare un ingegnere di robotica che sappia integrare i sensori su piattaforme diverse e verificare i dati raccolti."
+}

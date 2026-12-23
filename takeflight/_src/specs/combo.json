@@ -1,0 +1,28 @@
+{
+ "slug": "combo",
+ "company": "Combo",
+ "full_name": "Marc",
+ "first": "Marc",
+ "linkedin": "https://www.linkedin.com/in/marcsampietro",
+ "cover_note": "Combo offre eventi musicali, residenze artistiche, laboratori e installazioni aperti al pubblico.",
+ "evidence": [
+  {
+   "claim": "Combo offre eventi musicali, residenze artistiche, laboratori e installazioni aperti al pubblico.",
+   "url": "https://thisiscombo.com/it/page/about",
+   "quote": "Offre un'ampia selezione di eventi musicali, residenze artistiche, laboratori coinvolgenti e installazioni site-specific, tutti aperti al pubblico."
+  },
+  {
+   "claim": "Combo offre eventi musicali, residenze artistiche, laboratori e installazioni aperti al pubblico.",
+   "url": "https://thisiscombo.com/it/page/about",
+   "quote": "prenota Venezia Milano Torino Bologna seleziona l'ostello"
+  },
+  {
+   "claim": "Combo offre eventi musicali, residenze artistiche, laboratori e installazioni aperti al pubblico.",
+   "url": "https://thisiscombo.com/it/page/about",
+   "quote": "I nostri spazi sono punti d'incontro per residenti, freelance che possono lavorare da qualsiasi città e viaggiatori in cerca di un'esperienza coinvolgente."
+  }
+ ],
+ "checked": "2026-12-23 VPS5 playwright verbatim (tfe2312a)",
+ "fatto": "ho visto che Combo offre eventi musicali, residenze artistiche, laboratori e installazioni aperti al pubblico",
+ "prob": "Immagino che sia difficile trovare un coordinatore degli eventi che sappia conciliare le esigenze degli artisti con quelle di chi accoglie il pubblico."
+}
