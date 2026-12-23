@@ -1,0 +1,28 @@
+{
+ "slug": "trolese-2",
+ "company": "Trolese",
+ "first_name": "Luca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Trolese distribuisce sistemi per videosorveglianza, antintrusione, protezione perimetrale e rilevazione di incendi e gas dalla sede di Padova e dalle filiali di Verona e Bologna. Qui trova come lavoriamo e cosa potremmo fare per Trolese.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Trolese.",
+ "evidence": [
+  {
+   "claim": "Trolese distribuisce sistemi per videosorveglianza, antintrusione, protezione perimetrale e rilevazione di incendi e gas dalla sede di Padova e dalle filiali di Verona e Bologna.",
+   "url": "https://www.trolese.it/it/azienda/chi-siamo",
+   "quote": "TROLESE srl è un distributore a valore aggiunto presente nei mercati: Videosorveglianza IP ed Analogica, Antintrusione, Protezioni Perimetrali, Rilevazione Incendio e GAS. || la sede di PADOVA e le filiali di VERONA e BOLOGNA || presente nei mercati: Videosorveglianza IP ed Analogica, Antintrusione, Protezioni Perimetrali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2312wb_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "padoan",
+ "company": "Padoan",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Padoan produce serbatoi per olio, gasolio e combinati per veicoli e macchinari industriali e li vende in oltre 50 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Padoan.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Padoan.",
+ "evidence": [
+  {
+   "claim": "Padoan produce serbatoi per olio, gasolio e combinati per veicoli e macchinari industriali e li vende in oltre 50 Paesi.",
+   "url": "https://www.padoan.it/en/",
+   "quote": "We are an Italian company specialized in the production and sale of oil, diesel and combined tanks for industrial vehicles and machinery. || with products distributed in over 50 countries around the world. || tanks for industrial vehicles and machinery."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2312wb_q0_clean.json)"
+}

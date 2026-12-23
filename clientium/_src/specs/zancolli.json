@@ -1,0 +1,28 @@
+{
+ "slug": "zancolli",
+ "company": "Zancolli",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Zancolli distribuisce, assiste e ricostruisce pneumatici per auto e mezzi industriali in due sedi, a La Spezia e Santo Stefano di Magra. Qui trova come lavoriamo e cosa potremmo fare per Zancolli.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Zancolli.",
+ "evidence": [
+  {
+   "claim": "Zancolli distribuisce, assiste e ricostruisce pneumatici per auto e mezzi industriali in due sedi, a La Spezia e Santo Stefano di Magra.",
+   "url": "https://www.zancolli.com/chi-siamo",
+   "quote": "Ci occupiamo di assistenza, distribuzione e ricostruzione gomme: in ciascuno dei punti vendita trovi un’ampia gamma di coperture e cerchi delle migliori marche per autoveicoli e mezzi industriali. || Il nostro centro pneumatici si trova presso due sedi, la principale a La Spezia e la seconda a Santo Stefano di Magra."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2312wb_q0_clean.json)"
+}

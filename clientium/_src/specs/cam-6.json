@@ -1,0 +1,28 @@
+{
+ "slug": "cam-6",
+ "company": "CAM",
+ "first_name": "Angelo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CAM produce componenti meccanici di media e alta precisione per aziende meccaniche europee e per l’automotive, con stabilimenti in Italia e Repubblica Ceca. Qui trova come lavoriamo e cosa potremmo fare per CAM.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CAM.",
+ "evidence": [
+  {
+   "claim": "CAM produce componenti meccanici di media e alta precisione per aziende meccaniche europee e per l’automotive, con stabilimenti in Italia e Repubblica Ceca.",
+   "url": "https://www.cam-spa.it/machining-division/company-profile/mission/",
+   "quote": "CAM has always operated in the production of medium and high precision mechanical components through machining by chip removal processes. || Plants in Italy and Czech Republic CAM has two production sites || CAM has been for decades a well-known Supplier of the main European mechanical companies . A relevant share of current production at CAM is destined for the automotive market."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2312wb_q0_clean.json)"
+}
