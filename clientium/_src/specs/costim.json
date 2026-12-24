@@ -1,0 +1,28 @@
+{
+ "slug": "costim",
+ "company": "Costim",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Costim segue progetti di riqualificazione urbana dalla progettazione alla gestione degli spazi, come ChorusLife Bergamo, che ha trasformato 70.000 metri quadrati. Qui trova come lavoriamo e cosa potremmo fare per Costim.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Costim.",
+ "evidence": [
+  {
+   "claim": "Costim segue progetti di riqualificazione urbana dalla progettazione alla gestione degli spazi, come ChorusLife Bergamo, che ha trasformato 70.000 metri quadrati.",
+   "url": "https://costim.com/chi-siamo",
+   "quote": "Costim Real Estate è una società di sviluppo immobiliare attiva nella riqualificazione urbana e focalizzata sulla gestione dell’intero ciclo vita dei progetti, dalla progettazione alla gestione degli spazi e dei servizi. || Dove un tempo sorgeva l'area industriale dismessa OTE, oggi c'è ChorusLife Bergamo, un progetto di rigenerazione urbana che ha trasformato 70.000 mq di territorio"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q1_clean.json)"
+}
