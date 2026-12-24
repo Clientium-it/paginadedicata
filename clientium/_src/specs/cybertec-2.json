@@ -1,0 +1,28 @@
+{
+ "slug": "cybertec-2",
+ "company": "Cybertec",
+ "first_name": "Alessandra",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Cybertec fornisce a industrie come l’automotive e l’alimentare CyperPlan, il software nato nel 1991 per pianificare e schedulare produzioni discrete e complesse. Qui trova come lavoriamo e cosa potremmo fare per Cybertec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Cybertec.",
+ "evidence": [
+  {
+   "claim": "Cybertec fornisce a industrie come l’automotive e l’alimentare CyperPlan, il software nato nel 1991 per pianificare e schedulare produzioni discrete e complesse.",
+   "url": "https://www.cyberplan.it/chi-siamo/",
+   "quote": "L’illuminazione ha portato, nel 1991, alla creazione di CyperPlan , un software intuitivo e costantemente aggiornato per pianificare e schedulare produzioni discrete e complesse. || Siamo fornitori delle aziende più ambiziose appartenenti ai settori Alimentare, Automotive, Chimico, Consumer Goods, Elettromeccanica, Elettronica, Impiantistica, Legno e Carta, Metalmeccanico e Packaging."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wb_q0_clean.json)"
+}

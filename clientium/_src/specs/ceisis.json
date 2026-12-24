@@ -1,0 +1,28 @@
+{
+ "slug": "ceisis",
+ "company": "Ceisis",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Ceisis elettrifica le banchine di porti come Genova, Savona e Trieste e ha 7 sedi nel Mediterraneo. Qui trova come lavoriamo e cosa potremmo fare per Ceisis.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Ceisis.",
+ "evidence": [
+  {
+   "claim": "Ceisis elettrifica le banchine di porti come Genova, Savona e Trieste e ha 7 sedi nel Mediterraneo.",
+   "url": "https://www.ceisis.com/chi-siamo/",
+   "quote": "CEISIS progetta e realizza i sistemi di Cold Ironing (elettrificazione delle banchine) nei principali porti italiani (Genova, Savona, Trieste, Gioia Tauro, Sardegna). || 7 Sedi Presenza nel Mediterraneo Headquarters a Genova, presidi stabili nei nodi portuali italiani (Gioia Tauro, Cagliari, Vado) e filiali operative e legali all'estero (Albania, Marocco, Egitto). || porti, ospedali, nodi di trasporto e grandi complessi industriali."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wb_q0_clean.json)"
+}

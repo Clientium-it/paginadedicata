@@ -1,0 +1,28 @@
+{
+ "slug": "chg-meridian",
+ "company": "CHG Meridian",
+ "first_name": "Davide",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "CHG Meridian offre locazione operativa e gestione di beni informatici, industriali e sanitari per oltre 15.000 clienti in 30 Paesi. Qui trova come lavoriamo e cosa potremmo fare per CHG Meridian.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per CHG Meridian.",
+ "evidence": [
+  {
+   "claim": "CHG Meridian offre locazione operativa e gestione di beni informatici, industriali e sanitari per oltre 15.000 clienti in 30 Paesi.",
+   "url": "https://www.chg-meridian.com/it-it/",
+   "quote": "Offriamo soluzioni di locazione operativa per beni IT, Industrial e Healthcare e servizi dedicati per la gestione della tecnologia. || Oltre 15.000 clienti in 30 Paesi, tra cui multinazionali, pubblica amministrazione e healthcare, si affidano a noi per massimizzare il loro potenziale. || tra cui multinazionali, pubblica amministrazione e healthcare"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wb_q0_clean.json)"
+}

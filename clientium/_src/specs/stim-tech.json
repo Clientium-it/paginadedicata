@@ -1,0 +1,28 @@
+{
+ "slug": "stim-tech",
+ "company": "Stim Tech Group",
+ "first_name": "Francesco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Stim Tech Group progetta, realizza e gestisce sistemi audiovisivi, di broadcasting e di illuminazione per le navi da crociera e ha 10 sedi nel mondo. Qui trova come lavoriamo e cosa potremmo fare per Stim Tech Group.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Stim Tech Group.",
+ "evidence": [
+  {
+   "claim": "Stim Tech Group progetta, realizza e gestisce sistemi audiovisivi, di broadcasting e di illuminazione per le navi da crociera e ha 10 sedi nel mondo.",
+   "url": "https://www.stimtechgroup.com/",
+   "quote": "Progettazione, implementazione e gestione di LES, Broadcasting, Audio Visual Control & Lighting per il mercato Cruise || 10 sedi nel mondo"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wb_q0_clean.json)"
+}

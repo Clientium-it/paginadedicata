@@ -1,0 +1,28 @@
+{
+ "slug": "m-d-3",
+ "company": "M & D",
+ "first_name": "Vincenzo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "M & D costruisce gallerie stradali, autostradali, ferroviarie e idrauliche e realizza le opere connesse. Qui trova come lavoriamo e cosa potremmo fare per M & D.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per M & D.",
+ "evidence": [
+  {
+   "claim": "M & D costruisce gallerie stradali, autostradali, ferroviarie e idrauliche e realizza le opere connesse.",
+   "url": "https://www.emmedisrl.it/",
+   "quote": "costruzione di gallerie stradali, autostradali, ferroviarie, idrauliche e di opere ad esse connesse"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wb_q0_clean.json)"
+}

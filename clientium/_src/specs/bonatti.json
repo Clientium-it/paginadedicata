@@ -1,0 +1,28 @@
+{
+ "slug": "bonatti",
+ "company": "Bonatti",
+ "first_name": "Mario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bonatti ha sede a Parma e lavora da 80 anni nel settore energetico internazionale, dalla progettazione alla gestione e manutenzione di impianti e condotte. Qui trova come lavoriamo e cosa potremmo fare per Bonatti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bonatti.",
+ "evidence": [
+  {
+   "claim": "Bonatti ha sede a Parma e lavora da 80 anni nel settore energetico internazionale, dalla progettazione alla gestione e manutenzione di impianti e condotte.",
+   "url": "https://www.bonattinternational.com/about-us/id",
+   "quote": "We are an international contractor in the energy sector, leveraging 80 years of experience. Our expertise encompasses the entire project lifecycle: from engineering, procurement, and construction to the operation and maintenance of plants and pipelines. || Head Office: Via Nobel, 2 A - 43122 Parma (Italy)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wb_q0_clean.json)"
+}
