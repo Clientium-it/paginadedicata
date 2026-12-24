@@ -1,0 +1,28 @@
+{
+ "slug": "de-cecco-2",
+ "company": "De Cecco",
+ "first_name": "Carmen",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "De Cecco produce pasta dal 1886, ha un mulino a Fara San Martino che può lavorare 1100 tonnellate di grano al giorno e uno stabilimento a Ortona. Qui trova come lavoriamo e cosa potremmo fare per De Cecco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per De Cecco.",
+ "evidence": [
+  {
+   "claim": "De Cecco produce pasta dal 1886, ha un mulino a Fara San Martino che può lavorare 1100 tonnellate di grano al giorno e uno stabilimento a Ortona.",
+   "url": "https://www.dececco.com/us_us/our-history/",
+   "quote": "Since 1886 we have been carrying on an important responsibility: our tradition of making pasta, without compromise, that we improve each single day || a new mill, capable of processing 1100 metric tons of wheat daily, is built in Fara San Martino; in 1997 the new Ortona plant is launched"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}

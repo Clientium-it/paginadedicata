@@ -1,0 +1,28 @@
+{
+ "slug": "loacker-5",
+ "company": "Loacker",
+ "first_name": "Ivo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Loacker ha sede ad Auna di Sotto, a 1000 metri di altitudine, e usa solo nocciole italiane coltivate nelle tenute toscane e nei noccioleti delle famiglie partner. Qui trova come lavoriamo e cosa potremmo fare per Loacker.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Loacker.",
+ "evidence": [
+  {
+   "claim": "Loacker ha sede ad Auna di Sotto, a 1000 metri di altitudine, e usa solo nocciole italiane coltivate nelle tenute toscane e nei noccioleti delle famiglie partner.",
+   "url": "https://www.loacker.com:443/int/en/about-us.html",
+   "quote": "We use only 100 per cent Italian hazelnuts, grown on our estates in Tuscany and in the hazelnut groves of our partner families. || These are the geographical coordinates of the Loacker headquarters in Auna di Sotto at 1,000 meters above sea level with view of the Dolomites and the Sciliar."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}

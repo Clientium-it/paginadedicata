@@ -1,0 +1,28 @@
+{
+ "slug": "coesa",
+ "company": "Coesa",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coesa ha sede a Torino e aiuta imprese, pubbliche amministrazioni, condomini ed enti del terzo settore a ridurre i costi energetici con fotovoltaico ed efficienza. Qui trova come lavoriamo e cosa potremmo fare per Coesa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coesa.",
+ "evidence": [
+  {
+   "claim": "Coesa ha sede a Torino e aiuta imprese, pubbliche amministrazioni, condomini ed enti del terzo settore a ridurre i costi energetici con fotovoltaico ed efficienza.",
+   "url": "https://coesaenergy.it/chi-siamo/",
+   "quote": "Siamo il partner strategico per aiutare Imprese, PA, condomini ed Enti del Terzo Settore a ridurre i costi energetici con fotovoltaico ed efficienza energetica. || COESA SRL Via Beaumont 7 – 10143 Torino || Imprese, PA, condomini ed Enti del Terzo Settore"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}

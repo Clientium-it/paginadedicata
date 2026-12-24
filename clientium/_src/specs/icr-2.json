@@ -1,0 +1,28 @@
+{
+ "slug": "icr-2",
+ "company": "ICR",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ICR ha sedi a Roma e Firenze, realizza impianti meccanici, per le rinnovabili e speciali, e si occupa di ristrutturazioni e appalti pubblici. Qui trova come lavoriamo e cosa potremmo fare per ICR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ICR.",
+ "evidence": [
+  {
+   "claim": "ICR ha sedi a Roma e Firenze, realizza impianti meccanici, per le rinnovabili e speciali, e si occupa di ristrutturazioni e appalti pubblici.",
+   "url": "https://icrsrl.com/chi-siamo/",
+   "quote": "l’attività si è ampliata includendo la realizzazione di impianti meccanici, impianti per la produzione di energie rinnovabili e impianti speciali, oltre alla ristrutturazione edilizia. Questo percorso ha segnato una crescita significativa e un consolidamento della presenza negli appalti pubblici. || Via del Casale Lumbroso, 134 00166 Roma , RM Via Curzio Malaparte, 19 50145 Firenze , FI"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}

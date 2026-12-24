@@ -1,0 +1,28 @@
+{
+ "slug": "de-cecco",
+ "company": "De Cecco",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "De Cecco nasce come pastificio fondato dal mastro pastaio Filippo Giovanni De Cecco e arriva a esportare pasta regolarmente negli Stati Uniti. Qui trova come lavoriamo e cosa potremmo fare per De Cecco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per De Cecco.",
+ "evidence": [
+  {
+   "claim": "De Cecco nasce come pastificio fondato dal mastro pastaio Filippo Giovanni De Cecco e arriva a esportare pasta regolarmente negli Stati Uniti.",
+   "url": "https://www.dececco.com/it_it/storia/",
+   "quote": "Nasce il Pastificio De Cecco, fondato dal mastro pastaio Filippo Giovanni De Cecco. || A partire da questo anno, diventano regolari le esportazioni di pasta De Cecco verso gli Stati Uniti."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}
