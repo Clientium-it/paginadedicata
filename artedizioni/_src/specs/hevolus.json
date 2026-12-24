@@ -1,0 +1,26 @@
+{
+ "slug": "hevolus",
+ "company": "Hevolus",
+ "full_name": "Antonella",
+ "first": "Antonella",
+ "linkedin": "https://www.linkedin.com/in/🔥antonella-la-notte-020a1a9a",
+ "cover_note": "Hevolus descrive i processi delle aziende, li testa su dati sintetici e ne misura il ritorno economico.",
+ "evidence": [
+  {
+   "claim": "Hevolus descrive i processi delle aziende, li testa su dati sintetici e ne misura il ritorno economico.",
+   "url": "https://hevolus.com/company",
+   "quote": "Enterprise process validators. We take a process of yours, describe it, test it on synthetic data and measure its ROI."
+  },
+  {
+   "claim": "Hevolus descrive i processi delle aziende, li testa su dati sintetici e ne misura il ritorno economico.",
+   "url": "https://hevolus.com/company",
+   "quote": "Registered office Zona ASI Â· Via G. Agnelli, 31-31/A Â· 70056 Molfetta (BA) Â· Italia"
+  }
+ ],
+ "checked": "2026-12-24 VPS5 playwright verbatim (arf2412a)",
+ "fatto": "ho visto che Hevolus descrive i processi delle aziende, li testa su dati sintetici e ne misura il ritorno economico",
+ "prob": "Immagino che chi legge la misura del ritorno economico faccia fatica a capire quanto dipenda da come è stato impostato il test.",
+ "t1": "Come testare un processo con dati sintetici",
+ "t2": "Come misurare il ritorno di un processo",
+ "tema": "verifica dei processi"
+}
