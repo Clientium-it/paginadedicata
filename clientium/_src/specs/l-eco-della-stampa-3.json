@@ -1,0 +1,28 @@
+{
+ "slug": "l-eco-della-stampa-3",
+ "company": "L'Eco della Stampa",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "L’Eco ha sede a Milano e serve ogni giorno migliaia di clienti con servizi di analisi dei media e gestione della reputazione. Qui trova come lavoriamo e cosa potremmo fare per L'Eco della Stampa.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per L'Eco della Stampa.",
+ "evidence": [
+  {
+   "claim": "L’Eco ha sede a Milano e serve ogni giorno migliaia di clienti con servizi di analisi dei media e gestione della reputazione.",
+   "url": "https://www.ecostampa.it/chi-siamo/",
+   "quote": "Ogni giorno migliaia di clienti utilizzano i nostri servizi per potenziare le proprie funzioni di marketing e comunicazione, per la brand reputation, la gestione delle crisi e l’analisi dei media. || Sede centrale Via G. Compagnoni, 28 20129 Milano"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}

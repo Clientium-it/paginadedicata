@@ -1,0 +1,28 @@
+{
+ "slug": "rgi-6",
+ "company": "RGI",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "RGI ha sede in Italia e fornisce a oltre 130 operatori europei sistemi per le assicurazioni vita, danni e la gestione dei sinistri. Qui trova come lavoriamo e cosa potremmo fare per RGI.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per RGI.",
+ "evidence": [
+  {
+   "claim": "RGI ha sede in Italia e fornisce a oltre 130 operatori europei sistemi per le assicurazioni vita, danni e la gestione dei sinistri.",
+   "url": "https://www.rgigroup.com/company/about-us/",
+   "quote": "RGI is the leading European provider of next-generation core systems for Life, Property & Casualty (P&C), and Claims Insurance. Trusted by over 130 industry leaders across Europe || Headquartered in Italy. Leading across Europe || BY INDUSTRY Insurance Delivering exceptional customer experiences for entire product lifecycle Bancassurance Seamlessly integrate insurance products into banking services Intermediaries"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}

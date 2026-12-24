@@ -1,0 +1,28 @@
+{
+ "slug": "data-appeal",
+ "company": "Data Appeal",
+ "first_name": "Catalina",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Data Appeal ha sede a Firenze e usa intelligenza artificiale, analisi geospaziale e dati sul turismo globale per aiutare destinazioni, marchi e organizzazioni. Qui trova come lavoriamo e cosa potremmo fare per Data Appeal.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Data Appeal.",
+ "evidence": [
+  {
+   "claim": "Data Appeal ha sede a Firenze e usa intelligenza artificiale, analisi geospaziale e dati sul turismo globale per aiutare destinazioni, marchi e organizzazioni.",
+   "url": "https://datappeal.io/about-us/",
+   "quote": "helps destinations, brands, and organisations understand tourism through data. By combining AI, geospatial intelligence, and global tourism insights, we turn complex data into clear strategies || headquarters in Florence, Italy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}

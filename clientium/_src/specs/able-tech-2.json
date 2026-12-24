@@ -1,0 +1,28 @@
+{
+ "slug": "able-tech-2",
+ "company": "Able Tech",
+ "first_name": "Alessandro",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Able Tech offre con ARXivar una piattaforma per gestire in digitale documenti e processi aziendali nei servizi, nella manifattura, nell’automotive e nella logistica. Qui trova come lavoriamo e cosa potremmo fare per Able Tech.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Able Tech.",
+ "evidence": [
+  {
+   "claim": "Able Tech offre con ARXivar una piattaforma per gestire in digitale documenti e processi aziendali nei servizi, nella manifattura, nell’automotive e nella logistica.",
+   "url": "https://arxivar.com/it/",
+   "quote": "ARXivar Document & Workflow Platform è la piattaforma per la gestione digitale di documenti e processi aziendali. || Soluzioni Settori Servizi Manifatturiero Automotive Logistica Vedi tutti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}

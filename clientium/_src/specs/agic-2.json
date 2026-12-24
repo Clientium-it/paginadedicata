@@ -1,0 +1,28 @@
+{
+ "slug": "agic-2",
+ "company": "AGIC",
+ "first_name": "Luigi",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "AGIC è partner Microsoft e accompagna da oltre 30 anni le aziende nella trasformazione digitale, con 9 sedi in Italia e un centro sviluppo a Tirana. Qui trova come lavoriamo e cosa potremmo fare per AGIC.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per AGIC.",
+ "evidence": [
+  {
+   "claim": "AGIC è partner Microsoft e accompagna da oltre 30 anni le aziende nella trasformazione digitale, con 9 sedi in Italia e un centro sviluppo a Tirana.",
+   "url": "https://agic.it/it/chi-siamo",
+   "quote": "AGIC è partner Microsoft e da oltre 30 anni accompagna le aziende nel loro percorso di digital transformation. || 9 sedi in Italia e un HUB di sviluppo a Tirana || Associazioni ed Enti, Professional Services, Manufacturing"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "elmec-3",
+ "company": "Elmec",
+ "first_name": "Mirko",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elmec mette a disposizione oltre 700 figure tecniche tra sistemisti, programmatori ed esperti di sicurezza informatica. Qui trova come lavoriamo e cosa potremmo fare per Elmec.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elmec.",
+ "evidence": [
+  {
+   "claim": "Elmec mette a disposizione oltre 700 figure tecniche tra sistemisti, programmatori ed esperti di sicurezza informatica.",
+   "url": "https://elmec.com/",
+   "quote": "mettiamo a disposizione oltre 700 figure tecniche tra sistemisti, programmatori, esperti di cyber security"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2412wa_q0_clean.json)"
+}
