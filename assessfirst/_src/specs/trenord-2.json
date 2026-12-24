@@ -1,0 +1,23 @@
+{
+ "slug": "trenord-2",
+ "company": "Trenord",
+ "full_name": "Paolo",
+ "first": "Paolo",
+ "linkedin": "https://www.linkedin.com/in/paolo-lingua-hr",
+ "cover_note": "Trenord effettua ogni giorno oltre 2400 corse ferroviarie in Lombardia e in otto province vicine, su una rete di 2000 chilometri che collega 460 stazioni.",
+ "evidence": [
+  {
+   "claim": "Trenord effettua ogni giorno oltre 2400 corse ferroviarie in Lombardia e in otto province vicine, su una rete di 2000 chilometri che collega 460 stazioni.",
+   "url": "https://www.trenord.it/chi-siamo/",
+   "quote": "Ogni giorno su una rete di 2000 chilometri che collega 460 stazioni Trenord effettua oltre 2400 corse , che raggiungono la Lombardia, otto province delle regioni vicine"
+  },
+  {
+   "claim": "Trenord effettua ogni giorno oltre 2400 corse ferroviarie in Lombardia e in otto province vicine, su una rete di 2000 chilometri che collega 460 stazioni.",
+   "url": "https://www.trenord.it/chi-siamo/",
+   "quote": "che raggiungono la Lombardia, otto province delle regioni vicine (Alessandria, Asti, Novara, Parma, Piacenza, Verbano-Cusio-Ossola, Vercelli, Verona)"
+  }
+ ],
+ "checked": "2026-12-24 VPS5 playwright verbatim (afe2412a)",
+ "fatto": "ho visto che Trenord effettua ogni giorno oltre 2400 corse ferroviarie in Lombardia e in otto province vicine, su una rete di 2000 chilometri che collega 460 stazioni",
+ "prob": "Immagino che nel selezionare chi coordina la circolazione sia difficile capire chi sappia decidere a quali treni dare la precedenza quando un ritardo si ripercuote su più corse."
+}

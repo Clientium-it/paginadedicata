@@ -1,0 +1,23 @@
+{
+ "slug": "mondadori",
+ "company": "Mondadori",
+ "full_name": "Marco",
+ "first": "Marco",
+ "linkedin": "https://www.linkedin.com/in/marco-sciuccati-0225121",
+ "cover_note": "Mondadori è il primo editore italiano nel mercato dei libri trade e dell’editoria scolastica.",
+ "evidence": [
+  {
+   "claim": "Mondadori è il primo editore italiano nel mercato dei libri trade e dell’editoria scolastica.",
+   "url": "https://www.gruppomondadori.it/chi-siamo",
+   "quote": "Siamo il primo editore italiano, leader nel mercato dei libri Trade e dell’editoria scolastica"
+  },
+  {
+   "claim": "Mondadori è il primo editore italiano nel mercato dei libri trade e dell’editoria scolastica.",
+   "url": "https://www.gruppomondadori.it/chi-siamo",
+   "quote": "> 500 librerie in Italia"
+  }
+ ],
+ "checked": "2026-12-24 VPS5 playwright verbatim (afe2412a)",
+ "fatto": "ho visto che Mondadori è il primo editore italiano nel mercato dei libri trade e dell’editoria scolastica",
+ "prob": "Immagino che nel selezionare un redattore per l’editoria scolastica sia difficile capire chi sappia rendere un testo comprensibile agli studenti senza perdere la precisione dei contenuti."
+}

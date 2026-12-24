@@ -1,0 +1,23 @@
+{
+ "slug": "humanitas-4",
+ "company": "Humanitas",
+ "full_name": "Marisa",
+ "first": "Marisa",
+ "linkedin": "https://www.linkedin.com/in/marisa-muzio-8b24731",
+ "cover_note": "Humanitas è un ospedale ad alta specializzazione e svolge attività di ricerca e insegnamento universitario.",
+ "evidence": [
+  {
+   "claim": "Humanitas è un ospedale ad alta specializzazione e svolge attività di ricerca e insegnamento universitario.",
+   "url": "https://www.humanitas.it/chi-siamo/",
+   "quote": "Humanitas è un ospedale ad alta specializzazione, centro di Ricerca e sede di insegnamento universitario."
+  },
+  {
+   "claim": "Humanitas è un ospedale ad alta specializzazione e svolge attività di ricerca e insegnamento universitario.",
+   "url": "https://www.humanitas.it/chi-siamo/",
+   "quote": "Humanitas Research Hospital è l’ospedale capofila di un gruppo presente a Bergamo, Torino, Catania, Castellanza (Varese) e Milano."
+  }
+ ],
+ "checked": "2026-12-24 VPS5 playwright verbatim (afe2412a)",
+ "fatto": "ho visto che Humanitas è un ospedale ad alta specializzazione e svolge attività di ricerca e insegnamento universitario",
+ "prob": "Immagino che quando seleziona un medico che dovrà anche insegnare, debba capire chi saprà seguire i pazienti e trovare tempo per gli studenti."
+}
