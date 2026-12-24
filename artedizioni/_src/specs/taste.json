@@ -1,0 +1,21 @@
+{
+ "slug": "taste",
+ "company": "Taste",
+ "full_name": "Alessandro",
+ "first": "Alessandro",
+ "linkedin": "https://www.linkedin.com/in/alessandro-lualdi-6686073a",
+ "cover_note": "Taste analizza il gusto delle persone e conduce ogni mese test su nuove categorie di prodotti.",
+ "evidence": [
+  {
+   "claim": "Taste analizza il gusto delle persone e conduce ogni mese test su nuove categorie di prodotti.",
+   "url": "https://business.vinhood.com/it/chi-siamo/",
+   "quote": "Abbiamo analizzato il gusto di oltre 2 milioni di persone e conduciamo migliaia di test ogni mese su nuove categorie di prodotti."
+  }
+ ],
+ "checked": "2026-12-24 VPS5 playwright verbatim (are2412a)",
+ "fatto": "ho visto che Taste analizza il gusto delle persone e conduce ogni mese test su nuove categorie di prodotti",
+ "prob": "Immagino che chi commissiona un test sul gusto veda soprattutto i risultati e faccia fatica a capire come sono stati raccolti.",
+ "t1": "Come si progetta un test sul gusto",
+ "t2": "Come leggere i risultati dei test sui prodotti",
+ "tema": "test sul gusto"
+}
