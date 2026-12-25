@@ -1,0 +1,28 @@
+{
+ "slug": "esteco-2",
+ "company": "ESTECO",
+ "first_name": "Roel",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "ESTECO nasce da un progetto di ricerca finanziato dall’UE e supporta l’ingegneria digitale delle aziende con oltre 25 anni di esperienza in simulazione e IA. Qui trova come lavoriamo e cosa potremmo fare per ESTECO.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per ESTECO.",
+ "evidence": [
+  {
+   "claim": "ESTECO nasce da un progetto di ricerca finanziato dall’UE e supporta l’ingegneria digitale delle aziende con oltre 25 anni di esperienza in simulazione e IA.",
+   "url": "https://www.esteco.com/",
+   "quote": "With more than 25 years of experience in simulation and Artifical Intelligence, our technology drives companies through their digital engineering journey. || Born from an EU-funded research project, we have grown to be an international company with offices around the globe."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512cwa_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "sbs-8",
+ "company": "SBS",
+ "first_name": "Artur",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SBS nasce nel 1994 in provincia di Novara, opera negli accessori per smartphone e tablet e ha aperto sedi in Germania e Francia. Qui trova come lavoriamo e cosa potremmo fare per SBS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SBS.",
+ "evidence": [
+  {
+   "claim": "SBS nasce nel 1994 in provincia di Novara, opera negli accessori per smartphone e tablet e ha aperto sedi in Germania e Francia.",
+   "url": "https://www.sbsmobile.com/en-eu/pages/74-company",
+   "quote": "Founded in 1994 in the province of Novara (Italy), SBS is an international benchmark in the field of accessories for smartphones and tablets || The same year marks the birth of SBS Spain. 2013-2018 2013 SBS Switzerland is born, consolidating the company's role among the main players in the European market. 2016 The expansion continues with the opening of SBS Germany. 2018 SBS inaugurates SBS France"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512cwa_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "eos-2",
+ "company": "EOS",
+ "first_name": "Roberto",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "EOS Solutions si occupa di Microsoft Dynamics 365 per le PMI e conta oltre 560 collaboratori in 12 sedi italiane e una statunitense. Qui trova come lavoriamo e cosa potremmo fare per EOS.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per EOS.",
+ "evidence": [
+  {
+   "claim": "EOS Solutions si occupa di Microsoft Dynamics 365 per le PMI e conta oltre 560 collaboratori in 12 sedi italiane e una statunitense.",
+   "url": "https://www.eos-solutions.it/it/chi-siamo.html",
+   "quote": "composto da oltre 560 collaboratori distribuiti su 13 sedi. Partner Microsoft leader nel segmento SMB , focalizza le proprie competenze sulla famiglia di soluzioni Microsoft Dynamics 365 || EOS Solutions è presente con 12 sedi sul territorio nazionale e una negli Stati Uniti"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512cwa_q0_clean.json)"
+}

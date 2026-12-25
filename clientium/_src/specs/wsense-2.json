@@ -1,0 +1,28 @@
+{
+ "slug": "wsense-2",
+ "company": "WSense",
+ "first_name": "Mohammed",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "WSense fornisce componenti per collegare senza fili sensori e robot subacquei e di superficie, con uffici a Roma, Bergen e Londra. Qui trova come lavoriamo e cosa potremmo fare per WSense.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per WSense.",
+ "evidence": [
+  {
+   "claim": "WSense fornisce componenti per collegare senza fili sensori e robot subacquei e di superficie, con uffici a Roma, Bergen e Londra.",
+   "url": "https://wsense.it/",
+   "quote": "WSense’s provides end to end components engineered to enable multi-modal secure wireless communications and networking among submerged and surface sensing and robotic platforms || Our Offices Corso d’Italia 39, 00198, Rome Find us Call us Thormøhlensgate 51 5006 Bergen, Norway Find us Call us 2nd Floor 33 Newman Street, London, England, W1T 1PY || Critical Infrastructures Smart Cables & Pipelines Asset Integrity Defense AUV Swarms Offshore Energy"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512cwa_q0_clean.json)"
+}

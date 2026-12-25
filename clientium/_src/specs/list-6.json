@@ -1,0 +1,28 @@
+{
+ "slug": "list-6",
+ "company": "LIST",
+ "first_name": "Flavio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "LIST ha sede a Pisa e sviluppa soluzioni per il trading elettronico, la conformità normativa e la gestione dei rischi per istituzioni finanziarie e borse. Qui trova come lavoriamo e cosa potremmo fare per LIST.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per LIST.",
+ "evidence": [
+  {
+   "claim": "LIST ha sede a Pisa e sviluppa soluzioni per il trading elettronico, la conformità normativa e la gestione dei rischi per istituzioni finanziarie e borse.",
+   "url": "https://www.list-group.com/about-list/",
+   "quote": "LIST designs state-of-the-art technological solutions and services to manage the increasing operational complexity of electronic trading, compliance and risk management, helping Financial Institutions and Exchanges throughout the world. || Headquarters LIST S.p.A. Via Pietrasantina, 123 56122 Pisa – Italy || helping Financial Institutions and Exchanges throughout the world."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512cwa_q0_clean.json)"
+}
