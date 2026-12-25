@@ -1,0 +1,28 @@
+{
+ "slug": "baxi",
+ "company": "Baxi",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Baxi ha sede a Bassano del Grappa e offre, con 100 anni di esperienza, caldaie, pompe di calore e sistemi ibridi per il comfort domestico. Qui trova come lavoriamo e cosa potremmo fare per Baxi.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Baxi.",
+ "evidence": [
+  {
+   "claim": "Baxi ha sede a Bassano del Grappa e offre, con 100 anni di esperienza, caldaie, pompe di calore e sistemi ibridi per il comfort domestico.",
+   "url": "https://www.baxi.it",
+   "quote": "Con 100 anni di esperienza , continuiamo ad offrire un'ampia gamma di prodotti per il comfort domestico: caldaie a condensazione, murali, a terra, pompe di calore, sistemi ibridi, climatizzatori, sistemi solari e scaldacqua || Sede legale: Via Trozzetti, 20 – 36061 Bassano del Grappa (VI)"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512wa_q0_clean.json)"
+}

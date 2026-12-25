@@ -1,0 +1,28 @@
+{
+ "slug": "comtel-3",
+ "company": "Comtel",
+ "first_name": "Carlo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Comtel integra sistemi ICT per imprese e pubbliche amministrazioni, si occupa di reti, sicurezza informatica e cloud e ha 8 sedi in Italia. Qui trova come lavoriamo e cosa potremmo fare per Comtel.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Comtel.",
+ "evidence": [
+  {
+   "claim": "Comtel integra sistemi ICT per imprese e pubbliche amministrazioni, si occupa di reti, sicurezza informatica e cloud e ha 8 sedi in Italia.",
+   "url": "https://www.comtelitalia.it/chi-siamo",
+   "quote": "Fondata nel 1992, Comtel è leader nell'integrazione di sistemi ICT in Italia: system integration, networking e cybersecurity, cloud, managed services e formazione certificata || con 8 sedi in Italia || al fianco di imprese e pubbliche amministrazioni"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512wa_q0_clean.json)"
+}

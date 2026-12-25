@@ -1,0 +1,28 @@
+{
+ "slug": "bonatti-4",
+ "company": "Bonatti",
+ "first_name": "Maurizio",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Bonatti opera a livello internazionale nel settore energetico con 80 anni di esperienza, dalla progettazione alla gestione e manutenzione di impianti e condotte. Qui trova come lavoriamo e cosa potremmo fare per Bonatti.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Bonatti.",
+ "evidence": [
+  {
+   "claim": "Bonatti opera a livello internazionale nel settore energetico con 80 anni di esperienza, dalla progettazione alla gestione e manutenzione di impianti e condotte.",
+   "url": "https://www.bonattinternational.com/about-us/id",
+   "quote": "We are an international contractor in the energy sector, leveraging 80 years of experience. Our expertise encompasses the entire project lifecycle: from engineering, procurement, and construction to the operation and maintenance of plants and pipelines. || Operating across four continents and in the toughest environments, we support successful project outcomes with a strong commitment to reliability and the continuous pursuit of our zero-incidents goal."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512wa_q0_clean.json)"
+}

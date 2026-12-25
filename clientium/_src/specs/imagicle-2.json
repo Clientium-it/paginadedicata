@@ -1,0 +1,28 @@
+{
+ "slug": "imagicle-2",
+ "company": "Imagicle",
+ "first_name": "Kai",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Imagicle sviluppa app con intelligenza artificiale per la comunicazione e il servizio clienti di aziende, università e ospedali e conta 7 sedi. Qui trova come lavoriamo e cosa potremmo fare per Imagicle.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Imagicle.",
+ "evidence": [
+  {
+   "claim": "Imagicle sviluppa app con intelligenza artificiale per la comunicazione e il servizio clienti di aziende, università e ospedali e conta 7 sedi.",
+   "url": "https://www.imagicle.com/en/company/about/",
+   "quote": "Imagicle delivers AI-powered UC and CX apps, Omnichannel Contact Center & Receptionist with Virtual Agents, Compliance & Quality Recording, and Advanced Analytics || 140+ people across 7 offices in Italy, France, the United States, and the Middle East || we have delivered our apps to family companies, multinationals, universities, public administrations, hospitals, prestigious hotels, etc"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512wa_q0_clean.json)"
+}

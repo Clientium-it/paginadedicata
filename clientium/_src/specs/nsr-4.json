@@ -1,0 +1,28 @@
+{
+ "slug": "nsr-4",
+ "company": "NSR",
+ "first_name": "Marco",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "NSR offre servizi di sicurezza informatica a imprese e pubbliche amministrazioni con uno staff di oltre 250 persone. Qui trova come lavoriamo e cosa potremmo fare per NSR.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per NSR.",
+ "evidence": [
+  {
+   "claim": "NSR offre servizi di sicurezza informatica a imprese e pubbliche amministrazioni con uno staff di oltre 250 persone.",
+   "url": "https://www.nsr.it/",
+   "quote": "Più di 250 membri nello staff, di cui il 90% esperti in cybersecurity e data protection. || HEADQUARTERS Via Ortigara 3 00195 Roma (RM) info@nsr.it OPERATIONAL HEADQUARTERS Via Portuense 2482 00054 Fiumicino (RM) T +39 06 650 47 521 Via Copernico 38 20125 Milano (MI) || Il Centro Servizi di Cyber Security NSR si evolve per offrire a imprese e pubbliche amministrazioni un modello di protezione"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512wa_q0_clean.json)"
+}
