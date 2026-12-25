@@ -1,0 +1,23 @@
+{
+ "slug": "argos",
+ "company": "Argos",
+ "full_name": "Alberto",
+ "first": "Alberto",
+ "linkedin": "https://www.linkedin.com/in/alberto-peruzzo-166407253",
+ "cover_note": "Argos fornisce energia e gas a famiglie, aziende e pubbliche amministrazioni e ha oltre 50 negozi.",
+ "evidence": [
+  {
+   "claim": "Argos fornisce energia e gas a famiglie, aziende e pubbliche amministrazioni e ha oltre 50 negozi.",
+   "url": "https://www.argos.company/azienda/",
+   "quote": "Con oltre 180.000 clienti domestici, aziende e pubbliche amministrazioni, abbiamo consolidato la nostra presenza nel mercato, fornendo energia e gas in modo integrato su tutta la filiera."
+  },
+  {
+   "claim": "Argos fornisce energia e gas a famiglie, aziende e pubbliche amministrazioni e ha oltre 50 negozi.",
+   "url": "https://www.argos.company/azienda/",
+   "quote": "oltre 50 negozi distribuiti tra Veneto, Lombardia, Emilia Romagna e Friuli Venezia Giulia"
+  }
+ ],
+ "checked": "2026-12-25 VPS5 playwright verbatim (tfd2512a)",
+ "fatto": "ho visto che Argos fornisce energia e gas a famiglie, aziende e pubbliche amministrazioni e ha oltre 50 negozi",
+ "prob": "Immagino che trovare addetti di negozio che sappiano spiegare le offerte e gestire le richieste sulle bollette richieda tempo."
+}

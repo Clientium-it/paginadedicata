@@ -1,0 +1,23 @@
+{
+ "slug": "bytek",
+ "company": "Bytek",
+ "full_name": "Daniele",
+ "first": "Daniele",
+ "linkedin": "https://www.linkedin.com/in/daniele-cattaneo-088bba68",
+ "cover_note": "Bytek offre una piattaforma predittiva per il marketing che usa il data warehouse del cliente.",
+ "evidence": [
+  {
+   "claim": "Bytek offre una piattaforma predittiva per il marketing che usa il data warehouse del cliente.",
+   "url": "https://www.bytek.ai/industries/",
+   "quote": "The warehouse-native prediction platform for marketing. Built on your own data warehouse."
+  },
+  {
+   "claim": "Bytek offre una piattaforma predittiva per il marketing che usa il data warehouse del cliente.",
+   "url": "https://www.bytek.ai/industries/",
+   "quote": "Industries Industries eCommerce Financial Services Retail SaaS"
+  }
+ ],
+ "checked": "2026-12-25 VPS5 playwright verbatim (tfd2512a)",
+ "fatto": "ho visto che Bytek offre una piattaforma predittiva per il marketing che usa il data warehouse del cliente",
+ "prob": "Immagino che trovare un tecnico dei dati capace di capire quali informazioni del cliente servono per elaborare le previsioni di marketing richieda tempo."
+}

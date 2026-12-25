@@ -1,0 +1,23 @@
+{
+ "slug": "latelier-biasetto",
+ "company": "L’Atelier Biasetto",
+ "full_name": "Luigi",
+ "first": "Luigi",
+ "linkedin": "https://www.linkedin.com/in/luigi-biasetto-118aa4166",
+ "cover_note": "L’Atelier Biasetto produce la Setteveli con cioccolato fondente, pralinato croccante e mousse alla nocciola e ha un bistrò a Padova.",
+ "evidence": [
+  {
+   "claim": "L’Atelier Biasetto produce la Setteveli con cioccolato fondente, pralinato croccante e mousse alla nocciola e ha un bistrò a Padova.",
+   "url": "https://www.pasticceriabiasetto.it/",
+   "quote": "Setteveli Sette strati, un'armonia irripetibile. La torta più celebre di Biasetto nasce dall'incontro tra cioccolato fondente, pralinato croccante e mousse alla nocciola."
+  },
+  {
+   "claim": "L’Atelier Biasetto produce la Setteveli con cioccolato fondente, pralinato croccante e mousse alla nocciola e ha un bistrò a Padova.",
+   "url": "https://www.pasticceriabiasetto.it/",
+   "quote": "PRENOTA AL BISTRÒ · 049 8024428 Via Jacopo Facciolati, 12 · Padova"
+  }
+ ],
+ "checked": "2026-12-25 VPS5 playwright verbatim (tfd2512a)",
+ "fatto": "ho visto che L’Atelier Biasetto produce la Setteveli con cioccolato fondente, pralinato croccante e mousse alla nocciola e ha un bistrò a Padova",
+ "prob": "Immagino che trovare un pasticciere capace di montare con costanza i sette strati della Setteveli richieda tempo."
+}
