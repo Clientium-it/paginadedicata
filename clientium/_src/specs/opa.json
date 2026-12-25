@@ -1,0 +1,28 @@
+{
+ "slug": "opa",
+ "company": "OPA",
+ "first_name": "Giuseppe",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "OPA esegue dal 2003 in tutta Italia scavi per la posa e la manutenzione delle reti di telecomunicazione. Qui trova come lavoriamo e cosa potremmo fare per OPA.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per OPA.",
+ "evidence": [
+  {
+   "claim": "OPA esegue dal 2003 in tutta Italia scavi per la posa e la manutenzione delle reti di telecomunicazione.",
+   "url": "https://opa-tlc.it/",
+   "quote": "Eseguiamo scavi per la posa e la manutenzione delle reti di telecomunicazione. || Dal 2003 operiamo in Italia, da nord a sud."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512wb_q0_clean.json)"
+}

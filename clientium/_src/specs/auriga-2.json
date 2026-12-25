@@ -1,0 +1,28 @@
+{
+ "slug": "auriga-2",
+ "company": "Auriga",
+ "first_name": "Niccolò",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Auriga ha sede principale a Bari e offre strumenti per il self service bancario e per trasformare la filiale in un nuovo ambiente di relazione. Qui trova come lavoriamo e cosa potremmo fare per Auriga.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Auriga.",
+ "evidence": [
+  {
+   "claim": "Auriga ha sede principale a Bari e offre strumenti per il self service bancario e per trasformare la filiale in un nuovo ambiente di relazione.",
+   "url": "https://www.aurigaspa.com/",
+   "quote": "Strumenti integrati per innovare i servizi bancari in modalità self- service e trasformare la filiale in un nuovo ambiente di relazione. || SEDE PRINCIPALE - BARI Via Don Luigi Guanella, 17 70124 Bari - Italy TEL: +39.080.5692111 info@aurigaspa.com Sede di Milano Sede di Roma Sede di Bruxelles Sede di Londra Sede di Madrid Sede di Città del Messico"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512wb_q0_clean.json)"
+}

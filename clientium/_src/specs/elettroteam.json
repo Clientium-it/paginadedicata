@@ -1,0 +1,28 @@
+{
+ "slug": "elettroteam",
+ "company": "Elettroteam",
+ "first_name": "Massimiliano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Elettroteam ha la sede principale a Taio e installa impianti antincendio con allarmi da remoto e illuminazione di emergenza per infrastrutture e aziende industriali. Qui trova come lavoriamo e cosa potremmo fare per Elettroteam.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Elettroteam.",
+ "evidence": [
+  {
+   "claim": "Elettroteam ha la sede principale a Taio e installa impianti antincendio con allarmi da remoto e illuminazione di emergenza per infrastrutture e aziende industriali.",
+   "url": "https://www.elettroteam.cloud/servizi/impianti-speciali-2/",
+   "quote": "Installiamo impianti antincendio con rilevazione rapida, allarmi da remoto e illuminazione di emergenza sia in infrastrutture che in aziende industriali. || La nostra sede principale si trova a Taio frazione Predaia in via Alle Tovare n°5. || sia in infrastrutture che in aziende industriali"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512wb_q0_clean.json)"
+}
