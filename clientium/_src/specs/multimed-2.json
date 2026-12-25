@@ -1,0 +1,28 @@
+{
+ "slug": "multimed-2",
+ "company": "Multimed",
+ "first_name": "Savino",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Multimed distribuisce da Torino apparecchiature elettromedicali e robotiche, strumentari chirurgici e dispositivi per la medicina rigenerativa destinati agli ospedali. Qui trova come lavoriamo e cosa potremmo fare per Multimed.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Multimed.",
+ "evidence": [
+  {
+   "claim": "Multimed distribuisce da Torino apparecchiature elettromedicali e robotiche, strumentari chirurgici e dispositivi per la medicina rigenerativa destinati agli ospedali.",
+   "url": "https://multimed.to.it/prodotti/",
+   "quote": "Apparecchiature elettromedicali e robotiche, strumentari chirurgici, dispositivi dedicati alla medicina rigenerativa e altro ancora. Scopri tutte le migliori soluzioni che distribuiamo per portare tecnologia di alta qualità negli ospedali. || Strada del Drosso 49, 10135 Torino || Chirurgia Robotica Telemedicina"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512cwb_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "coolshop",
+ "company": "Coolshop",
+ "first_name": "Enrico",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Coolshop sviluppa applicazioni B2B e B2C e ha la sede principale a Torino. Qui trova come lavoriamo e cosa potremmo fare per Coolshop.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Coolshop.",
+ "evidence": [
+  {
+   "claim": "Coolshop sviluppa applicazioni B2B e B2C e ha la sede principale a Torino.",
+   "url": "https://www.coolshop.it/en/index/",
+   "quote": "writing cutting edge code to provide great B2B and B2C applications || Rotterdam Bierstraat 123C Rotterdam - 3011XA NL Mail: info@coolshop.it TURIN HQ Via della Rocca 15 Torino - 10123 IT Tel. +39 011 553 6789 CHICAGO 1151 Walker Rd Ste 100 PMB 471 Dover, DE 19904 Mail: info@coolshop.it DUBAI Convention Tower Level 4, DWTC, Dubai UAE"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512cwb_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "gotonext",
+ "company": "GoToNext",
+ "first_name": "Dario",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "GoToNext ha sedi a Milano, Bergamo e Roma e aiuta le aziende a collegare i sistemi e adottare SAP S/4HANA Cloud Public Edition. Qui trova come lavoriamo e cosa potremmo fare per GoToNext.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per GoToNext.",
+ "evidence": [
+  {
+   "claim": "GoToNext ha sedi a Milano, Bergamo e Roma e aiuta le aziende a collegare i sistemi e adottare SAP S/4HANA Cloud Public Edition.",
+   "url": "https://www.gotonext.it/",
+   "quote": "Aiutiamo le aziende a connettere i sistemi, adottare SAP S/4HANA Cloud Public Edition con approccio Clean Core e mettere al lavoro SAP Business AI e Joule. || MILANO – Sede Legale e Operativa VIA GUGLIELMO CIARDI 5/E – 20148 BERGAMO – Sede Operativa VIA VITTORE GHISLANDI 7 – 24125 ROMA – Sede Operativa VIA FRANCESCO CANGIULLO 24 – 00142"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512cwb_q0_clean.json)"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "la-farmaceutica",
+ "company": "La Farmaceutica",
+ "first_name": "Stefano",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "La Farmaceutica distribuisce prodotti farmaceutici in Lombardia e Piemonte, rifornendo circa 540 farmacie e parafarmacie almeno due volte al giorno. Qui trova come lavoriamo e cosa potremmo fare per La Farmaceutica.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per La Farmaceutica.",
+ "evidence": [
+  {
+   "claim": "La Farmaceutica distribuisce prodotti farmaceutici in Lombardia e Piemonte, rifornendo circa 540 farmacie e parafarmacie almeno due volte al giorno.",
+   "url": "https://www.lafarmaceutica.it/storia/",
+   "quote": "Oggi La Farmaceutica si occupa della distribuzione dei prodotti farmaceutici in Lombardia e Piemonte , fornendo quotidianamente circa 540 fra farmacie e parafarmacie, almeno due volte al giorno. || Indirizzo Viale Lombardia, 64 – 21040 Castronno (VA) || circa 540 fra farmacie e parafarmacie"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512cwb_q0_clean.json)"
+}
