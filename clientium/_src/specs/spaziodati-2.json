@@ -1,0 +1,28 @@
+{
+ "slug": "spaziodati-2",
+ "company": "SpazioDati",
+ "first_name": "Paolo",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "SpazioDati analizza dati aziendali per trovare prospect e valutare portafogli per migliaia di imprese in Italia e all’estero, con sedi a Trento, Pisa e Torino. Qui trova come lavoriamo e cosa potremmo fare per SpazioDati.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per SpazioDati.",
+ "evidence": [
+  {
+   "claim": "SpazioDati analizza dati aziendali per trovare prospect e valutare portafogli per migliaia di imprese in Italia e all’estero, con sedi a Trento, Pisa e Torino.",
+   "url": "https://www.spaziodati.eu/about.html",
+   "quote": "SpazioDati works on collecting, matching, linking, analyzing, making sense of and visualizing in an effective manner massive amounts of corporate data to provide services of Sales Intelligence, Lead Generation, Portfolio analysis, and more. || Our headquarters are in Trento, in the beautiful Le Albere district designed by Renzo Piano. â We also have offices in Pisa (Via San Martino) and in Torino (Corso Ferrucci). || thousands of small and big companies in Italy and abroad"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512bwa_q0_clean.json)"
+}

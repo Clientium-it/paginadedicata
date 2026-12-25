@@ -1,0 +1,28 @@
+{
+ "slug": "doubleyou-3",
+ "company": "DoubleYou",
+ "first_name": "Rebecca",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "DoubleYou sviluppa e gestisce progetti di welfare e benessere dal 2014. Qui trova come lavoriamo e cosa potremmo fare per DoubleYou.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per DoubleYou.",
+ "evidence": [
+  {
+   "claim": "DoubleYou sviluppa e gestisce progetti di welfare e benessere dal 2014.",
+   "url": "https://double-you.it/chi-siamo",
+   "quote": "Dal 2014 sviluppiamo e gestiamo progetti di welfare e wellbeing."
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512bwa_q0_clean.json)"
+}

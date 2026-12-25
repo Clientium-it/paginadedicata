@@ -1,0 +1,28 @@
+{
+ "slug": "piteco-2",
+ "company": "Piteco",
+ "first_name": "Andrea",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Piteco ha 3 sedi in Italia e sviluppa software per amministrazione, finanza e controllo per oltre 7.000 aziende in 70 Paesi. Qui trova come lavoriamo e cosa potremmo fare per Piteco.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Piteco.",
+ "evidence": [
+  {
+   "claim": "Piteco ha 3 sedi in Italia e sviluppa software per amministrazione, finanza e controllo per oltre 7.000 aziende in 70 Paesi.",
+   "url": "https://www.pitecolab.it/about-piteco/",
+   "quote": "Piteco copre tutta la filiera manifatturiera di sviluppo ed implementazione software per i mercati Industry, Finance, Banking, in area Amministrazione, Finanza e Controllo. || Con 3 sedi in Italia e 130 professionisti altamente qualificati, Piteco garantisce performance elevate ed eccellenti livelli di servizio a oltre 7.000 aziende in 70 Paesi . Headquarter: Milano . || per i mercati Industry, Finance, Banking"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512bwa_q0_clean.json)"
+}
