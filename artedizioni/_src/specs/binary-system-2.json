@@ -1,0 +1,31 @@
+{
+ "slug": "binary-system-2",
+ "company": "Binary System",
+ "full_name": "Alessandro",
+ "first": "Alessandro",
+ "linkedin": "https://www.linkedin.com/in/abusconi",
+ "cover_note": "Binary System ha sviluppato SoftRail, una suite software per operatori ferroviari e fornitori di trasporto pubblico locale, con oltre 60 clienti in Europa.",
+ "evidence": [
+  {
+   "claim": "Binary System ha sviluppato SoftRail, una suite software per operatori ferroviari e fornitori di trasporto pubblico locale, con oltre 60 clienti in Europa.",
+   "url": "https://www.binarysystem.eu/it/",
+   "quote": "Sviluppata in collaborazione con oltre 60 clienti in Europa, SoftRail è la suite di software specializzati per il settore ferroviario"
+  },
+  {
+   "claim": "Binary System ha sviluppato SoftRail, una suite software per operatori ferroviari e fornitori di trasporto pubblico locale, con oltre 60 clienti in Europa.",
+   "url": "https://www.binarysystem.eu/it/",
+   "quote": "84 000 Utenti in 9 Paesi"
+  },
+  {
+   "claim": "Binary System ha sviluppato SoftRail, una suite software per operatori ferroviari e fornitori di trasporto pubblico locale, con oltre 60 clienti in Europa.",
+   "url": "https://www.binarysystem.eu/it/",
+   "quote": "degli operatori ferroviari e dei fornitori di trasporto pubblico locale"
+  }
+ ],
+ "checked": "2026-12-25 VPS5 playwright verbatim (ard2512a)",
+ "fatto": "ho visto che Binary System ha sviluppato SoftRail, una suite software per operatori ferroviari e fornitori di trasporto pubblico locale, con oltre 60 clienti in Europa",
+ "prob": "Immagino che per un operatore ferroviario sia difficile capire da una demo come il software risponda alle esigenze del servizio.",
+ "t1": "Come si progetta un software ferroviario",
+ "t2": "Sviluppare software con gli operatori ferroviari",
+ "tema": "software ferroviario"
+}

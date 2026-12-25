@@ -1,0 +1,26 @@
+{
+ "slug": "intelligentia",
+ "company": "Intelligentia",
+ "full_name": "Hugo",
+ "first": "Hugo",
+ "linkedin": "https://www.linkedin.com/in/hugoyataco",
+ "cover_note": "Intelligentia collabora con costruttori europei di satelliti allo sviluppo, alla verifica e alla validazione del software di bordo.",
+ "evidence": [
+  {
+   "claim": "Intelligentia collabora con costruttori europei di satelliti allo sviluppo, alla verifica e alla validazione del software di bordo.",
+   "url": "https://www.intelligentia.eu/",
+   "quote": "In Aerospace we work with leading European satellite OEMs for the development, verification and validation of on-board software"
+  },
+  {
+   "claim": "Intelligentia collabora con costruttori europei di satelliti allo sviluppo, alla verifica e alla validazione del software di bordo.",
+   "url": "https://www.intelligentia.eu/",
+   "quote": "In Aerospace we work with leading European satellite OEMs for the development, verification and validation of on-board software; as subcontractors we deal with the design and prototyping of critical electro-mechanical components for helicopters and civil aircraft. In Industry we support companies to develop their information systems for the digitalization of processes"
+  }
+ ],
+ "checked": "2026-12-25 VPS5 playwright verbatim (ard2512a)",
+ "fatto": "ho visto che Intelligentia collabora con costruttori europei di satelliti allo sviluppo, alla verifica e alla validazione del software di bordo",
+ "prob": "Immagino che per chi commissiona il software di bordo sia difficile capire da una proposta come verranno svolte la verifica e la validazione.",
+ "t1": "Come si verifica il software di bordo",
+ "t2": "Sviluppare e validare il software dei satelliti",
+ "tema": "software di bordo satellitare"
+}
