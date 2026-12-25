@@ -1,0 +1,28 @@
+{
+ "slug": "sologas",
+ "company": "Sologas",
+ "first_name": "Cristian",
+ "domain": "",
+ "register": "lei",
+ "sectors": [],
+ "cases_first": "EffePi Engineering",
+ "cases_allow": [
+  "Planetica",
+  "EffePi Engineering",
+  "Neven",
+  "Publy Team",
+  "Cube Proemotion"
+ ],
+ "campaign": "C21",
+ "level": 2,
+ "cover_note": "Sologas ha sede a Chieri e integra nella gestione delle reti elettriche, idriche e del gas dispositivi per misurare i consumi e controllare le perdite. Qui trova come lavoriamo e cosa potremmo fare per Sologas.",
+ "base_note": "Una pagina su come lavoriamo e su cosa potremmo fare per Sologas.",
+ "evidence": [
+  {
+   "claim": "Sologas ha sede a Chieri e integra nella gestione delle reti elettriche, idriche e del gas dispositivi per misurare i consumi e controllare le perdite.",
+   "url": "https://sologas.srl/about/",
+   "quote": "Noi sviluppiamo e integriamo attività legate alla gestione della rete elettrica, idrica e distribuzione gas con la posa di dispositivi intelligenti per la misurazione dei consumi e prodotti per il controllo delle perdite. || La nostra sede Via Fratelli Gambino 7, Chieri (TO) || gestione della rete elettrica, idrica e distribuzione gas"
+  }
+ ],
+ "checked": "2026-12-08 VPS playwright verbatim check (sn5_cld2512bwb_q0_clean.json)"
+}
